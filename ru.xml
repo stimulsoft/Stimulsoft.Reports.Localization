@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Гиперссылка с тэгом</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Добавить сборку</AddAssembly>
+    <AnimateChartsOnPreview>Анимировать диаграммы и индикаторы в просмотре</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Анимировать диаграммы и индикаторы при запуске</AnimateChartsOnStart>
+    <AnimateInterface>Анимировать интерфейс</AnimateInterface>
+    <Animation>Анимация</Animation>
+    <ApplicationFolder>Папка приложения</ApplicationFolder>
+    <AssemblyAlreadyConnected>Сборка {0} уже подключена.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>В сборке {0} нет классов с атрибутом StiClassFunctions, поэтому её нельзя подключить.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Сборка {0} должна находиться в папке приложения. Скопируйте туда её и все её зависимости, затем добавьте сборку.</AssemblyNotInFolder>
     <AutoSave>Автосохранение</AutoSave>
     <AutoSaveReportToReportClass>Автоматически сохранять файл C# или VB.NET</AutoSaveReportToReportClass>
     <BlankDashboard>Пустая панель индикаторов</BlankDashboard>
     <BlankForm>Пустая форма</BlankForm>
     <BlankReport>Пустой отчет</BlankReport>
     <BlankScreen>Пустой экран</BlankScreen>
+    <BlocklyDescription>Редактор блоков для событий.</BlocklyDescription>
+    <Cache>Кэш</Cache>
+    <CacheDescription>Создаётся заново во время работы.</CacheDescription>
     <CheckDashboardExpressions>Проверять выражения панелей индикаторов</CheckDashboardExpressions>
+    <Cleared>Очищено</Cleared>
+    <CompilationAccessDescription>Могут ли отчеты выполняться в режиме компиляции, как код C# или VB.NET.</CompilationAccessDescription>
     <ContentWidthMode>Ширина содержимого</ContentWidthMode>
     <ContentWidthModeClip>Обрезать</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Расширить страницу</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Вписать в страницу</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Разбить на страницы</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Драйверы данных и их пакеты NuGet.</DataAdaptersDescription>
+    <DataAndSecurity>Данные и безопасность</DataAndSecurity>
+    <DataWritingDescription>Могут ли запросы, запущенные из дизайнера, изменять данные в базе данных.</DataWritingDescription>
     <Default>По умолчанию</Default>
     <DefaultSaveFormat>Формат сохранения по умолчанию</DefaultSaveFormat>
     <DefaultScriptMode>Режим скрипта по умолчанию</DefaultScriptMode>
+    <DesignerCache>Кэш дизайнера</DesignerCache>
+    <DesignerCacheDescription>Эскизы, файлы публикации, карты и загрузки.</DesignerCacheDescription>
+    <DesignerSettings>Настройки дизайнера</DesignerSettings>
+    <DesignerSettingsDescription>Всё, что помнит дизайнер, включая эти параметры.</DesignerSettingsDescription>
     <DesignSize>Размер дизайна</DesignSize>
-    <DisableUIAnimation>Отключить анимацию интерфейса</DisableUIAnimation>
+    <Downloads>Загрузки</Downloads>
+    <DownloadsDescription>Скачиваются заново, когда понадобятся.</DownloadsDescription>
     <Drawing>Отображение</Drawing>
     <DrawMarkersWhenMoving>Рисовать маркеры компонентов при передвижении</DrawMarkersWhenMoving>
     <EditAfterInsert>Редактировать после создания</EditAfterInsert>
+    <EditAfterInsertDescription>Открывает редактор сразу после размещения компонента на странице.</EditAfterInsertDescription>
+    <Editors>Редакторы</Editors>
+    <Empty>Пусто</Empty>
     <EnableAutoSaveMode>Включить режим автосохранения</EnableAutoSaveMode>
     <FillBands>Заполнять секции</FillBands>
     <FillComponents>Заполнять компоненты</FillComponents>
     <FillContainers>Заполнять контейнеры</FillContainers>
     <FillCrossBands>Заполнять кросс-секции</FillCrossBands>
     <GenerateLocalizedName>Использовать локализованные имена</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Называет новые компоненты на языке интерфейса.</GenerateLocalizedNameDescription>
     <Grid>Сетка</Grid>
     <GridDots>Точки</GridDots>
     <GridLines>Линии</GridLines>
     <GridMode>Режим  отображения сетки</GridMode>
     <GridSize>Шаг сетки</GridSize>
+    <GridSizeDescription>У каждой единицы свой шаг. Единицы текущего отчета: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Параметры автосохранения</groupAutoSaveOptions>
     <groupColorScheme>Пожалуйста, выберите цветовую схему интерфейса</groupColorScheme>
     <groupGridDrawingOptions>Параметры отрисовки сетки</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Свойства быстрой информации</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Пожалуйста, выберите тип GUI</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Опции отображения отчета</groupReportDisplayOptions>
+    <ItemsCount>Элементов: {0}</ItemsCount>
+    <ItemsCountOne>Элементов: {0}</ItemsCountOne>
     <labelColorScheme>Цветовая схема:</labelColorScheme>
     <labelInfoAutoSave>Изменение параметров автосохранения отчета</labelInfoAutoSave>
     <labelInfoDrawing>Настройка параметров отрисовки</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Выберите тип GUI дизайнера отчетов</labelInfoGui>
     <labelInfoMain>Установка базовых параметров дизайнера отчетов</labelInfoMain>
     <labelInfoQuickInfo>Быстрая Информация на странице</labelInfoQuickInfo>
+    <Libraries>Библиотеки</Libraries>
+    <LibrariesDescription>Дополнительные компоненты и их пакеты NuGet.</LibrariesDescription>
+    <LimitDataTo>Ограничить данные до</LimitDataTo>
     <Main>Главные</Main>
     <MarkersStyle>Стиль маркеров компонентов</MarkersStyle>
     <MarkersStyleCorners>Углы</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Левое и правое значения неверны!</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Верхнее и нижнее значения неверны!</MessageTopBottomNotValid>
     <Minutes>{0} минут</Minutes>
+    <NewComponents>Новые компоненты</NewComponents>
+    <NewItems>Новые элементы</NewItems>
+    <NewReportDescription>Что происходит со словарем данных при создании нового отчета.</NewReportDescription>
+    <NugetPackages>Пакеты NuGet</NugetPackages>
+    <ReportCache>Кэш отчётов</ReportCache>
+    <ReportCacheDescription>Готовые страницы отчётов, сохранённые на диск.</ReportCacheDescription>
+    <RequestChangesDescription>Спрашивает, что было изменено, при каждом сохранении отчета в облако.</RequestChangesDescription>
+    <SamplePage>Образец страницы. Выбрана ячейка Unit Price бэнда данных.</SamplePage>
     <SaveReportEvery>Сохранять отчет каждые</SaveReportEvery>
     <ScaleMode>Режим масштабирования</ScaleMode>
+    <ScriptSecurityDescription>Безопасный режим ограничивает то, к чему скрипт отчета имеет доступ на этом компьютере.</ScriptSecurityDescription>
+    <Security>Безопасность</Security>
     <SelectUILanguage>Выберите язык интерфейса</SelectUILanguage>
+    <SettingsDescription>При очистке возвращаются к значениям по умолчанию.</SettingsDescription>
     <ShowDialogForms>Показывать диалоговые формы</ShowDialogForms>
     <ShowDimensionLines>Показывать размерные линии</ShowDimensionLines>
+    <ShowInDesigner>Показывать в дизайнере</ShowInDesigner>
     <ShowOldGaugeEditor>Показывать старый редактор индикаторов</ShowOldGaugeEditor>
     <ShowSearch>Показывать Поиск</ShowSearch>
     <ShowSmartGuides>Показывать быстрые направляющие</ShowSmartGuides>
+    <SizeBytes>{0} байт</SizeBytes>
+    <SizeGB>{0} ГБ</SizeGB>
+    <SizeKB>{0} КБ</SizeKB>
+    <SizeMB>{0} МБ</SizeMB>
+    <SmtpClearToolTip>Удаляет настройки SMTP и логи планировщика, сохранённые на этом компьютере, и очищает поля этой страницы.</SmtpClearToolTip>
+    <SmtpDescription>Планировщик отправляет отчеты по электронной почте через этот сервер.</SmtpDescription>
+    <StartAndNewItems>Запуск и новые элементы</StartAndNewItems>
     <StartScreen>Начальный экран</StartScreen>
+    <Storage>Хранилище</Storage>
+    <StorageNote>«{0}» удаляет файлы сразу. «{1}» их не возвращает.</StorageNote>
+    <StorageTotal>хранит дизайнер на этом компьютере</StorageTotal>
+    <Theme>Тема</Theme>
     <title>Параметры</title>
     <UseComponentColor>Использовать цвета компонента для заполнения</UseComponentColor>
     <UseLastFormat>Использовать последнее форматирование</UseLastFormat>
+    <UseLastFormatDescription>Новый текстовый компонент получает формат текста, использованный последним.</UseLastFormatDescription>
+    <UserFunctions>Пользовательские функции</UserFunctions>
+    <UserFunctionsDescription>Функции из подключенной сборки можно использовать в выражениях. Сборка и все ее зависимости должны находиться в папке приложения: сначала скопируйте их туда, затем добавьте сборку.</UserFunctionsDescription>
     <ViewSize>Размер просмотра</ViewSize>
     <Welcome>Приветствие</Welcome>
   </FormOptions>
@@ -5602,6 +5660,7 @@
     <GetFolder>Получить папку</GetFolder>
     <GroupBoxFiles>Файлы</GroupBoxFiles>
     <Host>Хост</Host>
+    <HostAndPort>Хост и порт</HostAndPort>
     <Info>Планировщик задач Windows используется для запуска планировщиков.</Info>
     <LabelDaysOfWeek>Дни недели</LabelDaysOfWeek>
     <LabelMessage>Сообщение</LabelMessage>

@@ -1678,37 +1678,64 @@
     <HyperlinkUsingInteractionTag>使用標記的超連結</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>添加程式集</AddAssembly>
+    <AnimateChartsOnPreview>在預覽中為圖表和量測計加入動畫</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>在開始時為圖表和量測計加入動畫</AnimateChartsOnStart>
+    <AnimateInterface>介面動畫</AnimateInterface>
+    <Animation>動畫</Animation>
+    <ApplicationFolder>應用程式資料夾</ApplicationFolder>
+    <AssemblyAlreadyConnected>程式集 {0} 已連接。</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>程式集 {0} 不包含帶有 StiClassFunctions 屬性的類別，因此無法連接。</AssemblyNoFunctions>
+    <AssemblyNotInFolder>程式集 {0} 必須位於應用程式資料夾中。請先將它及其所有相依項目複製到該資料夾，然後再添加。</AssemblyNotInFolder>
     <AutoSave>自動保存</AutoSave>
     <AutoSaveReportToReportClass>自動保存報表到 C# 或 VB.NET 文件</AutoSaveReportToReportClass>
     <BlankDashboard>空白儀表板</BlankDashboard>
     <BlankForm>空白表單</BlankForm>
     <BlankReport>空白報表</BlankReport>
     <BlankScreen>空白畫面</BlankScreen>
+    <BlocklyDescription>事件的區塊編輯器。</BlocklyDescription>
+    <Cache>快取</Cache>
+    <CacheDescription>工作時會重新產生。</CacheDescription>
     <CheckDashboardExpressions>檢查儀表板運算式</CheckDashboardExpressions>
+    <Cleared>已清除</Cleared>
+    <CompilationAccessDescription>報表是否可以在編譯模式下作為 C# 或 VB.NET 程式碼執行。</CompilationAccessDescription>
     <ContentWidthMode>內容寬度</ContentWidthMode>
     <ContentWidthModeClip>裁剪</ContentWidthModeClip>
     <ContentWidthModeExpandPage>擴展頁面</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>符合頁面</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>分割成多頁</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>資料驅動程式及其 NuGet 套件。</DataAdaptersDescription>
+    <DataAndSecurity>數據和安全性</DataAndSecurity>
+    <DataWritingDescription>從設計器執行的查詢是否可以變更資料庫中的資料。</DataWritingDescription>
     <Default>默認</Default>
     <DefaultSaveFormat>預設儲存格式</DefaultSaveFormat>
     <DefaultScriptMode>預設指令碼模式</DefaultScriptMode>
+    <DesignerCache>設計器快取</DesignerCache>
+    <DesignerCacheDescription>縮略圖、發佈檔案、地圖和下載內容。</DesignerCacheDescription>
+    <DesignerSettings>設計器設定</DesignerSettings>
+    <DesignerSettingsDescription>設計器記住的所有內容，包括這些選項。</DesignerSettingsDescription>
     <DesignSize>設計大小</DesignSize>
-    <DisableUIAnimation>停用介面動畫</DisableUIAnimation>
+    <Downloads>下載內容</Downloads>
+    <DownloadsDescription>需要時會重新下載。</DownloadsDescription>
     <Drawing>圖紙</Drawing>
     <DrawMarkersWhenMoving>移動時繪製標注</DrawMarkersWhenMoving>
     <EditAfterInsert>插入後編輯</EditAfterInsert>
+    <EditAfterInsertDescription>元件放到頁面上後立即開啟編輯器。</EditAfterInsertDescription>
+    <Editors>編輯器</Editors>
+    <Empty>空</Empty>
     <EnableAutoSaveMode>開啟自動保存模式</EnableAutoSaveMode>
     <FillBands>填充區</FillBands>
     <FillComponents>填充組件</FillComponents>
     <FillContainers>填充容器</FillContainers>
     <FillCrossBands>填充交叉區</FillCrossBands>
     <GenerateLocalizedName>產生本地化名稱</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>使用介面語言為新元件命名。</GenerateLocalizedNameDescription>
     <Grid>網格</Grid>
     <GridDots>點</GridDots>
     <GridLines>線條</GridLines>
     <GridMode>網格模式</GridMode>
     <GridSize>網格大小</GridSize>
+    <GridSizeDescription>每種單位保留各自的步長。目前報表的單位：{0}。</GridSizeDescription>
     <groupAutoSaveOptions>自動保存選項</groupAutoSaveOptions>
     <groupColorScheme>請選擇Gui配色方案</groupColorScheme>
     <groupGridDrawingOptions>網格繪製選項</groupGridDrawingOptions>
@@ -1719,6 +1746,8 @@
     <groupOptionsOfQuickInfo>快速資訊選項</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>請選擇GUI類型</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>報表顯示選項</groupReportDisplayOptions>
+    <ItemsCount>{0} 個項目</ItemsCount>
+    <ItemsCountOne>{0} 個項目</ItemsCountOne>
     <labelColorScheme>配色方案：</labelColorScheme>
     <labelInfoAutoSave>改變報表自動保存參數</labelInfoAutoSave>
     <labelInfoDrawing>設置報表繪製參數</labelInfoDrawing>
@@ -1726,6 +1755,9 @@
     <labelInfoGui>在報表設計中選擇所使用的GUI模式</labelInfoGui>
     <labelInfoMain>設置報表設計基本參數</labelInfoMain>
     <labelInfoQuickInfo>元件提示資訊頁</labelInfoQuickInfo>
+    <Libraries>程式庫</Libraries>
+    <LibrariesDescription>附加組件及其 NuGet 套件。</LibrariesDescription>
+    <LimitDataTo>數據限制為</LimitDataTo>
     <Main>主體</Main>
     <MarkersStyle>標注樣式</MarkersStyle>
     <MarkersStyleCorners>三角</MarkersStyleCorners>
@@ -1734,18 +1766,44 @@
     <MessageLeftRightNotValid>左側與右側的值無效。</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>上方與下方的值無效。</MessageTopBottomNotValid>
     <Minutes>{0} 分鐘</Minutes>
+    <NewComponents>新元件</NewComponents>
+    <NewItems>新項目</NewItems>
+    <NewReportDescription>建立新報表時數據字典的處理方式。</NewReportDescription>
+    <NugetPackages>NuGet 套件</NugetPackages>
+    <ReportCache>報表快取</ReportCache>
+    <ReportCacheDescription>儲存到磁碟的已轉譯報表頁面。</ReportCacheDescription>
+    <RequestChangesDescription>每次將報表儲存到雲端時詢問變更了什麼。</RequestChangesDescription>
+    <SamplePage>範例頁面。已選取數據區的 Unit Price 儲存格。</SamplePage>
     <SaveReportEvery>保存全部報表</SaveReportEvery>
     <ScaleMode>縮放模式</ScaleMode>
+    <ScriptSecurityDescription>安全模式限制報表中的指令碼在這部電腦上可以存取的內容。</ScriptSecurityDescription>
+    <Security>安全性</Security>
     <SelectUILanguage>選擇介面語言</SelectUILanguage>
+    <SettingsDescription>清除後會還原為預設值。</SettingsDescription>
     <ShowDialogForms>顯示對話方塊表單</ShowDialogForms>
     <ShowDimensionLines>@ʾߴ羀</ShowDimensionLines>
+    <ShowInDesigner>在設計器中顯示</ShowInDesigner>
     <ShowOldGaugeEditor>顯示舊版量表編輯器</ShowOldGaugeEditor>
     <ShowSearch>顯示搜尋</ShowSearch>
     <ShowSmartGuides>顯示智慧輔助線</ShowSmartGuides>
+    <SizeBytes>{0} 位元組</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>移除儲存在此電腦上的 SMTP 設定和排程器記錄，並清除此頁面的欄位。</SmtpClearToolTip>
+    <SmtpDescription>排程器透過此伺服器以電子郵件傳送報表。</SmtpDescription>
+    <StartAndNewItems>開始和新項目</StartAndNewItems>
     <StartScreen>開始畫面</StartScreen>
+    <Storage>儲存空間</Storage>
+    <StorageNote>「{0}」會立即移除檔案。「{1}」不會還原它們。</StorageNote>
+    <StorageTotal>由設計器保存在此電腦上</StorageTotal>
+    <Theme>主題</Theme>
     <title>選項</title>
     <UseComponentColor>用元件顏色填充</UseComponentColor>
     <UseLastFormat>使用上次格式</UseLastFormat>
+    <UseLastFormatDescription>新的文字元件採用上次使用的文字格式。</UseLastFormatDescription>
+    <UserFunctions>使用者函數</UserFunctions>
+    <UserFunctionsDescription>已連接程式集中的函數可以在運算式中使用。程式集及其所有相依項目必須位於應用程式資料夾中：請先將它們複製到該資料夾，然後再添加程式集。</UserFunctionsDescription>
     <ViewSize>檢視大小</ViewSize>
     <Welcome>歡迎</Welcome>
   </FormOptions>
@@ -5603,6 +5661,7 @@
     <GetFolder>取得資料夾</GetFolder>
     <GroupBoxFiles>檔案</GroupBoxFiles>
     <Host>主機</Host>
+    <HostAndPort>主機和連接埠</HostAndPort>
     <Info>使用 Windows 工作排程器來執行排程器。</Info>
     <LabelDaysOfWeek>星期</LabelDaysOfWeek>
     <LabelMessage>訊息</LabelMessage>

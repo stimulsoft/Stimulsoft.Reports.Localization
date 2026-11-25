@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Collegamento ipertestuale con Tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Aggiungi assembly</AddAssembly>
+    <AnimateChartsOnPreview>Anima grafici e indicatori nell'anteprima</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Anima grafici e indicatori all'avvio</AnimateChartsOnStart>
+    <AnimateInterface>Anima l'interfaccia</AnimateInterface>
+    <Animation>Animazione</Animation>
+    <ApplicationFolder>Cartella dell'applicazione</ApplicationFolder>
+    <AssemblyAlreadyConnected>L'assembly {0} è già collegato.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>L'assembly {0} non contiene alcuna classe contrassegnata dall'attributo StiClassFunctions, quindi non può essere collegato.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>L'assembly {0} deve trovarsi nella cartella dell'applicazione. Copiarlo lì con tutte le sue dipendenze, quindi aggiungerlo.</AssemblyNotInFolder>
     <AutoSave>Salvataggio Automatico</AutoSave>
     <AutoSaveReportToReportClass>Salva Report in File C# o Vb.Net</AutoSaveReportToReportClass>
     <BlankDashboard>Dashboard vuota</BlankDashboard>
     <BlankForm>Modulo vuoto</BlankForm>
     <BlankReport>Report vuoto</BlankReport>
     <BlankScreen>Schermo vuoto</BlankScreen>
+    <BlocklyDescription>Editor di blocchi per gli eventi.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Viene ricreata durante il lavoro.</CacheDescription>
     <CheckDashboardExpressions>Verifica espressioni dashboard</CheckDashboardExpressions>
+    <Cleared>Svuotato</Cleared>
+    <CompilationAccessDescription>Indica se i report possono essere eseguiti in modalità compilazione, come codice C# o VB.NET.</CompilationAccessDescription>
     <ContentWidthMode>Larghezza del contenuto</ContentWidthMode>
     <ContentWidthModeClip>Ritaglia</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Espandi pagina</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Adatta alla pagina</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Dividi in pagine</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Driver di dati e relativi pacchetti NuGet.</DataAdaptersDescription>
+    <DataAndSecurity>Dati e sicurezza</DataAndSecurity>
+    <DataWritingDescription>Indica se le query eseguite dal designer possono modificare i dati nel database.</DataWritingDescription>
     <Default>Predefinito</Default>
     <DefaultSaveFormat>Formato di salvataggio predefinito</DefaultSaveFormat>
     <DefaultScriptMode>Modalità script predefinita</DefaultScriptMode>
+    <DesignerCache>Cache del designer</DesignerCache>
+    <DesignerCacheDescription>Anteprime, file di pubblicazione, mappe e download.</DesignerCacheDescription>
+    <DesignerSettings>Impostazioni del designer</DesignerSettings>
+    <DesignerSettingsDescription>Tutto ciò che il designer ricorda, comprese queste opzioni.</DesignerSettingsDescription>
     <DesignSize>Dimensione design</DesignSize>
-    <DisableUIAnimation>Disabilita animazioni dell'interfaccia</DisableUIAnimation>
+    <Downloads>Download</Downloads>
+    <DownloadsDescription>Vengono scaricati di nuovo quando servono.</DownloadsDescription>
     <Drawing>Disegno</Drawing>
     <DrawMarkersWhenMoving>Disegnare i marker dei componenti al movimento</DrawMarkersWhenMoving>
     <EditAfterInsert>Editare dopo l'inserimento</EditAfterInsert>
+    <EditAfterInsertDescription>Apre l'editor non appena un componente viene posizionato nella pagina.</EditAfterInsertDescription>
+    <Editors>Editor</Editors>
+    <Empty>Vuoto</Empty>
     <EnableAutoSaveMode>Attiva Salvataggio Automatico</EnableAutoSaveMode>
     <FillBands>Riempire le band</FillBands>
     <FillComponents>Riempire i componenti</FillComponents>
     <FillContainers>Riempire i container</FillContainers>
     <FillCrossBands>Riempire le cross-band</FillCrossBands>
     <GenerateLocalizedName>Genera Nome Localizzato</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Assegna ai nuovi componenti nomi nella lingua dell'interfaccia.</GenerateLocalizedNameDescription>
     <Grid>Griglia</Grid>
     <GridDots>Punti</GridDots>
     <GridLines>Linee</GridLines>
     <GridMode>Modalità griglia</GridMode>
     <GridSize>Imposta dimensioni griglia</GridSize>
+    <GridSizeDescription>Ogni unità mantiene il proprio passo. Unità del report corrente: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Opzioni di Auto salvataggio</groupAutoSaveOptions>
     <groupColorScheme>Per favore seleziona lo schema di colori della GUI</groupColorScheme>
     <groupGridDrawingOptions>Opzioni grafiche della Griglia</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Opzioni per Info Rapide</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Per favore, seleziona il tipo di GUI</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Opzioni di visualizzazione Report</groupReportDisplayOptions>
+    <ItemsCount>Elementi: {0}</ItemsCount>
+    <ItemsCountOne>Elementi: {0}</ItemsCountOne>
     <labelColorScheme>Schema colori:</labelColorScheme>
     <labelInfoAutoSave>Cambia parametri di salvataggio automatico del report</labelInfoAutoSave>
     <labelInfoDrawing>Imposta parametri per il disegno del report</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Seleziona la modalità di utilizzo della GUI nel report designer</labelInfoGui>
     <labelInfoMain>Imposta parametri base del report designer</labelInfoMain>
     <labelInfoQuickInfo>Informazioni Rapide dei componenti in una pagina</labelInfoQuickInfo>
+    <Libraries>Librerie</Libraries>
+    <LibrariesDescription>Componenti aggiuntivi e relativi pacchetti NuGet.</LibrariesDescription>
+    <LimitDataTo>Limita i dati a</LimitDataTo>
     <Main>Principale</Main>
     <MarkersStyle>Lo stile dei marcatori dei componenti</MarkersStyle>
     <MarkersStyleCorners>Angoli</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>I valori di Left e Right non sono validi.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>I valori di Top e Bottom non sono validi.</MessageTopBottomNotValid>
     <Minutes>{0} minuti</Minutes>
+    <NewComponents>Nuovi componenti</NewComponents>
+    <NewItems>Nuovi elementi</NewItems>
+    <NewReportDescription>Cosa succede al dizionario dati quando viene creato un nuovo report.</NewReportDescription>
+    <NugetPackages>Pacchetti NuGet</NugetPackages>
+    <ReportCache>Cache dei report</ReportCache>
+    <ReportCacheDescription>Pagine dei report generate e salvate su disco.</ReportCacheDescription>
+    <RequestChangesDescription>Chiede cosa è stato modificato a ogni salvataggio di un report nel cloud.</RequestChangesDescription>
+    <SamplePage>Pagina di esempio. È selezionata la cella Unit Price della banda dati.</SamplePage>
     <SaveReportEvery>Salva Report Ogni</SaveReportEvery>
     <ScaleMode>Modalità scala</ScaleMode>
+    <ScriptSecurityDescription>La modalità sicura limita ciò che uno script di un report può raggiungere su questo computer.</ScriptSecurityDescription>
+    <Security>Sicurezza</Security>
     <SelectUILanguage>Seleziona lingua interfaccia</SelectUILanguage>
+    <SettingsDescription>Tornano ai valori predefiniti quando vengono cancellate.</SettingsDescription>
     <ShowDialogForms>Mostra moduli di dialogo</ShowDialogForms>
     <ShowDimensionLines>Mostra Linee di Dimensione</ShowDimensionLines>
+    <ShowInDesigner>Mostra nel designer</ShowInDesigner>
     <ShowOldGaugeEditor>Mostra vecchio editor indicatori</ShowOldGaugeEditor>
     <ShowSearch>Mostra ricerca</ShowSearch>
     <ShowSmartGuides>Mostra guide intelligenti</ShowSmartGuides>
+    <SizeBytes>{0} byte</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Rimuove le impostazioni SMTP e i log del pianificatore salvati su questo computer e svuota i campi di questa pagina.</SmtpClearToolTip>
+    <SmtpDescription>Lo scheduler invia i report per e-mail tramite questo server.</SmtpDescription>
+    <StartAndNewItems>Avvio e nuovi elementi</StartAndNewItems>
     <StartScreen>Schermata iniziale</StartScreen>
+    <Storage>Archiviazione</Storage>
+    <StorageNote>«{0}» rimuove subito i file. «{1}» non li ripristina.</StorageNote>
+    <StorageTotal>conservati dal designer su questo computer</StorageTotal>
+    <Theme>Tema</Theme>
     <title>Opzioni</title>
     <UseComponentColor>Usare i colori del componente per riempire</UseComponentColor>
     <UseLastFormat>Usare l’ultima formattazione</UseLastFormat>
+    <UseLastFormatDescription>Un nuovo componente di testo prende l'ultimo formato di testo utilizzato.</UseLastFormatDescription>
+    <UserFunctions>Funzioni utente</UserFunctions>
+    <UserFunctionsDescription>Le funzioni di un assembly collegato possono essere usate nelle espressioni. L'assembly e tutte le sue dipendenze devono trovarsi nella cartella dell'applicazione: copiarli prima lì, quindi aggiungere l'assembly.</UserFunctionsDescription>
     <ViewSize>Dimensione vista</ViewSize>
     <Welcome>Benvenuto</Welcome>
   </FormOptions>
@@ -5605,6 +5663,7 @@
     <GetFolder>Ottieni cartella</GetFolder>
     <GroupBoxFiles>File</GroupBoxFiles>
     <Host>Host</Host>
+    <HostAndPort>Host e porta</HostAndPort>
     <Info>Il pianificatore attività di Windows viene utilizzato per eseguire i pianificatori.</Info>
     <LabelDaysOfWeek>Giorni della settimana</LabelDaysOfWeek>
     <LabelMessage>Messaggio</LabelMessage>

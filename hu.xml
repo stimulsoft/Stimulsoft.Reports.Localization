@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hiperhivatkozás címke használatával</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Szerelvény hozzáadása</AddAssembly>
+    <AnimateChartsOnPreview>Diagramok és műszerek animálása a nyomtatási képen</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Diagramok és műszerek animálása induláskor</AnimateChartsOnStart>
+    <AnimateInterface>Felület animálása</AnimateInterface>
+    <Animation>Animáció</Animation>
+    <ApplicationFolder>Alkalmazás mappája</ApplicationFolder>
+    <AssemblyAlreadyConnected>A(z) {0} szerelvény már csatlakoztatva van.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>A(z) {0} szerelvény nem tartalmaz StiClassFunctions attribútummal jelölt osztályt, ezért nem csatlakoztatható.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>A(z) {0} szerelvénynek az alkalmazás mappájában kell lennie. Másolja oda minden függőségével együtt, majd adja hozzá.</AssemblyNotInFolder>
     <AutoSave>Automatikus mentés</AutoSave>
     <AutoSaveReportToReportClass>Automatikus jelentés mentés C# vagy VB.NET fájlba</AutoSaveReportToReportClass>
     <BlankDashboard>Üres irányítópult</BlankDashboard>
     <BlankForm>Üres űrlap</BlankForm>
     <BlankReport>Üres riport</BlankReport>
     <BlankScreen>Üres képernyő</BlankScreen>
+    <BlocklyDescription>Blokkszerkesztő eseményekhez.</BlocklyDescription>
+    <Cache>Gyorsítótár</Cache>
+    <CacheDescription>Munka közben újra létrejön.</CacheDescription>
     <CheckDashboardExpressions>Irányítópult-kifejezések ellenőrzése</CheckDashboardExpressions>
+    <Cleared>Törölve</Cleared>
+    <CompilationAccessDescription>Futtathatók-e a jelentések fordítási módban, C# vagy VB.NET kódként.</CompilationAccessDescription>
     <ContentWidthMode>Tartalom szélessége</ContentWidthMode>
     <ContentWidthModeClip>Levágás</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Oldal kibővítése</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Igazítás az oldalhoz</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Felosztás oldalakra</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Adatillesztők és NuGet-csomagjaik.</DataAdaptersDescription>
+    <DataAndSecurity>Adatok és biztonság</DataAndSecurity>
+    <DataWritingDescription>Módosíthatják-e a tervezőből futtatott lekérdezések az adatbázis adatait.</DataWritingDescription>
     <Default>Alapértelmezett</Default>
     <DefaultSaveFormat>Alapértelmezett mentési formátum</DefaultSaveFormat>
     <DefaultScriptMode>Alapértelmezett script mód</DefaultScriptMode>
+    <DesignerCache>Tervező gyorsítótára</DesignerCache>
+    <DesignerCacheDescription>Miniatűrök, közzétételi fájlok, térképek és letöltések.</DesignerCacheDescription>
+    <DesignerSettings>Tervező beállításai</DesignerSettings>
+    <DesignerSettingsDescription>Minden, amit a tervező megjegyez, ezekkel az opciókkal együtt.</DesignerSettingsDescription>
     <DesignSize>Tervezési méret</DesignSize>
-    <DisableUIAnimation>Felület animációinak kikapcsolása</DisableUIAnimation>
+    <Downloads>Letöltések</Downloads>
+    <DownloadsDescription>Szükség esetén újra letöltődnek.</DownloadsDescription>
     <Drawing>Rajzolás</Drawing>
     <DrawMarkersWhenMoving>Mutatók rajzolsáa mozgás közben</DrawMarkersWhenMoving>
     <EditAfterInsert>Beszúrás után szerkeszt</EditAfterInsert>
+    <EditAfterInsertDescription>Megnyitja a szerkesztőt, amint egy komponens az oldalra kerül.</EditAfterInsertDescription>
+    <Editors>Szerkesztők</Editors>
+    <Empty>Üres</Empty>
     <EnableAutoSaveMode>Automatikus mentés mód engedélyezése</EnableAutoSaveMode>
     <FillBands>Sávok kitöltése</FillBands>
     <FillComponents>Komponens kitöltés</FillComponents>
     <FillContainers>Tároló kitöltés</FillContainers>
     <FillCrossBands>Cross sáv kitöltés</FillCrossBands>
     <GenerateLocalizedName>Lokalizált név generálása</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Az új komponenseket a felület nyelvén nevezi el.</GenerateLocalizedNameDescription>
     <Grid>Rács</Grid>
     <GridDots>Pontok</GridDots>
     <GridLines>Vonalak</GridLines>
     <GridMode>Rács mód</GridMode>
     <GridSize>Rács méret</GridSize>
+    <GridSizeDescription>Minden egység megőrzi a saját lépésközét. Az aktuális jelentés egysége: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Automatikus mentés opciók</groupAutoSaveOptions>
     <groupColorScheme>Kérlek válaszd ki a GUI szín sémáját</groupColorScheme>
     <groupGridDrawingOptions>Rács rajzolási opciók</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Gyors infó opciói</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Kérem válassza ki a GUI típusát</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Jelentés képernyő opciók</groupReportDisplayOptions>
+    <ItemsCount>Elemek: {0}</ItemsCount>
+    <ItemsCountOne>Elemek: {0}</ItemsCountOne>
     <labelColorScheme>Szín séma:</labelColorScheme>
     <labelInfoAutoSave>Autómentés paramétereinek megváltoztatása</labelInfoAutoSave>
     <labelInfoDrawing>Jelentés rajzolás paraméterei</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Válaszd ki a tervező GUI módját</labelInfoGui>
     <labelInfoMain>Állítsd be a alap paramétereit a tervezőnek</labelInfoMain>
     <labelInfoQuickInfo>Komponens gyorsinfók az oldalon</labelInfoQuickInfo>
+    <Libraries>Könyvtárak</Libraries>
+    <LibrariesDescription>További komponensek és NuGet-csomagjaik.</LibrariesDescription>
+    <LimitDataTo>Adatok korlátozása:</LimitDataTo>
     <Main>Legfontosabb opciók</Main>
     <MarkersStyle>Mutató stílus</MarkersStyle>
     <MarkersStyleCorners>Sarkok</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Bal és jobb érték nem érvényes.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Felső és alsó érték nem érvényes.</MessageTopBottomNotValid>
     <Minutes>{0} perc</Minutes>
+    <NewComponents>Új komponensek</NewComponents>
+    <NewItems>Új elemek</NewItems>
+    <NewReportDescription>Mi történik az adatszótárral új jelentés létrehozásakor.</NewReportDescription>
+    <NugetPackages>NuGet-csomagok</NugetPackages>
+    <ReportCache>Jelentések gyorsítótára</ReportCache>
+    <ReportCacheDescription>Lemezre mentett, elkészült jelentésoldalak.</ReportCacheDescription>
+    <RequestChangesDescription>Megkérdezi, mi változott, valahányszor egy jelentést a felhőbe ment.</RequestChangesDescription>
+    <SamplePage>Mintaoldal. Az adat sáv Unit Price cellája van kijelölve.</SamplePage>
     <SaveReportEvery>Jelentés mentése:</SaveReportEvery>
     <ScaleMode>Skálázás</ScaleMode>
+    <ScriptSecurityDescription>A biztonságos mód korlátozza, hogy a jelentés szkriptje mihez férhet hozzá ezen a számítógépen.</ScriptSecurityDescription>
+    <Security>Biztonság</Security>
     <SelectUILanguage>UI nyelv kiválasztása</SelectUILanguage>
+    <SettingsDescription>Törléskor visszaállnak az alapértékekre.</SettingsDescription>
     <ShowDialogForms>Párbeszédablakok megjelenítése</ShowDialogForms>
     <ShowDimensionLines>Dimenzió vonalak megjelenítése</ShowDimensionLines>
+    <ShowInDesigner>Megjelenítés a tervezőben</ShowInDesigner>
     <ShowOldGaugeEditor>Régi Gauge szerkesztő megjelenítése</ShowOldGaugeEditor>
     <ShowSearch>Keresés megjelenítése</ShowSearch>
     <ShowSmartGuides>Intelligens segédvonalak megjelenítése</ShowSmartGuides>
+    <SizeBytes>{0} bájt</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Eltávolítja az ezen a számítógépen mentett SMTP-beállításokat és ütemezőnaplókat, és kiüríti az oldal mezőit.</SmtpClearToolTip>
+    <SmtpDescription>Az ütemező ezen a kiszolgálón keresztül küldi el e-mailben a jelentéseket.</SmtpDescription>
+    <StartAndNewItems>Indítás és új elemek</StartAndNewItems>
     <StartScreen>Inditó képernyő</StartScreen>
+    <Storage>Tárhely</Storage>
+    <StorageNote>A(z) „{0}” azonnal eltávolítja a fájlokat. A(z) „{1}” nem hozza vissza őket.</StorageNote>
+    <StorageTotal>a tervező által ezen a számítógépen tárolva</StorageTotal>
+    <Theme>Téma</Theme>
     <title>Opciók</title>
     <UseComponentColor>Componens színének használata kitöltéshez</UseComponentColor>
     <UseLastFormat>Utolsó formátum használata</UseLastFormat>
+    <UseLastFormatDescription>Az új szövegkomponens az utoljára használt szövegformátumot kapja.</UseLastFormatDescription>
+    <UserFunctions>Felhasználói függvények</UserFunctions>
+    <UserFunctionsDescription>A csatlakoztatott szerelvény függvényei használhatók a kifejezésekben. A szerelvénynek és minden függőségének az alkalmazás mappájában kell lennie: előbb másolja oda őket, majd adja hozzá a szerelvényt.</UserFunctionsDescription>
     <ViewSize>Nézet mérete</ViewSize>
     <Welcome>Üdvözlet</Welcome>
   </FormOptions>
@@ -5603,6 +5661,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <GetFolder>Mappa lekérése</GetFolder>
     <GroupBoxFiles>Fájlok</GroupBoxFiles>
     <Host>Gazda</Host>
+    <HostAndPort>Gazda és portszám</HostAndPort>
     <Info>Windows Feladatütemező alkalmazza az ütemezések futtatását.</Info>
     <LabelDaysOfWeek>Hét napja</LabelDaysOfWeek>
     <LabelMessage>Üzenet</LabelMessage>

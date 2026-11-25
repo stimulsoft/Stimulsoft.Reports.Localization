@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hyperlink using Tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Add Assembly</AddAssembly>
+    <AnimateChartsOnPreview>Animate Charts and Gauges on Preview</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animate Charts and Gauges on Start</AnimateChartsOnStart>
+    <AnimateInterface>Animate the Interface</AnimateInterface>
+    <Animation>Animation</Animation>
+    <ApplicationFolder>Application Folder</ApplicationFolder>
+    <AssemblyAlreadyConnected>The assembly {0} is already connected.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>The assembly {0} has no class marked with the StiClassFunctions attribute, so it cannot be connected.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>The assembly {0} must be in the application folder. Copy it and all its dependencies there, then add it.</AssemblyNotInFolder>
     <AutoSave>Auto Save</AutoSave>
     <AutoSaveReportToReportClass>Auto Save Report to C# or VB.NET File</AutoSaveReportToReportClass>
     <BlankDashboard>Blank Dashboard</BlankDashboard>
     <BlankForm>Blank Form</BlankForm>
     <BlankReport>Blank Report</BlankReport>
     <BlankScreen>Blank Screen</BlankScreen>
+    <BlocklyDescription>Editor of blocks for events.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Built again as you work.</CacheDescription>
     <CheckDashboardExpressions>Check Dashboard Expressions</CheckDashboardExpressions>
+    <Cleared>Cleared</Cleared>
+    <CompilationAccessDescription>Whether reports may run in compilation mode, as C# or VB.NET code.</CompilationAccessDescription>
     <ContentWidthMode>Content Width</ContentWidthMode>
     <ContentWidthModeClip>Clip</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Expand Page</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Fit to Page</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Split to Pages</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Data drivers and their NuGet packages.</DataAdaptersDescription>
+    <DataAndSecurity>Data and Security</DataAndSecurity>
+    <DataWritingDescription>Whether queries run from the designer may change data in the database.</DataWritingDescription>
     <Default>Default</Default>
     <DefaultSaveFormat>Default Save Format</DefaultSaveFormat>
     <DefaultScriptMode>Default Script Mode</DefaultScriptMode>
+    <DesignerCache>Designer Cache</DesignerCache>
+    <DesignerCacheDescription>Thumbnails, publish files, map tiles and downloads.</DesignerCacheDescription>
+    <DesignerSettings>Designer Settings</DesignerSettings>
+    <DesignerSettingsDescription>Everything the designer remembers, including these options.</DesignerSettingsDescription>
     <DesignSize>Design Size</DesignSize>
-    <DisableUIAnimation>Disable UI Animation</DisableUIAnimation>
+    <Downloads>Downloads</Downloads>
+    <DownloadsDescription>Downloaded again when they are needed.</DownloadsDescription>
     <Drawing>Drawing</Drawing>
     <DrawMarkersWhenMoving>Draw Markers When Moving</DrawMarkersWhenMoving>
     <EditAfterInsert>Edit After Insert</EditAfterInsert>
+    <EditAfterInsertDescription>Opens the editor as soon as a component is placed on the page.</EditAfterInsertDescription>
+    <Editors>Editors</Editors>
+    <Empty>Empty</Empty>
     <EnableAutoSaveMode>Enable Auto Save Mode</EnableAutoSaveMode>
     <FillBands>Fill Bands</FillBands>
     <FillComponents>Fill Components</FillComponents>
     <FillContainers>Fill Containers</FillContainers>
     <FillCrossBands>Fill Cross Bands</FillCrossBands>
     <GenerateLocalizedName>Generate Localized Name</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Names new components in the language of the interface.</GenerateLocalizedNameDescription>
     <Grid>Grid</Grid>
     <GridDots>Dots</GridDots>
     <GridLines>Lines</GridLines>
     <GridMode>Grid Mode</GridMode>
     <GridSize>Grid Size</GridSize>
+    <GridSizeDescription>Each unit keeps its own step. The current report uses {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Auto save options</groupAutoSaveOptions>
     <groupColorScheme>Please select colour scheme of GUI</groupColorScheme>
     <groupGridDrawingOptions>Grid drawing options</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Options of Quick Info</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Please, select the type of GUI</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Report display options</groupReportDisplayOptions>
+    <ItemsCount>{0} items</ItemsCount>
+    <ItemsCountOne>{0} item</ItemsCountOne>
     <labelColorScheme>Colour Scheme:</labelColorScheme>
     <labelInfoAutoSave>Change parameters of reports autosaving</labelInfoAutoSave>
     <labelInfoDrawing>Setting parameters of report drawing</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Select the mode of using GUI in the report designer</labelInfoGui>
     <labelInfoMain>Setting basic parameters of the report designer</labelInfoMain>
     <labelInfoQuickInfo>Components Quick Info on a page</labelInfoQuickInfo>
+    <Libraries>Libraries</Libraries>
+    <LibrariesDescription>Extra components and their NuGet packages.</LibrariesDescription>
+    <LimitDataTo>Limit Data to</LimitDataTo>
     <Main>Main</Main>
     <MarkersStyle>Markers Style</MarkersStyle>
     <MarkersStyleCorners>Corners</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Left and Right value is not a valid.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Top and Bottom value is not a valid.</MessageTopBottomNotValid>
     <Minutes>{0} minutes</Minutes>
+    <NewComponents>New Components</NewComponents>
+    <NewItems>New Items</NewItems>
+    <NewReportDescription>What happens to the data dictionary when a new report is created.</NewReportDescription>
+    <NugetPackages>NuGet Packages</NugetPackages>
+    <ReportCache>Report Cache</ReportCache>
+    <ReportCacheDescription>Rendered pages of reports stored on disk.</ReportCacheDescription>
+    <RequestChangesDescription>Asks what was changed each time a report is saved to the cloud.</RequestChangesDescription>
+    <SamplePage>Sample page. The Unit Price cell of the data band is selected.</SamplePage>
     <SaveReportEvery>Save Report Every:</SaveReportEvery>
     <ScaleMode>Scale Mode</ScaleMode>
+    <ScriptSecurityDescription>Safe mode limits what a script in a report can reach on this computer.</ScriptSecurityDescription>
+    <Security>Security</Security>
     <SelectUILanguage>Select UI Language</SelectUILanguage>
+    <SettingsDescription>Return to their defaults when cleared.</SettingsDescription>
     <ShowDialogForms>Show Dialog Forms</ShowDialogForms>
     <ShowDimensionLines>Show Dimension Lines</ShowDimensionLines>
+    <ShowInDesigner>Show in the Designer</ShowInDesigner>
     <ShowOldGaugeEditor>Show Old Gauge Editor</ShowOldGaugeEditor>
     <ShowSearch>Show Search</ShowSearch>
     <ShowSmartGuides>Show Smart Guides</ShowSmartGuides>
+    <SizeBytes>{0} bytes</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Removes the SMTP settings and the logs of the scheduler saved on this computer, and clears the fields of this page.</SmtpClearToolTip>
+    <SmtpDescription>The scheduler sends reports by email through this server.</SmtpDescription>
+    <StartAndNewItems>Start and New Items</StartAndNewItems>
     <StartScreen>Start Screen</StartScreen>
+    <Storage>Storage</Storage>
+    <StorageNote>{0} removes the files at once. {1} does not bring them back.</StorageNote>
+    <StorageTotal>kept by the designer on this computer</StorageTotal>
+    <Theme>Theme</Theme>
     <title>Options</title>
     <UseComponentColor>Use Component Colour for Filling</UseComponentColor>
     <UseLastFormat>Use Last Format</UseLastFormat>
+    <UseLastFormatDescription>A new text component takes the text format that was used last.</UseLastFormatDescription>
+    <UserFunctions>User Functions</UserFunctions>
+    <UserFunctionsDescription>Functions from a connected assembly can be used in expressions. The assembly and all its dependencies must be in the application folder: copy them there first, then add the assembly.</UserFunctionsDescription>
     <ViewSize>View Size</ViewSize>
     <Welcome>Welcome</Welcome>
   </FormOptions>
@@ -5605,6 +5663,7 @@
     <GetFolder>Get Folder</GetFolder>
     <GroupBoxFiles>Files</GroupBoxFiles>
     <Host>Host</Host>
+    <HostAndPort>Host and Port</HostAndPort>
     <Info>Windows Task Scheduler is used to run schedulers.</Info>
     <LabelDaysOfWeek>Days of Week</LabelDaysOfWeek>
     <LabelMessage>Message</LabelMessage>

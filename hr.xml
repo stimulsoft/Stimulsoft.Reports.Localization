@@ -1679,37 +1679,64 @@
     <HyperlinkUsingInteractionTag>Hiperveza koristeći oznaku</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Dodaj assembly</AddAssembly>
+    <AnimateChartsOnPreview>Animiraj grafikone i mjerače u pretpregledu</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animiraj grafikone i mjerače na početku</AnimateChartsOnStart>
+    <AnimateInterface>Animiraj sučelje</AnimateInterface>
+    <Animation>Animacija</Animation>
+    <ApplicationFolder>Mapa aplikacije</ApplicationFolder>
+    <AssemblyAlreadyConnected>Assembly {0} već je povezan.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Assembly {0} ne sadrži nijednu klasu označenu atributom StiClassFunctions pa se ne može povezati.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Assembly {0} mora biti u mapi aplikacije. Kopirajte ga tamo sa svim ovisnostima, a zatim ga dodajte.</AssemblyNotInFolder>
     <AutoSave>Automatsko spremanje</AutoSave>
     <AutoSaveReportToReportClass>Automatski spremi izvještaj u C# ili VB.Net datoteku</AutoSaveReportToReportClass>
     <BlankDashboard>Prazan Dashboard</BlankDashboard>
     <BlankForm>Prazna forma</BlankForm>
     <BlankReport>Prazan izvještaj</BlankReport>
     <BlankScreen>Prazan zaslon</BlankScreen>
+    <BlocklyDescription>Uređivač blokova za događaje.</BlocklyDescription>
+    <Cache>Predmemorija</Cache>
+    <CacheDescription>Ponovno se stvara tijekom rada.</CacheDescription>
     <CheckDashboardExpressions>Provjeri izraze kontrolnih ploča</CheckDashboardExpressions>
+    <Cleared>Očišćeno</Cleared>
+    <CompilationAccessDescription>Mogu li se izvještaji izvoditi u načinu kompilacije, kao C# ili VB.NET kod.</CompilationAccessDescription>
     <ContentWidthMode>Širina sadržaja</ContentWidthMode>
     <ContentWidthModeClip>Odreži</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Proširi stranicu</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Prilagodi stranici</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Podijeli na stranice</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Upravljački programi podataka i njihovi NuGet paketi.</DataAdaptersDescription>
+    <DataAndSecurity>Podaci i sigurnost</DataAndSecurity>
+    <DataWritingDescription>Mogu li upiti pokrenuti iz dizajnera mijenjati podatke u bazi podataka.</DataWritingDescription>
     <Default>Zadano</Default>
     <DefaultSaveFormat>Zadani format spremanja</DefaultSaveFormat>
     <DefaultScriptMode>Zadani mod skripte</DefaultScriptMode>
+    <DesignerCache>Predmemorija dizajnera</DesignerCache>
+    <DesignerCacheDescription>Sličice, datoteke objave, karte i preuzimanja.</DesignerCacheDescription>
+    <DesignerSettings>Postavke dizajnera</DesignerSettings>
+    <DesignerSettingsDescription>Sve što dizajner pamti, uključujući ove opcije.</DesignerSettingsDescription>
     <DesignSize>Veličina dizajna</DesignSize>
-    <DisableUIAnimation>Onemogući animacije sučelja</DisableUIAnimation>
+    <Downloads>Preuzimanja</Downloads>
+    <DownloadsDescription>Ponovno se preuzimaju kada zatrebaju.</DownloadsDescription>
     <Drawing>Crtež</Drawing>
     <DrawMarkersWhenMoving>Crtaj oznake prilikom pomicanja</DrawMarkersWhenMoving>
     <EditAfterInsert>Uredi nakon insertiranja</EditAfterInsert>
+    <EditAfterInsertDescription>Otvara editor čim se komponenta postavi na stranicu.</EditAfterInsertDescription>
+    <Editors>Editori</Editors>
+    <Empty>Prazno</Empty>
     <EnableAutoSaveMode>Omogući mod automatskog spremanja</EnableAutoSaveMode>
     <FillBands>Popuni trake</FillBands>
     <FillComponents>Popuni komponente</FillComponents>
     <FillContainers>Popuni spremnike</FillContainers>
     <FillCrossBands>Popuni Cross trake</FillCrossBands>
     <GenerateLocalizedName>Generiraj lokalizirano ime</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Imenuje nove komponente na jeziku sučelja.</GenerateLocalizedNameDescription>
     <Grid>Mreža</Grid>
     <GridDots>Točke</GridDots>
     <GridLines>Linije</GridLines>
     <GridMode>Mod mreže</GridMode>
     <GridSize>Veličina mreže</GridSize>
+    <GridSizeDescription>Svaka jedinica zadržava vlastiti korak. Jedinica trenutnog izvještaja: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Opcije automatskog spremanja</groupAutoSaveOptions>
     <groupColorScheme>Molim odaberite shemu boja Gui-a</groupColorScheme>
     <groupGridDrawingOptions>Opcije iscrtavanja mreže</groupGridDrawingOptions>
@@ -1720,6 +1747,8 @@
     <groupOptionsOfQuickInfo>Opcije za Quick Info</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Molim, odaberite vrstu GUI-ja</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Opcije prikaza izvještaja</groupReportDisplayOptions>
+    <ItemsCount>Stavke: {0}</ItemsCount>
+    <ItemsCountOne>Stavke: {0}</ItemsCountOne>
     <labelColorScheme>Shema boja:</labelColorScheme>
     <labelInfoAutoSave>Promijeni parametre autospremanja izvještaja</labelInfoAutoSave>
     <labelInfoDrawing>Postavljanje parametara iscrtavanja izvještaja</labelInfoDrawing>
@@ -1727,6 +1756,9 @@
     <labelInfoGui>Odaberite mod korištenja GUI-ja u dizajneru izvještaja</labelInfoGui>
     <labelInfoMain>Postavljanje osnovnih parametara dizajnera izvještaja</labelInfoMain>
     <labelInfoQuickInfo>Quick Info komponenata na stranici</labelInfoQuickInfo>
+    <Libraries>Biblioteke</Libraries>
+    <LibrariesDescription>Dodatne komponente i njihovi NuGet paketi.</LibrariesDescription>
+    <LimitDataTo>Ograniči podatke na</LimitDataTo>
     <Main>Glavno</Main>
     <MarkersStyle>Stil oznaka</MarkersStyle>
     <MarkersStyleCorners>Uglovi</MarkersStyleCorners>
@@ -1735,18 +1767,44 @@
     <MessageLeftRightNotValid>Lijevo i Desno vrijednosti nisu valjane.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Gore i Dolje vrijednosti nisu valjane.</MessageTopBottomNotValid>
     <Minutes>{0} minuta</Minutes>
+    <NewComponents>Nove komponente</NewComponents>
+    <NewItems>Nove stavke</NewItems>
+    <NewReportDescription>Što se događa s rječnikom podataka kada se stvori novi izvještaj.</NewReportDescription>
+    <NugetPackages>NuGet paketi</NugetPackages>
+    <ReportCache>Predmemorija izvješća</ReportCache>
+    <ReportCacheDescription>Iscrtane stranice izvješća spremljene na disk.</ReportCacheDescription>
+    <RequestChangesDescription>Pita što je promijenjeno pri svakom spremanju izvještaja u oblak.</RequestChangesDescription>
+    <SamplePage>Ogledna stranica. Odabrana je ćelija Unit Price trake podataka.</SamplePage>
     <SaveReportEvery>Spremi izvještaj svakih:</SaveReportEvery>
     <ScaleMode>Mod skaliranja</ScaleMode>
+    <ScriptSecurityDescription>Sigurni način ograničava ono čemu skripta izvještaja može pristupiti na ovom računalu.</ScriptSecurityDescription>
+    <Security>Sigurnost</Security>
     <SelectUILanguage>Odaberi jezik UI-ja</SelectUILanguage>
+    <SettingsDescription>Nakon čišćenja vraćaju se na zadane vrijednosti.</SettingsDescription>
     <ShowDialogForms>Prikaži dijaloške prozore</ShowDialogForms>
     <ShowDimensionLines>Prikaži linije dimenzija</ShowDimensionLines>
+    <ShowInDesigner>Prikaži u dizajneru</ShowInDesigner>
     <ShowOldGaugeEditor>Prikaži stari urednik mjerača</ShowOldGaugeEditor>
     <ShowSearch>Prikaži pretragu</ShowSearch>
     <ShowSmartGuides>Prikaži pametne smjernice</ShowSmartGuides>
+    <SizeBytes>{0} B</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Uklanja SMTP postavke i logove planera spremljene na ovom računalu te čisti polja ove stranice.</SmtpClearToolTip>
+    <SmtpDescription>Planer šalje izvještaje e-poštom preko ovog poslužitelja.</SmtpDescription>
+    <StartAndNewItems>Početak i nove stavke</StartAndNewItems>
     <StartScreen>Početni zaslon</StartScreen>
+    <Storage>Pohrana</Storage>
+    <StorageNote>„{0}” odmah uklanja datoteke. „{1}” ih ne vraća.</StorageNote>
+    <StorageTotal>dizajner čuva na ovom računalu</StorageTotal>
+    <Theme>Tema</Theme>
     <title>Opcije</title>
     <UseComponentColor>Koristi boju komponente za popunjavanje</UseComponentColor>
     <UseLastFormat>Koristi zadnji Format</UseLastFormat>
+    <UseLastFormatDescription>Nova tekstna komponenta preuzima zadnji korišteni format teksta.</UseLastFormatDescription>
+    <UserFunctions>Korisničke funkcije</UserFunctions>
+    <UserFunctionsDescription>Funkcije iz povezanog assemblyja mogu se koristiti u izrazima. Assembly i sve njegove ovisnosti moraju biti u mapi aplikacije: najprije ih kopirajte tamo, a zatim dodajte assembly.</UserFunctionsDescription>
     <ViewSize>Vidi veličinu</ViewSize>
     <Welcome>Dobrodošli</Welcome>
   </FormOptions>
@@ -5632,6 +5690,7 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <GetFolder>Dohvati mapu</GetFolder>
     <GroupBoxFiles>Datoteke</GroupBoxFiles>
     <Host>Domaćin</Host>
+    <HostAndPort>Domaćin i port</HostAndPort>
     <Info>Windows Task Scheduler koristi se za pokretanje planera.</Info>
     <LabelDaysOfWeek>Dani u tjednu</LabelDaysOfWeek>
     <LabelMessage>Poruka</LabelMessage>

@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hyperlink via tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Assembly Toevoegen</AddAssembly>
+    <AnimateChartsOnPreview>Grafieken en Meters Animeren in Voorbeeld</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Grafieken en Meters Animeren bij de Start</AnimateChartsOnStart>
+    <AnimateInterface>Interface Animeren</AnimateInterface>
+    <Animation>Animatie</Animation>
+    <ApplicationFolder>Toepassingsmap</ApplicationFolder>
+    <AssemblyAlreadyConnected>De assembly {0} is al gekoppeld.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>De assembly {0} bevat geen klasse met het kenmerk StiClassFunctions en kan daarom niet worden gekoppeld.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>De assembly {0} moet in de toepassingsmap staan. Kopieer deze met alle afhankelijkheden daarheen en voeg hem dan toe.</AssemblyNotInFolder>
     <AutoSave>Auto Bewaren</AutoSave>
     <AutoSaveReportToReportClass>Automatisch Bewaren Rapport naar C# of VB.NET Bestand</AutoSaveReportToReportClass>
     <BlankDashboard>Leeg dashboard</BlankDashboard>
     <BlankForm>Leeg formulier</BlankForm>
     <BlankReport>Leeg Rapport</BlankReport>
     <BlankScreen>Leeg scherm</BlankScreen>
+    <BlocklyDescription>Blokkeneditor voor gebeurtenissen.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Wordt tijdens het werken opnieuw opgebouwd.</CacheDescription>
     <CheckDashboardExpressions>Dashboard-expressies controleren</CheckDashboardExpressions>
+    <Cleared>Gewist</Cleared>
+    <CompilationAccessDescription>Of rapporten in compilatiemodus mogen worden uitgevoerd, als C#- of VB.NET-code.</CompilationAccessDescription>
     <ContentWidthMode>Inhoudsbreedte</ContentWidthMode>
     <ContentWidthModeClip>Afkappen</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Pagina verbreden</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Aanpassen aan pagina</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Verdelen over pagina's</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Gegevensstuurprogramma's en hun NuGet-pakketten.</DataAdaptersDescription>
+    <DataAndSecurity>Gegevens en Beveiliging</DataAndSecurity>
+    <DataWritingDescription>Of query's die vanuit de ontwerper worden uitgevoerd gegevens in de database mogen wijzigen.</DataWritingDescription>
     <Default>Standaard</Default>
     <DefaultSaveFormat>Standaard opslagformaat</DefaultSaveFormat>
     <DefaultScriptMode>Standaard scriptmodus</DefaultScriptMode>
+    <DesignerCache>Designercache</DesignerCache>
+    <DesignerCacheDescription>Miniaturen, publicatiebestanden, kaarten en downloads.</DesignerCacheDescription>
+    <DesignerSettings>Designerinstellingen</DesignerSettings>
+    <DesignerSettingsDescription>Alles wat de designer onthoudt, inclusief deze opties.</DesignerSettingsDescription>
     <DesignSize>Ontwerpgrootte</DesignSize>
-    <DisableUIAnimation>Interface-animaties uitschakelen</DisableUIAnimation>
+    <Downloads>Downloads</Downloads>
+    <DownloadsDescription>Worden opnieuw gedownload wanneer ze nodig zijn.</DownloadsDescription>
     <Drawing>Tekenen</Drawing>
     <DrawMarkersWhenMoving>Toon Markeerders tijdens het Verplaatsen</DrawMarkersWhenMoving>
     <EditAfterInsert>Bewerk Na Invoegen</EditAfterInsert>
+    <EditAfterInsertDescription>Opent de editor zodra een component op de pagina wordt geplaatst.</EditAfterInsertDescription>
+    <Editors>Editors</Editors>
+    <Empty>Leeg</Empty>
     <EnableAutoSaveMode>Activeer Auto Bewaren Mode</EnableAutoSaveMode>
     <FillBands>Uitvullen Stroken</FillBands>
     <FillComponents>Uitvullen Componenten</FillComponents>
     <FillContainers>Uitvullen Containers</FillContainers>
     <FillCrossBands>Uitvullen Draaitabelstroken</FillCrossBands>
     <GenerateLocalizedName>Genereer Gelocaliseerde Naam</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Geeft nieuwe componenten een naam in de taal van de interface.</GenerateLocalizedNameDescription>
     <Grid>Raster</Grid>
     <GridDots>Punten</GridDots>
     <GridLines>Lijnen</GridLines>
     <GridMode>Raster Modus</GridMode>
     <GridSize>Raster Grootte</GridSize>
+    <GridSizeDescription>Elke eenheid behoudt zijn eigen stap. Eenheid van het huidige rapport: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Opties automatisch bewaren</groupAutoSaveOptions>
     <groupColorScheme>Kies het kleurschema van GUI a.u.b.</groupColorScheme>
     <groupGridDrawingOptions>Tabel tekenopties</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Opties van Quick Info</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Selecteer het type GUI a.u.b.</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Rapport weergave opties</groupReportDisplayOptions>
+    <ItemsCount>Items: {0}</ItemsCount>
+    <ItemsCountOne>Items: {0}</ItemsCountOne>
     <labelColorScheme>Kleurschema:</labelColorScheme>
     <labelInfoAutoSave>Wijzig parameters van het automatisch bewaren van rapporten</labelInfoAutoSave>
     <labelInfoDrawing>Instellingparameters van rapport tekenen</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Selecteer hoe de GUI gebruikt wordt in de rapport-ontwerper</labelInfoGui>
     <labelInfoMain>Instellingen basis-parameters van de rapport-ontwerper</labelInfoMain>
     <labelInfoQuickInfo>Componenten Quick Info op een pagina</labelInfoQuickInfo>
+    <Libraries>Bibliotheken</Libraries>
+    <LibrariesDescription>Extra componenten en hun NuGet-pakketten.</LibrariesDescription>
+    <LimitDataTo>Gegevens Beperken tot</LimitDataTo>
     <Main>Hoofd</Main>
     <MarkersStyle>Markers Stijl</MarkersStyle>
     <MarkersStyleCorners>Hoeken</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Waarden voor links en rechts zijn niet geldig.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>De waarden Boven en Onder zijn niet geldig.</MessageTopBottomNotValid>
     <Minutes>{0} minuten</Minutes>
+    <NewComponents>Nieuwe Componenten</NewComponents>
+    <NewItems>Nieuwe Items</NewItems>
+    <NewReportDescription>Wat er met het gegevenswoordenboek gebeurt wanneer een nieuw rapport wordt gemaakt.</NewReportDescription>
+    <NugetPackages>NuGet-pakketten</NugetPackages>
+    <ReportCache>Rapportcache</ReportCache>
+    <ReportCacheDescription>Gerenderde rapportpagina's die op schijf zijn bewaard.</ReportCacheDescription>
+    <RequestChangesDescription>Vraagt wat er is gewijzigd telkens wanneer een rapport in de cloud wordt opgeslagen.</RequestChangesDescription>
+    <SamplePage>Voorbeeldpagina. De cel Unit Price van de gegevensstrook is geselecteerd.</SamplePage>
     <SaveReportEvery>Bewaar Rapport Elke</SaveReportEvery>
     <ScaleMode>Schaalmodus</ScaleMode>
+    <ScriptSecurityDescription>De veilige modus beperkt waartoe een script in een rapport op deze computer toegang heeft.</ScriptSecurityDescription>
+    <Security>Beveiliging</Security>
     <SelectUILanguage>Kies UI-Taal</SelectUILanguage>
+    <SettingsDescription>Keren bij wissen terug naar de standaardwaarden.</SettingsDescription>
     <ShowDialogForms>Dialoogvensters weergeven</ShowDialogForms>
     <ShowDimensionLines>Toon Afmetingslijnen</ShowDimensionLines>
+    <ShowInDesigner>Tonen in de Ontwerper</ShowInDesigner>
     <ShowOldGaugeEditor>Oude meterbewerker weergeven</ShowOldGaugeEditor>
     <ShowSearch>Zoeken weergeven</ShowSearch>
     <ShowSmartGuides>Slimme hulplijnen weergeven</ShowSmartGuides>
+    <SizeBytes>{0} bytes</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} kB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Verwijdert de SMTP-instellingen en plannerlogboeken die op deze computer zijn opgeslagen en wist de velden van deze pagina.</SmtpClearToolTip>
+    <SmtpDescription>De planner verstuurt rapporten per e-mail via deze server.</SmtpDescription>
+    <StartAndNewItems>Start en Nieuwe Items</StartAndNewItems>
     <StartScreen>Startscherm</StartScreen>
+    <Storage>Opslag</Storage>
+    <StorageNote>'{0}' verwijdert de bestanden meteen. '{1}' brengt ze niet terug.</StorageNote>
+    <StorageTotal>door de designer op deze computer bewaard</StorageTotal>
+    <Theme>Thema</Theme>
     <title>Opties</title>
     <UseComponentColor>Gebruik Componentkleur om te vullen</UseComponentColor>
     <UseLastFormat>Gebruik Laatste Opmaak</UseLastFormat>
+    <UseLastFormatDescription>Een nieuwe tekstcomponent krijgt de laatst gebruikte tekstopmaak.</UseLastFormatDescription>
+    <UserFunctions>Gebruikersfuncties</UserFunctions>
+    <UserFunctionsDescription>Functies uit een gekoppelde assembly kunnen in expressies worden gebruikt. De assembly en al zijn afhankelijkheden moeten in de toepassingsmap staan: kopieer ze daar eerst naartoe en voeg dan de assembly toe.</UserFunctionsDescription>
     <ViewSize>Weergavegrootte</ViewSize>
     <Welcome>Welkom</Welcome>
   </FormOptions>
@@ -5602,6 +5660,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <GetFolder>Map ophalen</GetFolder>
     <GroupBoxFiles>Bestanden</GroupBoxFiles>
     <Host>Host</Host>
+    <HostAndPort>Host en Poort</HostAndPort>
     <Info>Windows Taakplanner wordt gebruikt om planners uit te voeren.</Info>
     <LabelDaysOfWeek>Dagen van de week</LabelDaysOfWeek>
     <LabelMessage>Bericht</LabelMessage>

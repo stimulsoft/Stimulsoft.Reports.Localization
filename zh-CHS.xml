@@ -1679,37 +1679,64 @@
     <HyperlinkUsingInteractionTag>超链接使用标签</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>添加程序集</AddAssembly>
+    <AnimateChartsOnPreview>在预览中为图表和仪表添加动画</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>在启动时为图表和仪表添加动画</AnimateChartsOnStart>
+    <AnimateInterface>界面动画</AnimateInterface>
+    <Animation>动画</Animation>
+    <ApplicationFolder>应用程序文件夹</ApplicationFolder>
+    <AssemblyAlreadyConnected>程序集 {0} 已连接。</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>程序集 {0} 不包含带有 StiClassFunctions 特性的类，因此无法连接。</AssemblyNoFunctions>
+    <AssemblyNotInFolder>程序集 {0} 必须位于应用程序文件夹中。请先将它及其所有依赖项复制到该文件夹，然后再添加。</AssemblyNotInFolder>
     <AutoSave>自动保存</AutoSave>
     <AutoSaveReportToReportClass>自动保存报表到 C# 或 VB.NET 文件</AutoSaveReportToReportClass>
     <BlankDashboard>空白仪表盘</BlankDashboard>
     <BlankForm>空白格式</BlankForm>
     <BlankReport>空白报表</BlankReport>
     <BlankScreen>黑屏</BlankScreen>
+    <BlocklyDescription>事件的块编辑器。</BlocklyDescription>
+    <Cache>缓存</Cache>
+    <CacheDescription>工作时会重新生成。</CacheDescription>
     <CheckDashboardExpressions>检查仪表盘表达式</CheckDashboardExpressions>
+    <Cleared>已清除</Cleared>
+    <CompilationAccessDescription>报表是否可以在编译模式下作为 C# 或 VB.NET 代码运行。</CompilationAccessDescription>
     <ContentWidthMode>内容宽度</ContentWidthMode>
     <ContentWidthModeClip>裁剪</ContentWidthModeClip>
     <ContentWidthModeExpandPage>扩展页面</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>适应页面</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>拆分到多页</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>数据驱动程序及其 NuGet 包。</DataAdaptersDescription>
+    <DataAndSecurity>数据和安全</DataAndSecurity>
+    <DataWritingDescription>从设计器运行的查询是否可以更改数据库中的数据。</DataWritingDescription>
     <Default>默认</Default>
     <DefaultSaveFormat>默认保存格式</DefaultSaveFormat>
     <DefaultScriptMode>默认脚本模式</DefaultScriptMode>
+    <DesignerCache>设计器缓存</DesignerCache>
+    <DesignerCacheDescription>缩略图、发布文件、地图和下载内容。</DesignerCacheDescription>
+    <DesignerSettings>设计器设置</DesignerSettings>
+    <DesignerSettingsDescription>设计器记住的所有内容，包括这些选项。</DesignerSettingsDescription>
     <DesignSize>设计尺寸</DesignSize>
-    <DisableUIAnimation>禁用界面动画</DisableUIAnimation>
+    <Downloads>下载内容</Downloads>
+    <DownloadsDescription>需要时会重新下载。</DownloadsDescription>
     <Drawing>图纸</Drawing>
     <DrawMarkersWhenMoving>移动时绘制标注</DrawMarkersWhenMoving>
     <EditAfterInsert>插入后编辑</EditAfterInsert>
+    <EditAfterInsertDescription>组件放到页面上后立即打开编辑器。</EditAfterInsertDescription>
+    <Editors>编辑器</Editors>
+    <Empty>空</Empty>
     <EnableAutoSaveMode>开启自动保存模式</EnableAutoSaveMode>
     <FillBands>填充区</FillBands>
     <FillComponents>填充组件</FillComponents>
     <FillContainers>填充容器</FillContainers>
     <FillCrossBands>填充交叉区</FillCrossBands>
     <GenerateLocalizedName>生成本地化名称</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>使用界面语言为新组件命名。</GenerateLocalizedNameDescription>
     <Grid>网格</Grid>
     <GridDots>点</GridDots>
     <GridLines>线</GridLines>
     <GridMode>网格模式</GridMode>
     <GridSize>网格大小</GridSize>
+    <GridSizeDescription>每种单位保留各自的步长。当前报表的单位：{0}。</GridSizeDescription>
     <groupAutoSaveOptions>自动保存选项</groupAutoSaveOptions>
     <groupColorScheme>请选择Gui配色方案</groupColorScheme>
     <groupGridDrawingOptions>网格绘制选项</groupGridDrawingOptions>
@@ -1720,6 +1747,8 @@
     <groupOptionsOfQuickInfo>快速信息选项</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>请选择GUI类型</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>报表显示选项</groupReportDisplayOptions>
+    <ItemsCount>{0} 项</ItemsCount>
+    <ItemsCountOne>{0} 项</ItemsCountOne>
     <labelColorScheme>配色方案：</labelColorScheme>
     <labelInfoAutoSave>改变报表自动保存参数</labelInfoAutoSave>
     <labelInfoDrawing>设置报表绘制参数</labelInfoDrawing>
@@ -1727,6 +1756,9 @@
     <labelInfoGui>在报表设计中选择所使用的GUI模式</labelInfoGui>
     <labelInfoMain>设置报表设计基本参数</labelInfoMain>
     <labelInfoQuickInfo>组件提示信息页</labelInfoQuickInfo>
+    <Libraries>库</Libraries>
+    <LibrariesDescription>附加组件及其 NuGet 包。</LibrariesDescription>
+    <LimitDataTo>数据限制为</LimitDataTo>
     <Main>主体</Main>
     <MarkersStyle>标注样式</MarkersStyle>
     <MarkersStyleCorners>三角</MarkersStyleCorners>
@@ -1735,18 +1767,44 @@
     <MessageLeftRightNotValid>左值和右值无效.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>顶部和底部的价值无效.</MessageTopBottomNotValid>
     <Minutes>{0} 分钟</Minutes>
+    <NewComponents>新组件</NewComponents>
+    <NewItems>新项目</NewItems>
+    <NewReportDescription>创建新报表时数据字典的处理方式。</NewReportDescription>
+    <NugetPackages>NuGet 包</NugetPackages>
+    <ReportCache>报表缓存</ReportCache>
+    <ReportCacheDescription>保存到磁盘的已渲染报表页面。</ReportCacheDescription>
+    <RequestChangesDescription>每次将报表保存到云端时询问更改了什么。</RequestChangesDescription>
+    <SamplePage>示例页面。已选中数据区的 Unit Price 单元格。</SamplePage>
     <SaveReportEvery>保存全部报表</SaveReportEvery>
     <ScaleMode>缩放模式</ScaleMode>
+    <ScriptSecurityDescription>安全模式限制报表中的脚本在此计算机上可以访问的内容。</ScriptSecurityDescription>
+    <Security>安全</Security>
     <SelectUILanguage>选择界面语言</SelectUILanguage>
+    <SettingsDescription>清除后恢复为默认值。</SettingsDescription>
     <ShowDialogForms>显示对话框窗口</ShowDialogForms>
     <ShowDimensionLines>显示尺寸线</ShowDimensionLines>
+    <ShowInDesigner>在设计器中显示</ShowInDesigner>
     <ShowOldGaugeEditor>显示旧测量编辑器</ShowOldGaugeEditor>
     <ShowSearch>显示搜索</ShowSearch>
     <ShowSmartGuides>显示智能向导</ShowSmartGuides>
+    <SizeBytes>{0} 字节</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>删除保存在此计算机上的 SMTP 设置和调度日志，并清空此页面的字段。</SmtpClearToolTip>
+    <SmtpDescription>计划程序通过此服务器以电子邮件发送报表。</SmtpDescription>
+    <StartAndNewItems>启动和新项目</StartAndNewItems>
     <StartScreen>启动屏幕</StartScreen>
+    <Storage>存储</Storage>
+    <StorageNote>“{0}”会立即删除文件。“{1}”不会恢复它们。</StorageNote>
+    <StorageTotal>由设计器保存在此计算机上</StorageTotal>
+    <Theme>主题</Theme>
     <title>选项</title>
     <UseComponentColor>用组件颜色填充</UseComponentColor>
     <UseLastFormat>使用上次格式</UseLastFormat>
+    <UseLastFormatDescription>新的文本组件采用上次使用的文本格式。</UseLastFormatDescription>
+    <UserFunctions>用户函数</UserFunctions>
+    <UserFunctionsDescription>已连接程序集中的函数可以在表达式中使用。程序集及其所有依赖项必须位于应用程序文件夹中：请先将它们复制到该文件夹，然后再添加程序集。</UserFunctionsDescription>
     <ViewSize>视图大小</ViewSize>
     <Welcome>欢迎</Welcome>
   </FormOptions>
@@ -5618,6 +5676,7 @@
     <GetFolder>获取文件夹</GetFolder>
     <GroupBoxFiles>文件</GroupBoxFiles>
     <Host>主机</Host>
+    <HostAndPort>主机和端口</HostAndPort>
     <Info>Windows任务调度程序用于运行调度程序</Info>
     <LabelDaysOfWeek>天/周</LabelDaysOfWeek>
     <LabelMessage>信息</LabelMessage>

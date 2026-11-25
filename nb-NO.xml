@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hyperlenke med bruk av tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Legg til assembly</AddAssembly>
+    <AnimateChartsOnPreview>Animer diagrammer og mål i forhåndsvisningen</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animer diagrammer og mål ved start</AnimateChartsOnStart>
+    <AnimateInterface>Animer grensesnittet</AnimateInterface>
+    <Animation>Animasjon</Animation>
+    <ApplicationFolder>Programmappe</ApplicationFolder>
+    <AssemblyAlreadyConnected>Assemblyen {0} er allerede tilkoblet.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Assemblyen {0} inneholder ingen klasse med attributtet StiClassFunctions og kan derfor ikke kobles til.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Assemblyen {0} må ligge i programmappen. Kopier den dit med alle avhengighetene, og legg den deretter til.</AssemblyNotInFolder>
     <AutoSave>Autolagring</AutoSave>
     <AutoSaveReportToReportClass>Autolagre rapport til C# or VB.NET-fil</AutoSaveReportToReportClass>
     <BlankDashboard>Blankt dashbord</BlankDashboard>
     <BlankForm>Tomt skjema</BlankForm>
     <BlankReport>Blank rapport</BlankReport>
     <BlankScreen>Tom skjerm</BlankScreen>
+    <BlocklyDescription>Blokkredigering for hendelser.</BlocklyDescription>
+    <Cache>Hurtigbuffer</Cache>
+    <CacheDescription>Bygges opp igjen mens du arbeider.</CacheDescription>
     <CheckDashboardExpressions>Kontroller dashbord-uttrykk</CheckDashboardExpressions>
+    <Cleared>Tømt</Cleared>
+    <CompilationAccessDescription>Om rapporter kan kjøres i kompileringsmodus, som C#- eller VB.NET-kode.</CompilationAccessDescription>
     <ContentWidthMode>Innholdsbredde</ContentWidthMode>
     <ContentWidthModeClip>Beskjær</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Utvid siden</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Tilpass til siden</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Del opp på sider</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Datadrivere og NuGet-pakkene deres.</DataAdaptersDescription>
+    <DataAndSecurity>Data og sikkerhet</DataAndSecurity>
+    <DataWritingDescription>Om spørringer som kjøres fra designeren, kan endre data i databasen.</DataWritingDescription>
     <Default>Standard</Default>
     <DefaultSaveFormat>Standard lagringsformat</DefaultSaveFormat>
     <DefaultScriptMode>Standard skriptmodus</DefaultScriptMode>
+    <DesignerCache>Designerbuffer</DesignerCache>
+    <DesignerCacheDescription>Miniatyrbilder, publiseringsfiler, kart og nedlastinger.</DesignerCacheDescription>
+    <DesignerSettings>Designerinnstillinger</DesignerSettings>
+    <DesignerSettingsDescription>Alt designeren husker, inkludert disse alternativene.</DesignerSettingsDescription>
     <DesignSize>Designstørrelse</DesignSize>
-    <DisableUIAnimation>Deaktiver animasjoner i grensesnittet</DisableUIAnimation>
+    <Downloads>Nedlastinger</Downloads>
+    <DownloadsDescription>Lastes ned igjen når de trengs.</DownloadsDescription>
     <Drawing>Tegning</Drawing>
     <DrawMarkersWhenMoving>Tegn markører under flytting</DrawMarkersWhenMoving>
     <EditAfterInsert>Rediger etter innsetting</EditAfterInsert>
+    <EditAfterInsertDescription>Åpner editoren så snart en komponent plasseres på siden.</EditAfterInsertDescription>
+    <Editors>Editorer</Editors>
+    <Empty>Tomt</Empty>
     <EnableAutoSaveMode>Slå på autolagring</EnableAutoSaveMode>
     <FillBands>Fyll bånd</FillBands>
     <FillComponents>Fyll komponenter</FillComponents>
     <FillContainers>Fyll beholdere</FillContainers>
     <FillCrossBands>Fyll cryssbånd</FillCrossBands>
     <GenerateLocalizedName>Generer lokalisert navn</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Gir nye komponenter navn på språket til grensesnittet.</GenerateLocalizedNameDescription>
     <Grid>Rutenett</Grid>
     <GridDots>Prikker</GridDots>
     <GridLines>Linjer</GridLines>
     <GridMode>Rutenettmodus</GridMode>
     <GridSize>Rutenettstørrelse</GridSize>
+    <GridSizeDescription>Hver enhet beholder sitt eget trinn. Enhet for gjeldende rapport: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Instillinger for autolagring</groupAutoSaveOptions>
     <groupColorScheme>Vennligst velg fargeskjema for GUI</groupColorScheme>
     <groupGridDrawingOptions>Alternativer for tegning av rutenett</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Valg for hurtiginformasjon</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Vennligst velg GUI-type</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Valg for rapportvisning</groupReportDisplayOptions>
+    <ItemsCount>Elementer: {0}</ItemsCount>
+    <ItemsCountOne>Elementer: {0}</ItemsCountOne>
     <labelColorScheme>Fargeskjema:</labelColorScheme>
     <labelInfoAutoSave>Endre parametere for autolagring av rapporter</labelInfoAutoSave>
     <labelInfoDrawing>Sette parametere for rapporttegning</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Velg GUI-modus for rapportdesigner</labelInfoGui>
     <labelInfoMain>Sette grunnleggende parametere for rapportdesigneren</labelInfoMain>
     <labelInfoQuickInfo>Komponentenes hurtiginformasjon på en side</labelInfoQuickInfo>
+    <Libraries>Biblioteker</Libraries>
+    <LibrariesDescription>Ekstra komponenter og NuGet-pakkene deres.</LibrariesDescription>
+    <LimitDataTo>Begrens data til</LimitDataTo>
     <Main>Hoved</Main>
     <MarkersStyle>Markørstil</MarkersStyle>
     <MarkersStyleCorners>Hjørner</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Venstre og høyre verdi er ikke gyldige.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Øverste og nederste verdi er ikke gyldige.</MessageTopBottomNotValid>
     <Minutes>{0} minutter</Minutes>
+    <NewComponents>Nye komponenter</NewComponents>
+    <NewItems>Nye elementer</NewItems>
+    <NewReportDescription>Hva som skjer med dataordboken når en ny rapport opprettes.</NewReportDescription>
+    <NugetPackages>NuGet-pakker</NugetPackages>
+    <ReportCache>Rapportbuffer</ReportCache>
+    <ReportCacheDescription>Gjengitte rapportsider som er lagret på disk.</ReportCacheDescription>
+    <RequestChangesDescription>Spør hva som er endret hver gang en rapport lagres i skyen.</RequestChangesDescription>
+    <SamplePage>Eksempelside. Cellen Unit Price i databåndet er valgt.</SamplePage>
     <SaveReportEvery>Lagre rapport hvert:</SaveReportEvery>
     <ScaleMode>Skaleringsmodus</ScaleMode>
+    <ScriptSecurityDescription>Sikker modus begrenser hva et skript i en rapport kan nå på denne datamaskinen.</ScriptSecurityDescription>
+    <Security>Sikkerhet</Security>
     <SelectUILanguage>Velg språk på grensesnitt</SelectUILanguage>
+    <SettingsDescription>Går tilbake til standardverdiene når de tømmes.</SettingsDescription>
     <ShowDialogForms>Vis dialogbilde</ShowDialogForms>
     <ShowDimensionLines>Vis dimensjonslinjer</ShowDimensionLines>
+    <ShowInDesigner>Vis i designeren</ShowInDesigner>
     <ShowOldGaugeEditor>Vis gammelt målerredigerings-program</ShowOldGaugeEditor>
     <ShowSearch>Vis søk</ShowSearch>
     <ShowSmartGuides>Vis smarte hjelpelinjer</ShowSmartGuides>
+    <SizeBytes>{0} byte</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Fjerner SMTP-innstillingene og planleggerloggene som er lagret på denne datamaskinen, og tømmer feltene på denne siden.</SmtpClearToolTip>
+    <SmtpDescription>Planleggeren sender rapporter på e-post via denne serveren.</SmtpDescription>
+    <StartAndNewItems>Start og nye elementer</StartAndNewItems>
     <StartScreen>Startskjerm</StartScreen>
+    <Storage>Lagring</Storage>
+    <StorageNote>«{0}» fjerner filene med en gang. «{1}» henter dem ikke tilbake.</StorageNote>
+    <StorageTotal>lagret av designeren på denne datamaskinen</StorageTotal>
+    <Theme>Tema</Theme>
     <title>Instillinger</title>
     <UseComponentColor>Bruk komponentfarge for fylling</UseComponentColor>
     <UseLastFormat>Sist brukte format</UseLastFormat>
+    <UseLastFormatDescription>En ny tekstkomponent får tekstformatet som ble brukt sist.</UseLastFormatDescription>
+    <UserFunctions>Brukerfunksjoner</UserFunctions>
+    <UserFunctionsDescription>Funksjoner fra en tilkoblet assembly kan brukes i uttrykk. Assemblyen og alle avhengighetene må ligge i programmappen: kopier dem dit først, og legg deretter til assemblyen.</UserFunctionsDescription>
     <ViewSize>Visningsstørrelse</ViewSize>
     <Welcome>Velkommen</Welcome>
   </FormOptions>
@@ -5602,6 +5660,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <GetFolder>Hent mappe</GetFolder>
     <GroupBoxFiles>Filer</GroupBoxFiles>
     <Host>Vert</Host>
+    <HostAndPort>Vert og port</HostAndPort>
     <Info>Windows Task Scheduler brukes til å kjøre planleggere.</Info>
     <LabelDaysOfWeek>Ukedager</LabelDaysOfWeek>
     <LabelMessage>Melding</LabelMessage>

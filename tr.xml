@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Etiketi Kullanarak Köprü</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Derleme Ekle</AddAssembly>
+    <AnimateChartsOnPreview>Önizlemede Grafikleri ve Ölçerleri Canlandır</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Başında Grafikleri ve Ölçerleri Canlandır</AnimateChartsOnStart>
+    <AnimateInterface>Arayüzü Canlandır</AnimateInterface>
+    <Animation>Animasyon</Animation>
+    <ApplicationFolder>Uygulama Klasörü</ApplicationFolder>
+    <AssemblyAlreadyConnected>{0} derlemesi zaten bağlı.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>{0} derlemesinde StiClassFunctions özniteliğiyle işaretlenmiş bir sınıf yok, bu yüzden bağlanamaz.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>{0} derlemesi uygulama klasöründe olmalıdır. Onu tüm bağımlılıklarıyla oraya kopyalayın, sonra ekleyin.</AssemblyNotInFolder>
     <AutoSave>Otomatik Kaydet</AutoSave>
     <AutoSaveReportToReportClass>C# veya VB.NET Dosyasına Raporu Otomatik Kaydet</AutoSaveReportToReportClass>
     <BlankDashboard>Boş Pano</BlankDashboard>
     <BlankForm>Boş Form</BlankForm>
     <BlankReport>Boş Rapor</BlankReport>
     <BlankScreen>Boş Ekran</BlankScreen>
+    <BlocklyDescription>Olaylar için blok düzenleyici.</BlocklyDescription>
+    <Cache>Önbellek</Cache>
+    <CacheDescription>Çalışırken yeniden oluşturulur.</CacheDescription>
     <CheckDashboardExpressions>Pano İfadelerini Kontrol Et</CheckDashboardExpressions>
+    <Cleared>Temizlendi</Cleared>
+    <CompilationAccessDescription>Raporların derleme modunda, C# veya VB.NET kodu olarak çalışıp çalışamayacağı.</CompilationAccessDescription>
     <ContentWidthMode>İçerik Genişliği</ContentWidthMode>
     <ContentWidthModeClip>Kırp</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Sayfayı Genişlet</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Sayfaya Sığdır</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Sayfalara Böl</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Veri sürücüleri ve NuGet paketleri.</DataAdaptersDescription>
+    <DataAndSecurity>Veri ve Güvenlik</DataAndSecurity>
+    <DataWritingDescription>Tasarımcıdan çalıştırılan sorguların veritabanındaki verileri değiştirip değiştiremeyeceği.</DataWritingDescription>
     <Default>Varsayılan</Default>
     <DefaultSaveFormat>Varsayılan Kayıt Biçimi</DefaultSaveFormat>
     <DefaultScriptMode>Varsayılan Komut Modu</DefaultScriptMode>
+    <DesignerCache>Tasarımcı Önbelleği</DesignerCache>
+    <DesignerCacheDescription>Küçük resimler, yayımlama dosyaları, haritalar ve indirilenler.</DesignerCacheDescription>
+    <DesignerSettings>Tasarımcı Ayarları</DesignerSettings>
+    <DesignerSettingsDescription>Bu seçenekler dahil, tasarımcının hatırladığı her şey.</DesignerSettingsDescription>
     <DesignSize>Tasarım Boyutu</DesignSize>
-    <DisableUIAnimation>Arayüz Animasyonlarını Devre Dışı Bırak</DisableUIAnimation>
+    <Downloads>İndirilenler</Downloads>
+    <DownloadsDescription>Gerektiğinde yeniden indirilir.</DownloadsDescription>
     <Drawing>Çizim</Drawing>
     <DrawMarkersWhenMoving>Taşırken İşaretçiyi Çizin</DrawMarkersWhenMoving>
     <EditAfterInsert>Ekleme Sonrası Düzenleme</EditAfterInsert>
+    <EditAfterInsertDescription>Bir bileşen sayfaya yerleştirilir yerleştirilmez editörü açar.</EditAfterInsertDescription>
+    <Editors>Editörler</Editors>
+    <Empty>Boş</Empty>
     <EnableAutoSaveMode>Otomatik Kaydetme Modunu Etkinleştir</EnableAutoSaveMode>
     <FillBands>Bantları Doldur</FillBands>
     <FillComponents>Bileşenleri Doldur</FillComponents>
     <FillContainers>Konteynerleri Doldur</FillContainers>
     <FillCrossBands>Çapraz Bantları Doldur</FillCrossBands>
     <GenerateLocalizedName>Yerelleştirilmiş Ad Oluştur</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Yeni bileşenleri arayüz dilinde adlandırır.</GenerateLocalizedNameDescription>
     <Grid>Izgara</Grid>
     <GridDots>Noktalar</GridDots>
     <GridLines>Çizgiler</GridLines>
     <GridMode>Izgara Modu</GridMode>
     <GridSize>Izgara Boyutu</GridSize>
+    <GridSizeDescription>Her birim kendi adımını korur. Geçerli raporun birimi: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Otomatik kaydetme seçenekleri</groupAutoSaveOptions>
     <groupColorScheme>Lütfen GUI'nin renk şemasını seçin</groupColorScheme>
     <groupGridDrawingOptions>Izgara çizim seçenekleri</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Hızlı Bilgi Seçenekleri</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Lütfen, GUI türünü seçin</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Rapor görüntüleme seçenekleri</groupReportDisplayOptions>
+    <ItemsCount>Öğe: {0}</ItemsCount>
+    <ItemsCountOne>Öğe: {0}</ItemsCountOne>
     <labelColorScheme>Renk Şeması:</labelColorScheme>
     <labelInfoAutoSave>Raporların otomatik kaydetme ayarlarını değiştir</labelInfoAutoSave>
     <labelInfoDrawing>Rapor çizimi ayar parametreleri</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui> Rapor Tasarımcısında GUI kullanma modunu seçin</labelInfoGui>
     <labelInfoMain>Rapor tasarımcısının temel parametrelerini ayarlama</labelInfoMain>
     <labelInfoQuickInfo>Bir Sayfada Hızlı Bilgi Bileşenleri</labelInfoQuickInfo>
+    <Libraries>Kitaplıklar</Libraries>
+    <LibrariesDescription>Ek bileşenler ve NuGet paketleri.</LibrariesDescription>
+    <LimitDataTo>Veriyi Sınırla:</LimitDataTo>
     <Main>Ana</Main>
     <MarkersStyle>İşaretçiler Stili</MarkersStyle>
     <MarkersStyleCorners>Köşeler</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Sol ve Sağ değer geçerli değil.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Üst ve Alt değer geçerli değil.</MessageTopBottomNotValid>
     <Minutes>{0} dakika</Minutes>
+    <NewComponents>Yeni Bileşenler</NewComponents>
+    <NewItems>Yeni Öğeler</NewItems>
+    <NewReportDescription>Yeni bir rapor oluşturulduğunda veri sözlüğüne ne olacağı.</NewReportDescription>
+    <NugetPackages>NuGet Paketleri</NugetPackages>
+    <ReportCache>Rapor Önbelleği</ReportCache>
+    <ReportCacheDescription>Diske kaydedilen işlenmiş rapor sayfaları.</ReportCacheDescription>
+    <RequestChangesDescription>Bir rapor buluta her kaydedildiğinde neyin değiştiğini sorar.</RequestChangesDescription>
+    <SamplePage>Örnek sayfa. Veri bandının Unit Price hücresi seçili.</SamplePage>
     <SaveReportEvery>Her Raporu Kaydet:</SaveReportEvery>
     <ScaleMode>Ölçek Modu</ScaleMode>
+    <ScriptSecurityDescription>Güvenli mod, rapordaki bir betiğin bu bilgisayarda nelere erişebileceğini sınırlar.</ScriptSecurityDescription>
+    <Security>Güvenlik</Security>
     <SelectUILanguage>UI Dilini Seç</SelectUILanguage>
+    <SettingsDescription>Temizlendiğinde varsayılanlara döner.</SettingsDescription>
     <ShowDialogForms>İletişim Formlarını Göster</ShowDialogForms>
     <ShowDimensionLines>Boyut Çizgilerini Göster</ShowDimensionLines>
+    <ShowInDesigner>Tasarımcıda Göster</ShowInDesigner>
     <ShowOldGaugeEditor>Eski Ölçer Düzenleyicisini Göster</ShowOldGaugeEditor>
     <ShowSearch>Aramayı Göster</ShowSearch>
     <ShowSmartGuides>Akıllı Rehberleri Göster</ShowSmartGuides>
+    <SizeBytes>{0} bayt</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Bu bilgisayara kaydedilen SMTP ayarlarını ve zamanlayıcı günlüklerini kaldırır ve bu sayfanın alanlarını temizler.</SmtpClearToolTip>
+    <SmtpDescription>Zamanlayıcı raporları bu sunucu üzerinden e-postayla gönderir.</SmtpDescription>
+    <StartAndNewItems>Başlangıç ve Yeni Öğeler</StartAndNewItems>
     <StartScreen>Başlangıç ​​Ekranı</StartScreen>
+    <Storage>Depolama</Storage>
+    <StorageNote>"{0}" dosyaları hemen kaldırır. "{1}" onları geri getirmez.</StorageNote>
+    <StorageTotal>tasarımcı tarafından bu bilgisayarda tutuluyor</StorageTotal>
+    <Theme>Tema</Theme>
     <title>Seçenekler</title>
     <UseComponentColor>Doldurma için Bileşen Rengi Kullan</UseComponentColor>
     <UseLastFormat>Son Biçimi Kullan</UseLastFormat>
+    <UseLastFormatDescription>Yeni bir metin bileşeni en son kullanılan metin biçimini alır.</UseLastFormatDescription>
+    <UserFunctions>Kullanıcı Fonksiyonları</UserFunctions>
+    <UserFunctionsDescription>Bağlı bir derlemedeki fonksiyonlar ifadelerde kullanılabilir. Derleme ve tüm bağımlılıkları uygulama klasöründe olmalıdır: önce onları oraya kopyalayın, sonra derlemeyi ekleyin.</UserFunctionsDescription>
     <ViewSize>Boyutu Görüntüle</ViewSize>
     <Welcome>Karşılama</Welcome>
   </FormOptions>
@@ -5605,6 +5663,7 @@
     <GetFolder>Klasörü Al</GetFolder>
     <GroupBoxFiles>Dosyalar</GroupBoxFiles>
     <Host>Ana Bilgisayar</Host>
+    <HostAndPort>Ana Bilgisayar ve Port</HostAndPort>
     <Info>Windows Görev Zamanlayıcı, Zamanlayıcıları çalıştırmak için kullanılır.</Info>
     <LabelDaysOfWeek>Haftanın Günleri</LabelDaysOfWeek>
     <LabelMessage>Mesaj</LabelMessage>

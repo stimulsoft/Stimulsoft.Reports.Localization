@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hyperlink menggunakan Tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Tambah Rakitan</AddAssembly>
+    <AnimateChartsOnPreview>Animasikan Grafik dan Meteran pada Pratinjau</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animasikan Grafik dan Meteran Saat Mulai</AnimateChartsOnStart>
+    <AnimateInterface>Animasikan Antarmuka</AnimateInterface>
+    <Animation>Animasi</Animation>
+    <ApplicationFolder>Folder Aplikasi</ApplicationFolder>
+    <AssemblyAlreadyConnected>Rakitan {0} sudah terhubung.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Rakitan {0} tidak berisi kelas yang ditandai dengan atribut StiClassFunctions, sehingga tidak dapat dihubungkan.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Rakitan {0} harus berada di folder aplikasi. Salin ke sana beserta semua dependensinya, lalu tambahkan.</AssemblyNotInFolder>
     <AutoSave>Simpan Otomatis</AutoSave>
     <AutoSaveReportToReportClass>Simpan Otomatis Laporan ke File C# or VB.NET</AutoSaveReportToReportClass>
     <BlankDashboard>Dashboard Kosong</BlankDashboard>
     <BlankForm>Formulir kosong</BlankForm>
     <BlankReport>Laporan Kosong</BlankReport>
     <BlankScreen>Layar Kosong</BlankScreen>
+    <BlocklyDescription>Editor blok untuk peristiwa.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Dibuat lagi saat Anda bekerja.</CacheDescription>
     <CheckDashboardExpressions>Periksa Ekspresi Dashboard</CheckDashboardExpressions>
+    <Cleared>Dibersihkan</Cleared>
+    <CompilationAccessDescription>Apakah laporan boleh dijalankan dalam mode kompilasi, sebagai kode C# atau VB.NET.</CompilationAccessDescription>
     <ContentWidthMode>Lebar Konten</ContentWidthMode>
     <ContentWidthModeClip>Potong</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Perluas Halaman</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Paskan ke Halaman</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Bagi ke Beberapa Halaman</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Driver data dan paket NuGet-nya.</DataAdaptersDescription>
+    <DataAndSecurity>Data dan Keamanan</DataAndSecurity>
+    <DataWritingDescription>Apakah kueri yang dijalankan dari perancang boleh mengubah data di basis data.</DataWritingDescription>
     <Default>Bawaan</Default>
     <DefaultSaveFormat>Format Simpan Bawaan</DefaultSaveFormat>
     <DefaultScriptMode>Mode Skrip Default</DefaultScriptMode>
+    <DesignerCache>Cache Desainer</DesignerCache>
+    <DesignerCacheDescription>Thumbnail, file publikasi, peta, dan unduhan.</DesignerCacheDescription>
+    <DesignerSettings>Pengaturan Desainer</DesignerSettings>
+    <DesignerSettingsDescription>Semua yang diingat desainer, termasuk pilihan ini.</DesignerSettingsDescription>
     <DesignSize>Ukuran Desain</DesignSize>
-    <DisableUIAnimation>Nonaktifkan Animasi Antarmuka</DisableUIAnimation>
+    <Downloads>Unduhan</Downloads>
+    <DownloadsDescription>Diunduh lagi saat diperlukan.</DownloadsDescription>
     <Drawing>Sedang Menggambar</Drawing>
     <DrawMarkersWhenMoving>Gambar Penanda ketika sedang Bergerak</DrawMarkersWhenMoving>
     <EditAfterInsert>Rubah Setelah Masukkan</EditAfterInsert>
+    <EditAfterInsertDescription>Membuka editor segera setelah komponen ditempatkan di halaman.</EditAfterInsertDescription>
+    <Editors>Editor</Editors>
+    <Empty>Kosong</Empty>
     <EnableAutoSaveMode>Perbolehkan Mode Simpan Otomatis</EnableAutoSaveMode>
     <FillBands>Isi Pita</FillBands>
     <FillComponents>Isi Komponen</FillComponents>
     <FillContainers>Isi Kontainer</FillContainers>
     <FillCrossBands>Isi Pita Silang</FillCrossBands>
     <GenerateLocalizedName>Hasilkan Nama Lokal</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Menamai komponen baru dalam bahasa antarmuka.</GenerateLocalizedNameDescription>
     <Grid>Grid</Grid>
     <GridDots>Titik</GridDots>
     <GridLines>Garis</GridLines>
     <GridMode>Mode Grid</GridMode>
     <GridSize>Ukuran Grid</GridSize>
+    <GridSizeDescription>Setiap satuan menyimpan langkahnya sendiri. Satuan laporan saat ini: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Opsi Simpan Otomatis</groupAutoSaveOptions>
     <groupColorScheme>Silahkan pilih skema warna dari GUI</groupColorScheme>
     <groupGridDrawingOptions>Pilihan Gambaran Grid</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Pilihan dari Info Cepat</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Silahkan, Pilih tipe GUI</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Pilihan tampilan laporan</groupReportDisplayOptions>
+    <ItemsCount>{0} item</ItemsCount>
+    <ItemsCountOne>{0} item</ItemsCountOne>
     <labelColorScheme>Skema Warna:</labelColorScheme>
     <labelInfoAutoSave>Rubah Parameter dari Laporan menjadi simpan otomatis</labelInfoAutoSave>
     <labelInfoDrawing>Pengaturan parameter dari gambaran laporan</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Pilih mode penggunaan GUI pada pembuat laporan</labelInfoGui>
     <labelInfoMain>Atur parameter dasar dari pembuat laporan</labelInfoMain>
     <labelInfoQuickInfo>Komponen Info Cepat Pada Suatu Halaman</labelInfoQuickInfo>
+    <Libraries>Pustaka</Libraries>
+    <LibrariesDescription>Komponen tambahan dan paket NuGet-nya.</LibrariesDescription>
+    <LimitDataTo>Batasi Data hingga</LimitDataTo>
     <Main>Utama</Main>
     <MarkersStyle>Corak Penanda</MarkersStyle>
     <MarkersStyleCorners>Sudut</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Nilai Kanan dan Kiri tidak valid.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Nilai Atas dan Bawah tidak valid.</MessageTopBottomNotValid>
     <Minutes>{0} Menit</Minutes>
+    <NewComponents>Komponen Baru</NewComponents>
+    <NewItems>Item Baru</NewItems>
+    <NewReportDescription>Apa yang terjadi pada kamus data saat laporan baru dibuat.</NewReportDescription>
+    <NugetPackages>Paket NuGet</NugetPackages>
+    <ReportCache>Cache Laporan</ReportCache>
+    <ReportCacheDescription>Halaman laporan yang sudah dirender dan disimpan di disk.</ReportCacheDescription>
+    <RequestChangesDescription>Menanyakan apa yang diubah setiap kali laporan disimpan ke cloud.</RequestChangesDescription>
+    <SamplePage>Halaman contoh. Sel Unit Price pada pita data dipilih.</SamplePage>
     <SaveReportEvery>Simpan Laporan setiap:</SaveReportEvery>
     <ScaleMode>Modus Skala</ScaleMode>
+    <ScriptSecurityDescription>Mode aman membatasi apa yang dapat dijangkau skrip dalam laporan di komputer ini.</ScriptSecurityDescription>
+    <Security>Keamanan</Security>
     <SelectUILanguage>Pilih UI Bahasa</SelectUILanguage>
+    <SettingsDescription>Kembali ke bawaan saat dibersihkan.</SettingsDescription>
     <ShowDialogForms>Tampilkan Formulir Dialog</ShowDialogForms>
     <ShowDimensionLines>Tunjukkan garis Dimensi</ShowDimensionLines>
+    <ShowInDesigner>Tampilkan di Perancang</ShowInDesigner>
     <ShowOldGaugeEditor>Tampilkan Editor Pengukur Lama</ShowOldGaugeEditor>
     <ShowSearch>Tampilkan Pencarian</ShowSearch>
     <ShowSmartGuides>Tampilkan Panduan Cerdas</ShowSmartGuides>
+    <SizeBytes>{0} byte</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Menghapus pengaturan SMTP dan log pembuat jadwal yang disimpan di komputer ini, serta mengosongkan kolom halaman ini.</SmtpClearToolTip>
+    <SmtpDescription>Penjadwal mengirim laporan melalui email lewat server ini.</SmtpDescription>
+    <StartAndNewItems>Mulai dan Item Baru</StartAndNewItems>
     <StartScreen>Layar Mulai</StartScreen>
+    <Storage>Penyimpanan</Storage>
+    <StorageNote>"{0}" langsung menghapus file. "{1}" tidak mengembalikannya.</StorageNote>
+    <StorageTotal>disimpan desainer di komputer ini</StorageTotal>
+    <Theme>Tema</Theme>
     <title>Pilihan</title>
     <UseComponentColor>Gunakan Komponen Warna untuk Mengisi</UseComponentColor>
     <UseLastFormat>Gunakan Format Terakhir</UseLastFormat>
+    <UseLastFormatDescription>Komponen teks baru mengambil format teks yang terakhir digunakan.</UseLastFormatDescription>
+    <UserFunctions>Fungsi Pengguna</UserFunctions>
+    <UserFunctionsDescription>Fungsi dari rakitan yang terhubung dapat digunakan dalam ekspresi. Rakitan dan semua dependensinya harus berada di folder aplikasi: salin dulu ke sana, lalu tambahkan rakitan.</UserFunctionsDescription>
     <ViewSize>Ukuran Tampilan</ViewSize>
     <Welcome>WSelamat datang</Welcome>
   </FormOptions>
@@ -5604,6 +5662,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <GetFolder>Dapatkan Folder</GetFolder>
     <GroupBoxFiles>FIle</GroupBoxFiles>
     <Host>Tuan rumah</Host>
+    <HostAndPort>Host dan Port</HostAndPort>
     <Info>Penjadwal Tugas Windows digunakan untuk menjalankan penjadwal.</Info>
     <LabelDaysOfWeek>Hari-hari dalam seminggu</LabelDaysOfWeek>
     <LabelMessage>Pesan</LabelMessage>

@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hypertextový odkaz pomocí značky</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Přidat sestavení</AddAssembly>
+    <AnimateChartsOnPreview>Animovat grafy a měřáky v náhledu</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animovat grafy a měřáky při spuštění</AnimateChartsOnStart>
+    <AnimateInterface>Animovat rozhraní</AnimateInterface>
+    <Animation>Animace</Animation>
+    <ApplicationFolder>Složka aplikace</ApplicationFolder>
+    <AssemblyAlreadyConnected>Sestavení {0} je již připojeno.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Sestavení {0} neobsahuje žádnou třídu označenou atributem StiClassFunctions, proto je nelze připojit.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Sestavení {0} musí být ve složce aplikace. Zkopírujte je tam se všemi závislostmi a potom je přidejte.</AssemblyNotInFolder>
     <AutoSave>Automatické ukládání</AutoSave>
     <AutoSaveReportToReportClass>Automatické uložení sestavy do C# nebo VB.NET souboru</AutoSaveReportToReportClass>
     <BlankDashboard>Prázdný dashboard</BlankDashboard>
     <BlankForm>Prázdný formulář</BlankForm>
     <BlankReport>Prázdný report</BlankReport>
     <BlankScreen>Prázdná obrazovka</BlankScreen>
+    <BlocklyDescription>Editor bloků pro události.</BlocklyDescription>
+    <Cache>Mezipaměť</Cache>
+    <CacheDescription>Vytváří se znovu při práci.</CacheDescription>
     <CheckDashboardExpressions>Kontrolovat výrazy dashboardů</CheckDashboardExpressions>
+    <Cleared>Vyčištěno</Cleared>
+    <CompilationAccessDescription>Zda mohou sestavy běžet v režimu kompilace, jako kód C# nebo VB.NET.</CompilationAccessDescription>
     <ContentWidthMode>Šířka obsahu</ContentWidthMode>
     <ContentWidthModeClip>Oříznout</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Rozšířit stránku</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Přizpůsobit stránce</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Rozdělit na stránky</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Datové ovladače a jejich balíčky NuGet.</DataAdaptersDescription>
+    <DataAndSecurity>Data a zabezpečení</DataAndSecurity>
+    <DataWritingDescription>Zda mohou dotazy spuštěné z návrháře měnit data v databázi.</DataWritingDescription>
     <Default>Výchozí</Default>
     <DefaultSaveFormat>Výchozí formát uložení</DefaultSaveFormat>
     <DefaultScriptMode>Výchozí režim skriptu</DefaultScriptMode>
+    <DesignerCache>Mezipaměť návrháře</DesignerCache>
+    <DesignerCacheDescription>Miniatury, soubory publikování, mapy a stažené soubory.</DesignerCacheDescription>
+    <DesignerSettings>Nastavení návrháře</DesignerSettings>
+    <DesignerSettingsDescription>Vše, co si návrhář pamatuje, včetně těchto možností.</DesignerSettingsDescription>
     <DesignSize>Velikost návrhu</DesignSize>
-    <DisableUIAnimation>Zakázat animace rozhraní</DisableUIAnimation>
+    <Downloads>Stažené soubory</Downloads>
+    <DownloadsDescription>Stahují se znovu, když jsou potřeba.</DownloadsDescription>
     <Drawing>Vykreslování</Drawing>
     <DrawMarkersWhenMoving>Vykreslit obrysy při přesouvání</DrawMarkersWhenMoving>
     <EditAfterInsert>Upravit po vložení</EditAfterInsert>
+    <EditAfterInsertDescription>Otevře editor, jakmile je komponenta umístěna na stránku.</EditAfterInsertDescription>
+    <Editors>Editory</Editors>
+    <Empty>Prázdné</Empty>
     <EnableAutoSaveMode>Aktivace módu automatického ukládání</EnableAutoSaveMode>
     <FillBands>Vyplnit pruhy</FillBands>
     <FillComponents>Vyplnit komponenty</FillComponents>
     <FillContainers>Vyplnit kontejnery</FillContainers>
     <FillCrossBands>Vyplnit křížové pruhy</FillCrossBands>
     <GenerateLocalizedName>Generování lokalizovaného jména</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Pojmenuje nové komponenty v jazyce rozhraní.</GenerateLocalizedNameDescription>
     <Grid>Mřížka</Grid>
     <GridDots>Tečky</GridDots>
     <GridLines>Čáry</GridLines>
     <GridMode>Mód zobrazení mřížky</GridMode>
     <GridSize>Velikost mřížky</GridSize>
+    <GridSizeDescription>Každá jednotka si uchovává vlastní krok. Jednotka aktuální sestavy: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Možnosti automatického ukládání</groupAutoSaveOptions>
     <groupColorScheme>Vyberte barevné schéma pro GUI</groupColorScheme>
     <groupGridDrawingOptions>Možnosti gridu pro kreslení</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Možnosti rychlé nápovědy</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Vyberte typ GUI</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Možnosti zobrazení reportu</groupReportDisplayOptions>
+    <ItemsCount>Položky: {0}</ItemsCount>
+    <ItemsCountOne>Položky: {0}</ItemsCountOne>
     <labelColorScheme>Barevné schéma:</labelColorScheme>
     <labelInfoAutoSave>Nastavení parametrů automatického ukládání</labelInfoAutoSave>
     <labelInfoDrawing>Nastavení parametrů pro design reportů</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Vyber mód pro GUI v report designeru</labelInfoGui>
     <labelInfoMain>Nastavení základních parametrů report designeru</labelInfoMain>
     <labelInfoQuickInfo>Rychlé informace komponent na stránce</labelInfoQuickInfo>
+    <Libraries>Knihovny</Libraries>
+    <LibrariesDescription>Další komponenty a jejich balíčky NuGet.</LibrariesDescription>
+    <LimitDataTo>Omezit data na</LimitDataTo>
     <Main>Hlavní</Main>
     <MarkersStyle>Styl značek</MarkersStyle>
     <MarkersStyleCorners>Rohy</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Hodnoty vlevo a vpravo nejsou platné.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Hodnoty nahoře a dole nejsou platné.</MessageTopBottomNotValid>
     <Minutes>{0} minut</Minutes>
+    <NewComponents>Nové komponenty</NewComponents>
+    <NewItems>Nové položky</NewItems>
+    <NewReportDescription>Co se stane s datovým slovníkem při vytvoření nové sestavy.</NewReportDescription>
+    <NugetPackages>Balíčky NuGet</NugetPackages>
+    <ReportCache>Mezipaměť sestav</ReportCache>
+    <ReportCacheDescription>Vykreslené stránky sestav uložené na disk.</ReportCacheDescription>
+    <RequestChangesDescription>Zeptá se, co bylo změněno, při každém uložení sestavy do cloudu.</RequestChangesDescription>
+    <SamplePage>Ukázková stránka. Je vybrána buňka Unit Price datového pásu.</SamplePage>
     <SaveReportEvery>Ukládat report každých:</SaveReportEvery>
     <ScaleMode>Režim měřítka</ScaleMode>
+    <ScriptSecurityDescription>Bezpečný režim omezuje, k čemu má skript v sestavě na tomto počítači přístup.</ScriptSecurityDescription>
+    <Security>Zabezpečení</Security>
     <SelectUILanguage>Vybrat jazyk rozhraní</SelectUILanguage>
+    <SettingsDescription>Po vyčištění se vrátí na výchozí hodnoty.</SettingsDescription>
     <ShowDialogForms>Zobrazit dialogové formuláře</ShowDialogForms>
     <ShowDimensionLines>Zobrazit rozměrové čáry</ShowDimensionLines>
+    <ShowInDesigner>Zobrazit v návrháři</ShowInDesigner>
     <ShowOldGaugeEditor>Zobrazit starý editor ukazatelů</ShowOldGaugeEditor>
     <ShowSearch>Zobrazit hledání</ShowSearch>
     <ShowSmartGuides>Zobrazit chytrá vodítka</ShowSmartGuides>
+    <SizeBytes>{0} B</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} kB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Odstraní nastavení SMTP a protokoly plánovače uložené v tomto počítači a vyčistí pole této stránky.</SmtpClearToolTip>
+    <SmtpDescription>Plánovač odesílá sestavy e-mailem přes tento server.</SmtpDescription>
+    <StartAndNewItems>Spuštění a nové položky</StartAndNewItems>
     <StartScreen>Úvodní obrazovka</StartScreen>
+    <Storage>Úložiště</Storage>
+    <StorageNote>„{0}“ odstraní soubory ihned. „{1}“ je nevrátí.</StorageNote>
+    <StorageTotal>uchovává návrhář v tomto počítači</StorageTotal>
+    <Theme>Motiv</Theme>
     <title>Možnosti</title>
     <UseComponentColor>Použít barvu komponenty pro vyplnění</UseComponentColor>
     <UseLastFormat>Použít poslední formát</UseLastFormat>
+    <UseLastFormatDescription>Nová textová komponenta převezme naposledy použitý formát textu.</UseLastFormatDescription>
+    <UserFunctions>Uživatelské funkce</UserFunctions>
+    <UserFunctionsDescription>Funkce z připojeného sestavení lze používat ve výrazech. Sestavení a všechny jeho závislosti musí být ve složce aplikace: nejprve je tam zkopírujte a potom sestavení přidejte.</UserFunctionsDescription>
     <ViewSize>Velikost náhledu</ViewSize>
     <Welcome>Vítejte</Welcome>
   </FormOptions>
@@ -5602,6 +5660,7 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <GetFolder>Získat složku</GetFolder>
     <GroupBoxFiles>Soubory</GroupBoxFiles>
     <Host>Hostitel</Host>
+    <HostAndPort>Hostitel a port</HostAndPort>
     <Info>Ke spouštění plánovačů se používá Windows Task Scheduler.</Info>
     <LabelDaysOfWeek>Dny v týdnu</LabelDaysOfWeek>
     <LabelMessage>Zpráva</LabelMessage>

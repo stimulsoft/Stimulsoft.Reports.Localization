@@ -1695,37 +1695,64 @@
     <HyperlinkUsingInteractionTag>Hyperlink folosind Tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Adaugă ansamblu</AddAssembly>
+    <AnimateChartsOnPreview>Animează graficele și indicatoarele în previzualizare</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animează graficele și indicatoarele la start</AnimateChartsOnStart>
+    <AnimateInterface>Animează interfața</AnimateInterface>
+    <Animation>Animație</Animation>
+    <ApplicationFolder>Dosarul aplicației</ApplicationFolder>
+    <AssemblyAlreadyConnected>Ansamblul {0} este deja conectat.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Ansamblul {0} nu conține nicio clasă marcată cu atributul StiClassFunctions, deci nu poate fi conectat.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Ansamblul {0} trebuie să fie în dosarul aplicației. Copiați-l acolo cu toate dependențele sale, apoi adăugați-l.</AssemblyNotInFolder>
     <AutoSave>Salvare automată</AutoSave>
     <AutoSaveReportToReportClass>Salvare automată raport în fişiere C# sau Vb.Net</AutoSaveReportToReportClass>
     <BlankDashboard>Panou Control Gol</BlankDashboard>
     <BlankForm>Formular gol</BlankForm>
     <BlankReport>Raport Gol</BlankReport>
     <BlankScreen>Ecran gol</BlankScreen>
+    <BlocklyDescription>Editor de blocuri pentru evenimente.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Se creează din nou în timpul lucrului.</CacheDescription>
     <CheckDashboardExpressions>Verifică expresiile panourilor de control</CheckDashboardExpressions>
+    <Cleared>Golit</Cleared>
+    <CompilationAccessDescription>Dacă rapoartele pot rula în modul de compilare, drept cod C# sau VB.NET.</CompilationAccessDescription>
     <ContentWidthMode>Lățimea conținutului</ContentWidthMode>
     <ContentWidthModeClip>Decupare</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Extinde pagina</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Încadrare în pagină</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Împarte pe pagini</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Drivere de date și pachetele lor NuGet.</DataAdaptersDescription>
+    <DataAndSecurity>Date și securitate</DataAndSecurity>
+    <DataWritingDescription>Dacă interogările rulate din designer pot modifica datele din baza de date.</DataWritingDescription>
     <Default>Predefinit</Default>
     <DefaultSaveFormat>Format de salvare implicit</DefaultSaveFormat>
     <DefaultScriptMode>Mod Script implicit</DefaultScriptMode>
+    <DesignerCache>Cache-ul designerului</DesignerCache>
+    <DesignerCacheDescription>Miniaturi, fișiere de publicare, hărți și descărcări.</DesignerCacheDescription>
+    <DesignerSettings>Setările designerului</DesignerSettings>
+    <DesignerSettingsDescription>Tot ce reține designerul, inclusiv aceste opțiuni.</DesignerSettingsDescription>
     <DesignSize>Dimensiunea designului</DesignSize>
-    <DisableUIAnimation>Dezactivați animațiile interfeței</DisableUIAnimation>
+    <Downloads>Descărcări</Downloads>
+    <DownloadsDescription>Se descarcă din nou când este nevoie de ele.</DownloadsDescription>
     <Drawing>Desenare</Drawing>
     <DrawMarkersWhenMoving>Desenează marcajele în timpul mutării</DrawMarkersWhenMoving>
     <EditAfterInsert>Editează după inserare</EditAfterInsert>
+    <EditAfterInsertDescription>Deschide editorul imediat ce o componentă este plasată pe pagină.</EditAfterInsertDescription>
+    <Editors>Editoare</Editors>
+    <Empty>Gol</Empty>
     <EnableAutoSaveMode>Activează mod salvare automată</EnableAutoSaveMode>
     <FillBands>Completează benzile</FillBands>
     <FillComponents>Completează componentele</FillComponents>
     <FillContainers>Completează containerele</FillContainers>
     <FillCrossBands>Completează benzile încrucişate</FillCrossBands>
     <GenerateLocalizedName>Generează nume localizat</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Denumește componentele noi în limba interfeței.</GenerateLocalizedNameDescription>
     <Grid>Grilă</Grid>
     <GridDots>Puncte</GridDots>
     <GridLines>Linii</GridLines>
     <GridMode>Mod grilă</GridMode>
     <GridSize>Dimensiune grilă</GridSize>
+    <GridSizeDescription>Fiecare unitate își păstrează propriul pas. Unitatea raportului curent: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Opţiuni auto-salvare</groupAutoSaveOptions>
     <groupColorScheme>Selecţati schema de culori</groupColorScheme>
     <groupGridDrawingOptions>Opţiuni desenare grilă </groupGridDrawingOptions>
@@ -1736,6 +1763,8 @@
     <groupOptionsOfQuickInfo>Opţiuni pentru Informaţii Rapide</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Va rugăm selectaţi tipul interfeţei grafice</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Opţiuni afişare raport</groupReportDisplayOptions>
+    <ItemsCount>Elemente: {0}</ItemsCount>
+    <ItemsCountOne>Elemente: {0}</ItemsCountOne>
     <labelColorScheme>Schemă culoare:</labelColorScheme>
     <labelInfoAutoSave>Schimbă parametri auto-salvare rapoarte</labelInfoAutoSave>
     <labelInfoDrawing>Setează parametri desenare raport</labelInfoDrawing>
@@ -1743,6 +1772,9 @@
     <labelInfoGui>Selectare mod folosire interfaţă grafică în designerul de rapoarte</labelInfoGui>
     <labelInfoMain>Setează parametri de baza ai designerului de rapoarte</labelInfoMain>
     <labelInfoQuickInfo>Componente pentru Informaţii Rapide ale unei pagini</labelInfoQuickInfo>
+    <Libraries>Biblioteci</Libraries>
+    <LibrariesDescription>Componente suplimentare și pachetele lor NuGet.</LibrariesDescription>
+    <LimitDataTo>Limitează datele la</LimitDataTo>
     <Main>Principal</Main>
     <MarkersStyle>Stilul Markerului</MarkersStyle>
     <MarkersStyleCorners>Colţuri</MarkersStyleCorners>
@@ -1751,18 +1783,44 @@
     <MessageLeftRightNotValid>Valoarea Stânga şi Dreapta nu este validă.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Valoarea Sus şi Jos nu este validă.</MessageTopBottomNotValid>
     <Minutes>{0} minute</Minutes>
+    <NewComponents>Componente noi</NewComponents>
+    <NewItems>Elemente noi</NewItems>
+    <NewReportDescription>Ce se întâmplă cu dicționarul de date când este creat un raport nou.</NewReportDescription>
+    <NugetPackages>Pachete NuGet</NugetPackages>
+    <ReportCache>Cache-ul rapoartelor</ReportCache>
+    <ReportCacheDescription>Pagini de rapoarte generate și salvate pe disc.</ReportCacheDescription>
+    <RequestChangesDescription>Întreabă ce s-a modificat de fiecare dată când un raport este salvat în cloud.</RequestChangesDescription>
+    <SamplePage>Pagină exemplu. Este selectată celula Unit Price a benzii de date.</SamplePage>
     <SaveReportEvery>Salvează raport la fiecare</SaveReportEvery>
     <ScaleMode>Mod scară</ScaleMode>
+    <ScriptSecurityDescription>Modul sigur limitează la ce poate ajunge un script dintr-un raport pe acest computer.</ScriptSecurityDescription>
+    <Security>Securitate</Security>
     <SelectUILanguage>Selectează limbaj interfaţă</SelectUILanguage>
+    <SettingsDescription>Revin la valorile implicite după golire.</SettingsDescription>
     <ShowDialogForms>Afișare formulare de dialog</ShowDialogForms>
     <ShowDimensionLines>Arată linii dimensiune</ShowDimensionLines>
+    <ShowInDesigner>Afișează în designer</ShowInDesigner>
     <ShowOldGaugeEditor>Afișare Editor Vechi</ShowOldGaugeEditor>
     <ShowSearch>Afișare Căutare</ShowSearch>
     <ShowSmartGuides>Afișare ghiduri inteligente</ShowSmartGuides>
+    <SizeBytes>{0} octeți</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Elimină setările SMTP și logurile planificatorului salvate pe acest computer și golește câmpurile acestei pagini.</SmtpClearToolTip>
+    <SmtpDescription>Planificatorul trimite rapoartele prin e-mail prin acest server.</SmtpDescription>
+    <StartAndNewItems>Start și elemente noi</StartAndNewItems>
     <StartScreen>Ecran de Pornire</StartScreen>
+    <Storage>Stocare</Storage>
+    <StorageNote>„{0}” elimină fișierele imediat. „{1}” nu le aduce înapoi.</StorageNote>
+    <StorageTotal>păstrați de designer pe acest computer</StorageTotal>
+    <Theme>Temă</Theme>
     <title>Opţiuni</title>
     <UseComponentColor>Foloseşte culoarea componentei la umplere</UseComponentColor>
     <UseLastFormat>Foloseşte ultima formatare</UseLastFormat>
+    <UseLastFormatDescription>O componentă text nouă preia ultimul format de text folosit.</UseLastFormatDescription>
+    <UserFunctions>Funcții utilizator</UserFunctions>
+    <UserFunctionsDescription>Funcțiile dintr-un ansamblu conectat pot fi folosite în expresii. Ansamblul și toate dependențele sale trebuie să fie în dosarul aplicației: copiați-le mai întâi acolo, apoi adăugați ansamblul.</UserFunctionsDescription>
     <ViewSize>Dimensiune vizualizare</ViewSize>
     <Welcome>Bine ați venit</Welcome>
   </FormOptions>
@@ -5685,6 +5743,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <GetFolder>Obțineți folderul</GetFolder>
     <GroupBoxFiles>Fişiere</GroupBoxFiles>
     <Host>Gazda</Host>
+    <HostAndPort>Gazdă și port</HostAndPort>
     <Info>Windows Task Scheduler este utilizat pentru a rula planificatorii.</Info>
     <LabelDaysOfWeek>Zilele saptămânii</LabelDaysOfWeek>
     <LabelMessage>Mesaj</LabelMessage>

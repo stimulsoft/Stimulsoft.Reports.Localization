@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hyperlänk från tagg</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Lägg till assembly</AddAssembly>
+    <AnimateChartsOnPreview>Animera grafer och mätare i förhandsgranskningen</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Animera grafer och mätare vid start</AnimateChartsOnStart>
+    <AnimateInterface>Animera gränssnittet</AnimateInterface>
+    <Animation>Animering</Animation>
+    <ApplicationFolder>Programmapp</ApplicationFolder>
+    <AssemblyAlreadyConnected>Assemblyn {0} är redan ansluten.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Assemblyn {0} innehåller ingen klass med attributet StiClassFunctions och kan därför inte anslutas.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Assemblyn {0} måste finnas i programmappen. Kopiera den dit med alla dess beroenden och lägg sedan till den.</AssemblyNotInFolder>
     <AutoSave>Auto-spara</AutoSave>
     <AutoSaveReportToReportClass>Auto-spara rapport till C#- eller Vb.Net-fil</AutoSaveReportToReportClass>
     <BlankDashboard>Tom dashboard</BlankDashboard>
     <BlankForm>Tomt formulär</BlankForm>
     <BlankReport>Tom rapport</BlankReport>
     <BlankScreen>Tom skärm</BlankScreen>
+    <BlocklyDescription>Blockredigerare för händelser.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Byggs upp igen medan du arbetar.</CacheDescription>
     <CheckDashboardExpressions>Kontrollera dashboard-uttryck</CheckDashboardExpressions>
+    <Cleared>Rensat</Cleared>
+    <CompilationAccessDescription>Om rapporter får köras i kompileringsläge, som C#- eller VB.NET-kod.</CompilationAccessDescription>
     <ContentWidthMode>Innehållsbredd</ContentWidthMode>
     <ContentWidthModeClip>Beskär</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Utöka sidan</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>Anpassa till sidan</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Dela upp på sidor</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Datadrivrutiner och deras NuGet-paket.</DataAdaptersDescription>
+    <DataAndSecurity>Data och säkerhet</DataAndSecurity>
+    <DataWritingDescription>Om frågor som körs från designern får ändra data i databasen.</DataWritingDescription>
     <Default>Standard</Default>
     <DefaultSaveFormat>Standardformat för sparande</DefaultSaveFormat>
     <DefaultScriptMode>Standardskriptläge</DefaultScriptMode>
+    <DesignerCache>Designercache</DesignerCache>
+    <DesignerCacheDescription>Miniatyrer, publiceringsfiler, kartor och nedladdningar.</DesignerCacheDescription>
+    <DesignerSettings>Designerinställningar</DesignerSettings>
+    <DesignerSettingsDescription>Allt som designern kommer ihåg, inklusive dessa alternativ.</DesignerSettingsDescription>
     <DesignSize>Designstorlek</DesignSize>
-    <DisableUIAnimation>Inaktivera animeringar i gränssnittet</DisableUIAnimation>
+    <Downloads>Nedladdningar</Downloads>
+    <DownloadsDescription>Laddas ner igen när de behövs.</DownloadsDescription>
     <Drawing>Ritning</Drawing>
     <DrawMarkersWhenMoving>Visa markering vid flytt</DrawMarkersWhenMoving>
     <EditAfterInsert>Redigera efter lägg till</EditAfterInsert>
+    <EditAfterInsertDescription>Öppnar editorn så snart en komponent placeras på sidan.</EditAfterInsertDescription>
+    <Editors>Editorer</Editors>
+    <Empty>Tomt</Empty>
     <EnableAutoSaveMode>Slå på auto-spara</EnableAutoSaveMode>
     <FillBands>Fyll band</FillBands>
     <FillComponents>Fyll komponenter</FillComponents>
     <FillContainers>Fyll platshållare</FillContainers>
     <FillCrossBands>Fyll kors-band</FillCrossBands>
     <GenerateLocalizedName>Generera nationellt namn</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Namnger nya komponenter på gränssnittets språk.</GenerateLocalizedNameDescription>
     <Grid>Stödlinjer</Grid>
     <GridDots>Prickar</GridDots>
     <GridLines>Linjer</GridLines>
     <GridMode>Mode för stödlinje</GridMode>
     <GridSize>Storlek för stödlinje</GridSize>
+    <GridSizeDescription>Varje enhet behåller sitt eget steg. Enhet för aktuell rapport: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Alternativ för auto-spara</groupAutoSaveOptions>
     <groupColorScheme>Välj färgschema för GUI</groupColorScheme>
     <groupGridDrawingOptions>Alternativ för rita stödlinjer</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Alternativ för informationsöversikt</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Välj GUI-typ</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Alternativ för rapportvisning</groupReportDisplayOptions>
+    <ItemsCount>Objekt: {0}</ItemsCount>
+    <ItemsCountOne>Objekt: {0}</ItemsCountOne>
     <labelColorScheme>Färgschema:</labelColorScheme>
     <labelInfoAutoSave>Ändra parametrar för autospara rapport</labelInfoAutoSave>
     <labelInfoDrawing>Inställningar parametrar för rapportritning</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Välj GUI-mod för report designer</labelInfoGui>
     <labelInfoMain>Inställningar för grundparametrar för report designer</labelInfoMain>
     <labelInfoQuickInfo>Komponenter översiktsinformation på sida</labelInfoQuickInfo>
+    <Libraries>Bibliotek</Libraries>
+    <LibrariesDescription>Extra komponenter och deras NuGet-paket.</LibrariesDescription>
+    <LimitDataTo>Begränsa data till</LimitDataTo>
     <Main>Huvud</Main>
     <MarkersStyle>Stil på markering</MarkersStyle>
     <MarkersStyleCorners>Hörnor</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Ogiltigt värde för vänster och höger.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Ogiltigt värde för topp och botten.</MessageTopBottomNotValid>
     <Minutes>{0} minuter</Minutes>
+    <NewComponents>Nya komponenter</NewComponents>
+    <NewItems>Nya objekt</NewItems>
+    <NewReportDescription>Vad som händer med dataordboken när en ny rapport skapas.</NewReportDescription>
+    <NugetPackages>NuGet-paket</NugetPackages>
+    <ReportCache>Rapportcache</ReportCache>
+    <ReportCacheDescription>Renderade rapportsidor som sparats på disk.</ReportCacheDescription>
+    <RequestChangesDescription>Frågar vad som har ändrats varje gång en rapport sparas i molnet.</RequestChangesDescription>
+    <SamplePage>Exempelsida. Cellen Unit Price i databandet är markerad.</SamplePage>
     <SaveReportEvery>Spara rapport varje</SaveReportEvery>
     <ScaleMode>Skalläge</ScaleMode>
+    <ScriptSecurityDescription>Säkert läge begränsar vad ett skript i en rapport kan nå på den här datorn.</ScriptSecurityDescription>
+    <Security>Säkerhet</Security>
     <SelectUILanguage>Välj gränssnittsspråk</SelectUILanguage>
+    <SettingsDescription>Återgår till standardvärdena när de rensas.</SettingsDescription>
     <ShowDialogForms>Visa dialogformulär</ShowDialogForms>
     <ShowDimensionLines>Visa Dimension Lines</ShowDimensionLines>
+    <ShowInDesigner>Visa i designern</ShowInDesigner>
     <ShowOldGaugeEditor>Visa gammal mätarredigerare</ShowOldGaugeEditor>
     <ShowSearch>Visa sökning</ShowSearch>
     <ShowSmartGuides>Visa smarta stödlinjer</ShowSmartGuides>
+    <SizeBytes>{0} byte</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Tar bort SMTP-inställningarna och schemaläggarens loggar som sparats på den här datorn och rensar fälten på den här sidan.</SmtpClearToolTip>
+    <SmtpDescription>Schemaläggaren skickar rapporter via e-post genom den här servern.</SmtpDescription>
+    <StartAndNewItems>Start och nya objekt</StartAndNewItems>
     <StartScreen>Startskärm</StartScreen>
+    <Storage>Lagring</Storage>
+    <StorageNote>"{0}" tar bort filerna direkt. "{1}" återställer dem inte.</StorageNote>
+    <StorageTotal>sparat av designern på den här datorn</StorageTotal>
+    <Theme>Tema</Theme>
     <title>Inställningar</title>
     <UseComponentColor>Använd komponentfärg för att fylla</UseComponentColor>
     <UseLastFormat>Använd senaste format</UseLastFormat>
+    <UseLastFormatDescription>En ny textkomponent får det textformat som användes senast.</UseLastFormatDescription>
+    <UserFunctions>Användarfunktioner</UserFunctions>
+    <UserFunctionsDescription>Funktioner från en ansluten assembly kan användas i uttryck. Assemblyn och alla dess beroenden måste finnas i programmappen: kopiera dem dit först och lägg sedan till assemblyn.</UserFunctionsDescription>
     <ViewSize>Visningsstorlek</ViewSize>
     <Welcome>Välkommen</Welcome>
   </FormOptions>
@@ -5602,6 +5660,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <GetFolder>Hämta mapp</GetFolder>
     <GroupBoxFiles>Filer</GroupBoxFiles>
     <Host>Värd</Host>
+    <HostAndPort>Värd och port</HostAndPort>
     <Info>Windows Aktivitetshanterare används för att köra schemaläggare.</Info>
     <LabelDaysOfWeek>Veckodagar</LabelDaysOfWeek>
     <LabelMessage>Meddelande</LabelMessage>

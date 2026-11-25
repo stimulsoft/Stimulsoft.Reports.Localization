@@ -1678,37 +1678,64 @@
     <HyperlinkUsingInteractionTag>タグを使用したハイパーリンク</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>アセンブリを追加</AddAssembly>
+    <AnimateChartsOnPreview>プレビューでグラフとゲージをアニメーション表示</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>開始時にグラフとゲージをアニメーション表示</AnimateChartsOnStart>
+    <AnimateInterface>インターフェイスをアニメーション表示</AnimateInterface>
+    <Animation>アニメーション</Animation>
+    <ApplicationFolder>アプリケーション フォルダー</ApplicationFolder>
+    <AssemblyAlreadyConnected>アセンブリ {0} は既に接続されています。</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>アセンブリ {0} には StiClassFunctions 属性の付いたクラスがないため、接続できません。</AssemblyNoFunctions>
+    <AssemblyNotInFolder>アセンブリ {0} はアプリケーション フォルダーに置く必要があります。すべての依存関係と一緒にコピーしてから追加してください。</AssemblyNotInFolder>
     <AutoSave>自動保存</AutoSave>
     <AutoSaveReportToReportClass>C＃またはVB.NETファイルへのレポートの自動保存</AutoSaveReportToReportClass>
     <BlankDashboard>空白ダッシュボード</BlankDashboard>
     <BlankForm>空白のフォーム</BlankForm>
     <BlankReport>空白レポート</BlankReport>
     <BlankScreen>空白の画面</BlankScreen>
+    <BlocklyDescription>イベント用のブロックエディター。</BlocklyDescription>
+    <Cache>キャッシュ</Cache>
+    <CacheDescription>作業中に再作成されます。</CacheDescription>
     <CheckDashboardExpressions>ダッシュボードの式を確認</CheckDashboardExpressions>
+    <Cleared>クリア済み</Cleared>
+    <CompilationAccessDescription>レポートをコンパイル モード (C# または VB.NET コード) で実行できるかどうか。</CompilationAccessDescription>
     <ContentWidthMode>コンテンツの幅</ContentWidthMode>
     <ContentWidthModeClip>切り取る</ContentWidthModeClip>
     <ContentWidthModeExpandPage>ページを拡張</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>ページに合わせる</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>複数ページに分割</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>データドライバーとその NuGet パッケージ。</DataAdaptersDescription>
+    <DataAndSecurity>データとセキュリティ</DataAndSecurity>
+    <DataWritingDescription>デザイナーから実行したクエリがデータベースのデータを変更できるかどうか。</DataWritingDescription>
     <Default>デフォルト</Default>
     <DefaultSaveFormat>デフォルト保存形式</DefaultSaveFormat>
     <DefaultScriptMode>デフォルトのスクリプトモード</DefaultScriptMode>
+    <DesignerCache>デザイナーのキャッシュ</DesignerCache>
+    <DesignerCacheDescription>サムネイル、発行ファイル、地図、ダウンロード。</DesignerCacheDescription>
+    <DesignerSettings>デザイナーの設定</DesignerSettings>
+    <DesignerSettingsDescription>これらのオプションを含め、デザイナーが記憶しているすべて。</DesignerSettingsDescription>
     <DesignSize>デザインサイズ</DesignSize>
-    <DisableUIAnimation>UIアニメーションを無効にする</DisableUIAnimation>
+    <Downloads>ダウンロード</Downloads>
+    <DownloadsDescription>必要になると再度ダウンロードされます。</DownloadsDescription>
     <Drawing>お絵かき</Drawing>
     <DrawMarkersWhenMoving>移動時にマーカーを描く</DrawMarkersWhenMoving>
     <EditAfterInsert>挿入後に編集</EditAfterInsert>
+    <EditAfterInsertDescription>コンポーネントをページに配置するとすぐにエディターを開きます。</EditAfterInsertDescription>
+    <Editors>エディター</Editors>
+    <Empty>空</Empty>
     <EnableAutoSaveMode>自動保存モードを有効</EnableAutoSaveMode>
     <FillBands>フィルバンド</FillBands>
     <FillComponents>部品を塗りつぶす</FillComponents>
     <FillContainers>塗りつぶしコンテナ</FillContainers>
     <FillCrossBands>クロスバンドを埋める</FillCrossBands>
     <GenerateLocalizedName>ローカライズされた名前を生成</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>新しいコンポーネントにインターフェイスの言語で名前を付けます。</GenerateLocalizedNameDescription>
     <Grid>グリッド</Grid>
     <GridDots>ドット</GridDots>
     <GridLines>ライン</GridLines>
     <GridMode>グリッドモード</GridMode>
     <GridSize>グリッドサイズ</GridSize>
+    <GridSizeDescription>単位ごとに独自のステップが保持されます。現在のレポートの単位: {0}。</GridSizeDescription>
     <groupAutoSaveOptions>自動保存オプション</groupAutoSaveOptions>
     <groupColorScheme>GUIの配色を選択してください</groupColorScheme>
     <groupGridDrawingOptions>グリッド描画オプション</groupGridDrawingOptions>
@@ -1719,6 +1746,8 @@
     <groupOptionsOfQuickInfo>クイックインフォメーションのオプション</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>GUIの種類を選択してください</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>レポート表示オプション</groupReportDisplayOptions>
+    <ItemsCount>{0} 個</ItemsCount>
+    <ItemsCountOne>{0} 個</ItemsCountOne>
     <labelColorScheme>カラースキーム：</labelColorScheme>
     <labelInfoAutoSave>自動保存レポートのパラメータを変更する</labelInfoAutoSave>
     <labelInfoDrawing>レポート図面のパラメータ設定</labelInfoDrawing>
@@ -1726,6 +1755,9 @@
     <labelInfoGui>レポートデザイナーでGUIを使用するモードを選択する</labelInfoGui>
     <labelInfoMain>レポートデザイナの基本パラメータの設定</labelInfoMain>
     <labelInfoQuickInfo>部品ページのクイック情報</labelInfoQuickInfo>
+    <Libraries>ライブラリ</Libraries>
+    <LibrariesDescription>追加部品とその NuGet パッケージ。</LibrariesDescription>
+    <LimitDataTo>データの上限</LimitDataTo>
     <Main>メイン</Main>
     <MarkersStyle>マーカースタイル</MarkersStyle>
     <MarkersStyleCorners>コーナー</MarkersStyleCorners>
@@ -1734,18 +1766,44 @@
     <MessageLeftRightNotValid>左と右の値は有効ではありません。</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>トップ値とボトム値は有効ではありません。</MessageTopBottomNotValid>
     <Minutes>{0}分</Minutes>
+    <NewComponents>新しいコンポーネント</NewComponents>
+    <NewItems>新しい項目</NewItems>
+    <NewReportDescription>新しいレポートを作成したときのデータ辞書の扱い。</NewReportDescription>
+    <NugetPackages>NuGet パッケージ</NugetPackages>
+    <ReportCache>レポートキャッシュ</ReportCache>
+    <ReportCacheDescription>ディスクに保存されたレンダリング済みのレポートページ。</ReportCacheDescription>
+    <RequestChangesDescription>レポートをクラウドに保存するたびに変更内容を尋ねます。</RequestChangesDescription>
+    <SamplePage>サンプル ページ。データ バンドの Unit Price セルが選択されています。</SamplePage>
     <SaveReportEvery>レポートを毎回保存する：</SaveReportEvery>
     <ScaleMode>スケールモード</ScaleMode>
+    <ScriptSecurityDescription>セーフ モードは、レポートのスクリプトがこのコンピューターでアクセスできる範囲を制限します。</ScriptSecurityDescription>
+    <Security>セキュリティ</Security>
     <SelectUILanguage>UI言語を選択</SelectUILanguage>
+    <SettingsDescription>クリアすると既定値に戻ります。</SettingsDescription>
     <ShowDialogForms>ダイアログ・フォームを表示する</ShowDialogForms>
     <ShowDimensionLines>寸法線を表示する</ShowDimensionLines>
+    <ShowInDesigner>デザイナーに表示</ShowInDesigner>
     <ShowOldGaugeEditor>古いゲージエディタを表示する</ShowOldGaugeEditor>
     <ShowSearch>検索を表示</ShowSearch>
     <ShowSmartGuides>スマートガイドを表示する</ShowSmartGuides>
+    <SizeBytes>{0} バイト</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>このコンピューターに保存された SMTP 設定とスケジューラーのログを削除し、このページのフィールドをクリアします。</SmtpClearToolTip>
+    <SmtpDescription>スケジューラはこのサーバーを通じてレポートをメールで送信します。</SmtpDescription>
+    <StartAndNewItems>スタートと新しい項目</StartAndNewItems>
     <StartScreen>スタート画面</StartScreen>
+    <Storage>ストレージ</Storage>
+    <StorageNote>「{0}」はファイルをすぐに削除します。「{1}」では元に戻りません。</StorageNote>
+    <StorageTotal>デザイナーがこのコンピューターに保存</StorageTotal>
+    <Theme>テーマ</Theme>
     <title>オプション</title>
     <UseComponentColor>充填に部品カラーを使用する</UseComponentColor>
     <UseLastFormat>最後の書式を使用する</UseLastFormat>
+    <UseLastFormatDescription>新しいテキスト コンポーネントには、最後に使用したテキスト書式が適用されます。</UseLastFormatDescription>
+    <UserFunctions>ユーザー関数</UserFunctions>
+    <UserFunctionsDescription>接続したアセンブリの関数を式で使用できます。アセンブリとそのすべての依存関係はアプリケーション フォルダーに置く必要があります。先にコピーしてから、アセンブリを追加してください。</UserFunctionsDescription>
     <ViewSize>ビューサイズ</ViewSize>
     <Welcome>ようこそ</Welcome>
   </FormOptions>
@@ -5608,6 +5666,7 @@
     <GetFolder>フォルダを取得</GetFolder>
     <GroupBoxFiles>ファイル</GroupBoxFiles>
     <Host>ホスト</Host>
+    <HostAndPort>ホストとポート</HostAndPort>
     <Info>Windowsタスクスケジューラは、スケジューラを実行するために使用されます。</Info>
     <LabelDaysOfWeek>曜日</LabelDaysOfWeek>
     <LabelMessage>メッセージ</LabelMessage>

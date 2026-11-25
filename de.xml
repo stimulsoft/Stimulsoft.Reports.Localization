@@ -1677,37 +1677,64 @@
     <HyperlinkUsingInteractionTag>Hyperlink mit dem Tag</HyperlinkUsingInteractionTag>
   </FormInteraction>
   <FormOptions>
+    <AddAssembly>Assembly hinzufügen</AddAssembly>
+    <AnimateChartsOnPreview>Diagramme und Messgeräte in der Vorschau animieren</AnimateChartsOnPreview>
+    <AnimateChartsOnStart>Diagramme und Messgeräte beim Start animieren</AnimateChartsOnStart>
+    <AnimateInterface>Oberfläche animieren</AnimateInterface>
+    <Animation>Animation</Animation>
+    <ApplicationFolder>Anwendungsordner</ApplicationFolder>
+    <AssemblyAlreadyConnected>Die Assembly {0} ist bereits verbunden.</AssemblyAlreadyConnected>
+    <AssemblyNoFunctions>Die Assembly {0} enthält keine Klasse mit dem Attribut StiClassFunctions und kann daher nicht verbunden werden.</AssemblyNoFunctions>
+    <AssemblyNotInFolder>Die Assembly {0} muss im Anwendungsordner liegen. Kopieren Sie sie mit allen Abhängigkeiten dorthin und fügen Sie sie dann hinzu.</AssemblyNotInFolder>
     <AutoSave>Automatisches Speichern</AutoSave>
     <AutoSaveReportToReportClass>Bericht automatisch als C#- oder VB.NET-Datei speichern</AutoSaveReportToReportClass>
     <BlankDashboard>Leeres Dashboard</BlankDashboard>
     <BlankForm>Blankformular</BlankForm>
     <BlankReport>Leerer Bericht</BlankReport>
     <BlankScreen>Leerer Bildschirm</BlankScreen>
+    <BlocklyDescription>Blockeditor für Ereignisse.</BlocklyDescription>
+    <Cache>Cache</Cache>
+    <CacheDescription>Wird bei der Arbeit neu erstellt.</CacheDescription>
     <CheckDashboardExpressions>Dashboard-Ausdrücke prüfen</CheckDashboardExpressions>
+    <Cleared>Geleert</Cleared>
+    <CompilationAccessDescription>Ob Berichte im Kompilierungsmodus als C#- oder VB.NET-Code ausgeführt werden dürfen.</CompilationAccessDescription>
     <ContentWidthMode>Inhaltsbreite</ContentWidthMode>
     <ContentWidthModeClip>Abschneiden</ContentWidthModeClip>
     <ContentWidthModeExpandPage>Seite erweitern</ContentWidthModeExpandPage>
     <ContentWidthModeFitToPage>An Seite anpassen</ContentWidthModeFitToPage>
     <ContentWidthModeSplitToPages>Auf Seiten aufteilen</ContentWidthModeSplitToPages>
+    <DataAdaptersDescription>Datentreiber und ihre NuGet-Pakete.</DataAdaptersDescription>
+    <DataAndSecurity>Daten und Sicherheit</DataAndSecurity>
+    <DataWritingDescription>Ob im Designer ausgeführte Abfragen Daten in der Datenbank ändern dürfen.</DataWritingDescription>
     <Default>Standardwert</Default>
     <DefaultSaveFormat>Standardmäßiges Speicherformat</DefaultSaveFormat>
     <DefaultScriptMode>Standard-Skript-Modus</DefaultScriptMode>
+    <DesignerCache>Designer-Cache</DesignerCache>
+    <DesignerCacheDescription>Vorschaubilder, Veröffentlichungsdateien, Karten und Downloads.</DesignerCacheDescription>
+    <DesignerSettings>Designer-Einstellungen</DesignerSettings>
+    <DesignerSettingsDescription>Alles, was sich der Designer merkt, einschließlich dieser Optionen.</DesignerSettingsDescription>
     <DesignSize>Design-Größe</DesignSize>
-    <DisableUIAnimation>UI-Animationen deaktivieren</DisableUIAnimation>
+    <Downloads>Downloads</Downloads>
+    <DownloadsDescription>Werden bei Bedarf erneut heruntergeladen.</DownloadsDescription>
     <Drawing>Zeichnen</Drawing>
     <DrawMarkersWhenMoving>Komponenten-Marker beim Verschieben anzeigen</DrawMarkersWhenMoving>
     <EditAfterInsert>Editor nach dem Erstellen anzeigen</EditAfterInsert>
+    <EditAfterInsertDescription>Öffnet den Editor, sobald eine Komponente auf der Seite platziert wird.</EditAfterInsertDescription>
+    <Editors>Editoren</Editors>
+    <Empty>Leer</Empty>
     <EnableAutoSaveMode>Automatisches Speichern einschalten</EnableAutoSaveMode>
     <FillBands>Bänder füllen</FillBands>
     <FillComponents>Komponenten füllen</FillComponents>
     <FillContainers>Container füllen</FillContainers>
     <FillCrossBands>Kreuz-Bänder füllen</FillCrossBands>
     <GenerateLocalizedName>Lokalisierte Namen benutzen</GenerateLocalizedName>
+    <GenerateLocalizedNameDescription>Benennt neue Komponenten in der Sprache der Oberfläche.</GenerateLocalizedNameDescription>
     <Grid>Raster</Grid>
     <GridDots>Punkte</GridDots>
     <GridLines>Linien</GridLines>
     <GridMode>Raster Anzeige-Modus</GridMode>
     <GridSize>Rastergröße einstellen</GridSize>
+    <GridSizeDescription>Jede Einheit behält ihre eigene Schrittweite. Einheit des aktuellen Berichts: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Automatisches Speichern: Optionen</groupAutoSaveOptions>
     <groupColorScheme>Wählen Sie bitte Farbschema von grafische Benutzeroberfläche aus</groupColorScheme>
     <groupGridDrawingOptions>Raster: Zeichenoptionen</groupGridDrawingOptions>
@@ -1718,6 +1745,8 @@
     <groupOptionsOfQuickInfo>Quick-Info: Optionen</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Bitte wählen Sie den GUI-Typ aus</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Bericht: Anzeigeoptionen</groupReportDisplayOptions>
+    <ItemsCount>Elemente: {0}</ItemsCount>
+    <ItemsCountOne>Elemente: {0}</ItemsCountOne>
     <labelColorScheme>Farbschema:</labelColorScheme>
     <labelInfoAutoSave>Änderungsparameter des automatisches Speichern</labelInfoAutoSave>
     <labelInfoDrawing>Parameter des Berichtszeichnens setzen</labelInfoDrawing>
@@ -1725,6 +1754,9 @@
     <labelInfoGui>Wählen Sie den GUI-Modus im Berichtsdesigner aus</labelInfoGui>
     <labelInfoMain>Hauptparameter</labelInfoMain>
     <labelInfoQuickInfo>Quick-Info</labelInfoQuickInfo>
+    <Libraries>Bibliotheken</Libraries>
+    <LibrariesDescription>Zusätzliche Komponenten und ihre NuGet-Pakete.</LibrariesDescription>
+    <LimitDataTo>Daten begrenzen auf</LimitDataTo>
     <Main>Haupt</Main>
     <MarkersStyle>Stil der Komponenten-Marker</MarkersStyle>
     <MarkersStyleCorners>Ecken</MarkersStyleCorners>
@@ -1733,18 +1765,44 @@
     <MessageLeftRightNotValid>Werte für Links und Rechts sind ungültig.</MessageLeftRightNotValid>
     <MessageTopBottomNotValid>Werte für Oben und Unten sind ungültig.</MessageTopBottomNotValid>
     <Minutes>{0} Minute(n)</Minutes>
+    <NewComponents>Neue Komponenten</NewComponents>
+    <NewItems>Neue Elemente</NewItems>
+    <NewReportDescription>Was mit dem Datenwörterbuch geschieht, wenn ein neuer Bericht erstellt wird.</NewReportDescription>
+    <NugetPackages>NuGet-Pakete</NugetPackages>
+    <ReportCache>Berichtscache</ReportCache>
+    <ReportCacheDescription>Gerenderte Berichtsseiten auf dem Datenträger.</ReportCacheDescription>
+    <RequestChangesDescription>Fragt bei jedem Speichern eines Berichts in der Cloud, was geändert wurde.</RequestChangesDescription>
+    <SamplePage>Beispielseite. Die Zelle Unit Price des Datenbands ist ausgewählt.</SamplePage>
     <SaveReportEvery>Bericht speichern alle</SaveReportEvery>
     <ScaleMode>Maßstab-Modus</ScaleMode>
+    <ScriptSecurityDescription>Der sichere Modus begrenzt, worauf ein Skript in einem Bericht auf diesem Computer zugreifen kann.</ScriptSecurityDescription>
+    <Security>Sicherheit</Security>
     <SelectUILanguage>Interface-Sprache auswählen</SelectUILanguage>
+    <SettingsDescription>Werden beim Leeren auf die Standardwerte zurückgesetzt.</SettingsDescription>
     <ShowDialogForms>Dialogformularen anzeigen</ShowDialogForms>
     <ShowDimensionLines>Maßlinien anzeigen</ShowDimensionLines>
+    <ShowInDesigner>Im Designer anzeigen</ShowInDesigner>
     <ShowOldGaugeEditor>Alten Messgerät-Editor zeigen</ShowOldGaugeEditor>
     <ShowSearch>Durchsuchen zeigen</ShowSearch>
     <ShowSmartGuides>Intelligente Hilfslinien anzeigen</ShowSmartGuides>
+    <SizeBytes>{0} Bytes</SizeBytes>
+    <SizeGB>{0} GB</SizeGB>
+    <SizeKB>{0} KB</SizeKB>
+    <SizeMB>{0} MB</SizeMB>
+    <SmtpClearToolTip>Entfernt die auf diesem Computer gespeicherten SMTP-Einstellungen und Scheduler-Logs und leert die Felder dieser Seite.</SmtpClearToolTip>
+    <SmtpDescription>Der Planer sendet Berichte per E-Mail über diesen Server.</SmtpDescription>
+    <StartAndNewItems>Start und neue Elemente</StartAndNewItems>
     <StartScreen>Startbildschirm</StartScreen>
+    <Storage>Speicher</Storage>
+    <StorageNote>„{0}“ entfernt die Dateien sofort. „{1}“ stellt sie nicht wieder her.</StorageNote>
+    <StorageTotal>vom Designer auf diesem Computer gespeichert</StorageTotal>
+    <Theme>Design</Theme>
     <title>Optionen</title>
     <UseComponentColor>Komponenten-Farben zum Ausfüllen benutzen</UseComponentColor>
     <UseLastFormat>Letzte Formatierung benutzen</UseLastFormat>
+    <UseLastFormatDescription>Eine neue Textkomponente übernimmt das zuletzt verwendete Textformat.</UseLastFormatDescription>
+    <UserFunctions>Benutzerfunktionen</UserFunctions>
+    <UserFunctionsDescription>Funktionen aus einer verbundenen Assembly können in Ausdrücken verwendet werden. Die Assembly und alle ihre Abhängigkeiten müssen im Anwendungsordner liegen: Kopieren Sie sie zuerst dorthin und fügen Sie dann die Assembly hinzu.</UserFunctionsDescription>
     <ViewSize>Vorschau-Größe</ViewSize>
     <Welcome>Willkommen</Welcome>
   </FormOptions>
@@ -5603,6 +5661,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <GetFolder>Ordner erhalten</GetFolder>
     <GroupBoxFiles>Dateien</GroupBoxFiles>
     <Host>Host</Host>
+    <HostAndPort>Host und Port</HostAndPort>
     <Info>Windows Task Scheduler wird für Ausführen von Schedulern verwendet.</Info>
     <LabelDaysOfWeek>Wochentag</LabelDaysOfWeek>
     <LabelMessage>Nachricht</LabelMessage>
