@@ -445,6 +445,7 @@
     <Cloud>Núvol</Cloud>
     <Collection>Col·lecció</Collection>
     <ConfirmEmailAddress>Confirma la teva adreça de correu electrònic</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Si continueu, accepteu els {0} i la {1}.</ContinueAcceptTerms>
     <Create>Crea</Create>
     <CreateError>S'ha produït un error en crear l'informe!</CreateError>
     <CreateNewCollection>Crea una col·lecció nova</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Vista de miniatures</ToolTipThumbnailMode>
     <ToolTipViewFile>Mostreu el fitxer seleccionat.</ToolTipViewFile>
     <ToolTipViewReport>Mostreu l'informe seleccionat al visor.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Massa codis incorrectes. Torneu a iniciar la sessió!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Codi de verificació</TwoFactorCode>
+    <TwoFactorEnterTheCode>Introduïu el codi de sis dígits de l'aplicació d'autenticació.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>O introduïu aquesta clau manualment:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Escanegeu aquest codi QR amb una aplicació d'autenticació, per exemple Google Authenticator o Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verifica</Verify>
     <WeDidntFindAnything>No hem trobat res per mostrar aquí.</WeDidntFindAnything>
     <WindowDescriptionDelete>Segur que voleu suprimir els elements seleccionats?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Els elements seleccionats es recuperaran de la Paperera de reciclatge.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nou usuari</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Editar el paràmetre d'usuari</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nou paràmetre d'usuari</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verificació</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Editar l'espai de treball</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nou espai de treball</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Crear un informe en blanc</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Aneu amb compte! Aquesta funció converteix la font de dades a {0}. Per recuperar les dades correctament, tots els noms de taules i columnes han de coincidir. Les consultes no es convertiran. Voleu continuar?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Segur que voleu suprimir la columna seleccionada '{0}'? La columna i totes les seves dades se suprimiran permanentment i no es podran recuperar.</DeleteColumnPermanently>
     <DoNotShowAgain>No ho tornis a mostrar</DoNotShowAgain>
+    <ImportCrystalReports>Per importar plantilles de Crystal Reports, compileu i executeu el nostre projecte d'exemple de GitHub. El projecte llegeix les plantilles amb les biblioteques de Crystal Reports instal·lades a l'ordinador i les converteix en informes de Stimulsoft.{0}{0}Voleu obrir la pàgina del projecte d'exemple?</ImportCrystalReports>
     <ImportNotComplete>La importació no s'ha completat</ImportNotComplete>
     <ImportNotCompleteStop>El procés d'importació de dades encara no s'ha completat. Voleu aturar-lo?</ImportNotCompleteStop>
     <LatexFormat>El format LaTeX s'utilitza per mostrar fórmules matemàtiques.</LatexFormat>
@@ -3791,6 +3800,11 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <StiNestedFactorHigh>Alt</StiNestedFactorHigh>
     <StiNestedFactorLow>Baix</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circular</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concèntric</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Forces</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Reixeta</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Jeràrquic</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dues passades</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Una passada</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Afegir un interval</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5586,6 +5600,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <HideUnlistedExportsInTheViewer>Amagar les exportacions no llistades al visor</HideUnlistedExportsInTheViewer>
     <History>Historial</History>
     <IfEmpty>Si {0} està buit</IfEmpty>
+    <ImportDropFilesHint>Deixeu anar aquí fitxers {0} o trieu-los</ImportDropFilesHint>
     <ImportDropHint>Deixeu anar aquí un fitxer {0} o {1}, o trieu-ne un</ImportDropHint>
     <Infographics>Infografia</Infographics>
     <InfoMessage>{0} - {1} trobat.</InfoMessage>
@@ -5618,6 +5633,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <LabelQueryTimeout>Temps d'espera de la consulta:</LabelQueryTimeout>
     <LabelSystemVariable>Variable del sistema:</LabelSystemVariable>
     <LabelTableOfContentsHint>Marqueu els components que s'inclouran a la taula de continguts. Els components marcats imbricats es converteixen en subencapçalaments.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Encapçalaments: {0}. Feu clic en un per trobar-lo a la llista.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totals</LabelTotals>
     <LabelType>Tipus:</LabelType>
     <LabelUserName>Usuari:</LabelUserName>
@@ -6044,12 +6060,14 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ButtonNext>&amp;Següent &gt;</ButtonNext>
     <ColumnsOrder>Ordre de columnes</ColumnsOrder>
     <Company>Empresa</Company>
+    <CountOf>{0} de {1}</CountOf>
     <CreateDataManually>Crear dades manualment</CreateDataManually>
     <Custom>Personalitzat</Custom>
     <DataRelation>Relació</DataRelation>
     <DataSource>Font de dades</DataSource>
     <DataSources>Fonts de dades</DataSources>
     <DefaultThemes>Temes per defecte</DefaultThemes>
+    <DetailTable>Detall</DetailTable>
     <EditUserSource>Editar la font d'usuari</EditUserSource>
     <Examples>Exemples</Examples>
     <Filters>Filtres</Filters>
@@ -6077,6 +6095,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <infoSort>Fixeu l’ordre de les dades. Podeu ordenar-les immediatament en columnes múltiples.</infoSort>
     <infoThemes>Seleccioneu el tema per a l’informe.</infoThemes>
     <infoTotals>Afegeix la informació dels sumaris de l’informe.</infoTotals>
+    <InReport>A l'informe</InReport>
     <Label>Etiqueta</Label>
     <LabelCheckAfterSheet>No es comprova fins que la disposició càpiga al full</LabelCheckAfterSheet>
     <LabelCheckDots>Les barres s'imprimeixen uniformes</LabelCheckDots>
@@ -6129,8 +6148,10 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <LabelReadyToPrint>Etiquetes: {0}, fulls: {1}</LabelReadyToPrint>
     <LabelReport>Informe d’etiquetes</LabelReport>
     <LabelSettings>Configuració d’etiquetes</LabelSettings>
+    <LabelSheetHint>Feu clic en una etiqueta per inspeccionar-la.</LabelSheetHint>
     <LabelSize>Mida:</LabelSize>
     <LabelStartHere>La impressió comença aquí</LabelStartHere>
+    <LabelStartHint>Seleccioneu una etiqueta al full i feu clic a "La impressió comença aquí" per començar des d'ella.</LabelStartHint>
     <LabelStartsAt>Comença a l'etiqueta {0}</LabelStartsAt>
     <LabelTestPageOutlines>Contorns de les etiquetes a la prova</LabelTestPageOutlines>
     <LabelTopMargin>Marge superior:</LabelTopMargin>
@@ -6138,18 +6159,26 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <LabelWidth>Amplada:</LabelWidth>
     <LabelWizard>Assistent d’etiquetes</LabelWizard>
     <Layout>Disposició</Layout>
+    <LinkedNote>Cada fila de {1} mostra només les seves pròpies files de {0}.</LinkedNote>
+    <LinkSentence>Mostra {0} sota cada fila de {1}, vinculat per</LinkSentence>
+    <MainTable>Taula principal</MainTable>
     <Mapping>Assignació</Mapping>
     <MarkAll>Marca-ho &amp;tot</MarkAll>
     <MasterDetailReport>Informe mestre-detall</MasterDetailReport>
     <NewUserSource>Nova font d'usuari</NewUserSource>
     <NoFunction>[Cap]</NoFunction>
+    <None>Cap</None>
+    <NotLinkedNote>Sense vincle: cada fila de {1} mostra totes les files de {0}.</NotLinkedNote>
+    <NoTotal>Sense total</NoTotal>
     <OpenExistingReport>Obre informe existent</OpenExistingReport>
     <OpenFrom>Obrir des de {0}</OpenFrom>
+    <OtherColumns>Altres columnes</OtherColumns>
     <Preview>Vista prèvia</Preview>
     <ReportThemes>Temes de l'informe</ReportThemes>
     <Reset>&amp;Restauració</Reset>
     <Results>Resultats</Results>
     <RunWizard>Executar l'assistent</RunWizard>
+    <SampleData>Dades d'exemple.</SampleData>
     <SearchAllTypes>Cerca a tots els tipus</SearchAllTypes>
     <SearchTryOtherWords>Proveu altres paraules o reviseu l'ortografia.</SearchTryOtherWords>
     <SelectColumns>Seleccioneu les columnes</SelectColumns>
@@ -6158,15 +6187,23 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Sort>Ordre</Sort>
     <Spreadsheet>Full de càlcul</Spreadsheet>
     <StandardReport>Informe estàndard</StandardReport>
+    <StepColumnsNote>Trieu les columnes i poseu-les en l'ordre de l'informe.</StepColumnsNote>
+    <StepDataNote>Trieu les taules d'on l'informe pren les dades.</StepDataNote>
+    <StepDesignNote>Doneu un títol a l'informe i trieu-ne l'aspecte.</StepDesignNote>
+    <StepRowsNote>Decidiu quines files es mostren i com s'agrupen i s'ordenen.</StepRowsNote>
+    <StepTableNote>Trieu la taula d'on l'informe pren les dades.</StepTableNote>
+    <Suggest>Suggereix</Suggest>
     <SuggestColumnsNote>Tria les columnes que normalment necessita un informe.</SuggestColumnsNote>
     <SuggestedColumns>La IA ha suggerit {0} de {1} columnes.</SuggestedColumns>
     <SuggestionFailed>La IA no ha pogut suggerir columnes.</SuggestionFailed>
     <SuggestWithAI>Suggerir amb IA</SuggestWithAI>
+    <TablesLinked>Com es vinculen les taules</TablesLinked>
     <Themes>Temes</Themes>
     <title>Informe nou</title>
     <Totals>Totals</Totals>
     <UseDemoData>Utilitza dades de demostració</UseDemoData>
     <UsingReportWizard>S’està utilitzant l’assistent d’informes</UsingReportWizard>
+    <Where>On</Where>
     <Wizard>Assistent</Wizard>
     <YouHaveNotOpenedAnyReportRecently>No has obert cap informe recentment. Per cercar un informe, comença fent clic a Obre un fitxer existent.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

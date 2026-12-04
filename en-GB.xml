@@ -409,7 +409,7 @@
     <VerticalNone>&lt;b&gt;None&lt;/b&gt;&lt;br&gt;Do not display Vertical Gridlines&lt;/br&gt;</VerticalNone>
   </ChartRibbon>
   <Cloud>
-    <AcceptTermsAndPrivacyPolicy>I read and accept the {0} and {1}</AcceptTermsAndPrivacyPolicy>
+    <AcceptTermsAndPrivacyPolicy>I have read and accept the {0} and {1}.</AcceptTermsAndPrivacyPolicy>
     <Account>Account</Account>
     <AccountSettings>Account Settings</AccountSettings>
     <AddAPlace>Add a Place</AddAPlace>
@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Collection</Collection>
     <ConfirmEmailAddress>Confirm your Email address</ConfirmEmailAddress>
+    <ContinueAcceptTerms>By continuing, you agree to the {0} and acknowledge the {1}.</ContinueAcceptTerms>
     <Create>Create</Create>
     <CreateError>Error while creating report!</CreateError>
     <CreateNewCollection>Create New Collection</CreateNewCollection>
@@ -523,7 +524,7 @@
     <page>page</page>
     <Platforms>Platforms</Platforms>
     <Port>Port</Port>
-    <PrivacyPolicy>Privacy</PrivacyPolicy>
+    <PrivacyPolicy>Privacy Policy</PrivacyPolicy>
     <Products>Products</Products>
     <Proxy>Proxy</Proxy>
     <PublishMessage>In order to publish this report you should submit it to our service publish.stimulsoft.com</PublishMessage>
@@ -558,7 +559,7 @@
     <TabItemQRCode>QR Code</TabItemQRCode>
     <TabItemShare>Link to Share</TabItemShare>
     <Team>Team</Team>
-    <TermsOfUse>Terms</TermsOfUse>
+    <TermsOfUse>Terms of Service</TermsOfUse>
     <TextActivated>Activated</TextActivated>
     <TextActivationDate>Activation Date</TextActivationDate>
     <TextDelete>Delete</TextDelete>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Thumbnail View</ToolTipThumbnailMode>
     <ToolTipViewFile>Show the selected file.</ToolTipViewFile>
     <ToolTipViewReport>Show the selected report in the viewer.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Too many incorrect codes. Please sign in again!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Verification Code</TwoFactorCode>
+    <TwoFactorEnterTheCode>Enter the six-digit code from your authenticator application.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Or enter this key manually:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Scan this QR code with an authenticator application, for example Google Authenticator or Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verify</Verify>
     <WeDidntFindAnything>We didn't find anything to show here.</WeDidntFindAnything>
     <WindowDescriptionDelete>Are you sure you want to delete the selected items?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Selected items will be recovered from the Recycle Bin.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>New User</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Edit User Parameter</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>New User Parameter</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verification</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Edit Workspace</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>New Workspace</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Create a blank report</WizardBlankReportDescription>
@@ -1218,7 +1226,7 @@
     <TxtDrawBorder>Draw Border</TxtDrawBorder>
     <TxtKillSpaceGraphLines>Remove Border-Only Lines</TxtKillSpaceGraphLines>
     <TxtKillSpaceLines>Remove Empty Lines</TxtKillSpaceLines>
-    <TxtPutFeedPageCode>Form Feed After Each Page</TxtPutFeedPageCode>
+    <TxtPutFeedPageCode>Insert Form Feed After Each Page</TxtPutFeedPageCode>
     <Type>Type:</Type>
     <UseDefaultSystemEncoding>Use System Encoding</UseDefaultSystemEncoding>
     <UseDigitalSignature>Use Digital Signature</UseDigitalSignature>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Be careful! This function converts the data source to {0}. To successfully retrieve data, all table and column names must match. Queries will not be converted. Do you want to proceed?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Are you sure you want to delete the selected column '{0}'? The column and all its data will be permanently deleted and cannot be recovered.</DeleteColumnPermanently>
     <DoNotShowAgain>Do not show again</DoNotShowAgain>
+    <ImportCrystalReports>To import Crystal Reports templates, build and run our sample project from GitHub. The project reads the templates with the Crystal Reports libraries installed on your computer and converts them to Stimulsoft reports.{0}{0}Do you want to open the page of the sample project?</ImportCrystalReports>
     <ImportNotComplete>Import is not complete</ImportNotComplete>
     <ImportNotCompleteStop>The data import process is not yet complete. Do you want to stop it?</ImportNotCompleteStop>
     <LatexFormat>The LaTeX format is used to display mathematical formulas.</LatexFormat>
@@ -3794,6 +3803,11 @@
     <StiNestedFactorHigh>High</StiNestedFactorHigh>
     <StiNestedFactorLow>Low</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circular</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concentric</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Force</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Grid</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarchical</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Double Pass</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Single Pass</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Add Range</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5589,6 +5603,7 @@
     <HideUnlistedExportsInTheViewer>Hide Unlisted Exports in the Viewer</HideUnlistedExportsInTheViewer>
     <History>History</History>
     <IfEmpty>If {0} Is Empty</IfEmpty>
+    <ImportDropFilesHint>Drop {0} files here, or choose them</ImportDropFilesHint>
     <ImportDropHint>Drop an {0} or {1} file here, or choose one</ImportDropHint>
     <Infographics>Infographics</Infographics>
     <InfoMessage>{0} - {1} found.</InfoMessage>
@@ -5621,6 +5636,7 @@
     <LabelQueryTimeout>Query Timeout:</LabelQueryTimeout>
     <LabelSystemVariable>System Variable:</LabelSystemVariable>
     <LabelTableOfContentsHint>Select the components to include in the table of contents. Nested selections become subheadings.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Headings: {0}. Click one to find it in the list.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totals</LabelTotals>
     <LabelType>Type:</LabelType>
     <LabelUserName>User Name:</LabelUserName>
@@ -6047,12 +6063,14 @@
     <ButtonNext>&amp;Next &gt;</ButtonNext>
     <ColumnsOrder>Columns Order</ColumnsOrder>
     <Company>Company</Company>
+    <CountOf>{0} of {1}</CountOf>
     <CreateDataManually>Create data manually</CreateDataManually>
     <Custom>Custom</Custom>
     <DataRelation>Relation</DataRelation>
     <DataSource>Data Source</DataSource>
     <DataSources>Data Sources</DataSources>
     <DefaultThemes>Default Themes</DefaultThemes>
+    <DetailTable>Detail</DetailTable>
     <EditUserSource>Edit User Source</EditUserSource>
     <Examples>Examples</Examples>
     <Filters>Filters</Filters>
@@ -6080,6 +6098,7 @@
     <infoSort>Set the sorting of data. You can sort immediately on multiple columns.</infoSort>
     <infoThemes>Select theme for your report.</infoThemes>
     <infoTotals>Add summary information to your report.</infoTotals>
+    <InReport>In the Report</InReport>
     <Label>Label</Label>
     <LabelCheckAfterSheet>Not checked until the sheet fits</LabelCheckAfterSheet>
     <LabelCheckDots>Bars print evenly</LabelCheckDots>
@@ -6132,8 +6151,10 @@
     <LabelReadyToPrint>Labels: {0}, Sheets: {1}</LabelReadyToPrint>
     <LabelReport>Label Report</LabelReport>
     <LabelSettings>Label Settings</LabelSettings>
+    <LabelSheetHint>Click a label to inspect it.</LabelSheetHint>
     <LabelSize>Size:</LabelSize>
     <LabelStartHere>Printing Starts Here</LabelStartHere>
+    <LabelStartHint>Select a label on the sheet and click Printing Starts Here to start from it.</LabelStartHint>
     <LabelStartsAt>Starts at Label {0}</LabelStartsAt>
     <LabelTestPageOutlines>Print Label Outlines on the Test Page</LabelTestPageOutlines>
     <LabelTopMargin>Top Margin:</LabelTopMargin>
@@ -6141,18 +6162,26 @@
     <LabelWidth>Width:</LabelWidth>
     <LabelWizard>Label Wizard</LabelWizard>
     <Layout>Layout</Layout>
+    <LinkedNote>Each row of {1} shows only its own rows of {0}.</LinkedNote>
+    <LinkSentence>Show {0} under each row of {1}, linked by</LinkSentence>
+    <MainTable>Main Table</MainTable>
     <Mapping>Mapping</Mapping>
     <MarkAll>Mark &amp;All</MarkAll>
     <MasterDetailReport>Master-Detail Report</MasterDetailReport>
     <NewUserSource>New User Source</NewUserSource>
     <NoFunction>[None]</NoFunction>
+    <None>None</None>
+    <NotLinkedNote>Not linked: every row of {1} shows all rows of {0}.</NotLinkedNote>
+    <NoTotal>No Total</NoTotal>
     <OpenExistingReport>Open Existing File</OpenExistingReport>
     <OpenFrom>Open from {0}</OpenFrom>
+    <OtherColumns>Other Columns</OtherColumns>
     <Preview>Preview</Preview>
     <ReportThemes>Report Themes</ReportThemes>
     <Reset>&amp;Reset</Reset>
     <Results>Results</Results>
     <RunWizard>Run Wizard</RunWizard>
+    <SampleData>Sample data.</SampleData>
     <SearchAllTypes>Search all types</SearchAllTypes>
     <SearchTryOtherWords>Try other words or check the spelling.</SearchTryOtherWords>
     <SelectColumns>Select Columns</SelectColumns>
@@ -6161,15 +6190,23 @@
     <Sort>Sort</Sort>
     <Spreadsheet>Spreadsheet</Spreadsheet>
     <StandardReport>Standard Report</StandardReport>
+    <StepColumnsNote>Choose the columns and put them in the order of the report.</StepColumnsNote>
+    <StepDataNote>Choose the tables the report takes its data from.</StepDataNote>
+    <StepDesignNote>Give the report a title and choose its look.</StepDesignNote>
+    <StepRowsNote>Decide which rows are shown, how they are grouped and sorted.</StepRowsNote>
+    <StepTableNote>Choose the table the report takes its data from.</StepTableNote>
+    <Suggest>Suggest</Suggest>
     <SuggestColumnsNote>Picks the columns a report usually needs.</SuggestColumnsNote>
     <SuggestedColumns>AI suggested {0} of {1} columns.</SuggestedColumns>
     <SuggestionFailed>AI could not suggest columns.</SuggestionFailed>
     <SuggestWithAI>Suggest with AI</SuggestWithAI>
+    <TablesLinked>How the Tables Are Linked</TablesLinked>
     <Themes>Themes</Themes>
     <title>New Report</title>
     <Totals>Totals</Totals>
     <UseDemoData>Use Demo Data</UseDemoData>
     <UsingReportWizard>Using Report Wizard</UsingReportWizard>
+    <Where>Where</Where>
     <Wizard>Wizard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>You haven't opened any report recently. To browse for a report, start by clicking on Open Existing File.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

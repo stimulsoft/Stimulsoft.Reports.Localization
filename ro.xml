@@ -447,6 +447,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Colecție</Collection>
     <ConfirmEmailAddress>Confirmați adresa de E-mail</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Continuând, acceptați {0} și {1}.</ContinueAcceptTerms>
     <Create>Creare</Create>
     <CreateError>Eroare la creare raport!</CreateError>
     <CreateNewCollection>Creare Colecție Noua</CreateNewCollection>
@@ -619,6 +620,12 @@
     <ToolTipThumbnailMode>Grilă</ToolTipThumbnailMode>
     <ToolTipViewFile>Arată fișierul selectat.</ToolTipViewFile>
     <ToolTipViewReport>Afișare raport selectat în vizualizator.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Prea multe coduri incorecte. Conectați-vă din nou!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Cod de verificare</TwoFactorCode>
+    <TwoFactorEnterTheCode>Introduceți codul de șase cifre din aplicația de autentificare.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Sau introduceți manual această cheie:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Scanați acest cod QR cu o aplicație de autentificare, de exemplu Google Authenticator sau Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verifică</Verify>
     <WeDidntFindAnything>Nu s-a găsit nimic de arătat aici.</WeDidntFindAnything>
     <WindowDescriptionDelete>Sunteți sigur că doriți să ștergeți elementele selectate?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Elementele selectate vor fi recuperate din Coșul de reciclare.</WindowDescriptionRecover>
@@ -633,6 +640,7 @@
     <WindowTitleUserNew>Utilizator Nou</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Editați parametru utilizator</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Parametru utilizator nou</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verificare</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Editare Spațiu de lucru</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Spațiu de lucru Nou</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Creare raport gol</WizardBlankReportDescription>
@@ -2831,6 +2839,7 @@
     <DatabaseTypeChangeWarning>Atenție! Această funcție transformă sursa de date în {0}. Pentru a prelua datele cu succes, toate numele tabelelor și coloanelor trebuie să se potrivească. Interogările nu vor fi convertite. Continuați?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Sigur doriți să ștergeți coloana selectată '{0}'? Coloana și toate datele ei vor fi șterse definitiv și nu vor putea fi recuperate.</DeleteColumnPermanently>
     <DoNotShowAgain>Nu se afișează din nou</DoNotShowAgain>
+    <ImportCrystalReports>Pentru a importa șabloane Crystal Reports, compilați și rulați proiectul nostru exemplu de pe GitHub. Proiectul citește șabloanele cu bibliotecile Crystal Reports instalate pe computerul dvs. și le convertește în rapoarte Stimulsoft.{0}{0}Doriți să deschideți pagina proiectului exemplu?</ImportCrystalReports>
     <ImportNotComplete>Importul nu s-a încheiat</ImportNotComplete>
     <ImportNotCompleteStop>Procesul de import al datelor nu s-a încheiat încă. Doriți să îl opriți?</ImportNotCompleteStop>
     <LatexFormat>Formatul LaTeX este utilizat pentru a afișa formule matematice.</LatexFormat>
@@ -3862,6 +3871,11 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <StiNestedFactorHigh>Înalt</StiNestedFactorHigh>
     <StiNestedFactorLow>Scăzut</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circular</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concentric</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Forță</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Grilă</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Ierarhic</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dublă trecere</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Simplă trecere</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Adăugați interval</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5667,6 +5681,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <HideUnlistedExportsInTheViewer>Ascundere exporturi nelistate în Viewer</HideUnlistedExportsInTheViewer>
     <History>Istoric</History>
     <IfEmpty>Dacă {0} este necompletat</IfEmpty>
+    <ImportDropFilesHint>Plasați aici fișiere {0} sau alegeți-le</ImportDropFilesHint>
     <ImportDropHint>Plasați aici un fișier {0} sau {1} ori alegeți unul</ImportDropHint>
     <Infographics>Infografice</Infographics>
     <InfoMessage>{0} - {1} găsite.</InfoMessage>
@@ -5700,6 +5715,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <LabelQueryTimeout>Pauză interogare:</LabelQueryTimeout>
     <LabelSystemVariable>Variabila de sistem:</LabelSystemVariable>
     <LabelTableOfContentsHint>Bifați componentele care vor fi incluse în cuprins. Componentele bifate imbricate devin subtitluri.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Titluri: {0}. Faceți clic pe unul pentru a-l găsi în listă.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totaluri</LabelTotals>
     <LabelType>Tip:</LabelType>
     <LabelUserName>Nume utilizator:</LabelUserName>
@@ -6129,12 +6145,14 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ButtonNext>Următoarea &gt;</ButtonNext>
     <ColumnsOrder>Ordinea coloanelor</ColumnsOrder>
     <Company>Companie</Company>
+    <CountOf>{0} din {1}</CountOf>
     <CreateDataManually>Creare manuală date</CreateDataManually>
     <Custom>Personalizat</Custom>
     <DataRelation>Relație</DataRelation>
     <DataSource>Sursa de date</DataSource>
     <DataSources>Surse de date</DataSources>
     <DefaultThemes>Temele implicite</DefaultThemes>
+    <DetailTable>Detalii</DetailTable>
     <EditUserSource>Editare sursa utilizatorului</EditUserSource>
     <Examples>Exemple</Examples>
     <Filters>Filtre</Filters>
@@ -6162,6 +6180,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <infoSort>Stabilește sortarea datelor. Puteți sorta imediat după mai multe coloane.</infoSort>
     <infoThemes>Alegeți tema pentru raportul dumneavoastră.</infoThemes>
     <infoTotals>Adaugă informație de total la sfârșitul raportului.</infoTotals>
+    <InReport>În raport</InReport>
     <Label>Etichetă</Label>
     <LabelCheckAfterSheet>Neverificat până când aranjamentul încape pe coală</LabelCheckAfterSheet>
     <LabelCheckDots>Barele se imprimă uniform</LabelCheckDots>
@@ -6214,8 +6233,10 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <LabelReadyToPrint>Etichete: {0}, coli: {1}</LabelReadyToPrint>
     <LabelReport>Raport etichetă</LabelReport>
     <LabelSettings>Setări etichetă</LabelSettings>
+    <LabelSheetHint>Faceți clic pe o etichetă pentru a o inspecta.</LabelSheetHint>
     <LabelSize>Dimensiuni:</LabelSize>
     <LabelStartHere>Imprimarea începe aici</LabelStartHere>
+    <LabelStartHint>Selectați o etichetă pe foaie și faceți clic pe „Imprimarea începe aici” pentru a începe de la ea.</LabelStartHint>
     <LabelStartsAt>Începe de la eticheta {0}</LabelStartsAt>
     <LabelTestPageOutlines>Contururile etichetelor pe pagina de test</LabelTestPageOutlines>
     <LabelTopMargin>Margine sus:</LabelTopMargin>
@@ -6223,18 +6244,26 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <LabelWidth>Lățime:</LabelWidth>
     <LabelWizard>Wizard etichete</LabelWizard>
     <Layout>Întindere/Aspect</Layout>
+    <LinkedNote>Fiecare rând din {1} afișează doar propriile rânduri din {0}.</LinkedNote>
+    <LinkSentence>Afișează {0} sub fiecare rând din {1}, legat prin</LinkSentence>
+    <MainTable>Tabel principal</MainTable>
     <Mapping>Cartografiere</Mapping>
     <MarkAll>Marchează tot</MarkAll>
     <MasterDetailReport>Raport Master-Detail</MasterDetailReport>
     <NewUserSource>Sursă nouă utilizator</NewUserSource>
     <NoFunction>[Nimic]</NoFunction>
+    <None>Niciuna</None>
+    <NotLinkedNote>Nelegat: fiecare rând din {1} afișează toate rândurile din {0}.</NotLinkedNote>
+    <NoTotal>Fără total</NoTotal>
     <OpenExistingReport>Deschide raport existent</OpenExistingReport>
     <OpenFrom>Deschide de la {0}</OpenFrom>
+    <OtherColumns>Alte coloane</OtherColumns>
     <Preview>Previzualizare</Preview>
     <ReportThemes>Temele raportului</ReportThemes>
     <Reset>&amp;Resetează</Reset>
     <Results>Rezultate</Results>
     <RunWizard>Executare Wizard</RunWizard>
+    <SampleData>Date exemplu.</SampleData>
     <SearchAllTypes>Caută în toate tipurile</SearchAllTypes>
     <SearchTryOtherWords>Încercați alte cuvinte sau verificați ortografia.</SearchTryOtherWords>
     <SelectColumns>Selectează Coloanele</SelectColumns>
@@ -6243,15 +6272,23 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Sort>Sortare</Sort>
     <Spreadsheet>Foaie de calcul</Spreadsheet>
     <StandardReport>Raport standard</StandardReport>
+    <StepColumnsNote>Alegeți coloanele și puneți-le în ordinea raportului.</StepColumnsNote>
+    <StepDataNote>Alegeți tabelele din care raportul își ia datele.</StepDataNote>
+    <StepDesignNote>Dați un titlu raportului și alegeți aspectul acestuia.</StepDesignNote>
+    <StepRowsNote>Decideți ce rânduri se afișează, cum se grupează și se sortează.</StepRowsNote>
+    <StepTableNote>Alegeți tabelul din care raportul își ia datele.</StepTableNote>
+    <Suggest>Sugerează</Suggest>
     <SuggestColumnsNote>Alege coloanele de care un raport are de obicei nevoie.</SuggestColumnsNote>
     <SuggestedColumns>AI a sugerat {0} din {1} coloane.</SuggestedColumns>
     <SuggestionFailed>AI nu a putut sugera coloane.</SuggestionFailed>
     <SuggestWithAI>Sugestie cu AI</SuggestWithAI>
+    <TablesLinked>Cum sunt legate tabelele</TablesLinked>
     <Themes>Teme</Themes>
     <title>Raport Nou</title>
     <Totals>Totaluri</Totals>
     <UseDemoData>Utilizare Date Demo</UseDemoData>
     <UsingReportWizard>Utilizează Wizard de raport</UsingReportWizard>
+    <Where>Unde</Where>
     <Wizard>Wizard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Nu ați deschis recent niciun raport. Pentru a alege unul, dați clic pe Deschide Fișier Existent.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

@@ -445,6 +445,7 @@
     <Cloud>Mākonis</Cloud>
     <Collection>Kolekcija</Collection>
     <ConfirmEmailAddress>Apstipriniet savu e-pasta adresi</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Turpinot jūs piekrītat: {0} un {1}.</ContinueAcceptTerms>
     <Create>Izveidot</Create>
     <CreateError>Kļūda, veidojot atskaiti!</CreateError>
     <CreateNewCollection>Izveidot jaunu kolekciju</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Sīktēlu skats</ToolTipThumbnailMode>
     <ToolTipViewFile>Rādīt atlasīto failu.</ToolTipViewFile>
     <ToolTipViewReport>Rādīt atlasīto atskaiti skatītājā.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Pārāk daudz nepareizu kodu. Lūdzu, piesakieties vēlreiz!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Verifikācijas kods</TwoFactorCode>
+    <TwoFactorEnterTheCode>Ievadiet sešciparu kodu no autentifikatora lietotnes.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Vai ievadiet šo atslēgu manuāli:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Noskenējiet šo QR kodu ar autentifikatora lietotni, piemēram, Google Authenticator vai Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verificēt</Verify>
     <WeDidntFindAnything>Neko neatradām, ko šeit parādīt.</WeDidntFindAnything>
     <WindowDescriptionDelete>Vai tiešām vēlaties dzēst atlasītos vienumus?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Atlasītie vienumi tiks atkopti no atkritnes.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Jauns lietotājs</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Rediģēt lietotāja parametru</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Jauns lietotāja parametrs</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verifikācija</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Rediģēt darbvietu</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Jauna darbvieta</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Izveidot tukšu atskaiti</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Uzmanieties! Šī funkcija pārveido datu avotu par {0}. Lai veiksmīgi iegūtu datus, visiem tabulu un kolonnu nosaukumiem ir jāsakrīt. Vaicājumi netiks pārveidoti. Vai vēlaties turpināt?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Vai tiešām vēlaties dzēst atlasīto kolonnu '{0}'? Kolonna un visi tās dati tiks neatgriezeniski izdzēsti, un tos nevarēs atjaunot.</DeleteColumnPermanently>
     <DoNotShowAgain>Vairs nerādīt</DoNotShowAgain>
+    <ImportCrystalReports>Lai importētu Crystal Reports veidnes, izveidojiet un palaidiet mūsu parauga projektu no GitHub. Projekts nolasa veidnes ar jūsu datorā instalētajām Crystal Reports bibliotēkām un pārvērš tās Stimulsoft atskaitēs.{0}{0}Vai vēlaties atvērt parauga projekta lapu?</ImportCrystalReports>
     <ImportNotComplete>Imports nav pabeigts</ImportNotComplete>
     <ImportNotCompleteStop>Datu importēšanas process vēl nav pabeigts. Vai vēlaties to apturēt?</ImportNotCompleteStop>
     <LatexFormat>LaTeX formāts tiek izmantots matemātisku formulu attēlošanai.</LatexFormat>
@@ -3794,6 +3803,11 @@
     <StiNestedFactorHigh>Augsts</StiNestedFactorHigh>
     <StiNestedFactorLow>Zems</StiNestedFactorLow>
     <StiNestedFactorNormal>Parasts</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Apļveida</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Koncentrisks</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Spēku</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Režģis</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarhisks</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Divi gājieni</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Viens gājiens</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Pievienot diapazonu</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5589,6 +5603,7 @@
     <HideUnlistedExportsInTheViewer>Slēpt skatītājā sarakstā neiekļautos eksportus</HideUnlistedExportsInTheViewer>
     <History>Vēsture</History>
     <IfEmpty>Ja {0} ir tukšs</IfEmpty>
+    <ImportDropFilesHint>Nometiet šeit {0} failus vai izvēlieties tos</ImportDropFilesHint>
     <ImportDropHint>Nometiet šeit {0} vai {1} failu vai izvēlieties to</ImportDropHint>
     <Infographics>Infografika</Infographics>
     <InfoMessage>{0} - atrasti: {1}.</InfoMessage>
@@ -5621,6 +5636,7 @@
     <LabelQueryTimeout>Vaicājuma noildze:</LabelQueryTimeout>
     <LabelSystemVariable>Sistēmas mainīgais:</LabelSystemVariable>
     <LabelTableOfContentsHint>Atlasiet komponentus, ko iekļaut satura rādītājā. Ligzdotās atlases kļūst par apakšvirsrakstiem.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Virsraksti: {0}. Noklikšķiniet uz virsraksta, lai to atrastu sarakstā.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Kopsummas</LabelTotals>
     <LabelType>Tips:</LabelType>
     <LabelUserName>Lietotājvārds:</LabelUserName>
@@ -6047,12 +6063,14 @@
     <ButtonNext>&amp;Tālāk &gt;</ButtonNext>
     <ColumnsOrder>Kolonnu secība</ColumnsOrder>
     <Company>Uzņēmums</Company>
+    <CountOf>{0} no {1}</CountOf>
     <CreateDataManually>Izveidot datus manuāli</CreateDataManually>
     <Custom>Pielāgots</Custom>
     <DataRelation>Relācija</DataRelation>
     <DataSource>Datu avots</DataSource>
     <DataSources>Datu avoti</DataSources>
     <DefaultThemes>Noklusējuma dizaina motīvi</DefaultThemes>
+    <DetailTable>Detaļas</DetailTable>
     <EditUserSource>Rediģēt lietotāja avotu</EditUserSource>
     <Examples>Piemēri</Examples>
     <Filters>Filtri</Filters>
@@ -6080,6 +6098,7 @@
     <infoSort>Iestatiet datu kārtošanu. Varat kārtot pēc vairākām kolonnām vienlaikus.</infoSort>
     <infoThemes>Atlasiet atskaitei dizaina motīvu.</infoThemes>
     <infoTotals>Pievienojiet atskaitei kopsavilkuma informāciju.</infoTotals>
+    <InReport>Atskaitē</InReport>
     <Label>Etiķete</Label>
     <LabelCheckAfterSheet>Netiek pārbaudīts, kamēr etiķetes neietilpst loksnē</LabelCheckAfterSheet>
     <LabelCheckDots>Svītras drukājas vienmērīgi</LabelCheckDots>
@@ -6132,8 +6151,10 @@
     <LabelReadyToPrint>Etiķetes: {0}, loksnes: {1}</LabelReadyToPrint>
     <LabelReport>Etiķešu atskaite</LabelReport>
     <LabelSettings>Etiķetes iestatījumi</LabelSettings>
+    <LabelSheetHint>Noklikšķiniet uz etiķetes, lai to apskatītu.</LabelSheetHint>
     <LabelSize>Izmērs:</LabelSize>
     <LabelStartHere>Drukāšana sākas šeit</LabelStartHere>
+    <LabelStartHint>Atlasiet etiķeti lapā un noklikšķiniet uz „Drukāšana sākas šeit”, lai sāktu no tās.</LabelStartHint>
     <LabelStartsAt>Sākas ar etiķeti {0}</LabelStartsAt>
     <LabelTestPageOutlines>Drukāt etiķešu kontūras testa lapā</LabelTestPageOutlines>
     <LabelTopMargin>Augšējā piemale:</LabelTopMargin>
@@ -6141,18 +6162,26 @@
     <LabelWidth>Platums:</LabelWidth>
     <LabelWizard>Etiķešu vednis</LabelWizard>
     <Layout>Izkārtojums</Layout>
+    <LinkedNote>Katra {1} rinda rāda tikai savas {0} rindas.</LinkedNote>
+    <LinkSentence>Rādīt {0} zem katras {1} rindas, saistīts ar</LinkSentence>
+    <MainTable>Galvenā tabula</MainTable>
     <Mapping>Kartēšana</Mapping>
     <MarkAll>Atzīmēt &amp;visu</MarkAll>
     <MasterDetailReport>Galvenā un detalizētā atskaite</MasterDetailReport>
     <NewUserSource>Jauns lietotāja avots</NewUserSource>
     <NoFunction>[Nav]</NoFunction>
+    <None>Nav</None>
+    <NotLinkedNote>Nav saistīts: katra {1} rinda rāda visas {0} rindas.</NotLinkedNote>
+    <NoTotal>Bez kopsummas</NoTotal>
     <OpenExistingReport>Atvērt esošu failu</OpenExistingReport>
     <OpenFrom>Atvērt no {0}</OpenFrom>
+    <OtherColumns>Citas kolonnas</OtherColumns>
     <Preview>Priekšskatījums</Preview>
     <ReportThemes>Atskaišu dizaina motīvi</ReportThemes>
     <Reset>&amp;Atiestatīt</Reset>
     <Results>Rezultāti</Results>
     <RunWizard>Palaist vedni</RunWizard>
+    <SampleData>Parauga dati.</SampleData>
     <SearchAllTypes>Meklēt visos tipos</SearchAllTypes>
     <SearchTryOtherWords>Izmēģiniet citus vārdus vai pārbaudiet pareizrakstību.</SearchTryOtherWords>
     <SelectColumns>Atlasīt kolonnas</SelectColumns>
@@ -6161,15 +6190,23 @@
     <Sort>Kārtot</Sort>
     <Spreadsheet>Izklājlapa</Spreadsheet>
     <StandardReport>Standarta atskaite</StandardReport>
+    <StepColumnsNote>Izvēlieties kolonnas un sakārtojiet tās atskaites secībā.</StepColumnsNote>
+    <StepDataNote>Izvēlieties tabulas, no kurām atskaite ņem datus.</StepDataNote>
+    <StepDesignNote>Piešķiriet atskaitei virsrakstu un izvēlieties tās izskatu.</StepDesignNote>
+    <StepRowsNote>Izlemiet, kuras rindas tiek rādītas un kā tās tiek grupētas un kārtotas.</StepRowsNote>
+    <StepTableNote>Izvēlieties tabulu, no kuras atskaite ņem datus.</StepTableNote>
+    <Suggest>Ieteikt</Suggest>
     <SuggestColumnsNote>Atlasa kolonnas, kas atskaitei parasti ir vajadzīgas.</SuggestColumnsNote>
     <SuggestedColumns>AI ieteica {0} no {1} kolonnām.</SuggestedColumns>
     <SuggestionFailed>AI nevarēja ieteikt kolonnas.</SuggestionFailed>
     <SuggestWithAI>Ieteikt ar AI</SuggestWithAI>
+    <TablesLinked>Kā tabulas ir saistītas</TablesLinked>
     <Themes>Dizaina motīvi</Themes>
     <title>Jauna atskaite</title>
     <Totals>Kopsummas</Totals>
     <UseDemoData>Izmantot demonstrācijas datus</UseDemoData>
     <UsingReportWizard>Atskaišu vedņa izmantošana</UsingReportWizard>
+    <Where>Kur</Where>
     <Wizard>Vednis</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Jūs nesen neesat atvēris nevienu atskaiti. Lai pārlūkotu atskaiti, vispirms noklikšķiniet uz Atvērt esošu failu.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

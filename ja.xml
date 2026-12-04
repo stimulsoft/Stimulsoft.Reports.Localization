@@ -445,6 +445,7 @@
     <Cloud>雲</Cloud>
     <Collection>コレクション</Collection>
     <ConfirmEmailAddress>メール アドレスを確認してください</ConfirmEmailAddress>
+    <ContinueAcceptTerms>続行すると、{0}と{1}に同意したものとみなされます。</ContinueAcceptTerms>
     <Create>作成</Create>
     <CreateError>レポートの作成中にエラーが発生しました。</CreateError>
     <CreateNewCollection>新規コレクションを作成</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>サムネイル表示</ToolTipThumbnailMode>
     <ToolTipViewFile>選択したファイルを表示します。</ToolTipViewFile>
     <ToolTipViewReport>選択したレポートをビューアに表示します。</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>誤ったコードが多すぎます。もう一度サインインしてください。</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>確認コード</TwoFactorCode>
+    <TwoFactorEnterTheCode>認証アプリに表示される 6 桁のコードを入力してください。</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>または、このキーを手動で入力してください:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>認証アプリ (Google Authenticator、Microsoft Authenticator など) でこの QR コードをスキャンしてください。</TwoFactorScanTheCode>
+    <Verify>確認</Verify>
     <WeDidntFindAnything>ここには何も見つかりませんでした。</WeDidntFindAnything>
     <WindowDescriptionDelete>選択したアイテムを削除してもよろしいですか？</WindowDescriptionDelete>
     <WindowDescriptionRecover>選択したアイテムはごみ箱から回収されます。</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>新規ユーザー</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>ユーザーパラメータを編集する</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>新規ユーザーパラメーター</WindowTitleUserParameterNew>
+    <WindowTitleVerification>確認</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>ワークスペースの編集</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>新規ワークスペース</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>空のレポートを作成</WizardBlankReportDescription>
@@ -2800,6 +2808,7 @@
     <DatabaseTypeChangeWarning>注意してください！この関数はデータソースを{0}に変換します。データを正常に取得するには、すべてのテーブル名と列名が一致する必要があります。クエリは変換されません。続行しますか？</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>選択した列 '{0}' を削除してもよろしいですか？列とそのデータはすべて完全に削除され、復元できません。</DeleteColumnPermanently>
     <DoNotShowAgain>再び表示しない</DoNotShowAgain>
+    <ImportCrystalReports>Crystal Reports テンプレートをインポートするには、GitHub のサンプル プロジェクトをビルドして実行してください。このプロジェクトは、コンピューターにインストールされている Crystal Reports ライブラリでテンプレートを読み込み、Stimulsoft レポートに変換します。{0}{0}サンプル プロジェクトのページを開きますか?</ImportCrystalReports>
     <ImportNotComplete>インポートが完了していません</ImportNotComplete>
     <ImportNotCompleteStop>データのインポート処理はまだ完了していません。中止しますか？</ImportNotCompleteStop>
     <LatexFormat>LaTeX形式は、数式を表示するために使用されます。</LatexFormat>
@@ -3795,6 +3804,11 @@
     <StiNestedFactorHigh>高い</StiNestedFactorHigh>
     <StiNestedFactorLow>低い</StiNestedFactorLow>
     <StiNestedFactorNormal>ノーマル</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>円形</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>同心円</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>力指向</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>グリッド</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>階層</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>ダブルパス</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>シングルパス</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>範囲を追加</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5591,6 +5605,7 @@
     <HideUnlistedExportsInTheViewer>ビューアーで未リスト化のエクスポートを非表示にする</HideUnlistedExportsInTheViewer>
     <History>履歴</History>
     <IfEmpty>{0} が空の場合</IfEmpty>
+    <ImportDropFilesHint>ここに {0} ファイルをドロップするか、選択してください</ImportDropFilesHint>
     <ImportDropHint>ここに {0} または {1} ファイルをドロップするか、ファイルを選択してください</ImportDropHint>
     <Infographics>視覚化</Infographics>
     <InfoMessage>{0} - {1}が見つかりました。</InfoMessage>
@@ -5623,6 +5638,7 @@
     <LabelQueryTimeout>クエリのタイムアウト：</LabelQueryTimeout>
     <LabelSystemVariable>システム変数：</LabelSystemVariable>
     <LabelTableOfContentsHint>目次に含めるコンポーネントをチェックしてください。入れ子になったチェック済みのコンポーネントは小見出しになります。</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>見出し: {0}。見出しをクリックすると一覧で検索できます。</LabelTableOfContentsPreviewHint>
     <LabelTotals>合計</LabelTotals>
     <LabelType>タイプ：</LabelType>
     <LabelUserName>ユーザー名：</LabelUserName>
@@ -6053,12 +6069,14 @@
     <ButtonNext>次へ&gt;</ButtonNext>
     <ColumnsOrder>列の順序</ColumnsOrder>
     <Company>会社</Company>
+    <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>データを手動で作成</CreateDataManually>
     <Custom>カスタム</Custom>
     <DataRelation>リレーション</DataRelation>
     <DataSource>データソース</DataSource>
     <DataSources>データソース</DataSources>
     <DefaultThemes>デフォルトのテーマ</DefaultThemes>
+    <DetailTable>詳細</DetailTable>
     <EditUserSource>ユーザーソースを編集</EditUserSource>
     <Examples>例</Examples>
     <Filters>フィルタ</Filters>
@@ -6086,6 +6104,7 @@
     <infoSort>データのソートを設定します。 複数の列ですぐにソートできます。</infoSort>
     <infoThemes>レポートのテーマを選択します。</infoThemes>
     <infoTotals>レポートに要約情報を追加します。</infoTotals>
+    <InReport>レポート内</InReport>
     <Label>ラベル</Label>
     <LabelCheckAfterSheet>シートが収まるまでチェックされません</LabelCheckAfterSheet>
     <LabelCheckDots>バーが均一に印刷されます</LabelCheckDots>
@@ -6138,8 +6157,10 @@
     <LabelReadyToPrint>ラベル: {0}、シート: {1}</LabelReadyToPrint>
     <LabelReport>ラベルレポート</LabelReport>
     <LabelSettings>ラベル設定</LabelSettings>
+    <LabelSheetHint>ラベルをクリックすると確認できます。</LabelSheetHint>
     <LabelSize>サイズ：</LabelSize>
     <LabelStartHere>ここから印刷を開始</LabelStartHere>
+    <LabelStartHint>シート上のラベルを選択し、[ここから印刷を開始] をクリックすると、そのラベルから印刷が始まります。</LabelStartHint>
     <LabelStartsAt>ラベル {0} から開始</LabelStartsAt>
     <LabelTestPageOutlines>テストページにラベルの輪郭を印刷</LabelTestPageOutlines>
     <LabelTopMargin>上余白：</LabelTopMargin>
@@ -6147,18 +6168,26 @@
     <LabelWidth>幅：</LabelWidth>
     <LabelWizard>ラベルウィザード</LabelWizard>
     <Layout>レイアウト</Layout>
+    <LinkedNote>{1} の各行には、その行に対応する {0} の行だけが表示されます。</LinkedNote>
+    <LinkSentence>{1} の各行の下に {0} を表示、リレーション:</LinkSentence>
+    <MainTable>メイン テーブル</MainTable>
     <Mapping>マッピング</Mapping>
     <MarkAll>すべてをマーク</MarkAll>
     <MasterDetailReport>マスター詳細レポート</MasterDetailReport>
     <NewUserSource>新しいユーザーソース</NewUserSource>
     <NoFunction>[なし]</NoFunction>
+    <None>なし</None>
+    <NotLinkedNote>リンクなし: {1} の各行に {0} のすべての行が表示されます。</NotLinkedNote>
+    <NoTotal>合計なし</NoTotal>
     <OpenExistingReport>既存のファイルを開く</OpenExistingReport>
     <OpenFrom>{0}から開く</OpenFrom>
+    <OtherColumns>その他のカラム</OtherColumns>
     <Preview>プレビュー</Preview>
     <ReportThemes>レポートのテーマ</ReportThemes>
     <Reset>リセット</Reset>
     <Results>計算結果</Results>
     <RunWizard>ウィザードを実行</RunWizard>
+    <SampleData>サンプル データ。</SampleData>
     <SearchAllTypes>すべての種類を検索</SearchAllTypes>
     <SearchTryOtherWords>別のキーワードを試すか、スペルを確認してください。</SearchTryOtherWords>
     <SelectColumns>列の選択</SelectColumns>
@@ -6167,15 +6196,23 @@
     <Sort>ソート</Sort>
     <Spreadsheet>スプレッドシート</Spreadsheet>
     <StandardReport>標準レポート</StandardReport>
+    <StepColumnsNote>カラムを選択し、レポートの順序に並べます。</StepColumnsNote>
+    <StepDataNote>レポートのデータの取得元となるテーブルを選択します。</StepDataNote>
+    <StepDesignNote>レポートのタイトルを付け、デザインを選択します。</StepDesignNote>
+    <StepRowsNote>表示する行と、グループ化と並べ替えの方法を決めます。</StepRowsNote>
+    <StepTableNote>レポートのデータの取得元となるテーブルを選択します。</StepTableNote>
+    <Suggest>提案</Suggest>
     <SuggestColumnsNote>レポートで通常必要な列を選択します。</SuggestColumnsNote>
     <SuggestedColumns>AI が {1} 列中 {0} 列を提案しました。</SuggestedColumns>
     <SuggestionFailed>AI は列を提案できませんでした。</SuggestionFailed>
     <SuggestWithAI>AI による提案</SuggestWithAI>
+    <TablesLinked>テーブルのリンク方法</TablesLinked>
     <Themes>テーマ</Themes>
     <title>新規レポート</title>
     <Totals>合計</Totals>
     <UseDemoData>デモデータを使用</UseDemoData>
     <UsingReportWizard>レポートウィザードの使用</UsingReportWizard>
+    <Where>条件</Where>
     <Wizard>ウィザード</Wizard>
     <YouHaveNotOpenedAnyReportRecently>最近レポートを開いていません。 レポートを閲覧するには、まず「既存のファイルを開く」をクリックしてください。.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

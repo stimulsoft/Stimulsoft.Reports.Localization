@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Verzameling</Collection>
     <ConfirmEmailAddress>Bevestig uw e-mailadres</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Door verder te gaan, gaat u akkoord met de {0} en de {1}.</ContinueAcceptTerms>
     <Create>Aanmaken</Create>
     <CreateError>Fout bij het maken van rapport!</CreateError>
     <CreateNewCollection>Een Nieuwe Verzameling Aanmaken</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Miniatuurweergave</ToolTipThumbnailMode>
     <ToolTipViewFile>Geef het geselecteerde bestand weer.</ToolTipViewFile>
     <ToolTipViewReport>Geef het geselecteerde rapport weer in de viewer.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Te veel onjuiste codes. Meld u opnieuw aan!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Verificatiecode</TwoFactorCode>
+    <TwoFactorEnterTheCode>Voer de zescijferige code uit uw authenticator-app in.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Of voer deze sleutel handmatig in:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Scan deze QR-code met een authenticator-app, bijvoorbeeld Google Authenticator of Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verifiëren</Verify>
     <WeDidntFindAnything>We hebben hier niets gevonden om weer te geven.</WeDidntFindAnything>
     <WindowDescriptionDelete>Weet u zeker dat u de geselecteerde items wilt verwijderen?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Geselecteerde items worden hersteld uit de Prullenbak.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nieuwe gebruiker</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Gebruikersparameter bewerken</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nieuwe gebruikersparameter</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verificatie</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Werkruimte bewerken</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nieuwe werkruimte</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Een leeg rapport maken</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Wees voorzichtig! Deze functie converteert de gegevensbron naar {0}. Om gegevens succesvol op te halen, moeten alle tabel- en kolomnamen overeenkomen. Query's worden niet geconverteerd. Wilt u doorgaan?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Weet u zeker dat u de geselecteerde kolom '{0}' wilt verwijderen? De kolom en al zijn gegevens worden definitief verwijderd en kunnen niet worden hersteld.</DeleteColumnPermanently>
     <DoNotShowAgain>Niet opnieuw weergeven</DoNotShowAgain>
+    <ImportCrystalReports>Om Crystal Reports-sjablonen te importeren, bouwt en start u ons voorbeeldproject van GitHub. Het project leest de sjablonen met de Crystal Reports-bibliotheken die op uw computer zijn geïnstalleerd en zet ze om in Stimulsoft-rapporten.{0}{0}Wilt u de pagina van het voorbeeldproject openen?</ImportCrystalReports>
     <ImportNotComplete>De import is niet voltooid</ImportNotComplete>
     <ImportNotCompleteStop>Het importeren van gegevens is nog niet voltooid. Wilt u het stoppen?</ImportNotCompleteStop>
     <LatexFormat>De LaTeX-indeling wordt gebruikt om wiskundige formules weer te geven.</LatexFormat>
@@ -3791,6 +3800,11 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <StiNestedFactorHigh>Hoog</StiNestedFactorHigh>
     <StiNestedFactorLow>Laag</StiNestedFactorLow>
     <StiNestedFactorNormal>Normaal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Cirkelvormig</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concentrisch</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Krachtgebaseerd</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Raster</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hiërarchisch</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dubbele Doorgang</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Enkele Doorgang</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Bereik toevoegen</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5586,6 +5600,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <HideUnlistedExportsInTheViewer>Niet-vermelde exports verbergen in de viewer</HideUnlistedExportsInTheViewer>
     <History>Geschiedenis</History>
     <IfEmpty>Als {0} leeg is</IfEmpty>
+    <ImportDropFilesHint>Zet hier {0}-bestanden neer of kies ze</ImportDropFilesHint>
     <ImportDropHint>Sleep een {0}- of {1}-bestand hierheen, of kies er een</ImportDropHint>
     <Infographics>Infographics</Infographics>
     <InfoMessage>{0} - {1} gevonden.</InfoMessage>
@@ -5618,6 +5633,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <LabelQueryTimeout>Time-out query:</LabelQueryTimeout>
     <LabelSystemVariable>Systeemvariabele:</LabelSystemVariable>
     <LabelTableOfContentsHint>Vink de componenten aan die in de inhoudsopgave moeten komen. Geneste aangevinkte componenten worden subkoppen.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Koppen: {0}. Klik op een kop om deze in de lijst te vinden.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totalen</LabelTotals>
     <LabelType>Type:</LabelType>
     <LabelUserName>Gebruikersnaam:</LabelUserName>
@@ -6044,12 +6060,14 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <ButtonNext>&amp;Volgende &gt;</ButtonNext>
     <ColumnsOrder>Rangschikking Kolommen</ColumnsOrder>
     <Company>Bedrijf</Company>
+    <CountOf>{0} van {1}</CountOf>
     <CreateDataManually>Gegevens handmatig maken</CreateDataManually>
     <Custom>Aangepast</Custom>
     <DataRelation>Relatie</DataRelation>
     <DataSource>Gegevensbron</DataSource>
     <DataSources>Gegevensbronnen</DataSources>
     <DefaultThemes>Standaard Thema's</DefaultThemes>
+    <DetailTable>Detail</DetailTable>
     <EditUserSource>Gebruikersbron bewerken</EditUserSource>
     <Examples>Voorbeelden</Examples>
     <Filters>Filters</Filters>
@@ -6077,6 +6095,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <infoSort>Bepaal de sortering van gegevens. U kan rechtstreeks op meerdere kolommen sorteren.</infoSort>
     <infoThemes>Selecteer thema voor uw rapport.</infoThemes>
     <infoTotals>Voeg samenvatingsinformatie toe aan uw rapport.</infoTotals>
+    <InReport>In het rapport</InReport>
     <Label>Tekstlabel</Label>
     <LabelCheckAfterSheet>Niet gecontroleerd totdat de indeling op het vel past</LabelCheckAfterSheet>
     <LabelCheckDots>Streepjes worden gelijkmatig afgedrukt</LabelCheckDots>
@@ -6129,8 +6148,10 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <LabelReadyToPrint>Tekstlabels: {0}, vellen: {1}</LabelReadyToPrint>
     <LabelReport>Tekstlabel Rapport</LabelReport>
     <LabelSettings>Tekstlabel Instellingen</LabelSettings>
+    <LabelSheetHint>Klik op een etiket om het te bekijken.</LabelSheetHint>
     <LabelSize>Afmeting:</LabelSize>
     <LabelStartHere>Afdrukken begint hier</LabelStartHere>
+    <LabelStartHint>Selecteer een etiket op het vel en klik op "Afdrukken begint hier" om daarvandaan te beginnen.</LabelStartHint>
     <LabelStartsAt>Begint bij etiket {0}</LabelStartsAt>
     <LabelTestPageOutlines>Omtrek van tekstlabels op de testpagina</LabelTestPageOutlines>
     <LabelTopMargin>Boven Marge:</LabelTopMargin>
@@ -6138,18 +6159,26 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <LabelWidth>Breedte:</LabelWidth>
     <LabelWizard>Etikettenwizard</LabelWizard>
     <Layout>Indeling</Layout>
+    <LinkedNote>Elke rij van {1} toont alleen de eigen rijen van {0}.</LinkedNote>
+    <LinkSentence>{0} tonen onder elke rij van {1}, gekoppeld via</LinkSentence>
+    <MainTable>Hoofdtabel</MainTable>
     <Mapping>Toewijzing</Mapping>
     <MarkAll>Markeer &amp;Alles</MarkAll>
     <MasterDetailReport>Vader-Kind Rapport</MasterDetailReport>
     <NewUserSource>Nieuwe gebruikersbron</NewUserSource>
     <NoFunction>[Geen]</NoFunction>
+    <None>Geen</None>
+    <NotLinkedNote>Niet gekoppeld: elke rij van {1} toont alle rijen van {0}.</NotLinkedNote>
+    <NoTotal>Geen totaal</NoTotal>
     <OpenExistingReport>Open Bestaand Rapport</OpenExistingReport>
     <OpenFrom>Openen vanuit {0}</OpenFrom>
+    <OtherColumns>Overige kolommen</OtherColumns>
     <Preview>Voorbeeld</Preview>
     <ReportThemes>Rapportthema's</ReportThemes>
     <Reset>&amp;Herstellen</Reset>
     <Results>Resultaten</Results>
     <RunWizard>Wizard uitvoeren</RunWizard>
+    <SampleData>Voorbeeldgegevens.</SampleData>
     <SearchAllTypes>Zoeken in alle typen</SearchAllTypes>
     <SearchTryOtherWords>Probeer andere woorden of controleer de spelling.</SearchTryOtherWords>
     <SelectColumns>Selecteer Kolommen</SelectColumns>
@@ -6158,15 +6187,23 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <Sort>Sorteren</Sort>
     <Spreadsheet>Spreadsheet</Spreadsheet>
     <StandardReport>Standaard Rapport</StandardReport>
+    <StepColumnsNote>Kies de kolommen en zet ze in de volgorde van het rapport.</StepColumnsNote>
+    <StepDataNote>Kies de tabellen waaruit het rapport zijn gegevens haalt.</StepDataNote>
+    <StepDesignNote>Geef het rapport een titel en kies het uiterlijk.</StepDesignNote>
+    <StepRowsNote>Bepaal welke rijen worden getoond en hoe ze worden gegroepeerd en gesorteerd.</StepRowsNote>
+    <StepTableNote>Kies de tabel waaruit het rapport zijn gegevens haalt.</StepTableNote>
+    <Suggest>Voorstellen</Suggest>
     <SuggestColumnsNote>Kiest de kolommen die een rapport meestal nodig heeft.</SuggestColumnsNote>
     <SuggestedColumns>AI heeft {0} van {1} kolommen voorgesteld.</SuggestedColumns>
     <SuggestionFailed>AI kon geen kolommen voorstellen.</SuggestionFailed>
     <SuggestWithAI>Voorstellen met AI</SuggestWithAI>
+    <TablesLinked>Hoe de tabellen zijn gekoppeld</TablesLinked>
     <Themes>Themas</Themes>
     <title>Nieuw Rapport</title>
     <Totals>Totalen</Totals>
     <UseDemoData>Demogegevens gebruiken</UseDemoData>
     <UsingReportWizard>Gebruik Rapport Wizard</UsingReportWizard>
+    <Where>Waar</Where>
     <Wizard>Wizard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>U hebt recentelijk geen rapporten geopend. Om een rapport te zoeken, klikt u eerst op Bestaand bestand openen.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

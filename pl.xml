@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Kolekcja</Collection>
     <ConfirmEmailAddress>Potwierdź swój adres e-mail</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Kontynuując, akceptujesz dokumenty {0} i {1}.</ContinueAcceptTerms>
     <Create>Utwórz</Create>
     <CreateError>Błąd przy tworzeniu raportu!</CreateError>
     <CreateNewCollection>Utwórz nową kolekcję</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Widok miniatur</ToolTipThumbnailMode>
     <ToolTipViewFile>Pokaż wybrany plik.</ToolTipViewFile>
     <ToolTipViewReport>Wyświetla wybrany raport w przeglądarce.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Zbyt wiele nieprawidłowych kodów. Zaloguj się ponownie!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Kod weryfikacyjny</TwoFactorCode>
+    <TwoFactorEnterTheCode>Wprowadź sześciocyfrowy kod z aplikacji uwierzytelniającej.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Lub wprowadź ten klucz ręcznie:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Zeskanuj ten kod QR aplikacją uwierzytelniającą, na przykład Google Authenticator lub Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Zweryfikuj</Verify>
     <WeDidntFindAnything>Nie znaleźliśmy tu nic do pokazania.</WeDidntFindAnything>
     <WindowDescriptionDelete>Czy na pewno chcesz usunąć wybrane elementy?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Wybrane elementy zostaną odzyskane z Kosza.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nowy użytkownik</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Edytuj parametr użytkownika</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nowy parametr użytkownika</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Weryfikacja</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Edytuj obszar roboczy</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nowy obszar roboczy</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Tworzenie pustego raportu</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Uwaga! Ta funkcja konwertuje źródło danych na {0}. Aby pomyślnie pobrać dane, wszystkie nazwy tabel i kolumn muszą być zgodne. Zapytania nie zostaną przekonwertowane. Czy chcesz kontynuować?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Czy na pewno chcesz usunąć zaznaczoną kolumnę '{0}'? Kolumna i wszystkie jej dane zostaną trwale usunięte i nie będzie można ich odzyskać.</DeleteColumnPermanently>
     <DoNotShowAgain>Nie pokazuj ponownie</DoNotShowAgain>
+    <ImportCrystalReports>Aby zaimportować szablony Crystal Reports, zbuduj i uruchom nasz przykładowy projekt z GitHub. Projekt odczytuje szablony za pomocą bibliotek Crystal Reports zainstalowanych na komputerze i konwertuje je na raporty Stimulsoft.{0}{0}Czy chcesz otworzyć stronę przykładowego projektu?</ImportCrystalReports>
     <ImportNotComplete>Import nie został zakończony</ImportNotComplete>
     <ImportNotCompleteStop>Proces importu danych nie został jeszcze zakończony. Czy chcesz go zatrzymać?</ImportNotCompleteStop>
     <LatexFormat>Format LaTeX służy do wyświetlania formuł matematycznych.</LatexFormat>
@@ -3794,6 +3803,11 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <StiNestedFactorHigh>Wysoki</StiNestedFactorHigh>
     <StiNestedFactorLow>Niski</StiNestedFactorLow>
     <StiNestedFactorNormal>Normalny</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Kołowy</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Koncentryczny</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Siłowy</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Siatka</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarchiczny</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Podwójny przebieg</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Pojedynczy przebieg</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Dodaj zakres</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5589,6 +5603,7 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <HideUnlistedExportsInTheViewer>Ukryj niewymienione eksporty w przeglądarce</HideUnlistedExportsInTheViewer>
     <History>Historia</History>
     <IfEmpty>Jeśli {0} jest pusty</IfEmpty>
+    <ImportDropFilesHint>Upuść tutaj pliki {0} lub je wybierz</ImportDropFilesHint>
     <ImportDropHint>Upuść tutaj plik {0} lub {1} albo wybierz plik</ImportDropHint>
     <Infographics>Infografika</Infographics>
     <InfoMessage>znaleziono {0} - {1}.</InfoMessage>
@@ -5621,6 +5636,7 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <LabelQueryTimeout>Limit czasu zapytania:</LabelQueryTimeout>
     <LabelSystemVariable>Zmienna systemowa:</LabelSystemVariable>
     <LabelTableOfContentsHint>Zaznacz komponenty, które mają się znaleźć w spisie treści. Zagnieżdżone zaznaczone komponenty stają się podtytułami.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Nagłówki: {0}. Kliknij nagłówek, aby znaleźć go na liście.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Sumy</LabelTotals>
     <LabelType>Typ:</LabelType>
     <LabelUserName>Użytkownik:</LabelUserName>
@@ -6047,12 +6063,14 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <ButtonNext>&amp;Następny &gt;</ButtonNext>
     <ColumnsOrder>Kolejność kolumn</ColumnsOrder>
     <Company>Firma</Company>
+    <CountOf>{0} z {1}</CountOf>
     <CreateDataManually>Utwórz dane ręcznie</CreateDataManually>
     <Custom>Niestandardowy</Custom>
     <DataRelation>Relacja</DataRelation>
     <DataSource>Źródło danych</DataSource>
     <DataSources>Źródła danych</DataSources>
     <DefaultThemes>Tematy domyślne</DefaultThemes>
+    <DetailTable>Szczegóły</DetailTable>
     <EditUserSource>Edytuj źródło użytkownika</EditUserSource>
     <Examples>Przykłady</Examples>
     <Filters>Filtry</Filters>
@@ -6080,6 +6098,7 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <infoSort>Ustaw sortowanie danych. Możesz sortować jednocześnie na wielu kolumnach.</infoSort>
     <infoThemes>Wybierz temat swojego raportu.</infoThemes>
     <infoTotals>Dodaj podsumowanie do raportu.</infoTotals>
+    <InReport>W raporcie</InReport>
     <Label>Etykieta</Label>
     <LabelCheckAfterSheet>Nie sprawdzono, dopóki układ nie zmieści się na arkuszu</LabelCheckAfterSheet>
     <LabelCheckDots>Kreski drukują się równomiernie</LabelCheckDots>
@@ -6132,8 +6151,10 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <LabelReadyToPrint>Etykiety: {0}, arkusze: {1}</LabelReadyToPrint>
     <LabelReport>Raport z etykietami</LabelReport>
     <LabelSettings>Ustawienia etykiety</LabelSettings>
+    <LabelSheetHint>Kliknij etykietę, aby ją sprawdzić.</LabelSheetHint>
     <LabelSize>Rozmiar:</LabelSize>
     <LabelStartHere>Drukowanie zaczyna się tutaj</LabelStartHere>
+    <LabelStartHint>Zaznacz etykietę na arkuszu i kliknij „Drukowanie zaczyna się tutaj”, aby zacząć od niej.</LabelStartHint>
     <LabelStartsAt>Zaczyna od etykiety {0}</LabelStartsAt>
     <LabelTestPageOutlines>Drukuj kontury etykiet na stronie testowej</LabelTestPageOutlines>
     <LabelTopMargin>Górny margines:</LabelTopMargin>
@@ -6141,18 +6162,26 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <LabelWidth>Szerokość:</LabelWidth>
     <LabelWizard>Kreator etykiet</LabelWizard>
     <Layout>Rozmieszczenie</Layout>
+    <LinkedNote>Każdy wiersz {1} pokazuje tylko swoje wiersze {0}.</LinkedNote>
+    <LinkSentence>Pokaż {0} pod każdym wierszem {1}, powiązane przez</LinkSentence>
+    <MainTable>Tabela główna</MainTable>
     <Mapping>Mapowanie</Mapping>
     <MarkAll>Zaznacz &amp;wszystko</MarkAll>
     <MasterDetailReport>Raport Ogólny-Szczegółowy</MasterDetailReport>
     <NewUserSource>Nowe źródło użytkownika</NewUserSource>
     <NoFunction>[Brak]</NoFunction>
+    <None>Brak</None>
+    <NotLinkedNote>Niepowiązane: każdy wiersz {1} pokazuje wszystkie wiersze {0}.</NotLinkedNote>
+    <NoTotal>Bez sumy</NoTotal>
     <OpenExistingReport>Otwórz istniejący raport</OpenExistingReport>
     <OpenFrom>Otwórz z {0}</OpenFrom>
+    <OtherColumns>Inne kolumny</OtherColumns>
     <Preview>Podgląd</Preview>
     <ReportThemes>Tematy raportu</ReportThemes>
     <Reset>&amp;Resetuj</Reset>
     <Results>Wyniki</Results>
     <RunWizard>Uruchom kreatora</RunWizard>
+    <SampleData>Przykładowe dane.</SampleData>
     <SearchAllTypes>Szukaj we wszystkich typach</SearchAllTypes>
     <SearchTryOtherWords>Spróbuj innych słów lub sprawdź pisownię.</SearchTryOtherWords>
     <SelectColumns>Wybierz kolumny</SelectColumns>
@@ -6161,15 +6190,23 @@ Wiadomość e-mail została wysłana do "{0}". Zawiera ona link do potwierdzenia
     <Sort>Sortowanie</Sort>
     <Spreadsheet>Arkusz kalkulacyjny</Spreadsheet>
     <StandardReport>Standardowy raport</StandardReport>
+    <StepColumnsNote>Wybierz kolumny i ułóż je w kolejności raportu.</StepColumnsNote>
+    <StepDataNote>Wybierz tabele, z których raport pobiera dane.</StepDataNote>
+    <StepDesignNote>Nadaj raportowi tytuł i wybierz jego wygląd.</StepDesignNote>
+    <StepRowsNote>Zdecyduj, które wiersze są pokazywane, jak są grupowane i sortowane.</StepRowsNote>
+    <StepTableNote>Wybierz tabelę, z której raport pobiera dane.</StepTableNote>
+    <Suggest>Zaproponuj</Suggest>
     <SuggestColumnsNote>Wybiera kolumny, których raport zwykle potrzebuje.</SuggestColumnsNote>
     <SuggestedColumns>AI zaproponowała {0} z {1} kolumn.</SuggestedColumns>
     <SuggestionFailed>AI nie mogła zaproponować kolumn.</SuggestionFailed>
     <SuggestWithAI>Zasugeruj za pomocą AI</SuggestWithAI>
+    <TablesLinked>Jak tabele są powiązane</TablesLinked>
     <Themes>Tematy</Themes>
     <title>Nowy raport</title>
     <Totals>Sumy</Totals>
     <UseDemoData>Użyj danych demonstracyjnych</UseDemoData>
     <UsingReportWizard>Użycie kreatora raportów</UsingReportWizard>
+    <Where>Gdzie</Where>
     <Wizard>Kreator</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Nie otworzyłeś ostatnio żadnego raportu. Aby przeglądać raport, zacznij od kliknięcia Otwórz istniejący plik.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

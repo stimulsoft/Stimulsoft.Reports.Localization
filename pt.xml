@@ -445,6 +445,7 @@
     <Cloud>Nuvem</Cloud>
     <Collection>Coleção</Collection>
     <ConfirmEmailAddress>Confirme o seu endereço de Email</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Ao continuar, aceita os {0} e a {1}.</ContinueAcceptTerms>
     <Create>Criar</Create>
     <CreateError>Erro ao criar o relatório!</CreateError>
     <CreateNewCollection>Criar nova coleção</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Vista de miniaturas</ToolTipThumbnailMode>
     <ToolTipViewFile>Mostrar o ficheiro selecionado.</ToolTipViewFile>
     <ToolTipViewReport>Mostrar o relatório selecionado no visualizador.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Demasiados códigos incorretos. Inicie sessão novamente!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Código de Verificação</TwoFactorCode>
+    <TwoFactorEnterTheCode>Introduza o código de seis dígitos da sua aplicação de autenticação.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Ou introduza esta chave manualmente:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Leia este código QR com uma aplicação de autenticação, por exemplo Google Authenticator ou Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verificar</Verify>
     <WeDidntFindAnything>Não encontrámos nada para mostrar aqui.</WeDidntFindAnything>
     <WindowDescriptionDelete>Tem a certeza de que pretende eliminar os itens selecionados?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Os itens selecionados serão recuperados da Reciclagem.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Novo Utilizador</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Editar parâmetro de utilizador</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Novo parâmetro de utilizador</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verificação</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Editar Espaço de Trabalho</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Novo Espaço de Trabalho</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Criar um relatório em branco</WizardBlankReportDescription>
@@ -2800,6 +2808,7 @@
     <DatabaseTypeChangeWarning>Cuidado! Esta função converte a origem dos dados para {0}. Para obter com sucesso os dados, todas as tabelas e campos devem existir. As Queries não serão convertidas. Deseja prosseguir?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Tem a certeza de que pretende eliminar a coluna selecionada '{0}'? A coluna e todos os seus dados serão eliminados permanentemente e não poderão ser recuperados.</DeleteColumnPermanently>
     <DoNotShowAgain>Não mostrar novamente</DoNotShowAgain>
+    <ImportCrystalReports>Para importar modelos do Crystal Reports, compile e execute o nosso projeto de exemplo do GitHub. O projeto lê os modelos com as bibliotecas do Crystal Reports instaladas no seu computador e converte-os em relatórios Stimulsoft.{0}{0}Pretende abrir a página do projeto de exemplo?</ImportCrystalReports>
     <ImportNotComplete>A importação não foi concluída</ImportNotComplete>
     <ImportNotCompleteStop>O processo de importação de dados ainda não foi concluído. Pretende interrompê-lo?</ImportNotCompleteStop>
     <LatexFormat>O formato LaTeX é usado para mostrar fórmulas matemáticas.</LatexFormat>
@@ -3795,6 +3804,11 @@
     <StiNestedFactorHigh>Alto</StiNestedFactorHigh>
     <StiNestedFactorLow>Baixo</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circular</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concêntrico</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Forças</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Grelha</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierárquico</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dupla passagem</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Passagem única</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Adicionar intervalo</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5593,6 +5607,7 @@ contexto do painel de propriedades.</qnConfiguration>
     <HideUnlistedExportsInTheViewer>Esconder exportações não listadas no Visualizador</HideUnlistedExportsInTheViewer>
     <History>Histórico</History>
     <IfEmpty>Se {0} está vazio</IfEmpty>
+    <ImportDropFilesHint>Largue aqui ficheiros {0} ou escolha-os</ImportDropFilesHint>
     <ImportDropHint>Largue aqui um ficheiro {0} ou {1}, ou escolha um</ImportDropHint>
     <Infographics>Infográficos</Infographics>
     <InfoMessage>{0} - {1} encontrados.</InfoMessage>
@@ -5625,6 +5640,7 @@ contexto do painel de propriedades.</qnConfiguration>
     <LabelQueryTimeout>Tempo Limite da Consulta:</LabelQueryTimeout>
     <LabelSystemVariable>Variável de sistema:</LabelSystemVariable>
     <LabelTableOfContentsHint>Marque os componentes a incluir no índice. Os componentes marcados aninhados tornam-se subcabeçalhos.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Títulos: {0}. Clique num para o encontrar na lista.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totais</LabelTotals>
     <LabelType>Tipo:</LabelType>
     <LabelUserName>Nome de utilizador:</LabelUserName>
@@ -6051,12 +6067,14 @@ contexto do painel de propriedades.</qnConfiguration>
     <ButtonNext>&amp;Próximo &gt;</ButtonNext>
     <ColumnsOrder>Ordem das colunas</ColumnsOrder>
     <Company>Empresa</Company>
+    <CountOf>{0} de {1}</CountOf>
     <CreateDataManually>Criar dados manualmente</CreateDataManually>
     <Custom>personalizado</Custom>
     <DataRelation>Relação de dados</DataRelation>
     <DataSource>Origem de dados</DataSource>
     <DataSources>Origens de dados</DataSources>
     <DefaultThemes>Temas padrão</DefaultThemes>
+    <DetailTable>Detalhe</DetailTable>
     <EditUserSource>Editar origem de dados do utilizador</EditUserSource>
     <Examples>Exemplos</Examples>
     <Filters>Filtros</Filters>
@@ -6084,6 +6102,7 @@ contexto do painel de propriedades.</qnConfiguration>
     <infoSort>Defina a ordenação dos dados. Pode ordenar por várias colunas.</infoSort>
     <infoThemes>Escolher tema para o relatório.</infoThemes>
     <infoTotals>Acrescente totais ao seu relatório.</infoTotals>
+    <InReport>No Relatório</InReport>
     <Label>Etiqueta</Label>
     <LabelCheckAfterSheet>Não verificado até a disposição caber na folha</LabelCheckAfterSheet>
     <LabelCheckDots>As barras são impressas uniformemente</LabelCheckDots>
@@ -6136,8 +6155,10 @@ contexto do painel de propriedades.</qnConfiguration>
     <LabelReadyToPrint>Etiquetas: {0}, Folhas: {1}</LabelReadyToPrint>
     <LabelReport>Relatório</LabelReport>
     <LabelSettings>Definições da Label</LabelSettings>
+    <LabelSheetHint>Clique numa etiqueta para a inspecionar.</LabelSheetHint>
     <LabelSize>Tamanho:</LabelSize>
     <LabelStartHere>A Impressão Começa Aqui</LabelStartHere>
+    <LabelStartHint>Selecione uma etiqueta na folha e clique em "A Impressão Começa Aqui" para começar a partir dela.</LabelStartHint>
     <LabelStartsAt>Começa na Etiqueta {0}</LabelStartsAt>
     <LabelTestPageOutlines>Contornos das Labels na Página de Teste</LabelTestPageOutlines>
     <LabelTopMargin>Margem de cima:</LabelTopMargin>
@@ -6145,18 +6166,26 @@ contexto do painel de propriedades.</qnConfiguration>
     <LabelWidth>Largura:</LabelWidth>
     <LabelWizard>Assistente de etiquetas</LabelWizard>
     <Layout>Layout</Layout>
+    <LinkedNote>Cada linha de {1} mostra apenas as suas próprias linhas de {0}.</LinkedNote>
+    <LinkSentence>Mostrar {0} sob cada linha de {1}, ligado por</LinkSentence>
+    <MainTable>Tabela Principal</MainTable>
     <Mapping>Mapeamento</Mapping>
     <MarkAll>Marcar &amp;Todos</MarkAll>
     <MasterDetailReport>Relatório Master-Detail</MasterDetailReport>
     <NewUserSource>Origem de dados do novo utilizador</NewUserSource>
     <NoFunction>[Nenhuma função]</NoFunction>
+    <None>Nenhuma</None>
+    <NotLinkedNote>Sem ligação: cada linha de {1} mostra todas as linhas de {0}.</NotLinkedNote>
+    <NoTotal>Sem Total</NoTotal>
     <OpenExistingReport>Abrir relatório</OpenExistingReport>
     <OpenFrom>Abrir a partir de {0}</OpenFrom>
+    <OtherColumns>Outras Colunas</OtherColumns>
     <Preview>Pré-visualizar</Preview>
     <ReportThemes>Temas do relatório</ReportThemes>
     <Reset>&amp;Redefinir</Reset>
     <Results>Resultados</Results>
     <RunWizard>Usar assistente</RunWizard>
+    <SampleData>Dados de exemplo.</SampleData>
     <SearchAllTypes>Pesquisar em todos os tipos</SearchAllTypes>
     <SearchTryOtherWords>Experimente outras palavras ou verifique a ortografia.</SearchTryOtherWords>
     <SelectColumns>Selecione as colunas</SelectColumns>
@@ -6165,15 +6194,23 @@ contexto do painel de propriedades.</qnConfiguration>
     <Sort>Ordenar</Sort>
     <Spreadsheet>Folha de cálculo</Spreadsheet>
     <StandardReport>Relatório standard</StandardReport>
+    <StepColumnsNote>Escolha as colunas e coloque-as pela ordem do relatório.</StepColumnsNote>
+    <StepDataNote>Escolha as tabelas de onde o relatório obtém os dados.</StepDataNote>
+    <StepDesignNote>Dê um título ao relatório e escolha o seu aspeto.</StepDesignNote>
+    <StepRowsNote>Decida que linhas são mostradas e como são agrupadas e ordenadas.</StepRowsNote>
+    <StepTableNote>Escolha a tabela de onde o relatório obtém os dados.</StepTableNote>
+    <Suggest>Sugerir</Suggest>
     <SuggestColumnsNote>Escolhe as colunas de que um relatório normalmente precisa.</SuggestColumnsNote>
     <SuggestedColumns>A IA sugeriu {0} de {1} colunas.</SuggestedColumns>
     <SuggestionFailed>A IA não conseguiu sugerir colunas.</SuggestionFailed>
     <SuggestWithAI>Sugerir com IA</SuggestWithAI>
+    <TablesLinked>Como as Tabelas Estão Ligadas</TablesLinked>
     <Themes>Temas</Themes>
     <title>Novo relatório</title>
     <Totals>Totais</Totals>
     <UseDemoData>Usar dados da Demo</UseDemoData>
     <UsingReportWizard>A usar o assistente de relatório</UsingReportWizard>
+    <Where>Onde</Where>
     <Wizard>Assistente</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Não abriu nenhum relatório recentemente. Para procurar um relatório, comece por clicar em "Abrir Relatório Existente".</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

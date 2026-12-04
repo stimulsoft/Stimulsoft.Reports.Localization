@@ -445,6 +445,7 @@
     <Cloud>Облак</Cloud>
     <Collection>Колекция</Collection>
     <ConfirmEmailAddress>Потвърдете своя Email адрес</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Продължавайки, вие приемате {0} и {1}.</ContinueAcceptTerms>
     <Create>Създай</Create>
     <CreateError>Грешка при създаване на отчета!</CreateError>
     <CreateNewCollection>Създай нова колекция</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Преглед като решетка</ToolTipThumbnailMode>
     <ToolTipViewFile>Покажи избрания файл.</ToolTipViewFile>
     <ToolTipViewReport>Покажи избрания отчет за преглед.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Твърде много грешни кодове. Моля, влезте отново!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Код за потвърждение</TwoFactorCode>
+    <TwoFactorEnterTheCode>Въведете шестцифрения код от приложението за удостоверяване.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Или въведете този ключ ръчно:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Сканирайте този QR код с приложение за удостоверяване, например Google Authenticator или Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Потвърди</Verify>
     <WeDidntFindAnything>Не намерихме нищо, което да покажем тук.</WeDidntFindAnything>
     <WindowDescriptionDelete>Сигурни ли сте, че искате да изтриете избраните елементи?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Избраните елемени ще бъдат възстановени от кошчето.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Нов потребител</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Редактиране на потребителски параметър</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Нов потребителски параметър</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Потвърждение</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Редакция на работно място</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Ново работно място</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Създаване на празен отчет</WizardBlankReportDescription>
@@ -2809,6 +2817,7 @@
     <DatabaseTypeChangeWarning>Бъдете внимателени! Тази функция преобразува източника на данни в {0}. За успешно извличане на данни всички имена на таблици и колони трябва да съвпадат. Заявките няма да бъдат конвертирани. Искате ли да продължите?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Наистина ли искате да изтриете избраната колона '{0}'? Колоната и всички нейни данни ще бъдат изтрити окончателно и не могат да бъдат възстановени.</DeleteColumnPermanently>
     <DoNotShowAgain>Не показвай отново</DoNotShowAgain>
+    <ImportCrystalReports>За да импортирате шаблони на Crystal Reports, компилирайте и стартирайте нашия примерен проект от GitHub. Проектът чете шаблоните с библиотеките на Crystal Reports, инсталирани на вашия компютър, и ги преобразува в отчети на Stimulsoft.{0}{0}Искате ли да отворите страницата на примерния проект?</ImportCrystalReports>
     <ImportNotComplete>Импортирането не е завършено</ImportNotComplete>
     <ImportNotCompleteStop>Процесът на импортиране на данни все още не е завършен. Искате ли да го спрете?</ImportNotCompleteStop>
     <LatexFormat>Форматът LaTeX се използва за показване на математически формули.</LatexFormat>
@@ -3817,6 +3826,11 @@
     <StiNestedFactorHigh>Високо</StiNestedFactorHigh>
     <StiNestedFactorLow>Ниско</StiNestedFactorLow>
     <StiNestedFactorNormal>Нормалноl</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Кръгов</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Концентричен</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Силов</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Мрежа</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Йерархичен</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Два прехода</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Един преход</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Добави диапазон</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5617,6 +5631,7 @@
     <HideUnlistedExportsInTheViewer>Скриване на неизброените експорти във Viewer</HideUnlistedExportsInTheViewer>
     <History>История</History>
     <IfEmpty>Ако {0} е празно</IfEmpty>
+    <ImportDropFilesHint>Пуснете тук файлове {0} или ги изберете</ImportDropFilesHint>
     <ImportDropHint>Пуснете тук {0} или {1} файл или изберете такъв</ImportDropHint>
     <Infographics>Инфографика</Infographics>
     <InfoMessage>{0} - {1} намерени.</InfoMessage>
@@ -5650,6 +5665,7 @@
     <LabelQueryTimeout>Таймаут на запитване:</LabelQueryTimeout>
     <LabelSystemVariable>Системна променлива:</LabelSystemVariable>
     <LabelTableOfContentsHint>Отметнете компонентите, които да се включат в съдържанието. Вложените отметнати компоненти стават подзаглавия.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Заглавия: {0}. Щракнете върху заглавие, за да го намерите в списъка.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Сумарно</LabelTotals>
     <LabelType>Тип:</LabelType>
     <LabelUserName>Потребителско име:</LabelUserName>
@@ -6081,12 +6097,14 @@
     <ButtonNext>&amp;Следващ &gt;</ButtonNext>
     <ColumnsOrder>Подредба на колони</ColumnsOrder>
     <Company>Компания</Company>
+    <CountOf>{0} от {1}</CountOf>
     <CreateDataManually>Създаване на данни ръчно</CreateDataManually>
     <Custom>По избор</Custom>
     <DataRelation>Релация</DataRelation>
     <DataSource>Източник на данни</DataSource>
     <DataSources>Източници на данни</DataSources>
     <DefaultThemes>Тема по подразбиране</DefaultThemes>
+    <DetailTable>Детайли</DetailTable>
     <EditUserSource>Редактиране на потребителски източник</EditUserSource>
     <Examples>Примери</Examples>
     <Filters>Филтри</Filters>
@@ -6114,6 +6132,7 @@
     <infoSort>Настройте сортирането на данните. Възможно е сортиране по повече от една колона.</infoSort>
     <infoThemes>Изберете тема за Вашия отчет.</infoThemes>
     <infoTotals>Добавете сумарна информация в отчета.</infoTotals>
+    <InReport>В отчета</InReport>
     <Label>Етикет</Label>
     <LabelCheckAfterSheet>Не е проверено, докато листът не побере</LabelCheckAfterSheet>
     <LabelCheckDots>Чертите се печатат равномерно</LabelCheckDots>
@@ -6166,8 +6185,10 @@
     <LabelReadyToPrint>Етикети: {0}, листове: {1}</LabelReadyToPrint>
     <LabelReport>Етикетен отчет</LabelReport>
     <LabelSettings>Настройки на етикет</LabelSettings>
+    <LabelSheetHint>Щракнете върху етикет, за да го разгледате.</LabelSheetHint>
     <LabelSize>Размер:</LabelSize>
     <LabelStartHere>Печатът започва оттук</LabelStartHere>
+    <LabelStartHint>Изберете етикет на листа и щракнете „Печатът започва оттук“, за да започнете от него.</LabelStartHint>
     <LabelStartsAt>Започва от етикет {0}</LabelStartsAt>
     <LabelTestPageOutlines>Контури на тестовата страница</LabelTestPageOutlines>
     <LabelTopMargin>Горно поле:</LabelTopMargin>
@@ -6175,18 +6196,26 @@
     <LabelWidth>Ширина:</LabelWidth>
     <LabelWizard>Съветник за етикети</LabelWizard>
     <Layout>Изглед</Layout>
+    <LinkedNote>Всеки ред на {1} показва само своите редове на {0}.</LinkedNote>
+    <LinkSentence>Показване на {0} под всеки ред на {1}, свързани чрез</LinkSentence>
+    <MainTable>Основна таблица</MainTable>
     <Mapping>Картографиране</Mapping>
     <MarkAll>Маркирай &amp;Всичко</MarkAll>
     <MasterDetailReport>Master-Detail отчет</MasterDetailReport>
     <NewUserSource>Нов потребителски източник</NewUserSource>
     <NoFunction>[Няма]</NoFunction>
+    <None>Няма</None>
+    <NotLinkedNote>Без връзка: всеки ред на {1} показва всички редове на {0}.</NotLinkedNote>
+    <NoTotal>Без обобщение</NoTotal>
     <OpenExistingReport>Отвори съществуващ отчет</OpenExistingReport>
     <OpenFrom>Отвори от {0}</OpenFrom>
+    <OtherColumns>Други колони</OtherColumns>
     <Preview>Преглед</Preview>
     <ReportThemes>Теми на отчета</ReportThemes>
     <Reset>&amp;Изходно</Reset>
     <Results>Резултати</Results>
     <RunWizard>Стартирайте Wizard</RunWizard>
+    <SampleData>Примерни данни.</SampleData>
     <SearchAllTypes>Търсене във всички типове</SearchAllTypes>
     <SearchTryOtherWords>Опитайте с други думи или проверете правописа.</SearchTryOtherWords>
     <SelectColumns>Изберете колони</SelectColumns>
@@ -6195,15 +6224,23 @@
     <Sort>Сортиране</Sort>
     <Spreadsheet>Електронна таблица</Spreadsheet>
     <StandardReport>Стандартен отчет</StandardReport>
+    <StepColumnsNote>Изберете колоните и ги подредете в реда на отчета.</StepColumnsNote>
+    <StepDataNote>Изберете таблиците, от които отчетът взема данни.</StepDataNote>
+    <StepDesignNote>Дайте заглавие на отчета и изберете външния му вид.</StepDesignNote>
+    <StepRowsNote>Решете кои редове да се показват, как да се групират и сортират.</StepRowsNote>
+    <StepTableNote>Изберете таблицата, от която отчетът взема данни.</StepTableNote>
+    <Suggest>Предложи</Suggest>
     <SuggestColumnsNote>Избира колоните, които обикновено са нужни на отчета.</SuggestColumnsNote>
     <SuggestedColumns>ИИ предложи {0} от {1} колони.</SuggestedColumns>
     <SuggestionFailed>ИИ не успя да предложи колони.</SuggestionFailed>
     <SuggestWithAI>Предложи с ИИ</SuggestWithAI>
+    <TablesLinked>Как са свързани таблиците</TablesLinked>
     <Themes>Теми</Themes>
     <title>Нов отчет</title>
     <Totals>Суми</Totals>
     <UseDemoData>Използвайте демонстрационни данни</UseDemoData>
     <UsingReportWizard>Използване на съветника на отчета</UsingReportWizard>
+    <Where>Където</Where>
     <Wizard>Съветник</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Наскоро не сте отворили нито един отчет. За да прегледате отчет, започнете с щракване върху Отваряне на съществуващ файл.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

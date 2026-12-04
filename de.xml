@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Sammlung</Collection>
     <ConfirmEmailAddress>Bestätigen Sie Ihre E-Mail-Adresse</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Wenn Sie fortfahren, akzeptieren Sie {0} und {1}.</ContinueAcceptTerms>
     <Create>Erstellen</Create>
     <CreateError>Fehler beim Erstellen des Berichtes!</CreateError>
     <CreateNewCollection>Neue Sammlung erstellen</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Miniaturansicht</ToolTipThumbnailMode>
     <ToolTipViewFile>Ausgewählte Datei anzeigen.</ToolTipViewFile>
     <ToolTipViewReport>Den ausgewählten Bericht im Viewer anzeigen .</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Zu viele falsche Codes. Bitte melden Sie sich erneut an!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Bestätigungscode</TwoFactorCode>
+    <TwoFactorEnterTheCode>Geben Sie den sechsstelligen Code aus Ihrer Authentifizierungs-App ein.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Oder geben Sie diesen Schlüssel manuell ein:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Scannen Sie diesen QR-Code mit einer Authentifizierungs-App, zum Beispiel Google Authenticator oder Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Bestätigen</Verify>
     <WeDidntFindAnything>Wir haben nichts gefunden, um es hier anzuzeigen.</WeDidntFindAnything>
     <WindowDescriptionDelete>Möchten Sie wirklich die ausgewählten Elemente löschen?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Die ausgewählten Elemente werden aus dem Papierkorb wiederhergestellt werden.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Neuer Benutzer</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Benutzerparameter bearbeiten</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Neuer Benutzerparameter</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Bestätigung</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Arbeitsbereich bearbeiten</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Neuer Arbeitsbereich</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Leeren Bericht erstellen</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Vorsicht! Diese Funktion wandelt die Datenquelle in {0} um. Um die Daten erfolgreich zu erhalten, sollen alle Namen der Tabellen und der Spalten zusammenpassen. Die Anfragen werden nicht umgewandelt werden. Wollen Sie fortfahren?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Möchten Sie die ausgewählte Spalte '{0}' wirklich löschen? Die Spalte und alle ihre Daten werden dauerhaft gelöscht und können nicht wiederhergestellt werden.</DeleteColumnPermanently>
     <DoNotShowAgain>Mehr nicht anzeigen</DoNotShowAgain>
+    <ImportCrystalReports>Um Crystal Reports-Vorlagen zu importieren, erstellen und starten Sie unser Beispielprojekt von GitHub. Das Projekt liest die Vorlagen mit den auf Ihrem Computer installierten Crystal Reports-Bibliotheken und wandelt sie in Stimulsoft-Berichte um.{0}{0}Möchten Sie die Seite des Beispielprojekts öffnen?</ImportCrystalReports>
     <ImportNotComplete>Der Import ist nicht abgeschlossen</ImportNotComplete>
     <ImportNotCompleteStop>Der Datenimport ist noch nicht abgeschlossen. Möchten Sie ihn beenden?</ImportNotCompleteStop>
     <LatexFormat>Das LaTeX-Format wird für Anzeige von Mathematikformeln verwendet.</LatexFormat>
@@ -3792,6 +3801,11 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <StiNestedFactorHigh>Hoch</StiNestedFactorHigh>
     <StiNestedFactorLow>Niedrig</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Kreisförmig</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Konzentrisch</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Kräftebasiert</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Raster</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarchisch</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Zwei Durchläufe</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Ein Durchlauf</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Bereich hinzufügen</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5587,6 +5601,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <HideUnlistedExportsInTheViewer>Ungelistete Exporte im Viewer ausblenden</HideUnlistedExportsInTheViewer>
     <History>Geschichte</History>
     <IfEmpty>Wenn {0} leer ist</IfEmpty>
+    <ImportDropFilesHint>{0}-Dateien hier ablegen oder auswählen</ImportDropFilesHint>
     <ImportDropHint>{0}- oder {1}-Datei hierher ziehen oder auswählen</ImportDropHint>
     <Infographics>Infografiken</Infographics>
     <InfoMessage>{0} - {1} gefunden.</InfoMessage>
@@ -5619,6 +5634,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LabelQueryTimeout>Abfrage-Timeout:</LabelQueryTimeout>
     <LabelSystemVariable>Systemvariable:</LabelSystemVariable>
     <LabelTableOfContentsHint>Markieren Sie die Komponenten, die in das Inhaltsverzeichnis aufgenommen werden sollen. Verschachtelte markierte Komponenten werden zu Unterüberschriften.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Überschriften: {0}. Klicken Sie auf eine, um sie in der Liste zu finden.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Endsummen</LabelTotals>
     <LabelType>Typ:</LabelType>
     <LabelUserName>Benutzername:</LabelUserName>
@@ -6045,12 +6061,14 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ButtonNext>&amp;Weiter &gt;</ButtonNext>
     <ColumnsOrder>Spalten-Reihenfolge</ColumnsOrder>
     <Company>Unternehmen</Company>
+    <CountOf>{0} von {1}</CountOf>
     <CreateDataManually>Daten manuell erstellen</CreateDataManually>
     <Custom>Benutzerdefiniert</Custom>
     <DataRelation>Beziehung</DataRelation>
     <DataSource>Datenquelle</DataSource>
     <DataSources>Datenquellen</DataSources>
     <DefaultThemes>Standard Themen</DefaultThemes>
+    <DetailTable>Details</DetailTable>
     <EditUserSource>Benutzerquelle bearbeiten</EditUserSource>
     <Examples>Beispiele</Examples>
     <Filters>Filter</Filters>
@@ -6078,6 +6096,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <infoSort>Richten Sie bitte die Datensortierung an. Es ist möglich gleichzeitig nach mehreren Feldern zu sortieren.</infoSort>
     <infoThemes>Wählen Sie ein Thema für den Bericht.</infoThemes>
     <infoTotals>Fügen Sie bitte das Gesamtergebnis dem Bericht hinzu.</infoTotals>
+    <InReport>Im Bericht</InReport>
     <Label>Etikett</Label>
     <LabelCheckAfterSheet>Nicht geprüft, bis der Bogen passt</LabelCheckAfterSheet>
     <LabelCheckDots>Striche werden gleichmäßig gedruckt</LabelCheckDots>
@@ -6130,8 +6149,10 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LabelReadyToPrint>Etiketten: {0}, Bögen: {1}</LabelReadyToPrint>
     <LabelReport>Bericht mit Beschriftungen</LabelReport>
     <LabelSettings>Einstellungen für Beschriftungen</LabelSettings>
+    <LabelSheetHint>Klicken Sie auf ein Etikett, um es zu prüfen.</LabelSheetHint>
     <LabelSize>Größe:</LabelSize>
     <LabelStartHere>Druck beginnt hier</LabelStartHere>
+    <LabelStartHint>Wählen Sie ein Etikett auf dem Bogen und klicken Sie auf „Druck beginnt hier“, um dort zu beginnen.</LabelStartHint>
     <LabelStartsAt>Beginnt bei Etikett {0}</LabelStartsAt>
     <LabelTestPageOutlines>Etikettenumrisse auf der Testseite drucken</LabelTestPageOutlines>
     <LabelTopMargin>Oberer Rand:</LabelTopMargin>
@@ -6139,18 +6160,26 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LabelWidth>Breite:</LabelWidth>
     <LabelWizard>Etiketten-Assistent</LabelWizard>
     <Layout>Layout</Layout>
+    <LinkedNote>Jede Zeile von {1} zeigt nur ihre eigenen Zeilen von {0}.</LinkedNote>
+    <LinkSentence>{0} unter jeder Zeile von {1} anzeigen, verknüpft über</LinkSentence>
+    <MainTable>Haupttabelle</MainTable>
     <Mapping>Mapping</Mapping>
     <MarkAll>&amp;Alles markieren</MarkAll>
     <MasterDetailReport>Master-Detail Bericht</MasterDetailReport>
     <NewUserSource>Neue Benutzerquelle</NewUserSource>
     <NoFunction>[Keine]</NoFunction>
+    <None>Keine</None>
+    <NotLinkedNote>Nicht verknüpft: Jede Zeile von {1} zeigt alle Zeilen von {0}.</NotLinkedNote>
+    <NoTotal>Keine Summe</NoTotal>
     <OpenExistingReport>Bericht öffnen</OpenExistingReport>
     <OpenFrom>Aus {0} öffnen</OpenFrom>
+    <OtherColumns>Weitere Spalten</OtherColumns>
     <Preview>Vorschau</Preview>
     <ReportThemes>Berichtsthemen</ReportThemes>
     <Reset>Zurüc&amp;ksetzen</Reset>
     <Results>Resultate</Results>
     <RunWizard>Assistent ausführen</RunWizard>
+    <SampleData>Beispieldaten.</SampleData>
     <SearchAllTypes>In allen Typen suchen</SearchAllTypes>
     <SearchTryOtherWords>Versuchen Sie es mit anderen Wörtern oder prüfen Sie die Schreibweise.</SearchTryOtherWords>
     <SelectColumns>Spalten auswählen</SelectColumns>
@@ -6159,15 +6188,23 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Sort>Sortierung</Sort>
     <Spreadsheet>Tabelle</Spreadsheet>
     <StandardReport>Standardbericht</StandardReport>
+    <StepColumnsNote>Wählen Sie die Spalten und ordnen Sie sie in der Reihenfolge des Berichts an.</StepColumnsNote>
+    <StepDataNote>Wählen Sie die Tabellen, aus denen der Bericht seine Daten bezieht.</StepDataNote>
+    <StepDesignNote>Geben Sie dem Bericht einen Titel und wählen Sie sein Aussehen.</StepDesignNote>
+    <StepRowsNote>Legen Sie fest, welche Zeilen angezeigt und wie sie gruppiert und sortiert werden.</StepRowsNote>
+    <StepTableNote>Wählen Sie die Tabelle, aus der der Bericht seine Daten bezieht.</StepTableNote>
+    <Suggest>Vorschlagen</Suggest>
     <SuggestColumnsNote>Wählt die Spalten aus, die ein Bericht normalerweise benötigt.</SuggestColumnsNote>
     <SuggestedColumns>KI hat {0} von {1} Spalten vorgeschlagen.</SuggestedColumns>
     <SuggestionFailed>KI konnte keine Spalten vorschlagen.</SuggestionFailed>
     <SuggestWithAI>Empfehlen mit AI</SuggestWithAI>
+    <TablesLinked>Wie die Tabellen verknüpft sind</TablesLinked>
     <Themes>Themen</Themes>
     <title>Neuer Bericht</title>
     <Totals>Gesamt</Totals>
     <UseDemoData>Demodaten verwenden</UseDemoData>
     <UsingReportWizard>Berichts-Assistent</UsingReportWizard>
+    <Where>Wo</Where>
     <Wizard>Assistent</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Sie haben kürzlich keinen Bericht geöffnet. Öffnen Sie existierende Datei, um Durchsuchen von einem Bericht zu starten.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

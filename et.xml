@@ -445,6 +445,7 @@
     <Cloud>Pilv</Cloud>
     <Collection>Kogum</Collection>
     <ConfirmEmailAddress>Kinnitage oma e-posti aadress</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Jätkates nõustute dokumentidega {0} ja {1}.</ContinueAcceptTerms>
     <Create>Loo</Create>
     <CreateError>Viga aruande loomisel!</CreateError>
     <CreateNewCollection>Loo uus kogum</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Pisipiltide vaade</ToolTipThumbnailMode>
     <ToolTipViewFile>Näita valitud faili.</ToolTipViewFile>
     <ToolTipViewReport>Näita valitud aruannet vaaturis.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Liiga palju valesid koode. Logige uuesti sisse!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Kinnituskood</TwoFactorCode>
+    <TwoFactorEnterTheCode>Sisestage autentimisrakenduse kuuekohaline kood.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Või sisestage see võti käsitsi:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Skannige see QR-kood autentimisrakendusega, näiteks Google Authenticator või Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Kinnita</Verify>
     <WeDidntFindAnything>Siin pole midagi näidata.</WeDidntFindAnything>
     <WindowDescriptionDelete>Kas olete kindel, et soovite valitud üksused kustutada?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Valitud üksused taastatakse prügikastist.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Uus kasutaja</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Redigeeri kasutaja parameetrit</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Uus kasutaja parameeter</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Kinnitamine</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Redigeeri tööruumi</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Uus tööruum</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Loo tühi aruanne</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Olge ettevaatlik! See funktsioon teisendab andmeallika tüübiks {0}. Andmete edukaks hankimiseks peavad kõigi tabelite ja veergude nimed ühtima. Päringuid ei teisendata. Kas soovite jätkata?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Kas olete kindel, et soovite valitud veeru '{0}' kustutada? Veerg ja kõik selle andmed kustutatakse jäädavalt ning neid ei saa taastada.</DeleteColumnPermanently>
     <DoNotShowAgain>Ära näita uuesti</DoNotShowAgain>
+    <ImportCrystalReports>Crystal Reportsi mallide importimiseks koostage ja käivitage meie näidisprojekt GitHubist. Projekt loeb malle teie arvutisse installitud Crystal Reportsi teekidega ja teisendab need Stimulsofti aruanneteks.{0}{0}Kas soovite avada näidisprojekti lehe?</ImportCrystalReports>
     <ImportNotComplete>Import pole lõpetatud</ImportNotComplete>
     <ImportNotCompleteStop>Andmete importimine pole veel lõpetatud. Kas soovite selle peatada?</ImportNotCompleteStop>
     <LatexFormat>Matemaatiliste valemite kuvamiseks kasutatakse LaTeX-vormingut.</LatexFormat>
@@ -3794,6 +3803,11 @@
     <StiNestedFactorHigh>Kõrge</StiNestedFactorHigh>
     <StiNestedFactorLow>Madal</StiNestedFactorLow>
     <StiNestedFactorNormal>Tavaline</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Ringikujuline</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Kontsentriline</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Jõupõhine</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Ruudustik</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarhiline</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Kaks läbimist</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Üks läbimine</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Lisa vahemik</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5589,6 +5603,7 @@
     <HideUnlistedExportsInTheViewer>Peida loendis puuduvad ekspordid vaaturis</HideUnlistedExportsInTheViewer>
     <History>Ajalugu</History>
     <IfEmpty>Kui {0} on tühi</IfEmpty>
+    <ImportDropFilesHint>Lohistage {0}-failid siia või valige need</ImportDropFilesHint>
     <ImportDropHint>Lohistage siia {0}- või {1}-fail või valige see</ImportDropHint>
     <Infographics>Infograafika</Infographics>
     <InfoMessage>{0} - {1} leitud.</InfoMessage>
@@ -5621,6 +5636,7 @@
     <LabelQueryTimeout>Päringu ajalõpp:</LabelQueryTimeout>
     <LabelSystemVariable>Süsteemimuutuja:</LabelSystemVariable>
     <LabelTableOfContentsHint>Valige sisukorda kaasatavad komponendid. Pesastatud valikutest saavad alampealkirjad.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Pealkirjad: {0}. Klõpsake pealkirjal, et see loendist leida.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Kokkuvõtted</LabelTotals>
     <LabelType>Tüüp:</LabelType>
     <LabelUserName>Kasutajanimi:</LabelUserName>
@@ -6047,12 +6063,14 @@
     <ButtonNext>&amp;Edasi &gt;</ButtonNext>
     <ColumnsOrder>Veergude järjestus</ColumnsOrder>
     <Company>Ettevõte</Company>
+    <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>Loo andmed käsitsi</CreateDataManually>
     <Custom>Kohandatud</Custom>
     <DataRelation>Seos</DataRelation>
     <DataSource>Andmeallikas</DataSource>
     <DataSources>Andmeallikad</DataSources>
     <DefaultThemes>Vaiketeemad</DefaultThemes>
+    <DetailTable>Detailid</DetailTable>
     <EditUserSource>Redigeeri kasutaja allikat</EditUserSource>
     <Examples>Näited</Examples>
     <Filters>Filtrid</Filters>
@@ -6080,6 +6098,7 @@
     <infoSort>Määrake andmete sortimine. Saate sortida korraga mitme veeru järgi.</infoSort>
     <infoThemes>Valige aruande teema.</infoThemes>
     <infoTotals>Lisage aruandesse kokkuvõtteteave.</infoTotals>
+    <InReport>Aruandes</InReport>
     <Label>Silt</Label>
     <LabelCheckAfterSheet>Ei kontrollita enne, kui leht mahub</LabelCheckAfterSheet>
     <LabelCheckDots>Ribad prinditakse ühtlaselt</LabelCheckDots>
@@ -6132,8 +6151,10 @@
     <LabelReadyToPrint>Silte: {0}, lehti: {1}</LabelReadyToPrint>
     <LabelReport>Sildiaruanne</LabelReport>
     <LabelSettings>Sildi sätted</LabelSettings>
+    <LabelSheetHint>Klõpsake sildil, et seda uurida.</LabelSheetHint>
     <LabelSize>Suurus:</LabelSize>
     <LabelStartHere>Printimine algab siit</LabelStartHere>
+    <LabelStartHint>Valige lehel silt ja klõpsake „Printimine algab siit“, et alustada sellest.</LabelStartHint>
     <LabelStartsAt>Algab sildist {0}</LabelStartsAt>
     <LabelTestPageOutlines>Prindi testleheküljele siltide piirjooned</LabelTestPageOutlines>
     <LabelTopMargin>Ülemine veeris:</LabelTopMargin>
@@ -6141,18 +6162,26 @@
     <LabelWidth>Laius:</LabelWidth>
     <LabelWizard>Siltide viisard</LabelWizard>
     <Layout>Paigutus</Layout>
+    <LinkedNote>Iga {1} rida näitab ainult oma {0} ridu.</LinkedNote>
+    <LinkSentence>Näita {0} iga {1} rea all, seotud seosega</LinkSentence>
+    <MainTable>Põhitabel</MainTable>
     <Mapping>Vastendamine</Mapping>
     <MarkAll>Märgi &amp;kõik</MarkAll>
     <MasterDetailReport>Põhi- ja detailaruanne</MasterDetailReport>
     <NewUserSource>Uus kasutaja allikas</NewUserSource>
     <NoFunction>[Puudub]</NoFunction>
+    <None>Puudub</None>
+    <NotLinkedNote>Sidumata: iga {1} rida näitab kõiki {0} ridu.</NotLinkedNote>
+    <NoTotal>Kokkuvõte puudub</NoTotal>
     <OpenExistingReport>Ava olemasolev fail</OpenExistingReport>
     <OpenFrom>Ava asukohast {0}</OpenFrom>
+    <OtherColumns>Muud veerud</OtherColumns>
     <Preview>Eelvaade</Preview>
     <ReportThemes>Aruande teemad</ReportThemes>
     <Reset>&amp;Lähtesta</Reset>
     <Results>Tulemused</Results>
     <RunWizard>Käivita viisard</RunWizard>
+    <SampleData>Näidisandmed.</SampleData>
     <SearchAllTypes>Otsi kõiki tüüpe</SearchAllTypes>
     <SearchTryOtherWords>Proovige muid sõnu või kontrollige õigekirja.</SearchTryOtherWords>
     <SelectColumns>Vali veerud</SelectColumns>
@@ -6161,15 +6190,23 @@
     <Sort>Sordi</Sort>
     <Spreadsheet>Arvutustabel</Spreadsheet>
     <StandardReport>Standardaruanne</StandardReport>
+    <StepColumnsNote>Valige veerud ja pange need aruande järjekorda.</StepColumnsNote>
+    <StepDataNote>Valige tabelid, millest aruanne oma andmed võtab.</StepDataNote>
+    <StepDesignNote>Andke aruandele pealkiri ja valige selle välimus.</StepDesignNote>
+    <StepRowsNote>Otsustage, milliseid ridu näidatakse ning kuidas neid rühmitatakse ja sorditakse.</StepRowsNote>
+    <StepTableNote>Valige tabel, millest aruanne oma andmed võtab.</StepTableNote>
+    <Suggest>Soovita</Suggest>
     <SuggestColumnsNote>Valib veerud, mida aruanne tavaliselt vajab.</SuggestColumnsNote>
     <SuggestedColumns>AI soovitas {0} veergu {1} veerust.</SuggestedColumns>
     <SuggestionFailed>AI ei suutnud veerge soovitada.</SuggestionFailed>
     <SuggestWithAI>Soovita AI abil</SuggestWithAI>
+    <TablesLinked>Kuidas tabelid on seotud</TablesLinked>
     <Themes>Teemad</Themes>
     <title>Uus aruanne</title>
     <Totals>Kokkuvõtted</Totals>
     <UseDemoData>Kasuta näidisandmeid</UseDemoData>
     <UsingReportWizard>Aruandeviisardi kasutamine</UsingReportWizard>
+    <Where>Kus</Where>
     <Wizard>Viisard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Te pole hiljuti ühtegi aruannet avanud. Aruande sirvimiseks klõpsake kõigepealt nupul Ava olemasolev fail.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

@@ -445,6 +445,7 @@
     <Cloud>Nube</Cloud>
     <Collection>Colección</Collection>
     <ConfirmEmailAddress>Confirme su dirección de correo electrónico</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Al continuar, acepta las {0} y la {1}.</ContinueAcceptTerms>
     <Create>Crear</Create>
     <CreateError>¡Error creando el informe!</CreateError>
     <CreateNewCollection>Crear Nueva Colección</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Vista de Miniaturas</ToolTipThumbnailMode>
     <ToolTipViewFile>Mostrar el archivo seleccionado.</ToolTipViewFile>
     <ToolTipViewReport>Mostrar el archivo seleccionado en el visor.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Demasiados códigos incorrectos. ¡Inicie sesión de nuevo!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Código de Verificación</TwoFactorCode>
+    <TwoFactorEnterTheCode>Introduzca el código de seis dígitos de su aplicación de autenticación.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>O introduzca esta clave manualmente:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Escanee este código QR con una aplicación de autenticación, por ejemplo Google Authenticator o Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verificar</Verify>
     <WeDidntFindAnything>No encontramos nada que mostrar aquí.</WeDidntFindAnything>
     <WindowDescriptionDelete>Confirme que desea eliminar los elementos selccionados</WindowDescriptionDelete>
     <WindowDescriptionRecover>Los elementos selccionados se recuperarán de la Papelera.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nuevo Usuario</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Editar parámetro de usuario</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nuevo parámetro de usuario</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verificación</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Editar Espacio de Trabajo</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nuevo Espacio de Trabajo</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Crear un Informe en Blanco</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>¡Ten cuidado! Esta función convierte la fuente de datos a {0}. Para recuperar datos correctamente, todos los nombres de tablas y columnas deben coincidir. Las consultas no se convertirán. ¿Quieres proceder?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>¿Está seguro de que desea eliminar la columna seleccionada '{0}'? La columna y todos sus datos se eliminarán de forma permanente y no se podrán recuperar.</DeleteColumnPermanently>
     <DoNotShowAgain>No mostrar de nuevo</DoNotShowAgain>
+    <ImportCrystalReports>Para importar plantillas de Crystal Reports, compile y ejecute nuestro proyecto de ejemplo de GitHub. El proyecto lee las plantillas con las bibliotecas de Crystal Reports instaladas en su equipo y las convierte en informes de Stimulsoft.{0}{0}¿Desea abrir la página del proyecto de ejemplo?</ImportCrystalReports>
     <ImportNotComplete>La importación no ha finalizado</ImportNotComplete>
     <ImportNotCompleteStop>El proceso de importación de datos aún no ha finalizado. ¿Desea detenerlo?</ImportNotCompleteStop>
     <LatexFormat>El formato LaTeX se utiliza para mostrar fórmulas matemáticas..</LatexFormat>
@@ -3792,6 +3801,11 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <StiNestedFactorHigh>Alto</StiNestedFactorHigh>
     <StiNestedFactorLow>Bajo</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circular</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concéntrico</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Fuerzas</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Rejilla</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Jerárquico</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dos Pases</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Un Pase</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Añadir rango</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5587,6 +5601,7 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <HideUnlistedExportsInTheViewer>Ocultar exportaciones no listadas en el Visor</HideUnlistedExportsInTheViewer>
     <History>Historial</History>
     <IfEmpty>Si {0} está vacío</IfEmpty>
+    <ImportDropFilesHint>Suelte aquí archivos {0} o elíjalos</ImportDropFilesHint>
     <ImportDropHint>Suelte aquí un archivo {0} o {1}, o elija uno</ImportDropHint>
     <Infographics>Infografías</Infographics>
     <InfoMessage>{0} - {1} encontrado.</InfoMessage>
@@ -5619,6 +5634,7 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <LabelQueryTimeout>Tiempo Máximo de Consulta:</LabelQueryTimeout>
     <LabelSystemVariable>Variable del Sistema:</LabelSystemVariable>
     <LabelTableOfContentsHint>Marque los componentes que se incluirán en la tabla de contenido. Los componentes marcados anidados se convierten en subtítulos.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Encabezados: {0}. Haga clic en uno para encontrarlo en la lista.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totales</LabelTotals>
     <LabelType>Tipo:</LabelType>
     <LabelUserName>Usuario:</LabelUserName>
@@ -6045,12 +6061,14 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <ButtonNext>&amp;Próximo &gt;</ButtonNext>
     <ColumnsOrder>Orden de Columnas</ColumnsOrder>
     <Company>Empresa</Company>
+    <CountOf>{0} de {1}</CountOf>
     <CreateDataManually>Crear datos manualmente</CreateDataManually>
     <Custom>Personalizado</Custom>
     <DataRelation>Relación</DataRelation>
     <DataSource>Fuente de Datos</DataSource>
     <DataSources>Fuentes de Datos</DataSources>
     <DefaultThemes>Temas por Defecto</DefaultThemes>
+    <DetailTable>Detalle</DetailTable>
     <EditUserSource>Editar fuente de usuario</EditUserSource>
     <Examples>Ejemplos</Examples>
     <Filters>Filtros</Filters>
@@ -6078,6 +6096,7 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <infoSort>Fije el orden de los datos. Usted puede ordenar inmediatamente en columnas múltiples.</infoSort>
     <infoThemes>Seleccione el tema para su informe.</infoThemes>
     <infoTotals>Añade la Información de los Sumarios del Informe.</infoTotals>
+    <InReport>En el Informe</InReport>
     <Label>Etiqueta</Label>
     <LabelCheckAfterSheet>No comprobado hasta que la hoja encaje</LabelCheckAfterSheet>
     <LabelCheckDots>Las barras se imprimen uniformes</LabelCheckDots>
@@ -6130,8 +6149,10 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <LabelReadyToPrint>Etiquetas: {0}, Hojas: {1}</LabelReadyToPrint>
     <LabelReport>Informe de Etiquetas</LabelReport>
     <LabelSettings>Configuración de Etiquetas</LabelSettings>
+    <LabelSheetHint>Haga clic en una etiqueta para inspeccionarla.</LabelSheetHint>
     <LabelSize>Tamaño:</LabelSize>
     <LabelStartHere>La Impresión Empieza Aquí</LabelStartHere>
+    <LabelStartHint>Seleccione una etiqueta en la hoja y haga clic en "La Impresión Empieza Aquí" para empezar desde ella.</LabelStartHint>
     <LabelStartsAt>Empieza en la Etiqueta {0}</LabelStartsAt>
     <LabelTestPageOutlines>Contornos en la Página de Prueba</LabelTestPageOutlines>
     <LabelTopMargin>Margen Superior:</LabelTopMargin>
@@ -6139,18 +6160,26 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <LabelWidth>Anchura:</LabelWidth>
     <LabelWizard>Asistente de Etiquetas</LabelWizard>
     <Layout>Distribución</Layout>
+    <LinkedNote>Cada fila de {1} muestra solo sus propias filas de {0}.</LinkedNote>
+    <LinkSentence>Mostrar {0} bajo cada fila de {1}, vinculado por</LinkSentence>
+    <MainTable>Tabla Principal</MainTable>
     <Mapping>Mapeo</Mapping>
     <MarkAll>Marcar &amp;Todos</MarkAll>
     <MasterDetailReport>Informe Maestro-Detalle</MasterDetailReport>
     <NewUserSource>Nueva fuente de usuario</NewUserSource>
     <NoFunction>[Ninguno]</NoFunction>
+    <None>Ninguna</None>
+    <NotLinkedNote>Sin vincular: cada fila de {1} muestra todas las filas de {0}.</NotLinkedNote>
+    <NoTotal>Sin Total</NoTotal>
     <OpenExistingReport>Abrir Informe Existente</OpenExistingReport>
     <OpenFrom>Abierto desde {0}</OpenFrom>
+    <OtherColumns>Otras Columnas</OtherColumns>
     <Preview>Vista Previa</Preview>
     <ReportThemes>Temas del Informe</ReportThemes>
     <Reset>&amp;Restauración</Reset>
     <Results>Resultados</Results>
     <RunWizard>Ejecute el asistente</RunWizard>
+    <SampleData>Datos de ejemplo.</SampleData>
     <SearchAllTypes>Buscar en todos los tipos</SearchAllTypes>
     <SearchTryOtherWords>Pruebe con otras palabras o revise la ortografía.</SearchTryOtherWords>
     <SelectColumns>Seleccione las Columnas</SelectColumns>
@@ -6159,15 +6188,23 @@ Contiene un enlace para confirmar su registro. Para completar el registro, por f
     <Sort>Orden</Sort>
     <Spreadsheet>Hoja de cálculo</Spreadsheet>
     <StandardReport>Informe Estándar</StandardReport>
+    <StepColumnsNote>Elija las columnas y póngalas en el orden del informe.</StepColumnsNote>
+    <StepDataNote>Elija las tablas de las que el informe toma sus datos.</StepDataNote>
+    <StepDesignNote>Dé un título al informe y elija su aspecto.</StepDesignNote>
+    <StepRowsNote>Decida qué filas se muestran y cómo se agrupan y ordenan.</StepRowsNote>
+    <StepTableNote>Elija la tabla de la que el informe toma sus datos.</StepTableNote>
+    <Suggest>Sugerir</Suggest>
     <SuggestColumnsNote>Elige las columnas que un informe suele necesitar.</SuggestColumnsNote>
     <SuggestedColumns>La IA sugirió {0} de {1} columnas.</SuggestedColumns>
     <SuggestionFailed>La IA no pudo sugerir columnas.</SuggestionFailed>
     <SuggestWithAI>Sugerir con IA</SuggestWithAI>
+    <TablesLinked>Cómo se Vinculan las Tablas</TablesLinked>
     <Themes>Temas</Themes>
     <title>Nuevo Informe</title>
     <Totals>Totales</Totals>
     <UseDemoData>Usar datos de demostración</UseDemoData>
     <UsingReportWizard>Usando el Asistente de Informes</UsingReportWizard>
+    <Where>Donde</Where>
     <Wizard>Asistente</Wizard>
     <YouHaveNotOpenedAnyReportRecently>No ha abierto ningún informe recientemente. Para buscar un informe, comience haciendo clic en Abrir archivo existente.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

@@ -445,6 +445,7 @@
     <Cloud>Akun Cloud/awan</Cloud>
     <Collection>Koleksi</Collection>
     <ConfirmEmailAddress>Konfirmasikan alamat Email Anda</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Dengan melanjutkan, Anda menyetujui {0} dan {1}.</ContinueAcceptTerms>
     <Create>Membuat</Create>
     <CreateError>Kesalahan saat membuat laporan!</CreateError>
     <CreateNewCollection>Membuat Koleksi Baru</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Grid View</ToolTipThumbnailMode>
     <ToolTipViewFile>Tampilkan file yang dipilih.</ToolTipViewFile>
     <ToolTipViewReport>Tampilkan Laporan dipilih pada penampil.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Terlalu banyak kode yang salah. Silakan masuk lagi!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Kode Verifikasi</TwoFactorCode>
+    <TwoFactorEnterTheCode>Masukkan kode enam digit dari aplikasi autentikator Anda.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Atau masukkan kunci ini secara manual:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Pindai kode QR ini dengan aplikasi autentikator, misalnya Google Authenticator atau Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verifikasi</Verify>
     <WeDidntFindAnything>Kami tidak menemukan apa pun untuk ditampilkan di sini.</WeDidntFindAnything>
     <WindowDescriptionDelete>Apakah Anda yakin ingin menghapus item yang dipilih?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Item yang dipilih akan pulih dari Recycle Bin.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Pengguna baru</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Edit Parameter Pengguna</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Parameter Pengguna Baru</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verifikasi</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Ubah Bidang Kerja</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Bidang kerja baru</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Buat Laporan Kosong</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Hati-hati! Fungsi ini mengonversi sumber data menjadi {0}. Untuk berhasil mengambil data, semua nama tabel dan kolom harus cocok. Kueri tidak akan dikonversi. Apakah Anda ingin melanjutkan?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Apakah Anda yakin ingin menghapus kolom '{0}' yang dipilih? Kolom dan semua datanya akan dihapus secara permanen dan tidak dapat dipulihkan.</DeleteColumnPermanently>
     <DoNotShowAgain>Jangan tunjukkan lagi</DoNotShowAgain>
+    <ImportCrystalReports>Untuk mengimpor templat Crystal Reports, build dan jalankan proyek contoh kami dari GitHub. Proyek ini membaca templat dengan pustaka Crystal Reports yang terinstal di komputer Anda dan mengonversinya menjadi laporan Stimulsoft.{0}{0}Apakah Anda ingin membuka halaman proyek contoh?</ImportCrystalReports>
     <ImportNotComplete>Impor belum selesai</ImportNotComplete>
     <ImportNotCompleteStop>Proses impor data belum selesai. Apakah Anda ingin menghentikannya?</ImportNotCompleteStop>
     <LatexFormat>Format LaTeX digunakan untuk menampilkan rumus matematika.</LatexFormat>
@@ -3793,6 +3802,11 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <StiNestedFactorHigh>Tinggi</StiNestedFactorHigh>
     <StiNestedFactorLow>Rendah</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Melingkar</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Konsentris</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Gaya</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Kisi</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarki</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dua Pass</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Satu Pass</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Tambahkan Rentang</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5588,6 +5602,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <HideUnlistedExportsInTheViewer>Sembunyikan Ekspor Tidak Terdaftar di Penampil</HideUnlistedExportsInTheViewer>
     <History>Riwayat</History>
     <IfEmpty>Jika {0} Kosong</IfEmpty>
+    <ImportDropFilesHint>Letakkan file {0} di sini, atau pilih file</ImportDropFilesHint>
     <ImportDropHint>Letakkan file {0} atau {1} di sini, atau pilih salah satu</ImportDropHint>
     <Infographics>Infografis</Infographics>
     <InfoMessage>{0} - {1} Ditemukan.</InfoMessage>
@@ -5620,6 +5635,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <LabelQueryTimeout>Batas Waktu Kueri:</LabelQueryTimeout>
     <LabelSystemVariable>Variabel Sistem:</LabelSystemVariable>
     <LabelTableOfContentsHint>Centang komponen yang akan dimasukkan ke dalam daftar isi. Komponen tercentang yang bersarang menjadi subjudul.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Judul: {0}. Klik salah satu untuk menemukannya di daftar.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Total</LabelTotals>
     <LabelType>Tipe:</LabelType>
     <LabelUserName>Nama Pengguna:</LabelUserName>
@@ -6046,12 +6062,14 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ButtonNext>&amp;Selanjutnya &gt;</ButtonNext>
     <ColumnsOrder>Permintaan Kolom</ColumnsOrder>
     <Company>Perusahaan</Company>
+    <CountOf>{0} dari {1}</CountOf>
     <CreateDataManually>Buat data secara manual</CreateDataManually>
     <Custom>Pilihan Sendiri</Custom>
     <DataRelation>Hubungan</DataRelation>
     <DataSource>Sumber Data</DataSource>
     <DataSources>Sumber Data</DataSources>
     <DefaultThemes>Tema Pilihan</DefaultThemes>
+    <DetailTable>Detail</DetailTable>
     <EditUserSource>Edit Sumber Pengguna</EditUserSource>
     <Examples>Contoh</Examples>
     <Filters>Saring</Filters>
@@ -6079,6 +6097,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <infoSort>Pilih data yang diurutkan. Anda dapat mengurutkan dengan menggunakan lebih dari satu kolom.</infoSort>
     <infoThemes>Pilih tema untuk laporan anda.</infoThemes>
     <infoTotals>Tambahkan ringkasan informasi ke laporan anda.</infoTotals>
+    <InReport>Dalam Laporan</InReport>
     <Label>Label</Label>
     <LabelCheckAfterSheet>Tidak diperiksa sampai tata letak muat di lembar</LabelCheckAfterSheet>
     <LabelCheckDots>Batang tercetak merata</LabelCheckDots>
@@ -6131,8 +6150,10 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <LabelReadyToPrint>Label: {0}, Lembar: {1}</LabelReadyToPrint>
     <LabelReport>Label Laporan</LabelReport>
     <LabelSettings>Pengaturan label</LabelSettings>
+    <LabelSheetHint>Klik label untuk memeriksanya.</LabelSheetHint>
     <LabelSize>Ukuran:</LabelSize>
     <LabelStartHere>Pencetakan Dimulai di Sini</LabelStartHere>
+    <LabelStartHint>Pilih label pada lembar dan klik "Pencetakan Dimulai di Sini" untuk mulai dari label itu.</LabelStartHint>
     <LabelStartsAt>Mulai di Label {0}</LabelStartsAt>
     <LabelTestPageOutlines>Cetak Garis Tepi Label pada Halaman Uji</LabelTestPageOutlines>
     <LabelTopMargin>Batas Atas:</LabelTopMargin>
@@ -6140,18 +6161,26 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <LabelWidth>Lebar:</LabelWidth>
     <LabelWizard>Wizard Label</LabelWizard>
     <Layout>Tata letak</Layout>
+    <LinkedNote>Setiap baris {1} hanya menampilkan baris {0} miliknya sendiri.</LinkedNote>
+    <LinkSentence>Tampilkan {0} di bawah setiap baris {1}, ditautkan melalui</LinkSentence>
+    <MainTable>Tabel Utama</MainTable>
     <Mapping>Pemetaan</Mapping>
     <MarkAll>Mark &amp;Semua</MarkAll>
     <MasterDetailReport>Laporan Master-Detail</MasterDetailReport>
     <NewUserSource>Sumber Pengguna Baru</NewUserSource>
     <NoFunction>[Tidak ada]</NoFunction>
+    <None>Tidak Ada</None>
+    <NotLinkedNote>Tidak ditautkan: setiap baris {1} menampilkan semua baris {0}.</NotLinkedNote>
+    <NoTotal>Tanpa Total</NoTotal>
     <OpenExistingReport>Buka Laporan yang sudah ada</OpenExistingReport>
     <OpenFrom>Buka Dari {0}</OpenFrom>
+    <OtherColumns>Kolom Lain</OtherColumns>
     <Preview>Pratinjau</Preview>
     <ReportThemes>Tema Laporan</ReportThemes>
     <Reset>&amp;Ulangi</Reset>
     <Results>Hasil</Results>
     <RunWizard>Jalankan Wizard</RunWizard>
+    <SampleData>Data contoh.</SampleData>
     <SearchAllTypes>Cari di semua jenis</SearchAllTypes>
     <SearchTryOtherWords>Coba kata lain atau periksa ejaan.</SearchTryOtherWords>
     <SelectColumns>Pilih Kolom</SelectColumns>
@@ -6160,15 +6189,23 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Sort>Urutkan</Sort>
     <Spreadsheet>Lembar Kerja</Spreadsheet>
     <StandardReport>Laporan Standart</StandardReport>
+    <StepColumnsNote>Pilih kolom dan susun sesuai urutan laporan.</StepColumnsNote>
+    <StepDataNote>Pilih tabel tempat laporan mengambil datanya.</StepDataNote>
+    <StepDesignNote>Beri judul laporan dan pilih tampilannya.</StepDesignNote>
+    <StepRowsNote>Tentukan baris mana yang ditampilkan, cara pengelompokan, dan pengurutannya.</StepRowsNote>
+    <StepTableNote>Pilih tabel tempat laporan mengambil datanya.</StepTableNote>
+    <Suggest>Sarankan</Suggest>
     <SuggestColumnsNote>Memilih kolom yang biasanya dibutuhkan laporan.</SuggestColumnsNote>
     <SuggestedColumns>AI menyarankan {0} dari {1} kolom.</SuggestedColumns>
     <SuggestionFailed>AI tidak dapat menyarankan kolom.</SuggestionFailed>
     <SuggestWithAI>Sarankan dengan AI</SuggestWithAI>
+    <TablesLinked>Cara Tabel Ditautkan</TablesLinked>
     <Themes>tema</Themes>
     <title>Laporan Baru</title>
     <Totals>Total</Totals>
     <UseDemoData>Gunakan Demo Data.</UseDemoData>
     <UsingReportWizard>Gunakan Wizard Laporan</UsingReportWizard>
+    <Where>Di Mana</Where>
     <Wizard>Wizard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>anda belum membuka laporan apapun baru-baru ini. Untuk mencari laporan, mulailah dengan klik pada berkas yang telah tersedia.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

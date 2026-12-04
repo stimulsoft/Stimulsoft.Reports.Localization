@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Galleria</Collection>
     <ConfirmEmailAddress>Conferma il tuo indirizzo Email</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Continuando, accetti i {0} e la {1}.</ContinueAcceptTerms>
     <Create>Crea</Create>
     <CreateError>Errore durante la creazione del report!</CreateError>
     <CreateNewCollection>Crea nuova galleria</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Vista miniature</ToolTipThumbnailMode>
     <ToolTipViewFile>Mostra il file selezionato.</ToolTipViewFile>
     <ToolTipViewReport>Mostra il report selezionato nel visualizzatore.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Troppi codici errati. Accedi di nuovo!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Codice di verifica</TwoFactorCode>
+    <TwoFactorEnterTheCode>Inserisci il codice a sei cifre dell'app di autenticazione.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Oppure inserisci questa chiave manualmente:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Scansiona questo codice QR con un'app di autenticazione, ad esempio Google Authenticator o Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verifica</Verify>
     <WeDidntFindAnything>Non abbiamo trovato nulla da mostrare qui.</WeDidntFindAnything>
     <WindowDescriptionDelete>Sei sicuro di voler eliminare gli elementi selezionati?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Gli elementi selezionati saranno ripristinati dal Cestino.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nuovo Utente</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Modifica parametro utente</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nuovo parametro utente</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verifica</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Modifica Workspace</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nuova area di lavoro</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Crea Report Vuoto</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Attenzione! Questa funzione converte l'origine dati in {0}. Per recuperare correttamente i dati, tutti i nomi di tabelle e colonne devono corrispondere. Le query non saranno convertite. Vuoi procedere?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Si desidera davvero eliminare la colonna selezionata '{0}'? La colonna e tutti i suoi dati verranno eliminati definitivamente e non potranno essere recuperati.</DeleteColumnPermanently>
     <DoNotShowAgain>Non mostrare più</DoNotShowAgain>
+    <ImportCrystalReports>Per importare i modelli Crystal Reports, compila ed esegui il nostro progetto di esempio da GitHub. Il progetto legge i modelli con le librerie Crystal Reports installate sul computer e li converte in report Stimulsoft.{0}{0}Aprire la pagina del progetto di esempio?</ImportCrystalReports>
     <ImportNotComplete>L'importazione non è completata</ImportNotComplete>
     <ImportNotCompleteStop>Il processo di importazione dei dati non è ancora completato. Si desidera interromperlo?</ImportNotCompleteStop>
     <LatexFormat>Il formato LaTeX viene utilizzato per visualizzare formule matematiche.</LatexFormat>
@@ -3794,6 +3803,11 @@
     <StiNestedFactorHigh>Alto</StiNestedFactorHigh>
     <StiNestedFactorLow>Basso</StiNestedFactorLow>
     <StiNestedFactorNormal>Normale</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circolare</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concentrico</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Forze</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Griglia</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Gerarchico</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Passo Doppio</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Passo Singolo</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Aggiungi intervallo</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5589,6 +5603,7 @@
     <HideUnlistedExportsInTheViewer>Nascondi esportazioni non elencate nel visualizzatore</HideUnlistedExportsInTheViewer>
     <History>Cronologia</History>
     <IfEmpty>Se {0} è vuoto</IfEmpty>
+    <ImportDropFilesHint>Trascina qui i file {0} o sceglili</ImportDropFilesHint>
     <ImportDropHint>Trascina qui un file {0} o {1}, oppure scegline uno</ImportDropHint>
     <Infographics>Infografiche</Infographics>
     <InfoMessage>{0} - {1} trovato.</InfoMessage>
@@ -5621,6 +5636,7 @@
     <LabelQueryTimeout>Timeout query:</LabelQueryTimeout>
     <LabelSystemVariable>Variabile di sistema:</LabelSystemVariable>
     <LabelTableOfContentsHint>Seleziona i componenti da includere nell'indice. I componenti selezionati annidati diventano intestazioni secondarie.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Intestazioni: {0}. Fai clic su una per trovarla nell'elenco.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totali</LabelTotals>
     <LabelType>Tipo:</LabelType>
     <LabelUserName>Nome Utente:</LabelUserName>
@@ -6047,12 +6063,14 @@
     <ButtonNext>Avanti &gt;</ButtonNext>
     <ColumnsOrder>Ordine delle colonne</ColumnsOrder>
     <Company>Azienda</Company>
+    <CountOf>{0} di {1}</CountOf>
     <CreateDataManually>Crea dati manualmente</CreateDataManually>
     <Custom>Personalizzato</Custom>
     <DataRelation>Relazione</DataRelation>
     <DataSource>Origine dati</DataSource>
     <DataSources>Fonti Dati</DataSources>
     <DefaultThemes>Tema di Default</DefaultThemes>
+    <DetailTable>Dettaglio</DetailTable>
     <EditUserSource>Modifica origine utente</EditUserSource>
     <Examples>Esempi</Examples>
     <Filters>Filtri</Filters>
@@ -6080,6 +6098,7 @@
     <infoSort>Imposta l'ordinamento dei dati. Puoi ordinare su più colonne.</infoSort>
     <infoThemes>Seleziona il tema per il report.</infoThemes>
     <infoTotals>Aggiungi informazioni riepilogative al tuo report.</infoTotals>
+    <InReport>Nel report</InReport>
     <Label>Etichetta</Label>
     <LabelCheckAfterSheet>Non verificato finché il foglio non è adatto</LabelCheckAfterSheet>
     <LabelCheckDots>Le barre si stampano uniformi</LabelCheckDots>
@@ -6132,8 +6151,10 @@
     <LabelReadyToPrint>Etichette: {0}, fogli: {1}</LabelReadyToPrint>
     <LabelReport>Report a etichette</LabelReport>
     <LabelSettings>Impostazioni etichetta</LabelSettings>
+    <LabelSheetHint>Fai clic su un'etichetta per esaminarla.</LabelSheetHint>
     <LabelSize>Dimensione:</LabelSize>
     <LabelStartHere>La stampa inizia qui</LabelStartHere>
+    <LabelStartHint>Seleziona un'etichetta sul foglio e fai clic su "La stampa inizia qui" per iniziare da essa.</LabelStartHint>
     <LabelStartsAt>Inizia dall'etichetta {0}</LabelStartsAt>
     <LabelTestPageOutlines>Contorni etichette sulla pagina di prova</LabelTestPageOutlines>
     <LabelTopMargin>Margine Superiore:</LabelTopMargin>
@@ -6141,18 +6162,26 @@
     <LabelWidth>Larghezza:</LabelWidth>
     <LabelWizard>Wizard etichette</LabelWizard>
     <Layout>Layout</Layout>
+    <LinkedNote>Ogni riga di {1} mostra solo le proprie righe di {0}.</LinkedNote>
+    <LinkSentence>Mostra {0} sotto ogni riga di {1}, collegato tramite</LinkSentence>
+    <MainTable>Tabella principale</MainTable>
     <Mapping>Associazione</Mapping>
     <MarkAll>Segna tutti</MarkAll>
     <MasterDetailReport>Report Principale-Dettaglio</MasterDetailReport>
     <NewUserSource>Nuova origine utente</NewUserSource>
     <NoFunction>[Nessuna]</NoFunction>
+    <None>Nessuna</None>
+    <NotLinkedNote>Non collegato: ogni riga di {1} mostra tutte le righe di {0}.</NotLinkedNote>
+    <NoTotal>Nessun totale</NoTotal>
     <OpenExistingReport>Apri Report Esistente</OpenExistingReport>
     <OpenFrom>Apri da {0}</OpenFrom>
+    <OtherColumns>Altre colonne</OtherColumns>
     <Preview>Anteprima</Preview>
     <ReportThemes>Temi del Report</ReportThemes>
     <Reset>Reimposta</Reset>
     <Results>Risultati</Results>
     <RunWizard>Esegui procedura guidata</RunWizard>
+    <SampleData>Dati di esempio.</SampleData>
     <SearchAllTypes>Cerca in tutti i tipi</SearchAllTypes>
     <SearchTryOtherWords>Prova altre parole o controlla l'ortografia.</SearchTryOtherWords>
     <SelectColumns>Selezione colonne</SelectColumns>
@@ -6161,15 +6190,23 @@
     <Sort>Ordina</Sort>
     <Spreadsheet>Foglio di calcolo</Spreadsheet>
     <StandardReport>Report Standard </StandardReport>
+    <StepColumnsNote>Scegli le colonne e mettile nell'ordine del report.</StepColumnsNote>
+    <StepDataNote>Scegli le tabelle da cui il report prende i dati.</StepDataNote>
+    <StepDesignNote>Dai un titolo al report e scegli il suo aspetto.</StepDesignNote>
+    <StepRowsNote>Decidi quali righe mostrare e come raggrupparle e ordinarle.</StepRowsNote>
+    <StepTableNote>Scegli la tabella da cui il report prende i dati.</StepTableNote>
+    <Suggest>Suggerisci</Suggest>
     <SuggestColumnsNote>Sceglie le colonne di cui un report ha solitamente bisogno.</SuggestColumnsNote>
     <SuggestedColumns>L'IA ha suggerito {0} colonne su {1}.</SuggestedColumns>
     <SuggestionFailed>L'IA non è riuscita a suggerire le colonne.</SuggestionFailed>
     <SuggestWithAI>Suggerisci con l'IA</SuggestWithAI>
+    <TablesLinked>Come sono collegate le tabelle</TablesLinked>
     <Themes>Temi</Themes>
     <title>Nuovo report</title>
     <Totals>Totali</Totals>
     <UseDemoData>Usa dati demo</UseDemoData>
     <UsingReportWizard>Usando Report Wizard</UsingReportWizard>
+    <Where>Dove</Where>
     <Wizard>Wizard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Non hai aperto nessun report di recente. Per cercare un report, inizia facendo clic su Apri file esistente.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

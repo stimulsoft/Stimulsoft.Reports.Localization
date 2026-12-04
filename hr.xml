@@ -445,6 +445,7 @@
     <Cloud>Oblak</Cloud>
     <Collection>Kolekcija</Collection>
     <ConfirmEmailAddress>Potvrdite svoju Email adresu</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Nastavkom prihvaćate {0} i {1}.</ContinueAcceptTerms>
     <Create>Kreiraj</Create>
     <CreateError>Greška prilikom kreiranja izvještaja!</CreateError>
     <CreateNewCollection>Kreiraj novu kolekciju</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Prikaz rešetke</ToolTipThumbnailMode>
     <ToolTipViewFile>Prikaži odabranu datoteku.</ToolTipViewFile>
     <ToolTipViewReport>Prikaži odabrani izvještaj u pregledniku.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Previše netočnih kodova. Ponovno se prijavite!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Kontrolni kod</TwoFactorCode>
+    <TwoFactorEnterTheCode>Unesite šesteroznamenkasti kod iz aplikacije za autentifikaciju.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Ili ručno unesite ovaj ključ:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Skenirajte ovaj QR kod aplikacijom za autentifikaciju, na primjer Google Authenticator ili Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Potvrdi</Verify>
     <WeDidntFindAnything>Nismo našli ništa za prikazati.</WeDidntFindAnything>
     <WindowDescriptionDelete>Jeste li sigurni da želite obrisati odabrane stavke?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Odabrane stavke biti će uklonjene iz koša za smeće.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Novi korisnik</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Izmijeni korisnički parametar</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Novi korisnički parametar</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Provjera</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Izmijeni radni prostor</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Novi radni prostor</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Kreiraj prazan izvještaj</WizardBlankReportDescription>
@@ -2808,6 +2816,7 @@
     <DatabaseTypeChangeWarning>Oprezno! Ova funkcija pretvara izvor podataka u {0}. Da bi uspješno dohvatili podatke, svi nazivi tablica i kolona moraju odgovarati. Upiti neće biti konvertirani. Želite li nastaviti?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Jeste li sigurni da želite izbrisati odabrani stupac '{0}'? Stupac i svi njegovi podaci bit će trajno izbrisani i ne mogu se vratiti.</DeleteColumnPermanently>
     <DoNotShowAgain>Ne prikazuj ponovno</DoNotShowAgain>
+    <ImportCrystalReports>Za uvoz predložaka Crystal Reports izgradite i pokrenite naš primjer projekta s GitHuba. Projekt čita predloške pomoću biblioteka Crystal Reports instaliranih na vašem računalu i pretvara ih u Stimulsoft izvještaje.{0}{0}Želite li otvoriti stranicu primjera projekta?</ImportCrystalReports>
     <ImportNotComplete>Uvoz nije dovršen</ImportNotComplete>
     <ImportNotCompleteStop>Postupak uvoza podataka još nije dovršen. Želite li ga zaustaviti?</ImportNotCompleteStop>
     <LatexFormat>LaTeX format se koristi za prikaz matematičkih formula</LatexFormat>
@@ -3816,6 +3825,11 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <StiNestedFactorHigh>Visoko</StiNestedFactorHigh>
     <StiNestedFactorLow>Nisko</StiNestedFactorLow>
     <StiNestedFactorNormal>Normalno</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Kružno</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Koncentrično</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Sila</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Mreža</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hijerarhijski</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dvostruki prolaz</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Jednostruki prolaz</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Dodaj raspon</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5615,6 +5629,7 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <HideUnlistedExportsInTheViewer>Sakrij neizlistane export-e u Viewer-u</HideUnlistedExportsInTheViewer>
     <History>Povijest</History>
     <IfEmpty>Ako je {0} prazno</IfEmpty>
+    <ImportDropFilesHint>Ispustite ovdje datoteke {0} ili ih odaberite</ImportDropFilesHint>
     <ImportDropHint>Ispustite ovdje {0} ili {1} datoteku ili je odaberite</ImportDropHint>
     <Infographics>Infografike</Infographics>
     <InfoMessage>{0} - {1} nađeno.</InfoMessage>
@@ -5648,6 +5663,7 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <LabelQueryTimeout>Timeout upita:</LabelQueryTimeout>
     <LabelSystemVariable>Sistemska varijabla:</LabelSystemVariable>
     <LabelTableOfContentsHint>Označite komponente koje treba uključiti u sadržaj. Ugniježđene označene komponente postaju podnaslovi.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Naslovi: {0}. Kliknite naslov da ga pronađete na popisu.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totali</LabelTotals>
     <LabelType>Vrsta:</LabelType>
     <LabelUserName>Korisničko ime:</LabelUserName>
@@ -6076,12 +6092,14 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <ButtonNext>&amp;Naprijed &gt;</ButtonNext>
     <ColumnsOrder>Redoslijed stupaca</ColumnsOrder>
     <Company>Tvrtka</Company>
+    <CountOf>{0} od {1}</CountOf>
     <CreateDataManually>Ručno kreiraj podatke</CreateDataManually>
     <Custom>Prilagođeno</Custom>
     <DataRelation>Relacija</DataRelation>
     <DataSource>Izvor podataka</DataSource>
     <DataSources>Izvori podataka</DataSources>
     <DefaultThemes>Zadane teme</DefaultThemes>
+    <DetailTable>Detalji</DetailTable>
     <EditUserSource>Uredi korisnički izvor</EditUserSource>
     <Examples>Primjeri</Examples>
     <Filters>Filteri</Filters>
@@ -6109,6 +6127,7 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <infoSort>Postavite sortiranje podataka. Možete odjednom sortirati po više stupaca.</infoSort>
     <infoThemes>Odaberite temu za vaš izvještaj.</infoThemes>
     <infoTotals>Dodajte informacije sažetka vašem izvještaju.</infoTotals>
+    <InReport>U izvještaju</InReport>
     <Label>Labela</Label>
     <LabelCheckAfterSheet>Nije provjereno dok raspored ne stane na list</LabelCheckAfterSheet>
     <LabelCheckDots>Crtice se ispisuju ravnomjerno</LabelCheckDots>
@@ -6161,8 +6180,10 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <LabelReadyToPrint>Labele: {0}, listovi: {1}</LabelReadyToPrint>
     <LabelReport>Labela izvještaja</LabelReport>
     <LabelSettings>Postavke labela</LabelSettings>
+    <LabelSheetHint>Kliknite naljepnicu da je pregledate.</LabelSheetHint>
     <LabelSize>Veličina:</LabelSize>
     <LabelStartHere>Ispis počinje ovdje</LabelStartHere>
+    <LabelStartHint>Odaberite naljepnicu na listu i kliknite „Ispis počinje ovdje” da biste počeli od nje.</LabelStartHint>
     <LabelStartsAt>Počinje od naljepnice {0}</LabelStartsAt>
     <LabelTestPageOutlines>Ispiši obrise labela na probnoj stranici</LabelTestPageOutlines>
     <LabelTopMargin>Gornja margina:</LabelTopMargin>
@@ -6170,18 +6191,26 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <LabelWidth>Širina:</LabelWidth>
     <LabelWizard>Čarobnjak za naljepnice</LabelWizard>
     <Layout>Izgled</Layout>
+    <LinkedNote>Svaki redak {1} prikazuje samo svoje retke {0}.</LinkedNote>
+    <LinkSentence>Prikaži {0} ispod svakog retka {1}, povezano preko</LinkSentence>
+    <MainTable>Glavna tablica</MainTable>
     <Mapping>Mapiranje</Mapping>
     <MarkAll>Označi &amp;sve</MarkAll>
     <MasterDetailReport>Master-Detail izvještaj</MasterDetailReport>
     <NewUserSource>Novi korisnički izvor</NewUserSource>
     <NoFunction>[Ništa]</NoFunction>
+    <None>Ništa</None>
+    <NotLinkedNote>Nije povezano: svaki redak {1} prikazuje sve retke {0}.</NotLinkedNote>
+    <NoTotal>Bez zbroja</NoTotal>
     <OpenExistingReport>Otvori postojeći izvještaj</OpenExistingReport>
     <OpenFrom>Otvori od {0}</OpenFrom>
+    <OtherColumns>Ostali stupci</OtherColumns>
     <Preview>Predpregled</Preview>
     <ReportThemes>Teme izvještaja</ReportThemes>
     <Reset>&amp;Poništi</Reset>
     <Results>Rezultati</Results>
     <RunWizard>Pokreni Čarobnjaka</RunWizard>
+    <SampleData>Primjer podataka.</SampleData>
     <SearchAllTypes>Pretraži sve vrste</SearchAllTypes>
     <SearchTryOtherWords>Pokušajte s drugim riječima ili provjerite pravopis.</SearchTryOtherWords>
     <SelectColumns>Odaberi stupce</SelectColumns>
@@ -6190,15 +6219,23 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <Sort>Sortiraj</Sort>
     <Spreadsheet>Proračunska tablica</Spreadsheet>
     <StandardReport>Standardni izvještaj</StandardReport>
+    <StepColumnsNote>Odaberite stupce i poredajte ih redoslijedom izvještaja.</StepColumnsNote>
+    <StepDataNote>Odaberite tablice iz kojih izvještaj uzima podatke.</StepDataNote>
+    <StepDesignNote>Dajte izvještaju naslov i odaberite njegov izgled.</StepDesignNote>
+    <StepRowsNote>Odlučite koji se retci prikazuju, kako se grupiraju i sortiraju.</StepRowsNote>
+    <StepTableNote>Odaberite tablicu iz koje izvještaj uzima podatke.</StepTableNote>
+    <Suggest>Predloži</Suggest>
     <SuggestColumnsNote>Odabire stupce koji su izvješću obično potrebni.</SuggestColumnsNote>
     <SuggestedColumns>AI je predložio {0} od {1} stupaca.</SuggestedColumns>
     <SuggestionFailed>AI nije mogao predložiti stupce.</SuggestionFailed>
     <SuggestWithAI>Predloži pomoću AI-ja</SuggestWithAI>
+    <TablesLinked>Kako su tablice povezane</TablesLinked>
     <Themes>Teme</Themes>
     <title>Novi izvještaj</title>
     <Totals>Totali</Totals>
     <UseDemoData>Koristi demo podatke</UseDemoData>
     <UsingReportWizard>Koristeći čarobnjak izvještaja</UsingReportWizard>
+    <Where>Gdje</Where>
     <Wizard>Čarobnjak</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Niste otvarali izvještaje u zadnje vrijeme. Kako bi potražili izvještaj, počnite tako što ćete kliknuti na Otvori postojeću datoteku.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

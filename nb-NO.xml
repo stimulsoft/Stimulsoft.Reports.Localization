@@ -445,6 +445,7 @@
     <Cloud>Sky</Cloud>
     <Collection>Samling</Collection>
     <ConfirmEmailAddress>Bekreft e-postadressen din</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Ved å fortsette godtar du {0} og {1}.</ContinueAcceptTerms>
     <Create>Lag</Create>
     <CreateError>Feil ved lagring av rapport!</CreateError>
     <CreateNewCollection>Lag ny samling</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Miniatyrbildevisning</ToolTipThumbnailMode>
     <ToolTipViewFile>Vis den valgte filen.</ToolTipViewFile>
     <ToolTipViewReport>Vis den valgte rapporten i visningsprogrammet.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>For mange feil koder. Logg på igjen!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Bekreftelseskode</TwoFactorCode>
+    <TwoFactorEnterTheCode>Skriv inn den sekssifrede koden fra autentiseringsappen.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Eller skriv inn denne nøkkelen manuelt:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Skann denne QR-koden med en autentiseringsapp, for eksempel Google Authenticator eller Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Bekreft</Verify>
     <WeDidntFindAnything>Vi fant ingenting å vise her.</WeDidntFindAnything>
     <WindowDescriptionDelete>Er du sikker på at du vil slette de valgte elementene?</WindowDescriptionDelete>
     <WindowDescriptionRecover>De valgte elementene vil bli gjenopprettet fra papirkurven.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Ny bruker</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Rediger brukerparameter</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Ny brukerparameter</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Bekreftelse</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Rediger arbeidsområde</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nytt arbeidsområde</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Lag en blank rapport</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Vær forsiktig! Denne funksjonen konverterer datakilden til {0}. For å hente data må alle tabell- og kolonnenavn samsvare. Spørringer konverteres ikke. Vil du fortsette?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Er du sikker på at du vil slette den valgte kolonnen '{0}'? Kolonnen og alle dataene i den slettes permanent og kan ikke gjenopprettes.</DeleteColumnPermanently>
     <DoNotShowAgain>Ikke vis igjen</DoNotShowAgain>
+    <ImportCrystalReports>For å importere Crystal Reports-maler bygger og kjører du eksempelprosjektet vårt fra GitHub. Prosjektet leser malene med Crystal Reports-bibliotekene som er installert på datamaskinen, og konverterer dem til Stimulsoft-rapporter.{0}{0}Vil du åpne siden for eksempelprosjektet?</ImportCrystalReports>
     <ImportNotComplete>Importen er ikke fullført</ImportNotComplete>
     <ImportNotCompleteStop>Dataimporten er ikke fullført ennå. Vil du stoppe den?</ImportNotCompleteStop>
     <LatexFormat>LaTeX-format brukes til å vise matematiske formler.</LatexFormat>
@@ -3791,6 +3800,11 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <StiNestedFactorHigh>Høy</StiNestedFactorHigh>
     <StiNestedFactorLow>Lav</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Sirkulær</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Konsentrisk</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Kraftbasert</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Rutenett</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarkisk</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dobbelpassering</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Enkelpassering</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Legg til område</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5586,6 +5600,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <HideUnlistedExportsInTheViewer>Skjul ikke-listede eksporter i visningen</HideUnlistedExportsInTheViewer>
     <History>Historie</History>
     <IfEmpty>Hvis {0} er tom</IfEmpty>
+    <ImportDropFilesHint>Slipp {0}-filer her, eller velg dem</ImportDropFilesHint>
     <ImportDropHint>Slipp en {0}- eller {1}-fil her, eller velg en</ImportDropHint>
     <Infographics>Informasjonsgrafikk</Infographics>
     <InfoMessage>{0} - {1} funnet.</InfoMessage>
@@ -5618,6 +5633,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <LabelQueryTimeout>Tidsavbrudd for spørring:</LabelQueryTimeout>
     <LabelSystemVariable>Systemvariabel:</LabelSystemVariable>
     <LabelTableOfContentsHint>Merk komponentene som skal tas med i innholdsfortegnelsen. Nestede merkede komponenter blir underoverskrifter.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Overskrifter: {0}. Klikk på en for å finne den i listen.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totalt</LabelTotals>
     <LabelType>Type:</LabelType>
     <LabelUserName>Brukernavn:</LabelUserName>
@@ -6044,12 +6060,14 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ButtonNext>&amp;Neste&gt;</ButtonNext>
     <ColumnsOrder>Kolonnerekkefølge</ColumnsOrder>
     <Company>Firma</Company>
+    <CountOf>{0} av {1}</CountOf>
     <CreateDataManually>Opprett data manuelt</CreateDataManually>
     <Custom>Egendefinert</Custom>
     <DataRelation>Relasjon</DataRelation>
     <DataSource>Datakilde</DataSource>
     <DataSources>Datakilder</DataSources>
     <DefaultThemes>Standardtemaer</DefaultThemes>
+    <DetailTable>Detalj</DetailTable>
     <EditUserSource>Rediger brukerkilden</EditUserSource>
     <Examples>Eksempler</Examples>
     <Filters>Filtre</Filters>
@@ -6077,6 +6095,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <infoSort>Angi sortering av data. Du kan sortere umiddelbart på flere kolonner.</infoSort>
     <infoThemes>Velg tema for din rapport.</infoThemes>
     <infoTotals>Legg til oppsummering til din rapport.</infoTotals>
+    <InReport>I rapporten</InReport>
     <Label>Etikett</Label>
     <LabelCheckAfterSheet>Ikke kontrollert før oppsettet får plass på arket</LabelCheckAfterSheet>
     <LabelCheckDots>Strekene skrives ut jevnt</LabelCheckDots>
@@ -6129,8 +6148,10 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <LabelReadyToPrint>Etiketter: {0}, ark: {1}</LabelReadyToPrint>
     <LabelReport>Etikettrapport</LabelReport>
     <LabelSettings>Etikettinstillinger</LabelSettings>
+    <LabelSheetHint>Klikk på en etikett for å se nærmere på den.</LabelSheetHint>
     <LabelSize>Størrelse:</LabelSize>
     <LabelStartHere>Utskriften starter her</LabelStartHere>
+    <LabelStartHint>Velg en etikett på arket og klikk på «Utskriften starter her» for å starte fra den.</LabelStartHint>
     <LabelStartsAt>Starter ved etikett {0}</LabelStartsAt>
     <LabelTestPageOutlines>Skriv ut etikettkonturer på testsiden</LabelTestPageOutlines>
     <LabelTopMargin>Øvre margin:</LabelTopMargin>
@@ -6138,18 +6159,26 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <LabelWidth>Bredde:</LabelWidth>
     <LabelWizard>Etikettveiviser</LabelWizard>
     <Layout>Utforming</Layout>
+    <LinkedNote>Hver rad i {1} viser bare sine egne rader i {0}.</LinkedNote>
+    <LinkSentence>Vis {0} under hver rad i {1}, koblet via</LinkSentence>
+    <MainTable>Hovedtabell</MainTable>
     <Mapping>Tilordning</Mapping>
     <MarkAll>Marker &amp;alle</MarkAll>
     <MasterDetailReport>Master-Detail rapport</MasterDetailReport>
     <NewUserSource>Ny brukerkilde</NewUserSource>
     <NoFunction>[Ingen]</NoFunction>
+    <None>Ingen</None>
+    <NotLinkedNote>Ikke koblet: hver rad i {1} viser alle rader i {0}.</NotLinkedNote>
+    <NoTotal>Ingen sum</NoTotal>
     <OpenExistingReport>Åpne eksisterende rapport</OpenExistingReport>
     <OpenFrom>Åpne fra {0}</OpenFrom>
+    <OtherColumns>Andre kolonner</OtherColumns>
     <Preview>Forhåndsvisning</Preview>
     <ReportThemes>Rapporttemaer</ReportThemes>
     <Reset>&amp;Omstart</Reset>
     <Results>Resultater</Results>
     <RunWizard>Kjør veiviser</RunWizard>
+    <SampleData>Eksempeldata.</SampleData>
     <SearchAllTypes>Søk i alle typer</SearchAllTypes>
     <SearchTryOtherWords>Prøv andre ord eller kontroller stavemåten.</SearchTryOtherWords>
     <SelectColumns>Velg kolonner</SelectColumns>
@@ -6158,15 +6187,23 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Sort>Sortering</Sort>
     <Spreadsheet>Regneark</Spreadsheet>
     <StandardReport>Standardrapport</StandardReport>
+    <StepColumnsNote>Velg kolonnene og ordne dem i rapportens rekkefølge.</StepColumnsNote>
+    <StepDataNote>Velg tabellene rapporten henter dataene fra.</StepDataNote>
+    <StepDesignNote>Gi rapporten en tittel og velg utseendet.</StepDesignNote>
+    <StepRowsNote>Bestem hvilke rader som vises, og hvordan de grupperes og sorteres.</StepRowsNote>
+    <StepTableNote>Velg tabellen rapporten henter dataene fra.</StepTableNote>
+    <Suggest>Foreslå</Suggest>
     <SuggestColumnsNote>Velger kolonnene en rapport vanligvis trenger.</SuggestColumnsNote>
     <SuggestedColumns>AI foreslo {0} av {1} kolonner.</SuggestedColumns>
     <SuggestionFailed>AI kunne ikke foreslå kolonner.</SuggestionFailed>
     <SuggestWithAI>Foreslå med AI</SuggestWithAI>
+    <TablesLinked>Hvordan tabellene er koblet</TablesLinked>
     <Themes>Temaer</Themes>
     <title>Ny rapport</title>
     <Totals>Totalt</Totals>
     <UseDemoData>Bruk demodata</UseDemoData>
     <UsingReportWizard>Bruk rapportveiviser</UsingReportWizard>
+    <Where>Der</Where>
     <Wizard>Veiviser</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Du har ikke åpnet noen rapport nylig. For å se etter en rapport, start med å klikke på Åpne eksisterende fil.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Collection</Collection>
     <ConfirmEmailAddress>Confirmez votre adresse e-mail</ConfirmEmailAddress>
+    <ContinueAcceptTerms>En continuant, vous acceptez les {0} et la {1}.</ContinueAcceptTerms>
     <Create>Créer</Create>
     <CreateError>Erreur pendant la création du rapport!</CreateError>
     <CreateNewCollection>Créer une nouvelle collection</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Vue grille</ToolTipThumbnailMode>
     <ToolTipViewFile>Afficher le fichier sélectionné.</ToolTipViewFile>
     <ToolTipViewReport>Afficher le rapport sélectionné dans le visualiseur.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Trop de codes incorrects. Veuillez vous reconnecter !</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Code de vérification</TwoFactorCode>
+    <TwoFactorEnterTheCode>Saisissez le code à six chiffres de votre application d'authentification.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Ou saisissez cette clé manuellement :</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Scannez ce code QR avec une application d'authentification, par exemple Google Authenticator ou Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Vérifier</Verify>
     <WeDidntFindAnything>Rien à afficher.</WeDidntFindAnything>
     <WindowDescriptionDelete>Etes-vous sûr de vouloir supprimer les éléments sélectionnés?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Les éléments sélectionnés vont être récupérés depuis la corbeille.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nouvel utilisateur</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Modifier le paramètre utilisateur</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nouveau paramètre utilisateur</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Vérification</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Modifier l'espace de travail</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nouvel espace de travail</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Créer un rapport vide</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Attention ! Cette fonction convertit la source de données en {0}. Pour récupérer les données avec succès, tous les noms de tables et de colonnes doivent correspondre. Les requêtes ne seront pas converties. Voulez-vous continuer ?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Voulez-vous vraiment supprimer la colonne sélectionnée '{0}' ? La colonne et toutes ses données seront définitivement supprimées et ne pourront pas être récupérées.</DeleteColumnPermanently>
     <DoNotShowAgain>Ne plus me demander</DoNotShowAgain>
+    <ImportCrystalReports>Pour importer des modèles Crystal Reports, compilez et exécutez notre projet d'exemple depuis GitHub. Le projet lit les modèles avec les bibliothèques Crystal Reports installées sur votre ordinateur et les convertit en rapports Stimulsoft.{0}{0}Voulez-vous ouvrir la page du projet d'exemple ?</ImportCrystalReports>
     <ImportNotComplete>L'importation n'est pas terminée</ImportNotComplete>
     <ImportNotCompleteStop>Le processus d'importation des données n'est pas encore terminé. Voulez-vous l'arrêter ?</ImportNotCompleteStop>
     <LatexFormat>Le format LaTeX est utilisé pour afficher des formules mathématiques.</LatexFormat>
@@ -3792,6 +3801,11 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <StiNestedFactorHigh>Haut</StiNestedFactorHigh>
     <StiNestedFactorLow>Bas</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Circulaire</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Concentrique</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Force</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Grille</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hiérarchique</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Double Passe</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Simple Passe</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Ajouter une plage</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5587,6 +5601,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <HideUnlistedExportsInTheViewer>Masquer les exports non listés dans le visualiseur</HideUnlistedExportsInTheViewer>
     <History>Historique</History>
     <IfEmpty>Si {0} est vide</IfEmpty>
+    <ImportDropFilesHint>Déposez ici des fichiers {0} ou choisissez-les</ImportDropFilesHint>
     <ImportDropHint>Déposez ici un fichier {0} ou {1}, ou choisissez-en un</ImportDropHint>
     <Infographics>Infographiques</Infographics>
     <InfoMessage>{0} - {1} trouvé.</InfoMessage>
@@ -5619,6 +5634,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <LabelQueryTimeout>Délai d'attente de la requête:</LabelQueryTimeout>
     <LabelSystemVariable>Variable système :</LabelSystemVariable>
     <LabelTableOfContentsHint>Cochez les composants à inclure dans la table des matières. Les composants cochés imbriqués deviennent des sous-titres.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Titres : {0}. Cliquez sur un titre pour le trouver dans la liste.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Totaux</LabelTotals>
     <LabelType>Type :</LabelType>
     <LabelUserName>Utilisateur:</LabelUserName>
@@ -6045,12 +6061,14 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ButtonNext>Suivant &gt;</ButtonNext>
     <ColumnsOrder>Ordre des colonnes</ColumnsOrder>
     <Company>Société</Company>
+    <CountOf>{0} sur {1}</CountOf>
     <CreateDataManually>Créer des données manuellement</CreateDataManually>
     <Custom>Personnalisé</Custom>
     <DataRelation>Relation</DataRelation>
     <DataSource>Source de données</DataSource>
     <DataSources>Sources de données</DataSources>
     <DefaultThemes>Thèmes par défaut</DefaultThemes>
+    <DetailTable>Détail</DetailTable>
     <EditUserSource>Modifier la source utilisateur</EditUserSource>
     <Examples>Exemples</Examples>
     <Filters>Filtres</Filters>
@@ -6078,6 +6096,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <infoSort>Définissez le tri des données. Le tri est possible sur plusieurs colonnes.</infoSort>
     <infoThemes>Sélectionnez un thème pour votre rapport.</infoThemes>
     <infoTotals>Ajoutez un résumé au rapport.</infoTotals>
+    <InReport>Dans le rapport</InReport>
     <Label>Étiquette</Label>
     <LabelCheckAfterSheet>Non vérifié tant que la planche ne convient pas</LabelCheckAfterSheet>
     <LabelCheckDots>Les barres s'impriment régulièrement</LabelCheckDots>
@@ -6130,8 +6149,10 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <LabelReadyToPrint>Étiquettes : {0}, planches : {1}</LabelReadyToPrint>
     <LabelReport>Rapport</LabelReport>
     <LabelSettings>Paramètres</LabelSettings>
+    <LabelSheetHint>Cliquez sur une étiquette pour l'inspecter.</LabelSheetHint>
     <LabelSize>Taille:</LabelSize>
     <LabelStartHere>L'impression commence ici</LabelStartHere>
+    <LabelStartHint>Sélectionnez une étiquette sur la feuille et cliquez sur « L'impression commence ici » pour commencer à partir d'elle.</LabelStartHint>
     <LabelStartsAt>Commence à l'étiquette {0}</LabelStartsAt>
     <LabelTestPageOutlines>Contours des étiquettes sur la page de test</LabelTestPageOutlines>
     <LabelTopMargin>Marge du haut:</LabelTopMargin>
@@ -6139,18 +6160,26 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <LabelWidth>Largeur:</LabelWidth>
     <LabelWizard>Assistant d'étiquettes</LabelWizard>
     <Layout>Mise en page</Layout>
+    <LinkedNote>Chaque ligne de {1} n'affiche que ses propres lignes de {0}.</LinkedNote>
+    <LinkSentence>Afficher {0} sous chaque ligne de {1}, lié par</LinkSentence>
+    <MainTable>Table principale</MainTable>
     <Mapping>Mappage</Mapping>
     <MarkAll>Marquer tout</MarkAll>
     <MasterDetailReport>Rapport Maître/Détails</MasterDetailReport>
     <NewUserSource>Nouvelle source utilisateur</NewUserSource>
     <NoFunction>[Aucun]</NoFunction>
+    <None>Aucune</None>
+    <NotLinkedNote>Non lié : chaque ligne de {1} affiche toutes les lignes de {0}.</NotLinkedNote>
+    <NoTotal>Aucun total</NoTotal>
     <OpenExistingReport>Ouvrir un rapport existant</OpenExistingReport>
     <OpenFrom>Ouvrir depuis {0}</OpenFrom>
+    <OtherColumns>Autres colonnes</OtherColumns>
     <Preview>Prévisualisation</Preview>
     <ReportThemes>Thèmes du rapport</ReportThemes>
     <Reset>Réinitialiser</Reset>
     <Results>Resultats</Results>
     <RunWizard>Exécuter l'assistant</RunWizard>
+    <SampleData>Données d'exemple.</SampleData>
     <SearchAllTypes>Rechercher dans tous les types</SearchAllTypes>
     <SearchTryOtherWords>Essayez d'autres mots ou vérifiez l'orthographe.</SearchTryOtherWords>
     <SelectColumns>Sélection des colonnes</SelectColumns>
@@ -6159,15 +6188,23 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Sort>Tri</Sort>
     <Spreadsheet>Feuille de calcul</Spreadsheet>
     <StandardReport>Rapport standard</StandardReport>
+    <StepColumnsNote>Choisissez les colonnes et placez-les dans l'ordre du rapport.</StepColumnsNote>
+    <StepDataNote>Choisissez les tables dont le rapport tire ses données.</StepDataNote>
+    <StepDesignNote>Donnez un titre au rapport et choisissez son apparence.</StepDesignNote>
+    <StepRowsNote>Décidez quelles lignes sont affichées, comment elles sont groupées et triées.</StepRowsNote>
+    <StepTableNote>Choisissez la table dont le rapport tire ses données.</StepTableNote>
+    <Suggest>Suggérer</Suggest>
     <SuggestColumnsNote>Choisit les colonnes dont un rapport a généralement besoin.</SuggestColumnsNote>
     <SuggestedColumns>L'IA a suggéré {0} colonnes sur {1}.</SuggestedColumns>
     <SuggestionFailed>L'IA n'a pas pu suggérer de colonnes.</SuggestionFailed>
     <SuggestWithAI>Suggérer avec l'IA</SuggestWithAI>
+    <TablesLinked>Liaison des tables</TablesLinked>
     <Themes>Thèmes</Themes>
     <title>Nouveau rapport</title>
     <Totals>Totaux</Totals>
     <UseDemoData>Utiliser les données de démo</UseDemoData>
     <UsingReportWizard>Utiliser l'assistant de rapport</UsingReportWizard>
+    <Where>Où</Where>
     <Wizard>Assistant</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Vous n'avez ouvert aucun rapport récemment. Pour sélectionner un rapport, commencez par cliquer sur Ouvrir le fichier existant.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

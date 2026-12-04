@@ -445,6 +445,7 @@
     <Cloud>Moln</Cloud>
     <Collection>Samling</Collection>
     <ConfirmEmailAddress>Bekräfta din e-postadress</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Genom att fortsätta godkänner du {0} och {1}.</ContinueAcceptTerms>
     <Create>Skapa</Create>
     <CreateError>Fel vid skapande av rapport!</CreateError>
     <CreateNewCollection>Skapa ny samling</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Miniatyrvy</ToolTipThumbnailMode>
     <ToolTipViewFile>Visa den valda filen.</ToolTipViewFile>
     <ToolTipViewReport>Visa den valda rapporten i visaren.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>För många felaktiga koder. Logga in igen!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Verifieringskod</TwoFactorCode>
+    <TwoFactorEnterTheCode>Ange den sexsiffriga koden från din autentiseringsapp.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Eller ange den här nyckeln manuellt:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Skanna den här QR-koden med en autentiseringsapp, till exempel Google Authenticator eller Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Verifiera</Verify>
     <WeDidntFindAnything>Vi hittade inget att visa här.</WeDidntFindAnything>
     <WindowDescriptionDelete>Är du säker på att du vill ta bort de markerade objekten?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Valda objekt återställs från papperskorgen.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Ny användare</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Redigera användarparameter</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Ny användarparameter</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verifiering</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Redigera arbetsyta</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Ny arbetsyta</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Skapa en tom rapport</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Var försiktig! Den här funktionen konverterar datakällan till {0}. För att data ska kunna hämtas korrekt måste alla tabell- och kolumnnamn stämma överens. Frågor konverteras inte. Vill du fortsätta?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Vill du verkligen ta bort den markerade kolumnen '{0}'? Kolumnen och alla dess data tas bort permanent och kan inte återställas.</DeleteColumnPermanently>
     <DoNotShowAgain>Visa inte igen</DoNotShowAgain>
+    <ImportCrystalReports>För att importera Crystal Reports-mallar bygger och kör du vårt exempelprojekt från GitHub. Projektet läser mallarna med de Crystal Reports-bibliotek som är installerade på din dator och konverterar dem till Stimulsoft-rapporter.{0}{0}Vill du öppna sidan för exempelprojektet?</ImportCrystalReports>
     <ImportNotComplete>Importen är inte klar</ImportNotComplete>
     <ImportNotCompleteStop>Dataimporten är inte klar ännu. Vill du stoppa den?</ImportNotCompleteStop>
     <LatexFormat>LaTeX-formatet används för att visa matematiska formler.</LatexFormat>
@@ -3791,6 +3800,11 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <StiNestedFactorHigh>Hög</StiNestedFactorHigh>
     <StiNestedFactorLow>Låg</StiNestedFactorLow>
     <StiNestedFactorNormal>Normal</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Cirkulär</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Koncentrisk</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Kraftbaserad</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Rutnät</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarkisk</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dubbel körning</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Enken körning</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Lägg till intervall</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5586,6 +5600,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <HideUnlistedExportsInTheViewer>Dölj olistade exporter i visaren</HideUnlistedExportsInTheViewer>
     <History>Historik</History>
     <IfEmpty>Om {0} är tom</IfEmpty>
+    <ImportDropFilesHint>Släpp {0}-filer här eller välj dem</ImportDropFilesHint>
     <ImportDropHint>Släpp en {0}- eller {1}-fil här, eller välj en</ImportDropHint>
     <Infographics>Infografik</Infographics>
     <InfoMessage>{0} - {1} hittade.</InfoMessage>
@@ -5618,6 +5633,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <LabelQueryTimeout>Frågetidsgräns:</LabelQueryTimeout>
     <LabelSystemVariable>Systemvariabel:</LabelSystemVariable>
     <LabelTableOfContentsHint>Markera de komponenter som ska ingå i innehållsförteckningen. Kapslade markerade komponenter blir underrubriker.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Rubriker: {0}. Klicka på en för att hitta den i listan.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Total</LabelTotals>
     <LabelType>Typ:</LabelType>
     <LabelUserName>Användarnamn:</LabelUserName>
@@ -6044,12 +6060,14 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <ButtonNext>&amp;Nästa &gt;</ButtonNext>
     <ColumnsOrder>Kolumnordning</ColumnsOrder>
     <Company>Företag</Company>
+    <CountOf>{0} av {1}</CountOf>
     <CreateDataManually>Skapa data manuellt</CreateDataManually>
     <Custom>Anpassad</Custom>
     <DataRelation>Relation</DataRelation>
     <DataSource>Datakälla</DataSource>
     <DataSources>Datakällor</DataSources>
     <DefaultThemes>Standardteman</DefaultThemes>
+    <DetailTable>Detalj</DetailTable>
     <EditUserSource>Redigera användarkälla</EditUserSource>
     <Examples>Exempel</Examples>
     <Filters>Filter</Filters>
@@ -6077,6 +6095,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <infoSort>Ange sortering av data. Du kan sortera omedelbart utifrån flera kolumner.</infoSort>
     <infoThemes>Välj tema till din rapport.</infoThemes>
     <infoTotals>Lägg till summerad information i din rapport.</infoTotals>
+    <InReport>I rapporten</InReport>
     <Label>Etikett</Label>
     <LabelCheckAfterSheet>Inte kontrollerat förrän arket passar</LabelCheckAfterSheet>
     <LabelCheckDots>Strecken skrivs ut jämnt</LabelCheckDots>
@@ -6129,8 +6148,10 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <LabelReadyToPrint>Etiketter: {0}, ark: {1}</LabelReadyToPrint>
     <LabelReport>Etikettrapport</LabelReport>
     <LabelSettings>Etikettinställningar</LabelSettings>
+    <LabelSheetHint>Klicka på en etikett för att granska den.</LabelSheetHint>
     <LabelSize>Storlek:</LabelSize>
     <LabelStartHere>Utskriften börjar här</LabelStartHere>
+    <LabelStartHint>Markera en etikett på arket och klicka på "Utskriften börjar här" för att börja från den.</LabelStartHint>
     <LabelStartsAt>Börjar vid etikett {0}</LabelStartsAt>
     <LabelTestPageOutlines>Skriv ut etikettkonturer på testsidan</LabelTestPageOutlines>
     <LabelTopMargin>Övre marginal:</LabelTopMargin>
@@ -6138,18 +6159,26 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <LabelWidth>Bredd:</LabelWidth>
     <LabelWizard>Etikettguide</LabelWizard>
     <Layout>Layout</Layout>
+    <LinkedNote>Varje rad i {1} visar bara sina egna rader i {0}.</LinkedNote>
+    <LinkSentence>Visa {0} under varje rad i {1}, länkat via</LinkSentence>
+    <MainTable>Huvudtabell</MainTable>
     <Mapping>Mappning</Mapping>
     <MarkAll>Markera &amp;alla</MarkAll>
     <MasterDetailReport>Master-Detail rapport</MasterDetailReport>
     <NewUserSource>Ny användarkälla</NewUserSource>
     <NoFunction>[Ingen]</NoFunction>
+    <None>Ingen</None>
+    <NotLinkedNote>Inte länkat: varje rad i {1} visar alla rader i {0}.</NotLinkedNote>
+    <NoTotal>Ingen summa</NoTotal>
     <OpenExistingReport>Öppna existerande rapport</OpenExistingReport>
     <OpenFrom>Öppna från {0}</OpenFrom>
+    <OtherColumns>Övriga kolumner</OtherColumns>
     <Preview>Förhandsgranska</Preview>
     <ReportThemes>Rapportteman</ReportThemes>
     <Reset>&amp;Återställ</Reset>
     <Results>Resultat</Results>
     <RunWizard>Kör guide</RunWizard>
+    <SampleData>Exempeldata.</SampleData>
     <SearchAllTypes>Sök i alla typer</SearchAllTypes>
     <SearchTryOtherWords>Prova andra ord eller kontrollera stavningen.</SearchTryOtherWords>
     <SelectColumns>Ersätt kolumner</SelectColumns>
@@ -6158,15 +6187,23 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Sort>Sortera</Sort>
     <Spreadsheet>Kalkylblad</Spreadsheet>
     <StandardReport>Standardrapport</StandardReport>
+    <StepColumnsNote>Välj kolumnerna och ordna dem i rapportens ordning.</StepColumnsNote>
+    <StepDataNote>Välj tabellerna som rapporten hämtar sina data från.</StepDataNote>
+    <StepDesignNote>Ge rapporten en titel och välj dess utseende.</StepDesignNote>
+    <StepRowsNote>Bestäm vilka rader som visas och hur de grupperas och sorteras.</StepRowsNote>
+    <StepTableNote>Välj tabellen som rapporten hämtar sina data från.</StepTableNote>
+    <Suggest>Föreslå</Suggest>
     <SuggestColumnsNote>Väljer de kolumner som en rapport vanligtvis behöver.</SuggestColumnsNote>
     <SuggestedColumns>AI föreslog {0} av {1} kolumner.</SuggestedColumns>
     <SuggestionFailed>AI kunde inte föreslå kolumner.</SuggestionFailed>
     <SuggestWithAI>Föreslå med AI</SuggestWithAI>
+    <TablesLinked>Hur tabellerna är länkade</TablesLinked>
     <Themes>Teman</Themes>
     <title>Ny rapport</title>
     <Totals>Total</Totals>
     <UseDemoData>Använd demodata</UseDemoData>
     <UsingReportWizard>Använd Rapportguide</UsingReportWizard>
+    <Where>Där</Where>
     <Wizard>Guide</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Du har inte öppnat någon rapport nyligen. För att bläddra efter en rapport, börja med att klicka på Öppna befintlig fil.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

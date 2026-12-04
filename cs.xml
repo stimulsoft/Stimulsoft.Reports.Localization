@@ -445,6 +445,7 @@
     <Cloud>Cloud</Cloud>
     <Collection>Kolekce</Collection>
     <ConfirmEmailAddress>Potvrďte svou e-mailovou adresu</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Pokračováním souhlasíte s dokumenty {0} a {1}.</ContinueAcceptTerms>
     <Create>Vytvořit</Create>
     <CreateError>Chyba při vytváření reportu!</CreateError>
     <CreateNewCollection>Vytvořit novou kolekci</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Zobrazení miniatur</ToolTipThumbnailMode>
     <ToolTipViewFile>Zobrazit vybraný soubor.</ToolTipViewFile>
     <ToolTipViewReport>Zobrazit vybraný report v prohlížeči.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Příliš mnoho nesprávných kódů. Přihlaste se znovu!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Ověřovací kód</TwoFactorCode>
+    <TwoFactorEnterTheCode>Zadejte šestimístný kód z ověřovací aplikace.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Nebo zadejte tento klíč ručně:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Naskenujte tento QR kód ověřovací aplikací, například Google Authenticator nebo Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Ověřit</Verify>
     <WeDidntFindAnything>Nenašli jsme zde nic k zobrazení.</WeDidntFindAnything>
     <WindowDescriptionDelete>Opravdu chcete smazat vybrané položky?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Vybrané položky budou obnoveny z koše.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Nový uživatel</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Upravit parametr uživatele</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Nový parametr uživatele</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Ověření</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Upravit pracovní prostor</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Nový pracovní prostor</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Vytvořit prázdný report</WizardBlankReportDescription>
@@ -2799,6 +2807,7 @@
     <DatabaseTypeChangeWarning>Buďte opatrní! Tato funkce převede datový zdroj na {0}. Pro úspěšné získání dat se musí shodovat všechny názvy tabulek a sloupců. Dotazy nebudou převedeny. Chcete pokračovat?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Opravdu chcete odstranit vybraný sloupec '{0}'? Sloupec a všechna jeho data budou trvale odstraněna a nelze je obnovit.</DeleteColumnPermanently>
     <DoNotShowAgain>Znovu nezobrazovat</DoNotShowAgain>
+    <ImportCrystalReports>Chcete-li importovat šablony Crystal Reports, sestavte a spusťte náš ukázkový projekt z GitHubu. Projekt čte šablony pomocí knihoven Crystal Reports nainstalovaných ve vašem počítači a převádí je na sestavy Stimulsoft.{0}{0}Chcete otevřít stránku ukázkového projektu?</ImportCrystalReports>
     <ImportNotComplete>Import není dokončen</ImportNotComplete>
     <ImportNotCompleteStop>Proces importu dat ještě není dokončen. Chcete jej zastavit?</ImportNotCompleteStop>
     <LatexFormat>Formát LaTeX se používá k zobrazení matematických vzorců.</LatexFormat>
@@ -3791,6 +3800,11 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <StiNestedFactorHigh>Vysoký</StiNestedFactorHigh>
     <StiNestedFactorLow>Nízký</StiNestedFactorLow>
     <StiNestedFactorNormal>Normální</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Kruhový</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Soustředný</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Silový</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Mřížka</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hierarchický</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dva průchody</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Jeden průchod</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Přidat rozsah</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5586,6 +5600,7 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <HideUnlistedExportsInTheViewer>Skrýt neuvedené exporty v prohlížeči</HideUnlistedExportsInTheViewer>
     <History>Historie</History>
     <IfEmpty>Pokud je {0} prázdný</IfEmpty>
+    <ImportDropFilesHint>Přetáhněte sem soubory {0} nebo je vyberte</ImportDropFilesHint>
     <ImportDropHint>Přetáhněte sem soubor {0} nebo {1}, nebo nějaký vyberte</ImportDropHint>
     <Infographics>Infografika</Infographics>
     <InfoMessage>{0} - {1} nalezeno.</InfoMessage>
@@ -5618,6 +5633,7 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <LabelQueryTimeout>Časový limit dotazu:</LabelQueryTimeout>
     <LabelSystemVariable>Systémová proměnná:</LabelSystemVariable>
     <LabelTableOfContentsHint>Zaškrtněte komponenty, které se mají zahrnout do obsahu. Vnořené zaškrtnuté komponenty se stanou podnadpisy.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Nadpisy: {0}. Klepnutím na nadpis jej najdete v seznamu.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Souhrny</LabelTotals>
     <LabelType>Typ:</LabelType>
     <LabelUserName>Uživatelské jméno:</LabelUserName>
@@ -6044,12 +6060,14 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <ButtonNext>&amp;Další &gt;</ButtonNext>
     <ColumnsOrder>Pořadí sloupců</ColumnsOrder>
     <Company>Společnost</Company>
+    <CountOf>{0} z {1}</CountOf>
     <CreateDataManually>Vytvořit data ručně</CreateDataManually>
     <Custom>Uživatelský</Custom>
     <DataRelation>Závislost</DataRelation>
     <DataSource>Datový zdroj</DataSource>
     <DataSources>Datové zdroje</DataSources>
     <DefaultThemes>Výchozí témata</DefaultThemes>
+    <DetailTable>Detail</DetailTable>
     <EditUserSource>Upravit uživatelský zdroj</EditUserSource>
     <Examples>Příklady</Examples>
     <Filters>Filtry</Filters>
@@ -6077,6 +6095,7 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <infoSort>Nastavte třídění dat. Můžete třídit podle více sloupců.</infoSort>
     <infoThemes>Vyberte téma pro Vaši sestavu.</infoThemes>
     <infoTotals>Přidejte souhrnné informace pro sestavu.</infoTotals>
+    <InReport>V sestavě</InReport>
     <Label>Štítek</Label>
     <LabelCheckAfterSheet>Nezkontrolováno, dokud se rozložení nevejde na list</LabelCheckAfterSheet>
     <LabelCheckDots>Čárky se tisknou rovnoměrně</LabelCheckDots>
@@ -6129,8 +6148,10 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <LabelReadyToPrint>Štítky: {0}, listy: {1}</LabelReadyToPrint>
     <LabelReport>Sestava se štítky</LabelReport>
     <LabelSettings>Nastavení štítku</LabelSettings>
+    <LabelSheetHint>Klepněte na štítek a prohlédněte si ho.</LabelSheetHint>
     <LabelSize>Velikost:</LabelSize>
     <LabelStartHere>Tisk začíná zde</LabelStartHere>
+    <LabelStartHint>Vyberte štítek na listu a klepněte na „Tisk začíná zde“, aby tisk začal od něj.</LabelStartHint>
     <LabelStartsAt>Začíná na štítku {0}</LabelStartsAt>
     <LabelTestPageOutlines>Tisknout obrysy štítků na zkušební stránce</LabelTestPageOutlines>
     <LabelTopMargin>Horní okraj:</LabelTopMargin>
@@ -6138,18 +6159,26 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <LabelWidth>Šířka:</LabelWidth>
     <LabelWizard>Průvodce štítky</LabelWizard>
     <Layout>Rozvržení</Layout>
+    <LinkedNote>Každý řádek {1} zobrazuje jen své řádky {0}.</LinkedNote>
+    <LinkSentence>Zobrazit {0} pod každým řádkem {1}, propojeno pomocí</LinkSentence>
+    <MainTable>Hlavní tabulka</MainTable>
     <Mapping>Mapování</Mapping>
     <MarkAll>Označit &amp;vše</MarkAll>
     <MasterDetailReport>Master-Detail sestava</MasterDetailReport>
     <NewUserSource>Nový uživatelský zdroj</NewUserSource>
     <NoFunction>[Nic]</NoFunction>
+    <None>Žádný</None>
+    <NotLinkedNote>Nepropojeno: každý řádek {1} zobrazuje všechny řádky {0}.</NotLinkedNote>
+    <NoTotal>Bez součtu</NoTotal>
     <OpenExistingReport>Otevřít existující sestavu</OpenExistingReport>
     <OpenFrom>Otevřít z {0}</OpenFrom>
+    <OtherColumns>Ostatní sloupce</OtherColumns>
     <Preview>Náhled</Preview>
     <ReportThemes>Témata sestavy</ReportThemes>
     <Reset>&amp;Zrušit výběr</Reset>
     <Results>Výsledky</Results>
     <RunWizard>Spustit průvodce</RunWizard>
+    <SampleData>Ukázková data.</SampleData>
     <SearchAllTypes>Hledat ve všech typech</SearchAllTypes>
     <SearchTryOtherWords>Zkuste jiná slova nebo zkontrolujte pravopis.</SearchTryOtherWords>
     <SelectColumns>Vybrat sloupce</SelectColumns>
@@ -6158,15 +6187,23 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <Sort>Třídění</Sort>
     <Spreadsheet>Tabulka</Spreadsheet>
     <StandardReport>Standardní sestava</StandardReport>
+    <StepColumnsNote>Vyberte sloupce a seřaďte je v pořadí sestavy.</StepColumnsNote>
+    <StepDataNote>Vyberte tabulky, ze kterých sestava bere data.</StepDataNote>
+    <StepDesignNote>Zadejte název sestavy a zvolte její vzhled.</StepDesignNote>
+    <StepRowsNote>Rozhodněte, které řádky se zobrazí a jak se seskupí a seřadí.</StepRowsNote>
+    <StepTableNote>Vyberte tabulku, ze které sestava bere data.</StepTableNote>
+    <Suggest>Navrhnout</Suggest>
     <SuggestColumnsNote>Vybere sloupce, které sestava obvykle potřebuje.</SuggestColumnsNote>
     <SuggestedColumns>AI navrhla {0} z {1} sloupců.</SuggestedColumns>
     <SuggestionFailed>AI nedokázala navrhnout sloupce.</SuggestionFailed>
     <SuggestWithAI>Navrhnout pomocí AI</SuggestWithAI>
+    <TablesLinked>Jak jsou tabulky propojeny</TablesLinked>
     <Themes>Témata</Themes>
     <title>Nová sestava</title>
     <Totals>Souhrny</Totals>
     <UseDemoData>Použít demo data</UseDemoData>
     <UsingReportWizard>Použít průvodce sestavou</UsingReportWizard>
+    <Where>Kde</Where>
     <Wizard>Průvodce</Wizard>
     <YouHaveNotOpenedAnyReportRecently>V poslední době jste neotevřeli žádný report. Chcete-li vyhledat report, začněte kliknutím na Otevřít existující soubor.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

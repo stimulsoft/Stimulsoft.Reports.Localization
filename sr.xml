@@ -445,6 +445,7 @@
     <Cloud>Oblak</Cloud>
     <Collection>Kolekcija</Collection>
     <ConfirmEmailAddress>Potvrdite svoju Email adresu</ConfirmEmailAddress>
+    <ContinueAcceptTerms>Nastavkom prihvatate {0} i {1}.</ContinueAcceptTerms>
     <Create>Kreiraj</Create>
     <CreateError>Greška prilikom kreiranja izveštaja!</CreateError>
     <CreateNewCollection>Kreiraj novu kolekciju</CreateNewCollection>
@@ -617,6 +618,12 @@
     <ToolTipThumbnailMode>Prikaz slikovnih oznaka</ToolTipThumbnailMode>
     <ToolTipViewFile>Prikaži odabranu datoteku.</ToolTipViewFile>
     <ToolTipViewReport>Prikaži odabrani izveštaj u pregledniku.</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>Previše netačnih kodova. Prijavite se ponovo!</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>Verifikacioni kod</TwoFactorCode>
+    <TwoFactorEnterTheCode>Unesite šestocifreni kod iz aplikacije za autentifikaciju.</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>Ili ručno unesite ovaj ključ:</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>Skenirajte ovaj QR kod aplikacijom za autentifikaciju, na primer Google Authenticator ili Microsoft Authenticator.</TwoFactorScanTheCode>
+    <Verify>Potvrdi</Verify>
     <WeDidntFindAnything>Nema stavki za prikaz.</WeDidntFindAnything>
     <WindowDescriptionDelete>Jeste li sigurni da želite brisati odabrane stavke?</WindowDescriptionDelete>
     <WindowDescriptionRecover>Odabrane stavke biti će vraćene iz korpe za smeće.</WindowDescriptionRecover>
@@ -631,6 +638,7 @@
     <WindowTitleUserNew>Novi korisnik</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>Ažuriraj korisnički parametar</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>Novi korisnički parametar</WindowTitleUserParameterNew>
+    <WindowTitleVerification>Verifikacija</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>Izmeni radni prostor</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>Novi radni prostor</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>Kreiraj prazan izveštaj</WizardBlankReportDescription>
@@ -2803,6 +2811,7 @@
     <DatabaseTypeChangeWarning>Pažnja! Ova funkcija pretvara izvor podataka u {0}. Za uspješno preuzimanje podataka, sva imena tabela i kolona moraju se podudarati. Upiti se neće konvertovati. Da li želite da nastavite?</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>Jeste li sigurni da želite da obrišete izabranu kolonu '{0}'? Kolona i svi njeni podaci biće trajno obrisani i ne mogu se vratiti.</DeleteColumnPermanently>
     <DoNotShowAgain>Ne prikazuj ponovno</DoNotShowAgain>
+    <ImportCrystalReports>Da biste uvezli uzorke Crystal Reports, izgradite i pokrenite naš primer projekta sa GitHub-a. Projekat čita uzorke pomoću biblioteka Crystal Reports instaliranih na vašem računaru i pretvara ih u Stimulsoft izveštaje.{0}{0}Želite li da otvorite stranicu primera projekta?</ImportCrystalReports>
     <ImportNotComplete>Uvoz nije završen</ImportNotComplete>
     <ImportNotCompleteStop>Proces uvoza podataka još nije završen. Želite li da ga zaustavite?</ImportNotCompleteStop>
     <LatexFormat>LaTeX format se koristi za prikaz matematičkih formula.</LatexFormat>
@@ -3811,6 +3820,11 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiNestedFactorHigh>Visoko</StiNestedFactorHigh>
     <StiNestedFactorLow>Nisko</StiNestedFactorLow>
     <StiNestedFactorNormal>Normalno</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>Kružno</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>Koncentrično</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>Sila</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>Mreža</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>Hijerarhijski</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>Dvostruki prolaz</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>Jednostruki prolaz</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>Dodaj opseg</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5609,6 +5623,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <HideUnlistedExportsInTheViewer>Sakrij neizlistane izvoze u pregledaču</HideUnlistedExportsInTheViewer>
     <History>Istorija</History>
     <IfEmpty>Ako je {0} prazno</IfEmpty>
+    <ImportDropFilesHint>Prevucite ovde {0} datoteke ili ih izaberite</ImportDropFilesHint>
     <ImportDropHint>Prevucite ovde {0} ili {1} datoteku ili je odaberite</ImportDropHint>
     <Infographics>Infografike</Infographics>
     <InfoMessage>{0} - {1} nađeno.</InfoMessage>
@@ -5642,6 +5657,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <LabelQueryTimeout>Timeout upita:</LabelQueryTimeout>
     <LabelSystemVariable>Sistemska varijabla:</LabelSystemVariable>
     <LabelTableOfContentsHint>Označite komponente koje treba uključiti u sadržaj. Ugniježđene označene komponente postaju podnaslovi.</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>Naslovi: {0}. Kliknite naslov da biste ga pronašli na listi.</LabelTableOfContentsPreviewHint>
     <LabelTotals>Ukupno</LabelTotals>
     <LabelType>Vrsta:</LabelType>
     <LabelUserName>Korisničko ime:</LabelUserName>
@@ -6068,12 +6084,14 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <ButtonNext>&amp;Napred &gt;</ButtonNext>
     <ColumnsOrder>Redosled kolona</ColumnsOrder>
     <Company>Kompanija</Company>
+    <CountOf>{0} od {1}</CountOf>
     <CreateDataManually>Kreiraj podatke ručno</CreateDataManually>
     <Custom>Prilagođeno</Custom>
     <DataRelation>Relacija</DataRelation>
     <DataSource>Izvor podataka</DataSource>
     <DataSources>Izvori podataka</DataSources>
     <DefaultThemes>Zadane teme</DefaultThemes>
+    <DetailTable>Detalji</DetailTable>
     <EditUserSource>Uredi korisnički izvor</EditUserSource>
     <Examples>Primeri</Examples>
     <Filters>Filteri</Filters>
@@ -6101,6 +6119,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <infoSort>Postavite sortiranje podataka. Možete odjednom sortirati po više kolona.</infoSort>
     <infoThemes>Odaberite temu za vaš izveštaj.</infoThemes>
     <infoTotals>Dodajte informacije sažetka vašem izveštaju.</infoTotals>
+    <InReport>U izveštaju</InReport>
     <Label>Labela</Label>
     <LabelCheckAfterSheet>Nije provereno dok raspored ne stane na list</LabelCheckAfterSheet>
     <LabelCheckDots>Crtice se štampaju ravnomerno</LabelCheckDots>
@@ -6153,8 +6172,10 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <LabelReadyToPrint>Labele: {0}, listovi: {1}</LabelReadyToPrint>
     <LabelReport>Labela izveštaja</LabelReport>
     <LabelSettings>Postavke labela</LabelSettings>
+    <LabelSheetHint>Kliknite etiketu da biste je pregledali.</LabelSheetHint>
     <LabelSize>Veličina:</LabelSize>
     <LabelStartHere>Štampanje počinje ovde</LabelStartHere>
+    <LabelStartHint>Izaberite etiketu na listu i kliknite „Štampanje počinje ovde“ da biste počeli od nje.</LabelStartHint>
     <LabelStartsAt>Počinje od nalepnice {0}</LabelStartsAt>
     <LabelTestPageOutlines>Štampaj obrise labela na probnoj stranici</LabelTestPageOutlines>
     <LabelTopMargin>Gornja margina:</LabelTopMargin>
@@ -6162,18 +6183,26 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <LabelWidth>Širina:</LabelWidth>
     <LabelWizard>Čarobnjak za nalepnice</LabelWizard>
     <Layout>Izgled</Layout>
+    <LinkedNote>Svaki red {1} prikazuje samo svoje redove {0}.</LinkedNote>
+    <LinkSentence>Prikaži {0} ispod svakog reda {1}, povezano preko</LinkSentence>
+    <MainTable>Glavna tabela</MainTable>
     <Mapping>Mapiranje</Mapping>
     <MarkAll>Označi &amp;sve</MarkAll>
     <MasterDetailReport>Master-Detalj izveštaj</MasterDetailReport>
     <NewUserSource>Novi korisnički izvor</NewUserSource>
     <NoFunction>[Ništa]</NoFunction>
+    <None>Ništa</None>
+    <NotLinkedNote>Nije povezano: svaki red {1} prikazuje sve redove {0}.</NotLinkedNote>
+    <NoTotal>Bez zbira</NoTotal>
     <OpenExistingReport>Otvori postojeći izveštaj</OpenExistingReport>
     <OpenFrom>Otvori iz {0}</OpenFrom>
+    <OtherColumns>Ostale kolone</OtherColumns>
     <Preview>Predpregled</Preview>
     <ReportThemes>Teme izveštaja</ReportThemes>
     <Reset>&amp;Poništi</Reset>
     <Results>Rezultati</Results>
     <RunWizard>Pokreni čarobnjak</RunWizard>
+    <SampleData>Primer podataka.</SampleData>
     <SearchAllTypes>Pretraži sve tipove</SearchAllTypes>
     <SearchTryOtherWords>Pokušajte sa drugim rečima ili proverite pravopis.</SearchTryOtherWords>
     <SelectColumns>Odaberi kolone</SelectColumns>
@@ -6182,15 +6211,23 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <Sort>Sortiraj</Sort>
     <Spreadsheet>Tabela</Spreadsheet>
     <StandardReport>Standardni izveštaj</StandardReport>
+    <StepColumnsNote>Izaberite kolone i poređajte ih redosledom izveštaja.</StepColumnsNote>
+    <StepDataNote>Izaberite tabele iz kojih izveštaj uzima podatke.</StepDataNote>
+    <StepDesignNote>Dajte izveštaju naslov i izaberite njegov izgled.</StepDesignNote>
+    <StepRowsNote>Odlučite koji se redovi prikazuju, kako se grupišu i sortiraju.</StepRowsNote>
+    <StepTableNote>Izaberite tabelu iz koje izveštaj uzima podatke.</StepTableNote>
+    <Suggest>Predloži</Suggest>
     <SuggestColumnsNote>Bira kolone koje su izveštaju obično potrebne.</SuggestColumnsNote>
     <SuggestedColumns>AI je predložio {0} od {1} kolona.</SuggestedColumns>
     <SuggestionFailed>AI nije mogao da predloži kolone.</SuggestionFailed>
     <SuggestWithAI>Predloži pomoću AI</SuggestWithAI>
+    <TablesLinked>Kako su tabele povezane</TablesLinked>
     <Themes>Teme</Themes>
     <title>Novi izveštaj</title>
     <Totals>Ukupno</Totals>
     <UseDemoData>Koristi demo podatke</UseDemoData>
     <UsingReportWizard>Koristeći čarobnjak izveštaja</UsingReportWizard>
+    <Where>Gde</Where>
     <Wizard>Čarobnjak</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Niste nedavno otvarali nijedan izveštaj. Da biste pronašli izveštaj, kliknite na Otvori postojeću datoteku.</YouHaveNotOpenedAnyReportRecently>
   </Wizards>

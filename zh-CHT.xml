@@ -446,6 +446,7 @@
     <Cloud>雲端</Cloud>
     <Collection>集合</Collection>
     <ConfirmEmailAddress>確認您的電子郵件地址</ConfirmEmailAddress>
+    <ContinueAcceptTerms>繼續即表示您同意{0}與{1}。</ContinueAcceptTerms>
     <Create>創建</Create>
     <CreateError>建立報表時發生錯誤！</CreateError>
     <CreateNewCollection>建立新集合</CreateNewCollection>
@@ -618,6 +619,12 @@
     <ToolTipThumbnailMode>縮圖檢視</ToolTipThumbnailMode>
     <ToolTipViewFile>顯示選取的檔案。</ToolTipViewFile>
     <ToolTipViewReport>在檢視器中顯示選取的報表。</ToolTipViewReport>
+    <TwoFactorAttemptsExceeded>錯誤代碼次數過多。請重新登入！</TwoFactorAttemptsExceeded>
+    <TwoFactorCode>驗證碼</TwoFactorCode>
+    <TwoFactorEnterTheCode>請輸入驗證器應用程式中的六位數代碼。</TwoFactorEnterTheCode>
+    <TwoFactorEnterTheKey>或手動輸入此金鑰：</TwoFactorEnterTheKey>
+    <TwoFactorScanTheCode>請使用驗證器應用程式掃描此 QR 碼，例如 Google Authenticator 或 Microsoft Authenticator。</TwoFactorScanTheCode>
+    <Verify>驗證</Verify>
     <WeDidntFindAnything>我們在這裡找不到可顯示的內容。</WeDidntFindAnything>
     <WindowDescriptionDelete>確定要刪除所選項目嗎？</WindowDescriptionDelete>
     <WindowDescriptionRecover>所選項目將從資源回收筒還原。</WindowDescriptionRecover>
@@ -632,6 +639,7 @@
     <WindowTitleUserNew>新增使用者</WindowTitleUserNew>
     <WindowTitleUserParameterEdit>編輯使用者參數</WindowTitleUserParameterEdit>
     <WindowTitleUserParameterNew>新增使用者參數</WindowTitleUserParameterNew>
+    <WindowTitleVerification>驗證</WindowTitleVerification>
     <WindowTitleWorkspaceEdit>編輯工作區</WindowTitleWorkspaceEdit>
     <WindowTitleWorkspaceNew>新增工作區</WindowTitleWorkspaceNew>
     <WizardBlankReportDescription>建立空白報表</WizardBlankReportDescription>
@@ -2800,6 +2808,7 @@
     <DatabaseTypeChangeWarning>請注意！此功能會將資料來源轉換為 {0}。若要成功擷取資料，所有表格與欄名稱必須相符。查詢將不會被轉換。要繼續嗎？</DatabaseTypeChangeWarning>
     <DeleteColumnPermanently>確定要刪除所選欄 '{0}' 嗎？該欄及其所有資料將被永久刪除，且無法復原。</DeleteColumnPermanently>
     <DoNotShowAgain>不再顯示</DoNotShowAgain>
+    <ImportCrystalReports>若要匯入 Crystal Reports 範本，請從 GitHub 建置並執行我們的範例專案。此專案會使用您電腦上安裝的 Crystal Reports 程式庫讀取範本，並將其轉換為 Stimulsoft 報表。{0}{0}是否開啟範例專案的頁面？</ImportCrystalReports>
     <ImportNotComplete>匯入尚未完成</ImportNotComplete>
     <ImportNotCompleteStop>資料匯入程序尚未完成。是否要停止？</ImportNotCompleteStop>
     <LatexFormat>LaTeX 格式用於顯示數學公式。</LatexFormat>
@@ -3792,6 +3801,11 @@
     <StiNestedFactorHigh>高</StiNestedFactorHigh>
     <StiNestedFactorLow>最低</StiNestedFactorLow>
     <StiNestedFactorNormal>一般</StiNestedFactorNormal>
+    <StiNetworkLayoutCircular>環形</StiNetworkLayoutCircular>
+    <StiNetworkLayoutConcentric>同心</StiNetworkLayoutConcentric>
+    <StiNetworkLayoutForce>力導向</StiNetworkLayoutForce>
+    <StiNetworkLayoutGrid>網格</StiNetworkLayoutGrid>
+    <StiNetworkLayoutHierarchical>階層</StiNetworkLayoutHierarchical>
     <StiNumberOfPassDoublePass>雙通道</StiNumberOfPassDoublePass>
     <StiNumberOfPassSinglePass>單通道</StiNumberOfPassSinglePass>
     <StiOnlineMapHeatmapColorGradientTypeAddRange>加入範圍</StiOnlineMapHeatmapColorGradientTypeAddRange>
@@ -5587,6 +5601,7 @@
     <HideUnlistedExportsInTheViewer>在檢視器中隱藏未列出的匯出</HideUnlistedExportsInTheViewer>
     <History>歷程記錄</History>
     <IfEmpty>若 {0} 為空</IfEmpty>
+    <ImportDropFilesHint>將 {0} 檔案拖放到此處，或選擇檔案</ImportDropFilesHint>
     <ImportDropHint>將 {0} 或 {1} 檔案拖放到此處，或選取一個檔案</ImportDropHint>
     <Infographics>資訊圖表</Infographics>
     <InfoMessage>找到 {0} - {1}。</InfoMessage>
@@ -5619,6 +5634,7 @@
     <LabelQueryTimeout>查詢逾時：</LabelQueryTimeout>
     <LabelSystemVariable>系統變數:</LabelSystemVariable>
     <LabelTableOfContentsHint>勾選要包含在目錄中的元件。巢狀的已勾選元件會成為子標題。</LabelTableOfContentsHint>
+    <LabelTableOfContentsPreviewHint>標題：{0}。按一下標題即可在清單中找到它。</LabelTableOfContentsPreviewHint>
     <LabelTotals>合計</LabelTotals>
     <LabelType>類型:</LabelType>
     <LabelUserName>用戶:</LabelUserName>
@@ -6045,12 +6061,14 @@
     <ButtonNext>下一步(&amp;N) &gt;</ButtonNext>
     <ColumnsOrder>列的順序</ColumnsOrder>
     <Company>公司</Company>
+    <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>手動建立資料</CreateDataManually>
     <Custom>自定義</Custom>
     <DataRelation>關係</DataRelation>
     <DataSource>數據源</DataSource>
     <DataSources>數據源</DataSources>
     <DefaultThemes>預設佈景主題</DefaultThemes>
+    <DetailTable>明細</DetailTable>
     <EditUserSource>編輯使用者來源</EditUserSource>
     <Examples>範例</Examples>
     <Filters>過濾</Filters>
@@ -6078,6 +6096,7 @@
     <infoSort>設置數據排序。您可以選擇多列進行排序。</infoSort>
     <infoThemes>為您的報表選取佈景主題。</infoThemes>
     <infoTotals>為您的報表添加摘要資訊。</infoTotals>
+    <InReport>報表中</InReport>
     <Label>標籤</Label>
     <LabelCheckAfterSheet>版面配置符合紙張前不進行檢查</LabelCheckAfterSheet>
     <LabelCheckDots>線條列印均勻</LabelCheckDots>
@@ -6130,8 +6149,10 @@
     <LabelReadyToPrint>標籤: {0},紙張: {1}</LabelReadyToPrint>
     <LabelReport>報表標籤</LabelReport>
     <LabelSettings>標籤設置</LabelSettings>
+    <LabelSheetHint>按一下標籤即可檢視。</LabelSheetHint>
     <LabelSize>尺寸:</LabelSize>
     <LabelStartHere>從此處開始列印</LabelStartHere>
+    <LabelStartHint>在紙張上選取一個標籤並按一下「從此處開始列印」，即可從該標籤開始列印。</LabelStartHint>
     <LabelStartsAt>從標籤 {0} 開始</LabelStartsAt>
     <LabelTestPageOutlines>在測試頁上列印標籤輪廓</LabelTestPageOutlines>
     <LabelTopMargin>上邊距:</LabelTopMargin>
@@ -6139,18 +6160,26 @@
     <LabelWidth>寬:</LabelWidth>
     <LabelWizard>標籤精靈</LabelWizard>
     <Layout>版面配置</Layout>
+    <LinkedNote>{1} 的每一列只顯示其自身的 {0} 列。</LinkedNote>
+    <LinkSentence>在 {1} 的每一列下顯示 {0}，關聯方式：</LinkSentence>
+    <MainTable>主表格</MainTable>
     <Mapping>對應</Mapping>
     <MarkAll>全選(&amp;A)</MarkAll>
     <MasterDetailReport>報表主要細節</MasterDetailReport>
     <NewUserSource>新增使用者來源</NewUserSource>
     <NoFunction>[無]</NoFunction>
+    <None>無</None>
+    <NotLinkedNote>未關聯：{1} 的每一列顯示 {0} 的所有列。</NotLinkedNote>
+    <NoTotal>無合計</NoTotal>
     <OpenExistingReport>打開已經存在的報表</OpenExistingReport>
     <OpenFrom>從 {0} 開啟</OpenFrom>
+    <OtherColumns>其他欄</OtherColumns>
     <Preview>預覽</Preview>
     <ReportThemes>報表佈景主題</ReportThemes>
     <Reset>重置(&amp;R)</Reset>
     <Results>結果</Results>
     <RunWizard>執行精靈</RunWizard>
+    <SampleData>範例資料。</SampleData>
     <SearchAllTypes>搜尋所有類型</SearchAllTypes>
     <SearchTryOtherWords>請嘗試其他字詞或檢查拼字。</SearchTryOtherWords>
     <SelectColumns>選擇列</SelectColumns>
@@ -6159,15 +6188,23 @@
     <Sort>排序</Sort>
     <Spreadsheet>試算表</Spreadsheet>
     <StandardReport>標準報表</StandardReport>
+    <StepColumnsNote>選取欄並依報表中的順序排列。</StepColumnsNote>
+    <StepDataNote>選取報表取得資料的表格。</StepDataNote>
+    <StepDesignNote>為報表指定標題並選擇外觀。</StepDesignNote>
+    <StepRowsNote>決定要顯示哪些列，以及如何分組和排序。</StepRowsNote>
+    <StepTableNote>選取報表取得資料的表格。</StepTableNote>
+    <Suggest>建議</Suggest>
     <SuggestColumnsNote>選擇報表通常需要的欄。</SuggestColumnsNote>
     <SuggestedColumns>AI 從 {1} 欄中建議了 {0} 欄。</SuggestedColumns>
     <SuggestionFailed>AI 無法建議欄。</SuggestionFailed>
     <SuggestWithAI>使用 AI 建議</SuggestWithAI>
+    <TablesLinked>表格的關聯方式</TablesLinked>
     <Themes>佈景主題</Themes>
     <title>新建報表</title>
     <Totals>總計</Totals>
     <UseDemoData>使用示範資料</UseDemoData>
     <UsingReportWizard>使用報表嚮導</UsingReportWizard>
+    <Where>條件</Where>
     <Wizard>精靈</Wizard>
     <YouHaveNotOpenedAnyReportRecently>您最近沒有開啟任何報表。若要瀏覽報表，請先按一下「開啟現有檔案」。</YouHaveNotOpenedAnyReportRecently>
   </Wizards>
