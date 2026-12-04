@@ -1061,6 +1061,7 @@
     <RelationsNotFound>Relações não encontradas.</RelationsNotFound>
     <ReportCannotBeSaveDueToErrors>Relatório não pode ser gravado devido a erros!</ReportCannotBeSaveDueToErrors>
     <ServiceNotFound>Serviço '{0}' não encontrado</ServiceNotFound>
+    <SpreadsheetsNotSupported>As folhas de cálculo não estão disponíveis: a assembly "Stimulsoft.Spreadsheet" não está carregada.</SpreadsheetsNotSupported>
   </Errors>
   <ExceptionProvider>
     <Assemblies>Assemblies</Assemblies>
@@ -1377,6 +1378,113 @@
     <SidesAnd>{0} e {1}</SidesAnd>
     <TopmostHint>Desenhar o limite acima dos componentes vizinhos.</TopmostHint>
   </FormBorderEditor>
+  <FormCells>
+    <AutoFitColumnWidth>Ajustar Automaticamente a Largura da Coluna</AutoFitColumnWidth>
+    <AutoFitRowHeight>Ajustar Automaticamente a Altura da Linha</AutoFitRowHeight>
+    <BeforeSheet>Antes da folha:</BeforeSheet>
+    <ColumnWidthRange>A largura da coluna tem de estar entre 0 e 255.</ColumnWidthRange>
+    <CreateCopy>Criar uma cópia</CreateCopy>
+    <DefaultWidth>Largura Predefinida</DefaultWidth>
+    <DeleteCells>Eliminar Células</DeleteCells>
+    <DeleteSheetColumns>Eliminar Colunas da Folha</DeleteSheetColumns>
+    <DeleteSheetRows>Eliminar Linhas da Folha</DeleteSheetRows>
+    <HideAndUnhide>Ocultar e Mostrar</HideAndUnhide>
+    <HideColumns>Ocultar Colunas</HideColumns>
+    <HideRows>Ocultar Linhas</HideRows>
+    <HideSheet>Ocultar Folha</HideSheet>
+    <InsertCells>Inserir Células</InsertCells>
+    <InsertSheetColumns>Inserir Colunas na Folha</InsertSheetColumns>
+    <InsertSheetRows>Inserir Linhas na Folha</InsertSheetRows>
+    <LockCell>Bloquear Célula</LockCell>
+    <MoveOrCopy>Mover ou Copiar</MoveOrCopy>
+    <MoveOrCopySheet>Mover ou Copiar Folha</MoveOrCopySheet>
+    <MoveToEnd>(mover para o fim)</MoveToEnd>
+    <ProtectSheet>Proteger Folha</ProtectSheet>
+    <RowHeight>Altura da Linha</RowHeight>
+    <RowHeightLabel>Altura da linha:</RowHeightLabel>
+    <RowHeightRange>A altura da linha tem de estar entre 0 e 409.</RowHeightRange>
+    <StandardColumnWidth>Largura padrão da coluna:</StandardColumnWidth>
+    <StandardWidth>Largura Padrão</StandardWidth>
+    <TabColor>Cor do Separador</TabColor>
+    <Unhide>Mostrar</Unhide>
+    <UnhideColumns>Mostrar Colunas</UnhideColumns>
+    <UnhideRows>Mostrar Linhas</UnhideRows>
+    <UnhideSheet>Mostrar Folha</UnhideSheet>
+  </FormCells>
+  <FormCellStyles>
+    <Accent>Destaque</Accent>
+    <AlignCenterAcross>Centrar na Seleção</AlignCenterAcross>
+    <AlignCenterHorizontal>Centro Horizontal</AlignCenterHorizontal>
+    <AlignCenterVertical>Centro Vertical</AlignCenterVertical>
+    <AlignDistributedHorizontal>Distribuído na Horizontal</AlignDistributedHorizontal>
+    <AlignDistributedVertical>Distribuído na Vertical</AlignDistributedVertical>
+    <AlignFill>Preencher</AlignFill>
+    <AlignGeneral>Geral</AlignGeneral>
+    <AlignIndent>{0} (1 Avanço)</AlignIndent>
+    <AlignIndents>{0} ({1} Avanços)</AlignIndents>
+    <AlignJustifyHorizontal>Justificado na Horizontal</AlignJustifyHorizontal>
+    <AlignJustifyVertical>Justificado na Vertical</AlignJustifyVertical>
+    <AlignRotatedDown>Rodado {0} Graus para Baixo</AlignRotatedDown>
+    <AlignRotatedUp>Rodado {0} Graus para Cima</AlignRotatedUp>
+    <AlignRotatedVertical>Rodado na Vertical</AlignRotatedVertical>
+    <AlignShrinkToFit>Reduzir para Caber</AlignShrinkToFit>
+    <AlignWrap>{0} (Moldar Texto)</AlignWrap>
+    <Aligned>{0}, Alinhamento {1}</Aligned>
+    <BorderMany>Limites {0}</BorderMany>
+    <BorderNone>Sem Limites</BorderNone>
+    <BorderOne>Limite {0}</BorderOne>
+    <Calculation>Cálculo</Calculation>
+    <CellStyles>Estilos de Célula</CellStyles>
+    <CheckCell>Verificar Célula</CheckCell>
+    <ColorAccent>Destaque {0}</ColorAccent>
+    <ColorBackground>Fundo {0}</ColorBackground>
+    <ColorDarker>{0}, Mais Escuro {1}%</ColorDarker>
+    <ColorLighter>{0}, Mais Claro {1}%</ColorLighter>
+    <ColorRgb>RGB({0}, {1}, {2})</ColorRgb>
+    <ColorText>Texto {0}</ColorText>
+    <Comma>Vírgula</Comma>
+    <Comma0>Vírgula [0]</Comma0>
+    <Currency>Moeda</Currency>
+    <Currency0>Moeda [0]</Currency0>
+    <Custom>Personalizado</Custom>
+    <DataAndModel>Dados e Modelo</DataAndModel>
+    <ExplanatoryText>Texto Explicativo</ExplanatoryText>
+    <FillNone>Sem Sombreado</FillNone>
+    <FillShaded>Sombreado</FillShaded>
+    <FontBody>{0} (Corpo)</FontBody>
+    <FontHeadings>{0} (Cabeçalhos)</FontHeadings>
+    <FontStrikethrough>Rasurado</FontStrikethrough>
+    <FormatButton>F&amp;ormatar...</FormatButton>
+    <GoodBadNeutral>Bom, Mau e Neutro</GoodBadNeutral>
+    <Heading1>Cabeçalho 1</Heading1>
+    <Heading2>Cabeçalho 2</Heading2>
+    <Heading3>Cabeçalho 3</Heading3>
+    <Heading4>Cabeçalho 4</Heading4>
+    <Input>Entrada</Input>
+    <LinkedCell>Célula Ligada</LinkedCell>
+    <NewCellStyle>Novo Estilo de Célula...</NewCellStyle>
+    <NumberFormat>Formato de Número</NumberFormat>
+    <Output>Saída</Output>
+    <PartAlignment>&amp;Alinhamento</PartAlignment>
+    <PartBorder>&amp;Limite</PartBorder>
+    <PartDescription>{0}: {1}</PartDescription>
+    <PartFill>&amp;Preenchimento</PartFill>
+    <PartFont>&amp;Fonte</PartFont>
+    <PartNumber>&amp;Número</PartNumber>
+    <PartProtection>P&amp;roteção</PartProtection>
+    <Percent>Percentagem</Percent>
+    <StyleIncludes>O Estilo Inclui</StyleIncludes>
+    <StyleIncludesByExample>O Estilo Inclui (Por Exemplo)</StyleIncludesByExample>
+    <StyleName>Nome do &amp;estilo:</StyleName>
+    <StyleNameEmpty>Introduza um nome para o estilo.</StyleNameEmpty>
+    <StyleNameExists>Já existe um estilo com o nome "{0}". Introduza outro nome.</StyleNameExists>
+    <StyleNumber>Estilo {0}</StyleNumber>
+    <ThemedCellStyles>Estilos de Célula com Tema</ThemedCellStyles>
+    <Title>Título</Title>
+    <TitlesAndHeadings>Títulos e Cabeçalhos</TitlesAndHeadings>
+    <Total>Total</Total>
+    <WarningText>Texto de Aviso</WarningText>
+  </FormCellStyles>
   <FormColorBoxPopup>
     <Color>Cores</Color>
     <Custom>Personalizado</Custom>
@@ -1387,18 +1495,176 @@
   </FormColorBoxPopup>
   <FormConditions>
     <AaBbCcYyZz>AaBbCcYyZz</AaBbCcYyZz>
+    <AboveAverage>Acima da Média</AboveAverage>
     <AddCondition>&amp;Adicionar condição</AddCondition>
     <AddLevel>Adicionar nível</AddLevel>
+    <AppliesTo>Aplica-se a</AppliesTo>
+    <ApplySameBorderColor>Aplicar a mesma cor de limite da barra positiva</ApplySameBorderColor>
+    <ApplySameFillColor>Aplicar a mesma cor de preenchimento da barra positiva</ApplySameFillColor>
     <AssignExpression>Atribuir expressão</AssignExpression>
+    <Automatic>Automático</Automatic>
+    <AverageAbove>acima</AverageAbove>
+    <AverageBelow>abaixo</AverageBelow>
+    <AverageEqualOrAbove>igual ou acima</AverageEqualOrAbove>
+    <AverageEqualOrBelow>igual ou abaixo</AverageEqualOrBelow>
+    <AverageForSelectedRange>da média do intervalo selecionado</AverageForSelectedRange>
+    <AverageStdDevAbove>{0} desv. padrão acima</AverageStdDevAbove>
+    <AverageStdDevBelow>{0} desv. padrão abaixo</AverageStdDevBelow>
+    <AxisAutomatic>Automático (mostrar numa posição variável com base nos valores negativos)</AxisAutomatic>
+    <AxisColor>Cor do eixo:</AxisColor>
+    <AxisMidpoint>Ponto médio da célula</AxisMidpoint>
+    <AxisNone>Nenhum (mostrar as barras de valores negativos na mesma direção que as positivas)</AxisNone>
+    <AxisPositionDescription>Selecione a posição do eixo na célula para alterar a aparência das barras de valores negativos</AxisPositionDescription>
+    <AxisSettings>Definições do eixo</AxisSettings>
+    <BarAppearance>Aparência da Barra:</BarAppearance>
+    <BarDirection>Direção da Barra:</BarDirection>
+    <BelowAverage>Abaixo da Média</BelowAverage>
+    <Between>Entre</Between>
+    <Blanks>Em Branco</Blanks>
+    <BorderColor>Cor do limite:</BorderColor>
+    <Bottom10Items>10 Itens Inferiores</Bottom10Items>
+    <Bottom10Percent>10% Inferiores</Bottom10Percent>
     <BreakIfTrue>Pare se Verdadeiro</BreakIfTrue>
     <BreakIfTrueToolTip>Para o processamento de condição, se a condição atual é cumprida.</BreakIfTrueToolTip>
+    <CellContainsBlank>A célula contém um valor em branco</CellContainsBlank>
+    <CellContainsError>A célula contém um erro</CellContainsError>
+    <CellNotContainsBlank>A célula não contém um valor em branco</CellNotContainsBlank>
+    <CellNotContainsError>A célula não contém um erro</CellNotContainsError>
+    <CellValue>Valor da Célula</CellValue>
+    <CellValueBeginsWith>Valor da Célula começa por {0}</CellValueBeginsWith>
+    <CellValueBetween>Valor da Célula entre {0} e {1}</CellValueBetween>
+    <CellValueContains>Valor da Célula contém {0}</CellValueContains>
+    <CellValueEndsWith>Valor da Célula termina em {0}</CellValueEndsWith>
+    <CellValueNotBetween>Valor da Célula não entre {0} e {1}</CellValueNotBetween>
+    <CellValueNotContains>Valor da Célula não contém {0}</CellValueNotContains>
     <ChangeBorder>Mudar limite...</ChangeBorder>
     <ChangeFont>Alterar fonte</ChangeFont>
+    <ClearRules>Limpar Regras</ClearRules>
+    <ClearRulesEntireSheet>Limpar Regras de Toda a Folha</ClearRulesEntireSheet>
+    <ClearRulesSelectedCells>Limpar Regras das Células Selecionadas</ClearRulesSelectedCells>
+    <ClearRulesThisPivotTable>Limpar Regras desta Tabela Dinâmica</ClearRulesThisPivotTable>
+    <ClearRulesThisTable>Limpar Regras desta Tabela</ClearRulesThisTable>
+    <ColorScaleOf>Escala de Cores {0}</ColorScaleOf>
+    <ColorScales>Escalas de Cores</ColorScales>
     <ComponentIsEnabled>Componente está ativado</ComponentIsEnabled>
+    <CurrentSelection>Seleção Atual</CurrentSelection>
+    <DataBar>Barra de Dados</DataBar>
+    <DataBarOf>Barra de Dados {0}</DataBarOf>
+    <DateOccurring>Uma Data que Ocorre</DateOccurring>
+    <DatesOccurring>Datas que Ocorrem</DatesOccurring>
+    <DeleteRule>Eliminar Regra</DeleteRule>
+    <DisplayEachIcon>Mostrar cada ícone de acordo com estas regras:</DisplayEachIcon>
+    <DuplicateRule>Duplicar Regra</DuplicateRule>
+    <DuplicateValues>Valores Duplicados</DuplicateValues>
+    <EditFormattingRule>Editar Regra de Formatação</EditFormattingRule>
+    <EditRule>Editar Regra...</EditRule>
+    <EditRuleDescription>Editar a Descrição da Regra:</EditRuleDescription>
+    <EnterFormula>Introduza a fórmula segundo a qual a regra deve formatar as células.</EnterFormula>
+    <EnterText>Introduza o texto que as células devem conter.</EnterText>
+    <EnterValue>Introduza o valor com o qual as células devem ser comparadas.</EnterValue>
+    <EqualOrAboveAverage>Igual ou Acima da Média</EqualOrAboveAverage>
+    <EqualOrBelowAverage>Igual ou Abaixo da Média</EqualOrBelowAverage>
+    <EqualTo>Igual a</EqualTo>
+    <FillColor>Cor de preenchimento:</FillColor>
+    <FormatAll>Formatar todos:</FormatAll>
+    <FormatCellsAboveAverage>Formatar células que estão ACIMA DA MÉDIA:</FormatCellsAboveAverage>
+    <FormatCellsBelowAverage>Formatar células que estão ABAIXO DA MÉDIA:</FormatCellsBelowAverage>
+    <FormatCellsContain>Formatar células que contêm:</FormatCellsContain>
+    <FormatCellsContainDate>Formatar células que contêm uma data que ocorre:</FormatCellsContainDate>
+    <FormatCellsContainText>Formatar células que contêm o texto:</FormatCellsContainText>
+    <FormatCellsRankBottom>Formatar células que se classificam nos ÚLTIMOS:</FormatCellsRankBottom>
+    <FormatCellsRankTop>Formatar células que se classificam nos PRIMEIROS:</FormatCellsRankTop>
+    <FormatCellsThatAre>Formatar células que são {0}:</FormatCellsThatAre>
+    <FormatCellsWithText>Formatar células com um texto que {0}:</FormatCellsWithText>
+    <FormatGreenFillDarkGreenText>Preenchimento Verde com Texto Verde Escuro</FormatGreenFillDarkGreenText>
+    <FormatLightRedFill>Preenchimento Vermelho Claro</FormatLightRedFill>
+    <FormatLightRedFillDarkRedText>Preenchimento Vermelho Claro com Texto Vermelho Escuro</FormatLightRedFillDarkRedText>
+    <FormatOnlyCellsWith>Formatar apenas células com:</FormatOnlyCellsWith>
+    <FormatRedBorder>Limite Vermelho</FormatRedBorder>
+    <FormatRedText>Texto Vermelho</FormatRedText>
+    <FormatStyle>Estilo de Formatação:</FormatStyle>
+    <FormatValuesRank>Formatar valores que se classificam nos:</FormatValuesRank>
+    <FormatValuesThatAre>Formatar valores que estão:</FormatValuesThatAre>
+    <FormatValuesWhereFormula>Formatar valores em que esta fórmula é verdadeira:</FormatValuesWhereFormula>
+    <FormatYellowFillDarkYellowText>Preenchimento Amarelo com Texto Amarelo Escuro</FormatYellowFillDarkYellowText>
+    <Formula>Fórmula</Formula>
+    <GradedColorScale>Escala de Cores Graduada</GradedColorScale>
+    <GradientFill>Preenchimento com Gradiente</GradientFill>
+    <GreaterThan>Maior do que</GreaterThan>
+    <HighestValue>Valor Mais Alto</HighestValue>
+    <HighlightCells>Realçar Células</HighlightCells>
+    <HighlightCellsRules>Realçar Regras de Células</HighlightCellsRules>
+    <IconSets>Conjuntos de Ícones</IconSets>
+    <IconStyle>Estilo do Ícone:</IconStyle>
+    <Indicators>Indicadores</Indicators>
+    <Last7Days>Nos últimos 7 dias</Last7Days>
+    <LastMonth>Mês passado</LastMonth>
+    <LastWeek>Semana passada</LastWeek>
+    <LeftToRight>Da Esquerda para a Direita</LeftToRight>
+    <LessThan>Menor do que</LessThan>
+    <LowestValue>Valor Mais Baixo</LowestValue>
+    <ManageRules>Gerir Regras...</ManageRules>
+    <MenuBottom10Percent>10 % Inferiores</MenuBottom10Percent>
+    <MenuTextThatContains>Texto que Contém</MenuTextThatContains>
+    <MenuTop10Percent>10 % Superiores</MenuTop10Percent>
+    <Midpoint>Ponto Médio</Midpoint>
+    <MoreRules>Mais Regras...</MoreRules>
+    <NegativeBarBorderColor>Cor do limite da barra negativa</NegativeBarBorderColor>
+    <NegativeBarFillColor>Cor de preenchimento da barra negativa</NegativeBarFillColor>
+    <NegativeValueAndAxis>Valor Negativo e Eixo...</NegativeValueAndAxis>
+    <NegativeValueAndAxisSettings>Definições de Valor Negativo e Eixo</NegativeValueAndAxisSettings>
+    <NewFormattingRule>Nova Regra de Formatação</NewFormattingRule>
+    <NewRule>Nova Regra...</NewRule>
+    <NextMonth>Próximo mês</NextMonth>
+    <NextWeek>Próxima semana</NextWeek>
+    <NoBlanks>Sem Células em Branco</NoBlanks>
+    <NoBorder>Sem Limite</NoBorder>
     <NoConditions>Nenhuma condição</NoConditions>
+    <NoErrors>Sem Erros</NoErrors>
+    <NoFormatSet>Nenhum Formato Definido</NoFormatSet>
+    <Percent>Percentagem</Percent>
+    <Percentile>Percentil</Percentile>
+    <PercentOfSelectedRange>% do intervalo selecionado</PercentOfSelectedRange>
+    <PercentWith>% com</PercentWith>
+    <Ratings>Classificações</Ratings>
+    <ReferenceNotAllowed>Este tipo de referência não pode ser utilizado numa fórmula de Formatação Condicional.</ReferenceNotAllowed>
+    <ReferenceUseSingleCell>Altere a referência para uma única célula ou utilize a referência com uma função de folha de cálculo, como =SUM(A1:E5).</ReferenceUseSingleCell>
     <RemoveCondition>&amp;Remova condição</RemoveCondition>
+    <ReverseIconOrder>Inverter a Ordem dos Ícones</ReverseIconOrder>
+    <RightToLeft>Da Direita para a Esquerda</RightToLeft>
+    <RuleColumn>Regra (aplicada pela ordem apresentada)</RuleColumn>
+    <RulesManager>Gestor de Regras de Formatação Condicional</RulesManager>
+    <RuleTypeAllCells>Formatar todas as células com base nos respetivos valores</RuleTypeAllCells>
+    <RuleTypeAverage>Formatar apenas valores acima ou abaixo da média</RuleTypeAverage>
+    <RuleTypeContain>Formatar apenas células que contêm</RuleTypeContain>
+    <RuleTypeFormula>Utilizar uma fórmula para determinar as células a formatar</RuleTypeFormula>
+    <RuleTypeRanked>Formatar apenas os primeiros ou os últimos valores</RuleTypeRanked>
+    <RuleTypeUnique>Formatar apenas valores exclusivos ou duplicados</RuleTypeUnique>
+    <SelectedRangeWith>do intervalo selecionado com</SelectedRangeWith>
+    <SelectRuleType>Selecione um Tipo de Regra:</SelectRuleType>
     <SelectStyle>Seleciona o estilo</SelectStyle>
+    <ShowBarOnly>Mostrar Apenas a Barra</ShowBarOnly>
+    <ShowIconOnly>Mostrar Apenas o Ícone</ShowIconOnly>
+    <ShowRulesFor>Mostrar regras de formatação para:</ShowRulesFor>
+    <SolidBorder>Limite Sólido</SolidBorder>
+    <SolidFill>Preenchimento Sólido</SolidFill>
+    <SpecificText>Texto Específico</SpecificText>
+    <StdDevAboveAverage>{0} Desv. Padrão Acima da Média</StdDevAboveAverage>
+    <StdDevBelowAverage>{0} Desv. Padrão Abaixo da Média</StdDevBelowAverage>
+    <StopIfTrue>Parar se Verdadeiro</StopIfTrue>
+    <TextThatContains>Texto que Contém</TextThatContains>
+    <ThisMonth>Este mês</ThisMonth>
+    <ThisWeek>Esta semana</ThisWeek>
+    <ThisWorksheet>Esta Folha de Cálculo</ThisWorksheet>
     <title>Condições</title>
+    <Top10Items>10 Itens Superiores</Top10Items>
+    <Top10Percent>10% Superiores</Top10Percent>
+    <TopBottomRules>Regras de Superiores/Inferiores</TopBottomRules>
+    <Unique>Exclusivos</Unique>
+    <UniqueValues>Valores Exclusivos</UniqueValues>
+    <ValuesInSelectedRange>valores no intervalo selecionado</ValuesInSelectedRange>
+    <ValuesWith>valores com</ValuesWith>
+    <With>com</With>
   </FormConditions>
   <FormCrossTabDesigner>
     <Columns>Colunas:</Columns>
@@ -1618,22 +1884,130 @@
     <ViewData>Ver dados</ViewData>
     <ViewQuery>Visualizar Query</ViewQuery>
   </FormDictionaryDesigner>
+  <FormEditing>
+    <AToZ>A a Z</AToZ>
+    <AutoFill>Preenchimento Automático</AutoFill>
+    <AutoSum>Soma Automática</AutoSum>
+    <ByColumns>Por Colunas</ByColumns>
+    <ByRows>Por Linhas</ByRows>
+    <CaseSensitive>Sensível a maiúsculas e minúsculas</CaseSensitive>
+    <CellColor>Cor da Célula</CellColor>
+    <CellValues>Valores das Células</CellValues>
+    <CellsFound>{0} célula(s) encontrada(s)</CellsFound>
+    <ClearAll>Limpar Tudo</ClearAll>
+    <ClearCommentsAndNotes>Limpar Comentários e Notas</ClearCommentsAndNotes>
+    <ClearFormats>Limpar Formatos</ClearFormats>
+    <ClearHyperlinks>Limpar Hiperligações</ClearHyperlinks>
+    <ConditionalFormattingIcon>Ícone de Formatação Condicional</ConditionalFormattingIcon>
+    <Constants>Constantes</Constants>
+    <ContinueWithCurrentSelection>Continuar com a seleção atual</ContinueWithCurrentSelection>
+    <CopyLevel>Copiar Nível</CopyLevel>
+    <CustomSort>Ordenação Personalizada</CustomSort>
+    <DataValidation>Validação de Dados</DataValidation>
+    <DateUnit>Unidade de data</DateUnit>
+    <DeleteLevel>Eliminar Nível</DeleteLevel>
+    <Editing>Edição</Editing>
+    <ExpandSelection>Expandir a seleção</ExpandSelection>
+    <FindAll>Localizar Tudo</FindAll>
+    <FindAndReplace>Localizar e Substituir</FindAndReplace>
+    <FindAndSelect>Localizar e Selecionar</FindAndSelect>
+    <FontColor>Cor da Fonte</FontColor>
+    <GoTo>Ir Para</GoTo>
+    <GoToLabel>Ir para:</GoToLabel>
+    <GoToSpecial>Ir Para Especial</GoToSpecial>
+    <Growth>Crescimento</Growth>
+    <LargestToSmallest>Do Maior para o Menor</LargestToSmallest>
+    <LookIn>Procurar em:</LookIn>
+    <MatchCase>Maiúsculas/minúsculas</MatchCase>
+    <MatchEntireCell>Corresponder ao conteúdo inteiro da célula</MatchEntireCell>
+    <MoreFunctions>Mais Funções</MoreFunctions>
+    <MyDataHasHeaders>Os meus dados têm cabeçalhos</MyDataHasHeaders>
+    <NewestToOldest>Do Mais Recente para o Mais Antigo</NewestToOldest>
+    <NoCellFill>Sem Preenchimento de Célula</NoCellFill>
+    <NoCellIcon>Sem Ícone de Célula</NoCellIcon>
+    <NotFound>Não foi possível encontrar o que procurava.</NotFound>
+    <Notes>Notas</Notes>
+    <OldestToNewest>Do Mais Antigo para o Mais Recente</OldestToNewest>
+    <OnBottom>Em Baixo</OnBottom>
+    <OnTop>Em Cima</OnTop>
+    <Reapply>Voltar a Aplicar</Reapply>
+    <Reference>Referência:</Reference>
+    <ReferenceNotValid>A referência não é válida.</ReferenceNotValid>
+    <RemoveHyperlinks>Remover Hiperligações</RemoveHyperlinks>
+    <ReplaceAll>Substituir Tudo</ReplaceAll>
+    <Replacements>Concluído. Foram efetuadas {0} substituições.</Replacements>
+    <Row>Linha</Row>
+    <Search>Pesquisar:</Search>
+    <SelectObjects>Selecionar Objetos</SelectObjects>
+    <SelectionPane>Painel de Seleção</SelectionPane>
+    <Series>Série</Series>
+    <SeriesIn>Série em</SeriesIn>
+    <Sheet>Folha</Sheet>
+    <SmallestToLargest>Do Menor para o Maior</SmallestToLargest>
+    <SortAndFilter>Ordenar e Filtrar</SortAndFilter>
+    <SortLeftToRight>Ordenar da esquerda para a direita</SortLeftToRight>
+    <SortMergedCells>Para o fazer, todas as células unidas têm de ter o mesmo tamanho.</SortMergedCells>
+    <SortOn>Ordenar Em</SortOn>
+    <SortOptions>Opções de Ordenação</SortOptions>
+    <SortTopToBottom>Ordenar de cima para baixo</SortTopToBottom>
+    <SortWarning>Aviso de Ordenação</SortWarning>
+    <SortWarningText>Existem dados junto da sua seleção. Uma vez que não selecionou esses dados, os mesmos não serão ordenados.</SortWarningText>
+    <StepValue>Valor do incremento:</StepValue>
+    <StopValue>Valor limite:</StopValue>
+    <Weekday>Dia da semana</Weekday>
+    <WhatDoYouWantToDo>O que pretende fazer?</WhatDoYouWantToDo>
+    <Within>Em:</Within>
+    <Workbook>Livro</Workbook>
+    <ZToA>Z a A</ZToA>
+  </FormEditing>
   <FormFormatEditor>
+    <Accounting>Contabilidade</Accounting>
+    <AccountingDescription>Os formatos de contabilidade alinham os símbolos monetários e as vírgulas decimais numa coluna.</AccountingDescription>
+    <AlignCenterAcrossSelection>Centrar na Seleção</AlignCenterAcrossSelection>
+    <AlignDistributed>Distribuído</AlignDistributed>
     <Boolean>Booleano</Boolean>
     <BooleanDisplay>Mostrar:</BooleanDisplay>
     <BooleanValue>Valor:</BooleanValue>
+    <Cep>CEP</Cep>
+    <ChineseLowercaseNumerals>Numerais Chineses em Minúsculas</ChineseLowercaseNumerals>
+    <ChineseUppercaseNumerals>Numerais Chineses em Maiúsculas</ChineseUppercaseNumerals>
+    <Cnpj>CNPJ</Cnpj>
+    <Cpf>CPF</Cpf>
     <Currency>Moeda</Currency>
+    <CurrencyDescription>Os formatos de moeda são utilizados para valores monetários gerais. Utilize os formatos de contabilidade para alinhar as vírgulas decimais numa coluna.</CurrencyDescription>
     <CurrencySymbol>Símbolo da moeda:</CurrencySymbol>
     <Custom>Personalizado</Custom>
+    <CustomDescription>Escreva o código do formato numérico, utilizando um dos códigos existentes como ponto de partida.</CustomDescription>
     <Date>Data</Date>
+    <DateDescription>Os formatos de data mostram números de série de data e hora como valores de data. Os formatos de data que começam com um asterisco (*) respondem a alterações nas definições regionais de data e hora especificadas para o sistema operativo.</DateDescription>
     <DateTimeFormat>Formato Data/Hora</DateTimeFormat>
     <DecimalDigits>Dígitos decimais:</DecimalDigits>
     <DecimalSeparator>Separador decimal:</DecimalSeparator>
+    <Degrees>Graus</Degrees>
+    <DirectionContext>Contexto</DirectionContext>
+    <FormatCells>Formatar Células</FormatCells>
     <FormatMask>Máscara do formato:</FormatMask>
     <Formats>Formatos</Formats>
+    <Fraction>Fração</Fraction>
+    <FractionEighths>Em oitavos (4/8)</FractionEighths>
+    <FractionHalves>Em meios (1/2)</FractionHalves>
+    <FractionHundredths>Em centésimos (30/100)</FractionHundredths>
+    <FractionOneDigit>Até um dígito (1/4)</FractionOneDigit>
+    <FractionQuarters>Em quartos (2/4)</FractionQuarters>
+    <FractionSixteenths>Em dezasseis avos (8/16)</FractionSixteenths>
+    <FractionTenths>Em décimos (3/10)</FractionTenths>
+    <FractionThreeDigits>Até três dígitos (312/943)</FractionThreeDigits>
+    <FractionTwoDigits>Até dois dígitos (21/25)</FractionTwoDigits>
+    <FullWidthNumerals>Numerais de Largura Total</FullWidthNumerals>
     <General>Geral</General>
+    <GeneralDescription>As células com formato Geral não têm nenhum formato numérico específico.</GeneralDescription>
     <GroupSeparator>Separador de grupo:</GroupSeparator>
     <GroupSize>Tamanho do grupo:</GroupSize>
+    <JapaneseFormalNumerals>Numerais Japoneses Formais</JapaneseFormalNumerals>
+    <JapaneseNumerals>Numerais Japoneses</JapaneseNumerals>
+    <JustifyDistributed>Justificar distribuído</JustifyDistributed>
+    <Locale>Região (localização)</Locale>
+    <MobilePhoneNumber>Número de Telemóvel</MobilePhoneNumber>
     <nameFalse>Falso</nameFalse>
     <nameNo>Não</nameNo>
     <nameOff>Desligado</nameOff>
@@ -1641,16 +2015,35 @@
     <nameTrue>Verdadeiro</nameTrue>
     <nameYes>Sim</nameYes>
     <NegativeInRed>Negativos a vermelho</NegativeInRed>
+    <NegativeNumbers>Números negativos</NegativeNumbers>
     <NegativePattern>Padrão negativo:</NegativePattern>
     <Number>Número</Number>
+    <NumberDescription>O formato Número é utilizado para a apresentação geral de números. Os formatos Moeda e Contabilidade oferecem formatação especializada para valores monetários.</NumberDescription>
     <Percentage>Percentagem</Percentage>
+    <PercentageDescription>Os formatos de percentagem multiplicam o valor da célula por 100 e mostram o resultado com um símbolo de percentagem.</PercentageDescription>
     <PercentageSymbol>Símbolo de percentagem:</PercentageSymbol>
+    <PhoneNumber>Número de Telefone</PhoneNumber>
+    <PhoneNumber8Digits>Número de Telefone (8 dígitos)</PhoneNumber8Digits>
+    <PhoneNumberTokyo>Número de Telefone (Tóquio)</PhoneNumberTokyo>
     <PositivePattern>Padrão positivo:</PositivePattern>
+    <PostalCode>Código Postal</PostalCode>
+    <PostalCode3Digits>Código Postal (3 dígitos)</PostalCode3Digits>
+    <PostalCode5Digits>Código Postal (5 dígitos)</PostalCode5Digits>
+    <PostalCodeD>Código Postal (D)</PostalCodeD>
     <Properties>Propriedades</Properties>
+    <ResidentRegistrationNumber>Número de Registo de Residente</ResidentRegistrationNumber>
     <Sample>Exemplo</Sample>
     <SampleText>Exemplo de Texto</SampleText>
+    <Scientific>Científico</Scientific>
+    <SocialSecurityNumber>Número de Segurança Social</SocialSecurityNumber>
+    <Special>Especial</Special>
+    <SpecialDescription>Os formatos especiais são úteis para controlar valores de listas e de bases de dados.</SpecialDescription>
+    <TextControl>Controlo de texto</TextControl>
+    <TextDescription>As células com formato de texto são tratadas como texto mesmo quando contêm um número. A célula é apresentada exatamente como foi introduzida.</TextDescription>
+    <TextDirection>Direção do texto:</TextDirection>
     <TextFormat>Formato do texto</TextFormat>
     <Time>Hora</Time>
+    <TimeDescription>Os formatos de hora mostram números de série de data e hora como valores de hora. Os formatos de hora que começam com um asterisco (*) respondem a alterações nas definições regionais de data e hora especificadas para o sistema operativo.</TimeDescription>
     <TimeFormat>Formato da hora</TimeFormat>
     <title>Formato</title>
     <UseAbbreviation>Usar Abreviaturas</UseAbbreviation>
@@ -1692,6 +2085,25 @@
     <UploadSizeWarning>Esta imagem acrescenta {0} ao ficheiro do relatório. A sua resolução é superior à que o relatório precisa, e as imagens grandes tornam o relatório mais lento.</UploadSizeWarning>
     <UploadStoredHint>A imagem é guardada dentro do relatório</UploadStoredHint>
   </FormImageEditor>
+  <FormInsertCells>
+    <EntireColumn>Coluna inteira</EntireColumn>
+    <EntireRow>Linha inteira</EntireRow>
+    <ShiftCellsDown>Deslocar as células para baixo</ShiftCellsDown>
+    <ShiftCellsLeft>Deslocar as células para a esquerda</ShiftCellsLeft>
+    <ShiftCellsRight>Deslocar as células para a direita</ShiftCellsRight>
+    <ShiftCellsUp>Deslocar as células para cima</ShiftCellsUp>
+  </FormInsertCells>
+  <FormInsertFunction>
+    <FormulaResult>Resultado da fórmula =</FormulaResult>
+    <FunctionArguments>Argumentos de Função</FunctionArguments>
+    <MostRecentlyUsed>Utilizadas Mais Recentemente</MostRecentlyUsed>
+    <NoArguments>{0}() não aceita argumentos.</NoArguments>
+    <SearchFunction>Procurar uma função</SearchFunction>
+    <SelectFunction>Selecionar uma função</SelectFunction>
+    <title>Inserir Função</title>
+    <TooFewArguments>Introduziu poucos argumentos para esta função.</TooFewArguments>
+    <TooManyArguments>Introduziu demasiados argumentos para esta função.</TooManyArguments>
+  </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Todos os grupos estão recolhidos. A expressão Recolhido é {0}.</CollapsedGroupHint>
     <CollapsedRowHint>Todas as linhas estão recolhidas. A expressão Recolhido é {0}.</CollapsedRowHint>
@@ -1918,6 +2330,23 @@
     <Transparency>Transparência</Transparency>
     <Width>Largura:</Width>
   </FormPageSetup>
+  <FormPivotTable>
+    <AllFieldsInUse>Todos os campos estão em utilização</AllFieldsInUse>
+    <ColumnGrandTotals>Totais gerais das colunas</ColumnGrandTotals>
+    <ColumnNumber>Coluna {0}</ColumnNumber>
+    <CountNumbers>Contar Números</CountNumbers>
+    <DragFieldsToColumns>Arraste campos para aqui para agrupar colunas</DragFieldsToColumns>
+    <DragFieldsToFilter>Arraste campos para aqui para filtrar o relatório</DragFieldsToFilter>
+    <DragFieldsToRows>Arraste campos para aqui para agrupar linhas</DragFieldsToRows>
+    <DragFieldsToValues>Arraste campos para aqui para os resumir</DragFieldsToValues>
+    <EnterTargetCell>Introduza uma célula de destino válida, por exemplo E1.</EnterTargetCell>
+    <Product>Produto</Product>
+    <RowGrandTotals>Totais gerais das linhas</RowGrandTotals>
+    <SourceRange>Intervalo de origem</SourceRange>
+    <TargetCell>Célula de destino</TargetCell>
+    <title>Tabela Dinâmica</title>
+    <ValueOf>{0} de {1}</ValueOf>
+  </FormPivotTable>
   <FormProcessingDuplicates>
     <AcrossAllComponents>Em todos os componentes</AcrossAllComponents>
     <AcrossAllComponentsDescription>Também compara com células de outros componentes, não apenas deste.</AcrossAllComponentsDescription>
@@ -2457,6 +2886,7 @@
     <menuViewShowOrder>Mostrar a ordem dos componentes.</menuViewShowOrder>
     <menuViewShowRulers>Mostrar as réguas.</menuViewShowRulers>
     <menuViewShowSmartGuides>Mostrar as guias inteligentes.</menuViewShowSmartGuides>
+    <MergeCells>Unir as células selecionadas numa só célula e centrar o texto.</MergeCells>
     <MoveBackward>Mover um nível para trás.</MoveBackward>
     <MoveDown>Mover o item selecionado para baixo.</MoveDown>
     <MoveForward>Mover um nível para a frente.</MoveForward>
@@ -3713,6 +4143,26 @@
     <StiIconAlignmentNone>Nenhum</StiIconAlignmentNone>
     <StiIconAlignmentRight>Direita</StiIconAlignmentRight>
     <StiIconAlignmentTop>Topo</StiIconAlignmentTop>
+    <StiIconSetArrowsColored3>3 Setas (Coloridas)</StiIconSetArrowsColored3>
+    <StiIconSetArrowsColored4>4 Setas (Coloridas)</StiIconSetArrowsColored4>
+    <StiIconSetArrowsColored5>5 Setas (Coloridas)</StiIconSetArrowsColored5>
+    <StiIconSetArrowsGray3>3 Setas (Cinzentas)</StiIconSetArrowsGray3>
+    <StiIconSetArrowsGray4>4 Setas (Cinzentas)</StiIconSetArrowsGray4>
+    <StiIconSetArrowsGray5>5 Setas (Cinzentas)</StiIconSetArrowsGray5>
+    <StiIconSetFlags3>3 Bandeiras</StiIconSetFlags3>
+    <StiIconSetQuarters5>5 Quartos</StiIconSetQuarters5>
+    <StiIconSetRatings4>4 Classificações</StiIconSetRatings4>
+    <StiIconSetRatings5>5 Classificações</StiIconSetRatings5>
+    <StiIconSetRedToBlack4>4 Vermelho para Preto</StiIconSetRedToBlack4>
+    <StiIconSetSigns3>3 Sinais</StiIconSetSigns3>
+    <StiIconSetSquares5>5 Caixas</StiIconSetSquares5>
+    <StiIconSetStars3>3 Estrelas</StiIconSetStars3>
+    <StiIconSetSymbolsCircled3>3 Símbolos (Com Círculo)</StiIconSetSymbolsCircled3>
+    <StiIconSetSymbolsUncircled3>3 Símbolos (Sem Círculo)</StiIconSetSymbolsUncircled3>
+    <StiIconSetTrafficLights4>4 Semáforos</StiIconSetTrafficLights4>
+    <StiIconSetTrafficLightsRimmed3>3 Semáforos (Com Aro)</StiIconSetTrafficLightsRimmed3>
+    <StiIconSetTrafficLightsUnrimmed3>3 Semáforos (Sem Aro)</StiIconSetTrafficLightsUnrimmed3>
+    <StiIconSetTriangles3>3 Triângulos</StiIconSetTriangles3>
     <StiImageProcessingDuplicatesTypeGlobalHide>Ocultar global</StiImageProcessingDuplicatesTypeGlobalHide>
     <StiImageProcessingDuplicatesTypeGlobalMerge>Unir global</StiImageProcessingDuplicatesTypeGlobalMerge>
     <StiImageProcessingDuplicatesTypeGlobalRemoveImage>Remover imagem globalmente</StiImageProcessingDuplicatesTypeGlobalRemoveImage>
@@ -4460,6 +4910,7 @@
     <DateTimeMode>Modo DataHora</DateTimeMode>
     <DateTimeStep>Passo de Data/Hora</DateTimeStep>
     <DecimalDigits>Casas Decimais</DecimalDigits>
+    <DecimalSeparator>Separador Decimal</DecimalSeparator>
     <Default>Por omissão</Default>
     <DefaultColor>Cor Predefinida</DefaultColor>
     <DefaultHeightCell>Altura por omissão da célula</DefaultHeightCell>
@@ -5259,6 +5710,7 @@
     <TextRightToLeft>Texto da direita para a esquerda</TextRightToLeft>
     <TextShowBehind>Mostrar texto por baixo</TextShowBehind>
     <Third>Terceiro</Third>
+    <ThousandsSeparator>Separador de Milhares</ThousandsSeparator>
     <ThousandthsOfInch>Milésimos de polegada</ThousandthsOfInch>
     <ThumbBorderColor>Cor do Contorno da miniatura da imagem</ThumbBorderColor>
     <ThumbColor>Cor da miniatura da imagem</ThumbColor>
@@ -5334,6 +5786,7 @@
     <UseSeriesColor>Usar cor da série</UseSeriesColor>
     <UseStyleOfSummaryInColumnTotal>Usar estilo para somatório na coluna Total</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>Usar estilo para somatório na linha Total</UseStyleOfSummaryInRowTotal>
+    <UseSystemSeparators>Utilizar Separadores do Sistema</UseSystemSeparators>
     <UseUserPicture>Usar foto do utilizador</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>Usar valores do intervalo especificado</UseValuesFromTheSpecifiedRange>
     <Validation>Validação</Validation>
@@ -5962,10 +6415,14 @@ contexto do painel de propriedades.</qnConfiguration>
     <AlignToGrid>Alinhar à grelha</AlignToGrid>
     <AlignTop>Alinhar ao topo</AlignTop>
     <AlignWidth>Justificar</AlignWidth>
+    <AngleClockwise>Ângulo no Sentido dos Ponteiros do Relógio</AngleClockwise>
+    <AngleCounterclockwise>Ângulo no Sentido Contrário ao dos Ponteiros do Relógio</AngleCounterclockwise>
     <BringToFront>Trazer para a frente</BringToFront>
     <CenterHorizontally>Centrar horizontalmente</CenterHorizontally>
     <CenterVertically>Centrar verticalmente</CenterVertically>
+    <ConditionalFormatting>Formatação Condicional</ConditionalFormatting>
     <Conditions>Condições</Conditions>
+    <DeleteSheet>Eliminar Folha</DeleteSheet>
     <FontGrow>Aumentar tamanho da fonte</FontGrow>
     <FontName>Nome da fonte</FontName>
     <FontShrink>Diminuir tamanho da fonte</FontShrink>
@@ -5974,6 +6431,8 @@ contexto do painel de propriedades.</qnConfiguration>
     <FontStyleItalic>Estilo da fonte itálico</FontStyleItalic>
     <FontStyleStrikeout>Estilo de Fonte Riscado</FontStyleStrikeout>
     <FontStyleUnderline>Estilo da fonte sublinhada</FontStyleUnderline>
+    <FormatCellAlignment>Formatar Alinhamento da Célula</FormatCellAlignment>
+    <InsertSheet>Inserir Folha</InsertSheet>
     <Link>Link</Link>
     <Lock>Bloquear</Lock>
     <MakeHorizontalSpacingEqual>Tornar o espaçamento horizontal igual</MakeHorizontalSpacingEqual>
@@ -5981,12 +6440,18 @@ contexto do painel de propriedades.</qnConfiguration>
     <MakeSameSize>Tornar o tamanho igual a {0}</MakeSameSize>
     <MakeSameWidth>Tornar a largura igual a {0}</MakeSameWidth>
     <MakeVerticalSpacingEqual>Tornar o espaçamento vertical igual</MakeVerticalSpacingEqual>
+    <MergeAcross>Unir em Linha</MergeAcross>
+    <MergeCells>Unir Células</MergeCells>
+    <MergeCenter>Unir e Centrar</MergeCenter>
     <MoveBackward>Mover para trás</MoveBackward>
     <MoveForward>Mover para a frente</MoveForward>
     <Order>Ordem</Order>
+    <RenameSheet>Renomear Folha</RenameSheet>
     <RibbonClassic>Ribbon clássico</RibbonClassic>
     <RibbonLayout>Layout do Ribbon</RibbonLayout>
     <RibbonSingleLine>Ribbon de 1 linha</RibbonSingleLine>
+    <RotateTextDown>Rodar Texto para Baixo</RotateTextDown>
+    <RotateTextUp>Rodar Texto para Cima</RotateTextUp>
     <SendToBack>Enviar para trás</SendToBack>
     <Size>Tamanho</Size>
     <StyleDesigner>Designer de Estilos</StyleDesigner>
@@ -6012,6 +6477,8 @@ contexto do painel de propriedades.</qnConfiguration>
     <ToolbarViewOptions>Ver opções</ToolbarViewOptions>
     <ToolbarWatermarkImage>Imagem de marca de água</ToolbarWatermarkImage>
     <ToolbarWatermarkText>Texto de marca de água</ToolbarWatermarkText>
+    <UnmergeCells>Anular a União de Células</UnmergeCells>
+    <VerticalText>Texto Vertical</VerticalText>
   </Toolbars>
   <Toolbox>
     <Create>Criação de Componentes</Create>

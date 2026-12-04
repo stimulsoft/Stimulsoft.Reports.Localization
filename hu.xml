@@ -1061,6 +1061,7 @@
     <RelationsNotFound>Reláció nem található.</RelationsNotFound>
     <ReportCannotBeSaveDueToErrors>Reportot nem lehet menteni hibák miatt!</ReportCannotBeSaveDueToErrors>
     <ServiceNotFound>'{0}' Szolgáltatás nem található.</ServiceNotFound>
+    <SpreadsheetsNotSupported>A táblázatok nem érhetők el: a "Stimulsoft.Spreadsheet" szerelvény nincs betöltve.</SpreadsheetsNotSupported>
   </Errors>
   <ExceptionProvider>
     <Assemblies>Assembly-k</Assemblies>
@@ -1376,6 +1377,113 @@
     <SidesAnd>{0} és {1}</SidesAnd>
     <TopmostHint>A keret a szomszédos komponensek fölé rajzolása.</TopmostHint>
   </FormBorderEditor>
+  <FormCells>
+    <AutoFitColumnWidth>Oszlopszélesség automatikus beállítása</AutoFitColumnWidth>
+    <AutoFitRowHeight>Sormagasság automatikus beállítása</AutoFitRowHeight>
+    <BeforeSheet>Melyik lap elé:</BeforeSheet>
+    <ColumnWidthRange>Az oszlopszélességnek 0 és 255 között kell lennie.</ColumnWidthRange>
+    <CreateCopy>Legyen másolat</CreateCopy>
+    <DefaultWidth>Alapértelmezett szélesség</DefaultWidth>
+    <DeleteCells>Cellák törlése</DeleteCells>
+    <DeleteSheetColumns>Munkalaposzlopok törlése</DeleteSheetColumns>
+    <DeleteSheetRows>Munkalapsorok törlése</DeleteSheetRows>
+    <HideAndUnhide>Elrejtés és felfedés</HideAndUnhide>
+    <HideColumns>Oszlopok elrejtése</HideColumns>
+    <HideRows>Sorok elrejtése</HideRows>
+    <HideSheet>Munkalap elrejtése</HideSheet>
+    <InsertCells>Cellák beszúrása</InsertCells>
+    <InsertSheetColumns>Munkalaposzlopok beszúrása</InsertSheetColumns>
+    <InsertSheetRows>Munkalapsorok beszúrása</InsertSheetRows>
+    <LockCell>Cella zárolása</LockCell>
+    <MoveOrCopy>Áthelyezés vagy másolás</MoveOrCopy>
+    <MoveOrCopySheet>Munkalap áthelyezése vagy másolása</MoveOrCopySheet>
+    <MoveToEnd>(áthelyezés a végére)</MoveToEnd>
+    <ProtectSheet>Munkalap védelme</ProtectSheet>
+    <RowHeight>Sormagasság</RowHeight>
+    <RowHeightLabel>Sormagasság:</RowHeightLabel>
+    <RowHeightRange>A sormagasságnak 0 és 409 között kell lennie.</RowHeightRange>
+    <StandardColumnWidth>Normál oszlopszélesség:</StandardColumnWidth>
+    <StandardWidth>Normál szélesség</StandardWidth>
+    <TabColor>Lapfül színe</TabColor>
+    <Unhide>Felfedés</Unhide>
+    <UnhideColumns>Oszlopok felfedése</UnhideColumns>
+    <UnhideRows>Sorok felfedése</UnhideRows>
+    <UnhideSheet>Munkalap felfedése</UnhideSheet>
+  </FormCells>
+  <FormCellStyles>
+    <Accent>Jelölőszín</Accent>
+    <AlignCenterAcross>Kijelölés közepére</AlignCenterAcross>
+    <AlignCenterHorizontal>Vízszintesen középre</AlignCenterHorizontal>
+    <AlignCenterVertical>Függőlegesen középre</AlignCenterVertical>
+    <AlignDistributedHorizontal>Vízszintesen kiosztva</AlignDistributedHorizontal>
+    <AlignDistributedVertical>Függőlegesen kiosztva</AlignDistributedVertical>
+    <AlignFill>Kitöltés</AlignFill>
+    <AlignGeneral>Általános</AlignGeneral>
+    <AlignIndent>{0} (1 behúzás)</AlignIndent>
+    <AlignIndents>{0} ({1} behúzás)</AlignIndents>
+    <AlignJustifyHorizontal>Vízszintesen sorkizárt</AlignJustifyHorizontal>
+    <AlignJustifyVertical>Függőlegesen sorkizárt</AlignJustifyVertical>
+    <AlignRotatedDown>Lefelé elforgatva {0} fokkal</AlignRotatedDown>
+    <AlignRotatedUp>Felfelé elforgatva {0} fokkal</AlignRotatedUp>
+    <AlignRotatedVertical>Függőlegesen elforgatva</AlignRotatedVertical>
+    <AlignShrinkToFit>Lekicsinyítve, hogy beférjen</AlignShrinkToFit>
+    <AlignWrap>{0} (sortöréssel)</AlignWrap>
+    <Aligned>{0}, {1} igazítás</Aligned>
+    <BorderMany>{0} keretek</BorderMany>
+    <BorderNone>Nincs keret</BorderNone>
+    <BorderOne>{0} keret</BorderOne>
+    <Calculation>Számítás</Calculation>
+    <CellStyles>Cellastílusok</CellStyles>
+    <CheckCell>Ellenőrző cella</CheckCell>
+    <ColorAccent>Jelölőszín {0}</ColorAccent>
+    <ColorBackground>Háttér {0}</ColorBackground>
+    <ColorDarker>{0}, {1}%-kal sötétebb</ColorDarker>
+    <ColorLighter>{0}, {1}%-kal világosabb</ColorLighter>
+    <ColorRgb>RGB({0}, {1}, {2})</ColorRgb>
+    <ColorText>Szöveg {0}</ColorText>
+    <Comma>Ezres</Comma>
+    <Comma0>Ezres [0]</Comma0>
+    <Currency>Pénznem</Currency>
+    <Currency0>Pénznem [0]</Currency0>
+    <Custom>Egyéni</Custom>
+    <DataAndModel>Adatok és modell</DataAndModel>
+    <ExplanatoryText>Magyarázó szöveg</ExplanatoryText>
+    <FillNone>Nincs árnyékolás</FillNone>
+    <FillShaded>Árnyékolt</FillShaded>
+    <FontBody>{0} (Szövegtörzs)</FontBody>
+    <FontHeadings>{0} (Címsorok)</FontHeadings>
+    <FontStrikethrough>Áthúzott</FontStrikethrough>
+    <FormatButton>&amp;Formátum...</FormatButton>
+    <GoodBadNeutral>Jó, rossz és semleges</GoodBadNeutral>
+    <Heading1>Címsor 1</Heading1>
+    <Heading2>Címsor 2</Heading2>
+    <Heading3>Címsor 3</Heading3>
+    <Heading4>Címsor 4</Heading4>
+    <Input>Bevitel</Input>
+    <LinkedCell>Csatolt cella</LinkedCell>
+    <NewCellStyle>Új cellastílus...</NewCellStyle>
+    <NumberFormat>Számformátum</NumberFormat>
+    <Output>Kimenet</Output>
+    <PartAlignment>&amp;Igazítás</PartAlignment>
+    <PartBorder>&amp;Keret</PartBorder>
+    <PartDescription>{0}: {1}</PartDescription>
+    <PartFill>Ki&amp;töltés</PartFill>
+    <PartFont>&amp;Betűtípus</PartFont>
+    <PartNumber>&amp;Szám</PartNumber>
+    <PartProtection>&amp;Védelem</PartProtection>
+    <Percent>Százalék</Percent>
+    <StyleIncludes>A stílus tartalmazza</StyleIncludes>
+    <StyleIncludesByExample>A stílus tartalmazza (minta alapján)</StyleIncludesByExample>
+    <StyleName>&amp;Stílusnév:</StyleName>
+    <StyleNameEmpty>Adja meg a stílus nevét.</StyleNameEmpty>
+    <StyleNameExists>Már létezik "{0}" nevű stílus. Adjon meg másik nevet.</StyleNameExists>
+    <StyleNumber>Stílus {0}</StyleNumber>
+    <ThemedCellStyles>Témához tartozó cellastílusok</ThemedCellStyles>
+    <Title>Cím</Title>
+    <TitlesAndHeadings>Címek és címsorok</TitlesAndHeadings>
+    <Total>Összesen</Total>
+    <WarningText>Figyelmeztető szöveg</WarningText>
+  </FormCellStyles>
   <FormColorBoxPopup>
     <Color>Szín</Color>
     <Custom>Egyéni</Custom>
@@ -1386,18 +1494,176 @@
   </FormColorBoxPopup>
   <FormConditions>
     <AaBbCcYyZz>AaBbCcYyZz</AaBbCcYyZz>
+    <AboveAverage>Átlag felett</AboveAverage>
     <AddCondition>&amp;Feltétel hozzáadása</AddCondition>
     <AddLevel>Szint hozzáadása</AddLevel>
+    <AppliesTo>Hatókör</AppliesTo>
+    <ApplySameBorderColor>A pozitív sávval azonos keretszín alkalmazása</ApplySameBorderColor>
+    <ApplySameFillColor>A pozitív sávval azonos kitöltőszín alkalmazása</ApplySameFillColor>
     <AssignExpression>Kifejezés hozzárendelés</AssignExpression>
+    <Automatic>Automatikus</Automatic>
+    <AverageAbove>felett</AverageAbove>
+    <AverageBelow>alatt</AverageBelow>
+    <AverageEqualOrAbove>egyenlő vagy felett</AverageEqualOrAbove>
+    <AverageEqualOrBelow>egyenlő vagy alatt</AverageEqualOrBelow>
+    <AverageForSelectedRange>a kijelölt tartomány átlaga</AverageForSelectedRange>
+    <AverageStdDevAbove>{0} szórással felett</AverageStdDevAbove>
+    <AverageStdDevBelow>{0} szórással alatt</AverageStdDevBelow>
+    <AxisAutomatic>Automatikus (változó helyen jelenik meg a negatív értékek alapján)</AxisAutomatic>
+    <AxisColor>Tengely színe:</AxisColor>
+    <AxisMidpoint>Cella középpontja</AxisMidpoint>
+    <AxisNone>Nincs (a negatív értékek sávjai a pozitívakkal azonos irányban jelennek meg)</AxisNone>
+    <AxisPositionDescription>Válassza ki a tengely helyét a cellában a negatív értékek sávjai megjelenésének módosításához</AxisPositionDescription>
+    <AxisSettings>Tengelybeállítások</AxisSettings>
+    <BarAppearance>Sáv megjelenése:</BarAppearance>
+    <BarDirection>Sáv iránya:</BarDirection>
+    <BelowAverage>Átlag alatt</BelowAverage>
+    <Between>Két érték között</Between>
+    <Blanks>Üres cellák</Blanks>
+    <BorderColor>Keretszín:</BorderColor>
+    <Bottom10Items>Alsó 10 elem</Bottom10Items>
+    <Bottom10Percent>Alsó 10%</Bottom10Percent>
     <BreakIfTrue>Megszakít ha igaz</BreakIfTrue>
     <BreakIfTrueToolTip>Megszakítja a feltétel feldolgozást ha az aktuális feltétel teljesül.</BreakIfTrueToolTip>
+    <CellContainsBlank>A cella üres értéket tartalmaz</CellContainsBlank>
+    <CellContainsError>A cella hibát tartalmaz</CellContainsError>
+    <CellNotContainsBlank>A cella nem tartalmaz üres értéket</CellNotContainsBlank>
+    <CellNotContainsError>A cella nem tartalmaz hibát</CellNotContainsError>
+    <CellValue>Cellaérték</CellValue>
+    <CellValueBeginsWith>A cellaérték kezdete: {0}</CellValueBeginsWith>
+    <CellValueBetween>Cellaérték {0} és {1} között</CellValueBetween>
+    <CellValueContains>A cellaérték tartalmazza: {0}</CellValueContains>
+    <CellValueEndsWith>A cellaérték vége: {0}</CellValueEndsWith>
+    <CellValueNotBetween>Cellaérték nem {0} és {1} között</CellValueNotBetween>
+    <CellValueNotContains>A cellaérték nem tartalmazza: {0}</CellValueNotContains>
     <ChangeBorder>Keret változtatása...</ChangeBorder>
     <ChangeFont>Betűtípus változtat...</ChangeFont>
+    <ClearRules>Szabályok törlése</ClearRules>
+    <ClearRulesEntireSheet>Szabályok törlése a teljes munkalapról</ClearRulesEntireSheet>
+    <ClearRulesSelectedCells>Szabályok törlése a kijelölt cellákból</ClearRulesSelectedCells>
+    <ClearRulesThisPivotTable>Szabályok törlése ebből a pivot táblából</ClearRulesThisPivotTable>
+    <ClearRulesThisTable>Szabályok törlése ebből a táblázatból</ClearRulesThisTable>
+    <ColorScaleOf>{0} színskála</ColorScaleOf>
+    <ColorScales>Színskálák</ColorScales>
     <ComponentIsEnabled>Komponens engedélyezve</ComponentIsEnabled>
+    <CurrentSelection>Aktuális kijelölés</CurrentSelection>
+    <DataBar>Adatsáv</DataBar>
+    <DataBarOf>{0} adatsáv</DataBarOf>
+    <DateOccurring>Dátum alapján</DateOccurring>
+    <DatesOccurring>Dátumok</DatesOccurring>
+    <DeleteRule>Szabály törlése</DeleteRule>
+    <DisplayEachIcon>Az egyes ikonok megjelenítése az alábbi szabályok szerint:</DisplayEachIcon>
+    <DuplicateRule>Szabály duplikálása</DuplicateRule>
+    <DuplicateValues>Ismétlődő értékek</DuplicateValues>
+    <EditFormattingRule>Formázási szabály szerkesztése</EditFormattingRule>
+    <EditRule>Szabály szerkesztése...</EditRule>
+    <EditRuleDescription>A szabály leírásának szerkesztése:</EditRuleDescription>
+    <EnterFormula>Adja meg a képletet, amely alapján a szabály formázza a cellákat.</EnterFormula>
+    <EnterText>Adja meg a szöveget, amelyet a celláknak tartalmazniuk kell.</EnterText>
+    <EnterValue>Adja meg az értéket, amellyel a cellákat össze kell hasonlítani.</EnterValue>
+    <EqualOrAboveAverage>Egyenlő vagy nagyobb az átlagnál</EqualOrAboveAverage>
+    <EqualOrBelowAverage>Egyenlő vagy kisebb az átlagnál</EqualOrBelowAverage>
+    <EqualTo>Egyenlő</EqualTo>
+    <FillColor>Kitöltőszín:</FillColor>
+    <FormatAll>Formázandó:</FormatAll>
+    <FormatCellsAboveAverage>Az ÁTLAG FELETTI cellák formázása:</FormatCellsAboveAverage>
+    <FormatCellsBelowAverage>Az ÁTLAG ALATTI cellák formázása:</FormatCellsBelowAverage>
+    <FormatCellsContain>Azon cellák formázása, amelyek tartalma:</FormatCellsContain>
+    <FormatCellsContainDate>Azon cellák formázása, amelyek dátuma:</FormatCellsContainDate>
+    <FormatCellsContainText>Azon cellák formázása, amelyek ezt a szöveget tartalmazzák:</FormatCellsContainText>
+    <FormatCellsRankBottom>Az ALSÓ értékek közé tartozó cellák formázása:</FormatCellsRankBottom>
+    <FormatCellsRankTop>A FELSŐ értékek közé tartozó cellák formázása:</FormatCellsRankTop>
+    <FormatCellsThatAre>Azon cellák formázása, amelyek {0}:</FormatCellsThatAre>
+    <FormatCellsWithText>Azon cellák formázása, amelyek szövege {0}:</FormatCellsWithText>
+    <FormatGreenFillDarkGreenText>Zöld kitöltés sötétzöld szöveggel</FormatGreenFillDarkGreenText>
+    <FormatLightRedFill>Világospiros kitöltés</FormatLightRedFill>
+    <FormatLightRedFillDarkRedText>Világospiros kitöltés sötétpiros szöveggel</FormatLightRedFillDarkRedText>
+    <FormatOnlyCellsWith>Csak a következő cellák formázása:</FormatOnlyCellsWith>
+    <FormatRedBorder>Piros keret</FormatRedBorder>
+    <FormatRedText>Piros szöveg</FormatRedText>
+    <FormatStyle>Formázási stílus:</FormatStyle>
+    <FormatValuesRank>A következő rangsorba tartozó értékek formázása:</FormatValuesRank>
+    <FormatValuesThatAre>Formázandó értékek:</FormatValuesThatAre>
+    <FormatValuesWhereFormula>Értékek formázása, ha ez a képlet igaz:</FormatValuesWhereFormula>
+    <FormatYellowFillDarkYellowText>Sárga kitöltés sötétsárga szöveggel</FormatYellowFillDarkYellowText>
+    <Formula>Képlet</Formula>
+    <GradedColorScale>Fokozatos színskála</GradedColorScale>
+    <GradientFill>Színátmenetes kitöltés</GradientFill>
+    <GreaterThan>Nagyobb, mint</GreaterThan>
+    <HighestValue>Legnagyobb érték</HighestValue>
+    <HighlightCells>Cellák kiemelése</HighlightCells>
+    <HighlightCellsRules>Cellakiemelési szabályok</HighlightCellsRules>
+    <IconSets>Ikonkészletek</IconSets>
+    <IconStyle>Ikonstílus:</IconStyle>
+    <Indicators>Jelzők</Indicators>
+    <Last7Days>Az elmúlt 7 napban</Last7Days>
+    <LastMonth>Múlt hónap</LastMonth>
+    <LastWeek>Múlt hét</LastWeek>
+    <LeftToRight>Balról jobbra</LeftToRight>
+    <LessThan>Kisebb, mint</LessThan>
+    <LowestValue>Legkisebb érték</LowestValue>
+    <ManageRules>Szabályok kezelése...</ManageRules>
+    <MenuBottom10Percent>Alsó 10 %</MenuBottom10Percent>
+    <MenuTextThatContains>Szöveg, amely tartalmazza</MenuTextThatContains>
+    <MenuTop10Percent>Felső 10 %</MenuTop10Percent>
+    <Midpoint>Középpont</Midpoint>
+    <MoreRules>További szabályok...</MoreRules>
+    <NegativeBarBorderColor>Negatív sáv keretszíne</NegativeBarBorderColor>
+    <NegativeBarFillColor>Negatív sáv kitöltőszíne</NegativeBarFillColor>
+    <NegativeValueAndAxis>Negatív érték és tengely...</NegativeValueAndAxis>
+    <NegativeValueAndAxisSettings>Negatív érték és tengely beállításai</NegativeValueAndAxisSettings>
+    <NewFormattingRule>Új formázási szabály</NewFormattingRule>
+    <NewRule>Új szabály...</NewRule>
+    <NextMonth>Következő hónap</NextMonth>
+    <NextWeek>Következő hét</NextWeek>
+    <NoBlanks>Nem üres cellák</NoBlanks>
+    <NoBorder>Nincs keret</NoBorder>
     <NoConditions>Nincs feltétel</NoConditions>
+    <NoErrors>Nem hibás cellák</NoErrors>
+    <NoFormatSet>Nincs beállítva formátum</NoFormatSet>
+    <Percent>Százalék</Percent>
+    <Percentile>Percentilis</Percentile>
+    <PercentOfSelectedRange>% a kijelölt tartományból</PercentOfSelectedRange>
+    <PercentWith>%, formátum</PercentWith>
+    <Ratings>Értékelések</Ratings>
+    <ReferenceNotAllowed>Ez a hivatkozástípus nem használható feltételes formázási képletben.</ReferenceNotAllowed>
+    <ReferenceUseSingleCell>Módosítsa a hivatkozást egyetlen cellára, vagy használja a hivatkozást munkalapfüggvénnyel, például =SUM(A1:E5).</ReferenceUseSingleCell>
     <RemoveCondition>&amp;Feltétel eltávolítása</RemoveCondition>
+    <ReverseIconOrder>Ikonsorrend megfordítása</ReverseIconOrder>
+    <RightToLeft>Jobbról balra</RightToLeft>
+    <RuleColumn>Szabály (a megjelenített sorrendben alkalmazva)</RuleColumn>
+    <RulesManager>Feltételes formázás szabálykezelője</RulesManager>
+    <RuleTypeAllCells>Minden cella formázása az értéke alapján</RuleTypeAllCells>
+    <RuleTypeAverage>Csak az átlag feletti vagy alatti értékek formázása</RuleTypeAverage>
+    <RuleTypeContain>Csak az adott tartalmú cellák formázása</RuleTypeContain>
+    <RuleTypeFormula>Formázandó cellák kijelölése képlettel</RuleTypeFormula>
+    <RuleTypeRanked>Csak a legfelső vagy legalsó értékek formázása</RuleTypeRanked>
+    <RuleTypeUnique>Csak az egyedi vagy ismétlődő értékek formázása</RuleTypeUnique>
+    <SelectedRangeWith>a kijelölt tartományban, formátum</SelectedRangeWith>
+    <SelectRuleType>Válasszon szabálytípust:</SelectRuleType>
     <SelectStyle>Stílus kiválasztása</SelectStyle>
+    <ShowBarOnly>Csak a sáv megjelenítése</ShowBarOnly>
+    <ShowIconOnly>Csak az ikon megjelenítése</ShowIconOnly>
+    <ShowRulesFor>Formázási szabályok megjelenítése ehhez:</ShowRulesFor>
+    <SolidBorder>Folytonos keret</SolidBorder>
+    <SolidFill>Egyszínű kitöltés</SolidFill>
+    <SpecificText>Adott szöveg</SpecificText>
+    <StdDevAboveAverage>{0} szórással az átlag felett</StdDevAboveAverage>
+    <StdDevBelowAverage>{0} szórással az átlag alatt</StdDevBelowAverage>
+    <StopIfTrue>Leállítás, ha igaz</StopIfTrue>
+    <TextThatContains>Szöveg, amely tartalmazza</TextThatContains>
+    <ThisMonth>Ez a hónap</ThisMonth>
+    <ThisWeek>Ez a hét</ThisWeek>
+    <ThisWorksheet>Ez a munkalap</ThisWorksheet>
     <title>Feltételek</title>
+    <Top10Items>Felső 10 elem</Top10Items>
+    <Top10Percent>Felső 10%</Top10Percent>
+    <TopBottomRules>Legfelső/legalsó értékek szabályai</TopBottomRules>
+    <Unique>Egyedi</Unique>
+    <UniqueValues>Egyedi értékek</UniqueValues>
+    <ValuesInSelectedRange>értékek a kijelölt tartományban</ValuesInSelectedRange>
+    <ValuesWith>értékek, formátum</ValuesWith>
+    <With>formátum</With>
   </FormConditions>
   <FormCrossTabDesigner>
     <Columns>Oszlopok:</Columns>
@@ -1617,22 +1883,130 @@
     <ViewData>Adat metekintése</ViewData>
     <ViewQuery>Lekérdezés megtekintése</ViewQuery>
   </FormDictionaryDesigner>
+  <FormEditing>
+    <AToZ>A-Z</AToZ>
+    <AutoFill>Automatikus kitöltés</AutoFill>
+    <AutoSum>AutoSzum</AutoSum>
+    <ByColumns>Oszloponként</ByColumns>
+    <ByRows>Soronként</ByRows>
+    <CaseSensitive>Kis- és nagybetűk megkülönböztetése</CaseSensitive>
+    <CellColor>Cellaszín</CellColor>
+    <CellValues>Cellaértékek</CellValues>
+    <CellsFound>{0} cella található</CellsFound>
+    <ClearAll>Az összes törlése</ClearAll>
+    <ClearCommentsAndNotes>Megjegyzések és jegyzetek törlése</ClearCommentsAndNotes>
+    <ClearFormats>Formátumok törlése</ClearFormats>
+    <ClearHyperlinks>Hivatkozások törlése</ClearHyperlinks>
+    <ConditionalFormattingIcon>Feltételes formázás ikonja</ConditionalFormattingIcon>
+    <Constants>Állandók</Constants>
+    <ContinueWithCurrentSelection>Folytatás az aktuális kijelöléssel</ContinueWithCurrentSelection>
+    <CopyLevel>Szint másolása</CopyLevel>
+    <CustomSort>Egyéni rendezés</CustomSort>
+    <DataValidation>Adatérvényesítés</DataValidation>
+    <DateUnit>Időegység</DateUnit>
+    <DeleteLevel>Szint törlése</DeleteLevel>
+    <Editing>Szerkesztés</Editing>
+    <ExpandSelection>A kijelölés kibővítése</ExpandSelection>
+    <FindAll>Összes keresése</FindAll>
+    <FindAndReplace>Keresés és csere</FindAndReplace>
+    <FindAndSelect>Keresés és kijelölés</FindAndSelect>
+    <FontColor>Betűszín</FontColor>
+    <GoTo>Ugrás</GoTo>
+    <GoToLabel>Ugrás:</GoToLabel>
+    <GoToSpecial>Irányított kijelölés</GoToSpecial>
+    <Growth>Mértani</Growth>
+    <LargestToSmallest>Legnagyobbtól a legkisebbig</LargestToSmallest>
+    <LookIn>Miben:</LookIn>
+    <MatchCase>Kis- és nagybetű egyezése</MatchCase>
+    <MatchEntireCell>Teljes cellatartalom egyezése</MatchEntireCell>
+    <MoreFunctions>További függvények</MoreFunctions>
+    <MyDataHasHeaders>Az adatok fejlécet tartalmaznak</MyDataHasHeaders>
+    <NewestToOldest>Legújabbtól a legrégebbiig</NewestToOldest>
+    <NoCellFill>Nincs cellakitöltés</NoCellFill>
+    <NoCellIcon>Nincs cellaikon</NoCellIcon>
+    <NotFound>Nem találtuk, amit keresett.</NotFound>
+    <Notes>Jegyzetek</Notes>
+    <OldestToNewest>Legrégebbitől a legújabbig</OldestToNewest>
+    <OnBottom>Alul</OnBottom>
+    <OnTop>Felül</OnTop>
+    <Reapply>Újbóli alkalmazás</Reapply>
+    <Reference>Hivatkozás:</Reference>
+    <ReferenceNotValid>A hivatkozás érvénytelen.</ReferenceNotValid>
+    <RemoveHyperlinks>Hivatkozások eltávolítása</RemoveHyperlinks>
+    <ReplaceAll>Az összes cseréje</ReplaceAll>
+    <Replacements>Kész. {0} cserét végeztünk.</Replacements>
+    <Row>Sor</Row>
+    <Search>Keresés:</Search>
+    <SelectObjects>Objektumok kijelölése</SelectObjects>
+    <SelectionPane>Kijelölés panel</SelectionPane>
+    <Series>Sorozat</Series>
+    <SeriesIn>Sorozat helye</SeriesIn>
+    <Sheet>Munkalap</Sheet>
+    <SmallestToLargest>Legkisebbtől a legnagyobbig</SmallestToLargest>
+    <SortAndFilter>Rendezés és szűrés</SortAndFilter>
+    <SortLeftToRight>Rendezés balról jobbra</SortLeftToRight>
+    <SortMergedCells>Ehhez az összes egyesített cellának azonos méretűnek kell lennie.</SortMergedCells>
+    <SortOn>Rendezés alapja</SortOn>
+    <SortOptions>Rendezési beállítások</SortOptions>
+    <SortTopToBottom>Rendezés fentről lefelé</SortTopToBottom>
+    <SortWarning>Rendezési figyelmeztetés</SortWarning>
+    <SortWarningText>A kijelölés mellett adatok találhatók. Mivel ezeket nem jelölte ki, nem lesznek rendezve.</SortWarningText>
+    <StepValue>Lépésköz:</StepValue>
+    <StopValue>Végérték:</StopValue>
+    <Weekday>Hétköznap</Weekday>
+    <WhatDoYouWantToDo>Mit szeretne tenni?</WhatDoYouWantToDo>
+    <Within>Hatókör:</Within>
+    <Workbook>Munkafüzet</Workbook>
+    <ZToA>Z-A</ZToA>
+  </FormEditing>
   <FormFormatEditor>
+    <Accounting>Könyvelési</Accounting>
+    <AccountingDescription>A könyvelési formátumok egy oszlopban egymás alá igazítják a pénznemjeleket és a tizedesjeleket.</AccountingDescription>
+    <AlignCenterAcrossSelection>Kijelölés közepére</AlignCenterAcrossSelection>
+    <AlignDistributed>Kiosztott</AlignDistributed>
     <Boolean>Logikai</Boolean>
     <BooleanDisplay>Képernyőn:</BooleanDisplay>
     <BooleanValue>Érték:</BooleanValue>
+    <Cep>CEP</Cep>
+    <ChineseLowercaseNumerals>Kínai kisbetűs számok</ChineseLowercaseNumerals>
+    <ChineseUppercaseNumerals>Kínai nagybetűs számok</ChineseUppercaseNumerals>
+    <Cnpj>CNPJ</Cnpj>
+    <Cpf>CPF</Cpf>
     <Currency>Valuta</Currency>
+    <CurrencyDescription>A pénznemformátumok általános pénzértékek megjelenítésére szolgálnak. A tizedesjelek oszlopon belüli igazításához használja a könyvelési formátumokat.</CurrencyDescription>
     <CurrencySymbol>Valuta szimbólum:</CurrencySymbol>
     <Custom>Egyéni</Custom>
+    <CustomDescription>Írja be a számformátumkódot, kiindulásként használhatja a meglévő kódok egyikét.</CustomDescription>
     <Date>Dátum</Date>
+    <DateDescription>A dátumformátumok a dátumot és időt jelölő sorszámokat dátumértékként jelenítik meg. A csillaggal (*) kezdődő dátumformátumok követik az operációs rendszerben megadott területi dátum- és időbeállítások változásait.</DateDescription>
     <DateTimeFormat>Dátum és idő formátum</DateTimeFormat>
     <DecimalDigits>Tizedes jegyek:</DecimalDigits>
     <DecimalSeparator>Tizedes választó:</DecimalSeparator>
+    <Degrees>Fok</Degrees>
+    <DirectionContext>Környezetfüggő</DirectionContext>
+    <FormatCells>Cellák formázása</FormatCells>
     <FormatMask>Formátum:</FormatMask>
     <Formats>Formátumok</Formats>
+    <Fraction>Tört</Fraction>
+    <FractionEighths>Nyolcados (4/8)</FractionEighths>
+    <FractionHalves>Feles (1/2)</FractionHalves>
+    <FractionHundredths>Százados (30/100)</FractionHundredths>
+    <FractionOneDigit>Legfeljebb egy számjegyű (1/4)</FractionOneDigit>
+    <FractionQuarters>Negyedes (2/4)</FractionQuarters>
+    <FractionSixteenths>Tizenhatodos (8/16)</FractionSixteenths>
+    <FractionTenths>Tizedes (3/10)</FractionTenths>
+    <FractionThreeDigits>Legfeljebb három számjegyű (312/943)</FractionThreeDigits>
+    <FractionTwoDigits>Legfeljebb két számjegyű (21/25)</FractionTwoDigits>
+    <FullWidthNumerals>Teljes szélességű számok</FullWidthNumerals>
     <General>Általános</General>
+    <GeneralDescription>Az általános formátumú cellák nem rendelkeznek konkrét számformátummal.</GeneralDescription>
     <GroupSeparator>Csoport választó:</GroupSeparator>
     <GroupSize>Csoport méret:</GroupSize>
+    <JapaneseFormalNumerals>Japán hivatalos számok</JapaneseFormalNumerals>
+    <JapaneseNumerals>Japán számok</JapaneseNumerals>
+    <JustifyDistributed>Kiosztott sorkizárás</JustifyDistributed>
+    <Locale>Területi beállítás (hely)</Locale>
+    <MobilePhoneNumber>Mobiltelefonszám</MobilePhoneNumber>
     <nameFalse>Hamis</nameFalse>
     <nameNo>Nem</nameNo>
     <nameOff>Ki</nameOff>
@@ -1640,16 +2014,35 @@
     <nameTrue>Igaz</nameTrue>
     <nameYes>Igen</nameYes>
     <NegativeInRed>Negatív pirossal</NegativeInRed>
+    <NegativeNumbers>Negatív számok</NegativeNumbers>
     <NegativePattern>Negatív jelölés:</NegativePattern>
     <Number>Szám</Number>
+    <NumberDescription>A Szám formátum a számok általános megjelenítésére szolgál. A Pénznem és a Könyvelési formátum speciális formázást kínál pénzértékekhez.</NumberDescription>
     <Percentage>Százalék</Percentage>
+    <PercentageDescription>A százalékformátumok a cella értékét megszorozzák 100-zal, és az eredményt százalékjellel jelenítik meg.</PercentageDescription>
     <PercentageSymbol>Százalék szimbólum:</PercentageSymbol>
+    <PhoneNumber>Telefonszám</PhoneNumber>
+    <PhoneNumber8Digits>Telefonszám (8 számjegy)</PhoneNumber8Digits>
+    <PhoneNumberTokyo>Telefonszám (Tokió)</PhoneNumberTokyo>
     <PositivePattern>Pozitív jelölés:</PositivePattern>
+    <PostalCode>Irányítószám</PostalCode>
+    <PostalCode3Digits>Irányítószám (3 számjegy)</PostalCode3Digits>
+    <PostalCode5Digits>Irányítószám (5 számjegy)</PostalCode5Digits>
+    <PostalCodeD>Irányítószám (D)</PostalCodeD>
     <Properties>Tulajdonság</Properties>
+    <ResidentRegistrationNumber>Lakos-nyilvántartási szám</ResidentRegistrationNumber>
     <Sample>Minta</Sample>
     <SampleText>Minta szöveg</SampleText>
+    <Scientific>Tudományos</Scientific>
+    <SocialSecurityNumber>Társadalombiztosítási szám</SocialSecurityNumber>
+    <Special>Különleges</Special>
+    <SpecialDescription>A különleges formátumok listák és adatbázisok értékeinek nyilvántartására használhatók.</SpecialDescription>
+    <TextControl>Szövegvezérlés</TextControl>
+    <TextDescription>A szöveg formátumú cellák tartalmát a program akkor is szövegként kezeli, ha a cellában szám szerepel. A cella tartalma pontosan a beírt formában jelenik meg.</TextDescription>
+    <TextDirection>Szövegirány:</TextDirection>
     <TextFormat>Szöveg formátum</TextFormat>
     <Time>Idő</Time>
+    <TimeDescription>Az időformátumok a dátumot és időt jelölő sorszámokat időértékként jelenítik meg. A csillaggal (*) kezdődő időformátumok követik az operációs rendszerben megadott területi dátum- és időbeállítások változásait.</TimeDescription>
     <TimeFormat>Időformátum</TimeFormat>
     <title>Formátum</title>
     <UseAbbreviation>Rövidítés</UseAbbreviation>
@@ -1691,6 +2084,25 @@
     <UploadSizeWarning>Ez a kép {0} mérettel növeli a jelentésfájlt. A felbontása nagyobb, mint amire a jelentésnek szüksége van, és a nagy képek lelassítják a jelentést.</UploadSizeWarning>
     <UploadStoredHint>A kép a jelentésben tárolódik</UploadStoredHint>
   </FormImageEditor>
+  <FormInsertCells>
+    <EntireColumn>Teljes oszlop</EntireColumn>
+    <EntireRow>Teljes sor</EntireRow>
+    <ShiftCellsDown>Cellák eltolása lefelé</ShiftCellsDown>
+    <ShiftCellsLeft>Cellák eltolása balra</ShiftCellsLeft>
+    <ShiftCellsRight>Cellák eltolása jobbra</ShiftCellsRight>
+    <ShiftCellsUp>Cellák eltolása felfelé</ShiftCellsUp>
+  </FormInsertCells>
+  <FormInsertFunction>
+    <FormulaResult>Képlet eredménye =</FormulaResult>
+    <FunctionArguments>Függvényargumentumok</FunctionArguments>
+    <MostRecentlyUsed>Legutóbb használt</MostRecentlyUsed>
+    <NoArguments>A(z) {0}() függvénynek nincsenek argumentumai.</NoArguments>
+    <SearchFunction>Függvény keresése</SearchFunction>
+    <SelectFunction>Függvény kiválasztása</SelectFunction>
+    <title>Függvény beszúrása</title>
+    <TooFewArguments>Túl kevés argumentumot adott meg ehhez a függvényhez.</TooFewArguments>
+    <TooManyArguments>Túl sok argumentumot adott meg ehhez a függvényhez.</TooManyArguments>
+  </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Minden csoport összezárva. Az Összezárva kifejezés értéke {0}.</CollapsedGroupHint>
     <CollapsedRowHint>Minden sor összezárva. Az Összezárva kifejezés értéke {0}.</CollapsedRowHint>
@@ -1917,6 +2329,23 @@
     <Transparency>Átlátszóság</Transparency>
     <Width>Szélesség:</Width>
   </FormPageSetup>
+  <FormPivotTable>
+    <AllFieldsInUse>Minden mező használatban van</AllFieldsInUse>
+    <ColumnGrandTotals>Végösszegek az oszlopokban</ColumnGrandTotals>
+    <ColumnNumber>{0}. oszlop</ColumnNumber>
+    <CountNumbers>Számok darabszáma</CountNumbers>
+    <DragFieldsToColumns>Húzza ide a mezőket az oszlopok csoportosításához</DragFieldsToColumns>
+    <DragFieldsToFilter>Húzza ide a mezőket a jelentés szűréséhez</DragFieldsToFilter>
+    <DragFieldsToRows>Húzza ide a mezőket a sorok csoportosításához</DragFieldsToRows>
+    <DragFieldsToValues>Húzza ide a mezőket az összesítésükhöz</DragFieldsToValues>
+    <EnterTargetCell>Adjon meg érvényes célcellát, például: E1.</EnterTargetCell>
+    <Product>Szorzat</Product>
+    <RowGrandTotals>Végösszegek a sorokban</RowGrandTotals>
+    <SourceRange>Forrástartomány</SourceRange>
+    <TargetCell>Célcella</TargetCell>
+    <title>Pivot tábla</title>
+    <ValueOf>{0} / {1}</ValueOf>
+  </FormPivotTable>
   <FormProcessingDuplicates>
     <AcrossAllComponents>Az összes összetevőben</AcrossAllComponents>
     <AcrossAllComponentsDescription>Más összetevők celláival is összehasonlít, nem csak ezzel.</AcrossAllComponentsDescription>
@@ -2456,6 +2885,7 @@
     <menuViewShowOrder>Komponensek sorrendjének megjelenítése.</menuViewShowOrder>
     <menuViewShowRulers>Vonalzók megjelenítése.</menuViewShowRulers>
     <menuViewShowSmartGuides>Intelligens segédvonalak megjelenítése.</menuViewShowSmartGuides>
+    <MergeCells>A kijelölt cellák egyesítése egyetlen cellává, és a szöveg középre igazítása.</MergeCells>
     <MoveBackward>Mozgatás egy szinttel hátrébb.</MoveBackward>
     <MoveDown>Kiválasztott elem mozgatása lefelé.</MoveDown>
     <MoveForward>Mozgatás egy szinttel előrébb.</MoveForward>
@@ -3710,6 +4140,26 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <StiIconAlignmentNone>Nincs</StiIconAlignmentNone>
     <StiIconAlignmentRight>Jobbra</StiIconAlignmentRight>
     <StiIconAlignmentTop>Felülre</StiIconAlignmentTop>
+    <StiIconSetArrowsColored3>3 nyíl (színes)</StiIconSetArrowsColored3>
+    <StiIconSetArrowsColored4>4 nyíl (színes)</StiIconSetArrowsColored4>
+    <StiIconSetArrowsColored5>5 nyíl (színes)</StiIconSetArrowsColored5>
+    <StiIconSetArrowsGray3>3 nyíl (szürke)</StiIconSetArrowsGray3>
+    <StiIconSetArrowsGray4>4 nyíl (szürke)</StiIconSetArrowsGray4>
+    <StiIconSetArrowsGray5>5 nyíl (szürke)</StiIconSetArrowsGray5>
+    <StiIconSetFlags3>3 zászló</StiIconSetFlags3>
+    <StiIconSetQuarters5>5 negyed</StiIconSetQuarters5>
+    <StiIconSetRatings4>4 értékelés</StiIconSetRatings4>
+    <StiIconSetRatings5>5 értékelés</StiIconSetRatings5>
+    <StiIconSetRedToBlack4>4 pirostól feketéig</StiIconSetRedToBlack4>
+    <StiIconSetSigns3>3 jel</StiIconSetSigns3>
+    <StiIconSetSquares5>5 négyzet</StiIconSetSquares5>
+    <StiIconSetStars3>3 csillag</StiIconSetStars3>
+    <StiIconSetSymbolsCircled3>3 szimbólum (karikázott)</StiIconSetSymbolsCircled3>
+    <StiIconSetSymbolsUncircled3>3 szimbólum (karika nélkül)</StiIconSetSymbolsUncircled3>
+    <StiIconSetTrafficLights4>4 közlekedési lámpa</StiIconSetTrafficLights4>
+    <StiIconSetTrafficLightsRimmed3>3 közlekedési lámpa (keretes)</StiIconSetTrafficLightsRimmed3>
+    <StiIconSetTrafficLightsUnrimmed3>3 közlekedési lámpa (keret nélkül)</StiIconSetTrafficLightsUnrimmed3>
+    <StiIconSetTriangles3>3 háromszög</StiIconSetTriangles3>
     <StiImageProcessingDuplicatesTypeGlobalHide>Globális elrejtés</StiImageProcessingDuplicatesTypeGlobalHide>
     <StiImageProcessingDuplicatesTypeGlobalMerge>Globállis egyesítés</StiImageProcessingDuplicatesTypeGlobalMerge>
     <StiImageProcessingDuplicatesTypeGlobalRemoveImage>Globális kép eltávolítás</StiImageProcessingDuplicatesTypeGlobalRemoveImage>
@@ -4457,6 +4907,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <DateTimeMode>Dátum/idő mód</DateTimeMode>
     <DateTimeStep>Date Time lépés</DateTimeStep>
     <DecimalDigits>Tizedesjegyek</DecimalDigits>
+    <DecimalSeparator>Tizedes elválasztó</DecimalSeparator>
     <Default>Alapérték</Default>
     <DefaultColor>Alapértelmezett szín</DefaultColor>
     <DefaultHeightCell>Alapértelmezett cella magasság</DefaultHeightCell>
@@ -5256,6 +5707,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <TextRightToLeft>Szöveg jobbról balra</TextRightToLeft>
     <TextShowBehind>Szöveg megjelenítése háttérben</TextShowBehind>
     <Third>Harmadik</Third>
+    <ThousandsSeparator>Ezres elválasztó</ThousandsSeparator>
     <ThousandthsOfInch>Ezred hüvelyk</ThousandthsOfInch>
     <ThumbBorderColor>Csúszka keretszíne</ThumbBorderColor>
     <ThumbColor>Csúszka színe</ThumbColor>
@@ -5331,6 +5783,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <UseSeriesColor>Sorozat színének használata</UseSeriesColor>
     <UseStyleOfSummaryInColumnTotal>A totál oszlopban a Summary stílustát használja</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>A totál sorban Summary stílustát használja</UseStyleOfSummaryInRowTotal>
+    <UseSystemSeparators>Rendszer elválasztóinak használata</UseSystemSeparators>
     <UseUserPicture>Felhasználói kép felhasználása</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>Értékek használata a megadott tartományból</UseValuesFromTheSpecifiedRange>
     <Validation>Ellenőrzés</Validation>
@@ -5956,10 +6409,14 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <AlignToGrid>Rácshoz igazít</AlignToGrid>
     <AlignTop>Fentre igazít</AlignTop>
     <AlignWidth>Sorkizárt</AlignWidth>
+    <AngleClockwise>Elforgatás az óramutató járásával megegyezően</AngleClockwise>
+    <AngleCounterclockwise>Elforgatás az óramutató járásával ellentétesen</AngleCounterclockwise>
     <BringToFront>Előtérbe hoz</BringToFront>
     <CenterHorizontally>Vízszintesen középre</CenterHorizontally>
     <CenterVertically>Függőlegesen középre</CenterVertically>
+    <ConditionalFormatting>Feltételes formázás</ConditionalFormatting>
     <Conditions>Feltételek</Conditions>
+    <DeleteSheet>Munkalap törlése</DeleteSheet>
     <FontGrow>Betüméret növelése</FontGrow>
     <FontName>Betütípus neve</FontName>
     <FontShrink>Betüméret csökkentése</FontShrink>
@@ -5968,6 +6425,8 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <FontStyleItalic>Dőlt</FontStyleItalic>
     <FontStyleStrikeout>Áthúzott</FontStyleStrikeout>
     <FontStyleUnderline>Aláhúzott</FontStyleUnderline>
+    <FormatCellAlignment>Cellaigazítás formázása</FormatCellAlignment>
+    <InsertSheet>Munkalap beszúrása</InsertSheet>
     <Link>Hivatkozás</Link>
     <Lock>Zárolt</Lock>
     <MakeHorizontalSpacingEqual>Vízszintesen egyenlő térköz beállít</MakeHorizontalSpacingEqual>
@@ -5975,12 +6434,18 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <MakeSameSize>Azonos méret - {0}</MakeSameSize>
     <MakeSameWidth>Azonos szélesség as {0}</MakeSameWidth>
     <MakeVerticalSpacingEqual>Függőlegesen egyenlő sorköz</MakeVerticalSpacingEqual>
+    <MergeAcross>Egyesítés soronként</MergeAcross>
+    <MergeCells>Cellák egyesítése</MergeCells>
+    <MergeCenter>Egyesítés és középre igazítás</MergeCenter>
     <MoveBackward>Hátra mozgat</MoveBackward>
     <MoveForward>Előre mozgat</MoveForward>
     <Order>Sorrend</Order>
+    <RenameSheet>Munkalap átnevezése</RenameSheet>
     <RibbonClassic>Klasszikus menüszalag</RibbonClassic>
     <RibbonLayout>Menüszalag elrendezése</RibbonLayout>
     <RibbonSingleLine>Egysoros menüszalag</RibbonSingleLine>
+    <RotateTextDown>Szöveg elforgatása lefelé</RotateTextDown>
+    <RotateTextUp>Szöveg elforgatása felfelé</RotateTextUp>
     <SendToBack>Hátra küld</SendToBack>
     <Size>Méret</Size>
     <StyleDesigner>Stílus tervező</StyleDesigner>
@@ -6006,6 +6471,8 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <ToolbarViewOptions>Opciók</ToolbarViewOptions>
     <ToolbarWatermarkImage>Vízjel kép</ToolbarWatermarkImage>
     <ToolbarWatermarkText>Vízjel szöveg</ToolbarWatermarkText>
+    <UnmergeCells>Cellák egyesítésének megszüntetése</UnmergeCells>
+    <VerticalText>Függőleges szöveg</VerticalText>
   </Toolbars>
   <Toolbox>
     <Create>Készítő komponensek</Create>

@@ -1062,6 +1062,7 @@
     <RelationsNotFound>پەیوەندیەکان نەدۆزرایەوە.</RelationsNotFound>
     <ReportCannotBeSaveDueToErrors>ڕاپۆرت ناتوانرێت پاشەکەوت بکرێت بەهۆی بوونی هەڵەوە!</ReportCannotBeSaveDueToErrors>
     <ServiceNotFound>خزمەتگوزاری '{0}' نەدۆزرایەوە.</ServiceNotFound>
+    <SpreadsheetsNotSupported>خشتە ئەلیکترۆنییەکان بەردەست نین: ئەسێمبڵی "Stimulsoft.Spreadsheet" بار نەکراوە.</SpreadsheetsNotSupported>
   </Errors>
   <ExceptionProvider>
     <Assemblies>ئەسێمبڵی</Assemblies>
@@ -1377,6 +1378,113 @@
     <SidesAnd>{0} و {1}</SidesAnd>
     <TopmostHint>سنوور لەسەر پێکهاتە دراوسێکان بکێشە.</TopmostHint>
   </FormBorderEditor>
+  <FormCells>
+    <AutoFitColumnWidth>گونجاندنی خۆکاری پانی ستوون</AutoFitColumnWidth>
+    <AutoFitRowHeight>گونجاندنی خۆکاری بەرزی ڕیز</AutoFitRowHeight>
+    <BeforeSheet>پێش شیت:</BeforeSheet>
+    <ColumnWidthRange>پانی ستوون دەبێت لە نێوان 0 و 255 بێت.</ColumnWidthRange>
+    <CreateCopy>دروستکردنی کۆپییەک</CreateCopy>
+    <DefaultWidth>پانی بنەڕەت</DefaultWidth>
+    <DeleteCells>سڕینەوەی خانەکان</DeleteCells>
+    <DeleteSheetColumns>سڕینەوەی ستوونەکانی شیت</DeleteSheetColumns>
+    <DeleteSheetRows>سڕینەوەی ڕیزەکانی شیت</DeleteSheetRows>
+    <HideAndUnhide>شاردنەوە و دەرخستنەوە</HideAndUnhide>
+    <HideColumns>شاردنەوەی ستوونەکان</HideColumns>
+    <HideRows>شاردنەوەی ڕیزەکان</HideRows>
+    <HideSheet>شاردنەوەی شیت</HideSheet>
+    <InsertCells>دانانی خانەکان</InsertCells>
+    <InsertSheetColumns>دانانی ستوونەکانی شیت</InsertSheetColumns>
+    <InsertSheetRows>دانانی ڕیزەکانی شیت</InsertSheetRows>
+    <LockCell>قوفڵکردنی خانە</LockCell>
+    <MoveOrCopy>جوولاندن یان کۆپیکردن</MoveOrCopy>
+    <MoveOrCopySheet>جوولاندن یان کۆپیکردنی شیت</MoveOrCopySheet>
+    <MoveToEnd>(جوولاندن بۆ کۆتایی)</MoveToEnd>
+    <ProtectSheet>پاراستنی شیت</ProtectSheet>
+    <RowHeight>بەرزی ڕیز</RowHeight>
+    <RowHeightLabel>بەرزی ڕیز:</RowHeightLabel>
+    <RowHeightRange>بەرزی ڕیز دەبێت لە نێوان 0 و 409 بێت.</RowHeightRange>
+    <StandardColumnWidth>پانی ستاندارد ستوون:</StandardColumnWidth>
+    <StandardWidth>پانی ستاندارد</StandardWidth>
+    <TabColor>ڕەنگی تاب</TabColor>
+    <Unhide>دەرخستنەوە</Unhide>
+    <UnhideColumns>دەرخستنەوەی ستوونەکان</UnhideColumns>
+    <UnhideRows>دەرخستنەوەی ڕیزەکان</UnhideRows>
+    <UnhideSheet>دەرخستنەوەی شیت</UnhideSheet>
+  </FormCells>
+  <FormCellStyles>
+    <Accent>جەختکردنەوە</Accent>
+    <AlignCenterAcross>ناوەڕاست بە درێژایی دیاریکراو</AlignCenterAcross>
+    <AlignCenterHorizontal>ناوەڕاستی ئاسۆیی</AlignCenterHorizontal>
+    <AlignCenterVertical>ناوەڕاستی ستوونی</AlignCenterVertical>
+    <AlignDistributedHorizontal>دابەشکراوی ئاسۆیی</AlignDistributedHorizontal>
+    <AlignDistributedVertical>دابەشکراوی ستوونی</AlignDistributedVertical>
+    <AlignFill>پڕکردنەوە</AlignFill>
+    <AlignGeneral>گشتی</AlignGeneral>
+    <AlignIndent>{0} (1 بۆشایی سەرەتا)</AlignIndent>
+    <AlignIndents>{0} ({1} بۆشایی سەرەتا)</AlignIndents>
+    <AlignJustifyHorizontal>ڕێکخستنی دوولایەنەی ئاسۆیی</AlignJustifyHorizontal>
+    <AlignJustifyVertical>ڕێکخستنی دوولایەنەی ستوونی</AlignJustifyVertical>
+    <AlignRotatedDown>سووڕاو بۆ خوارەوە {0} پلە</AlignRotatedDown>
+    <AlignRotatedUp>سووڕاو بۆ سەرەوە {0} پلە</AlignRotatedUp>
+    <AlignRotatedVertical>سووڕاوی ستوونی</AlignRotatedVertical>
+    <AlignShrinkToFit>بچووککردنەوە بۆ گونجان</AlignShrinkToFit>
+    <AlignWrap>{0} (پێچانەوەی دەق)</AlignWrap>
+    <Aligned>ڕێکخراو بە {0}، {1}</Aligned>
+    <BorderMany>سنوورەکانی {0}</BorderMany>
+    <BorderNone>بێ سنوور</BorderNone>
+    <BorderOne>سنووری {0}</BorderOne>
+    <Calculation>ژمێریاری</Calculation>
+    <CellStyles>شێوازەکانی خانە</CellStyles>
+    <CheckCell>خانەی پشکنین</CheckCell>
+    <ColorAccent>جەختکردنەوە {0}</ColorAccent>
+    <ColorBackground>باکگراوند {0}</ColorBackground>
+    <ColorDarker>{0}، {1}% تۆختر</ColorDarker>
+    <ColorLighter>{0}، {1}% کاڵتر</ColorLighter>
+    <ColorRgb>RGB({0}, {1}, {2})</ColorRgb>
+    <ColorText>دەق {0}</ColorText>
+    <Comma>فاریزە</Comma>
+    <Comma0>فاریزە [0]</Comma0>
+    <Currency>دراو</Currency>
+    <Currency0>دراو [0]</Currency0>
+    <Custom>تایبەت</Custom>
+    <DataAndModel>داتا و مۆدێل</DataAndModel>
+    <ExplanatoryText>دەقی ڕوونکەرەوە</ExplanatoryText>
+    <FillNone>بێ سێبەر</FillNone>
+    <FillShaded>سێبەردار</FillShaded>
+    <FontBody>{0} (دەقی سەرەکی)</FontBody>
+    <FontHeadings>{0} (سەردێڕەکان)</FontHeadings>
+    <FontStrikethrough>هێڵ بەسەرداهاتوو</FontStrikethrough>
+    <FormatButton>&amp;فۆرمات...</FormatButton>
+    <GoodBadNeutral>باش، خراپ و بێلایەن</GoodBadNeutral>
+    <Heading1>سەردێڕ 1</Heading1>
+    <Heading2>سەردێڕ 2</Heading2>
+    <Heading3>سەردێڕ 3</Heading3>
+    <Heading4>سەردێڕ 4</Heading4>
+    <Input>تێخستن</Input>
+    <LinkedCell>خانەی لینککراو</LinkedCell>
+    <NewCellStyle>شێوازی خانەی نوێ...</NewCellStyle>
+    <NumberFormat>فۆرماتی ژمارە</NumberFormat>
+    <Output>دەرچوون</Output>
+    <PartAlignment>&amp;ڕێکخستن</PartAlignment>
+    <PartBorder>&amp;سنوور</PartBorder>
+    <PartDescription>{0}: {1}</PartDescription>
+    <PartFill>&amp;پڕکردنەوە</PartFill>
+    <PartFont>&amp;فۆنت</PartFont>
+    <PartNumber>&amp;ژمارە</PartNumber>
+    <PartProtection>&amp;پاراستن</PartProtection>
+    <Percent>ڕێژەی سەدی</Percent>
+    <StyleIncludes>شێواز لەخۆدەگرێت</StyleIncludes>
+    <StyleIncludesByExample>شێواز لەخۆدەگرێت (بەپێی نموونە)</StyleIncludesByExample>
+    <StyleName>&amp;ناوی شێواز:</StyleName>
+    <StyleNameEmpty>ناوێک بۆ شێوازەکە بنووسە.</StyleNameEmpty>
+    <StyleNameExists>شێوازێک بە ناوی "{0}" پێشتر هەیە. ناوێکی تر بنووسە.</StyleNameExists>
+    <StyleNumber>شێوازی {0}</StyleNumber>
+    <ThemedCellStyles>شێوازەکانی خانەی ڕووکاردار</ThemedCellStyles>
+    <Title>ناونیشان</Title>
+    <TitlesAndHeadings>ناونیشان و سەردێڕەکان</TitlesAndHeadings>
+    <Total>کۆی گشتی</Total>
+    <WarningText>دەقی ئاگادارکردنەوە</WarningText>
+  </FormCellStyles>
   <FormColorBoxPopup>
     <Color>ڕەنگ</Color>
     <Custom>خواستیار</Custom>
@@ -1387,18 +1495,176 @@
   </FormColorBoxPopup>
   <FormConditions>
     <AaBbCcYyZz>AaBbCcYyZz</AaBbCcYyZz>
+    <AboveAverage>سەرووی ناوەند</AboveAverage>
     <AddCondition>&amp;زیادکردنی مەرج</AddCondition>
     <AddLevel>ئاستی زیاد بکە</AddLevel>
+    <AppliesTo>جێبەجێ دەبێت لەسەر</AppliesTo>
+    <ApplySameBorderColor>هەمان ڕەنگی سنووری شریتی ئەرێنی جێبەجێ بکە</ApplySameBorderColor>
+    <ApplySameFillColor>هەمان ڕەنگی پڕکردنەوەی شریتی ئەرێنی جێبەجێ بکە</ApplySameFillColor>
     <AssignExpression>دیاری کردنی دەربڕین</AssignExpression>
+    <Automatic>خۆکار</Automatic>
+    <AverageAbove>سەرووی</AverageAbove>
+    <AverageBelow>خوارووی</AverageBelow>
+    <AverageEqualOrAbove>یەکسان یان سەرووی</AverageEqualOrAbove>
+    <AverageEqualOrBelow>یەکسان یان خوارووی</AverageEqualOrBelow>
+    <AverageForSelectedRange>ناوەندی مەودای دیاریکراو</AverageForSelectedRange>
+    <AverageStdDevAbove>{0} لادانی پێوانەیی سەرووتر</AverageStdDevAbove>
+    <AverageStdDevBelow>{0} لادانی پێوانەیی خوارووتر</AverageStdDevBelow>
+    <AxisAutomatic>خۆکار (پیشاندان لە شوێنی گۆڕاو بەپێی بەها نەرێنییەکان)</AxisAutomatic>
+    <AxisColor>ڕەنگی تەوەرە:</AxisColor>
+    <AxisMidpoint>خاڵی ناوەڕاستی خانە</AxisMidpoint>
+    <AxisNone>هیچ (شریتی بەها نەرێنییەکان لە هەمان ئاڕاستەی ئەرێنییەکان پیشان بدە)</AxisNone>
+    <AxisPositionDescription>شوێنی تەوەرە لە خانەدا دیاری بکە بۆ گۆڕینی دەرکەوتنی شریتی بەها نەرێنییەکان</AxisPositionDescription>
+    <AxisSettings>ڕێکخستنەکانی تەوەرە</AxisSettings>
+    <BarAppearance>دەرکەوتنی شریت:</BarAppearance>
+    <BarDirection>ئاڕاستەی شریت:</BarDirection>
+    <BelowAverage>خوارووی ناوەند</BelowAverage>
+    <Between>لە نێوان</Between>
+    <Blanks>بۆشەکان</Blanks>
+    <BorderColor>ڕەنگی سنوور:</BorderColor>
+    <Bottom10Items>10 بڕگەی خوارەوە</Bottom10Items>
+    <Bottom10Percent>10%ی خوارەوە</Bottom10Percent>
     <BreakIfTrue>شکاندن ئەگەر ڕاست بێت</BreakIfTrue>
     <BreakIfTrueToolTip>پرۆسەی مەرج دەشکێنێ ئەگەر یەکێکی ئێستا جێبەجێ بکرێت</BreakIfTrueToolTip>
+    <CellContainsBlank>خانە بەهایەکی بۆشی تێدایە</CellContainsBlank>
+    <CellContainsError>خانە هەڵەیەکی تێدایە</CellContainsError>
+    <CellNotContainsBlank>خانە بەهای بۆشی تێدا نییە</CellNotContainsBlank>
+    <CellNotContainsError>خانە هەڵەی تێدا نییە</CellNotContainsError>
+    <CellValue>بەهای خانە</CellValue>
+    <CellValueBeginsWith>بەهای خانە بە {0} دەست پێدەکات</CellValueBeginsWith>
+    <CellValueBetween>بەهای خانە لە نێوان {0} و {1}</CellValueBetween>
+    <CellValueContains>بەهای خانە {0}ی تێدایە</CellValueContains>
+    <CellValueEndsWith>بەهای خانە بە {0} کۆتایی دێت</CellValueEndsWith>
+    <CellValueNotBetween>بەهای خانە لە نێوان {0} و {1} نییە</CellValueNotBetween>
+    <CellValueNotContains>بەهای خانە {0}ی تێدا نییە</CellValueNotContains>
     <ChangeBorder>گۆڕینی بۆردەر...</ChangeBorder>
     <ChangeFont>گۆڕینی فۆنت...</ChangeFont>
+    <ClearRules>سڕینەوەی یاساکان</ClearRules>
+    <ClearRulesEntireSheet>سڕینەوەی یاساکان لە هەموو شیتەکە</ClearRulesEntireSheet>
+    <ClearRulesSelectedCells>سڕینەوەی یاساکان لە خانە دیاریکراوەکان</ClearRulesSelectedCells>
+    <ClearRulesThisPivotTable>سڕینەوەی یاساکان لەم خشتەی Pivotـە</ClearRulesThisPivotTable>
+    <ClearRulesThisTable>سڕینەوەی یاساکان لەم خشتەیە</ClearRulesThisTable>
+    <ColorScaleOf>پێوەری ڕەنگی {0}</ColorScaleOf>
+    <ColorScales>پێوەرەکانی ڕەنگ</ColorScales>
     <ComponentIsEnabled>جۆمپۆننتەکان چالاککراوە</ComponentIsEnabled>
+    <CurrentSelection>دیاریکراوی ئێستا</CurrentSelection>
+    <DataBar>شریتی داتا</DataBar>
+    <DataBarOf>شریتی داتای {0}</DataBarOf>
+    <DateOccurring>بەروارێک کە ڕوودەدات</DateOccurring>
+    <DatesOccurring>ئەو بەروارانەی ڕوودەدەن</DatesOccurring>
+    <DeleteRule>سڕینەوەی یاسا</DeleteRule>
+    <DisplayEachIcon>هەر ئایکۆنێک بەپێی ئەم یاسایانە پیشان بدە:</DisplayEachIcon>
+    <DuplicateRule>دووبارەکردنەوەی یاسا</DuplicateRule>
+    <DuplicateValues>بەها دووبارەکان</DuplicateValues>
+    <EditFormattingRule>دەستکاریکردنی یاسای فۆرماتکردن</EditFormattingRule>
+    <EditRule>دەستکاریکردنی یاسا...</EditRule>
+    <EditRuleDescription>دەستکاریکردنی وەسفی یاسا:</EditRuleDescription>
+    <EnterFormula>ئەو فۆرمولەیە بنووسە کە یاساکە خانەکانی پێ فۆرمات دەکات.</EnterFormula>
+    <EnterText>ئەو دەقە بنووسە کە دەبێت خانەکان لەخۆی بگرن.</EnterText>
+    <EnterValue>ئەو بەهایە بنووسە کە خانەکان لەگەڵی بەراورد دەکرێن.</EnterValue>
+    <EqualOrAboveAverage>یەکسان یان سەرووی ناوەند</EqualOrAboveAverage>
+    <EqualOrBelowAverage>یەکسان یان خوارووی ناوەند</EqualOrBelowAverage>
+    <EqualTo>یەکسانە بە</EqualTo>
+    <FillColor>ڕەنگی پڕکردنەوە:</FillColor>
+    <FormatAll>فۆرماتکردنی هەموو:</FormatAll>
+    <FormatCellsAboveAverage>ئەو خانانە فۆرمات بکە کە سەرووی ناوەندن:</FormatCellsAboveAverage>
+    <FormatCellsBelowAverage>ئەو خانانە فۆرمات بکە کە خوارووی ناوەندن:</FormatCellsBelowAverage>
+    <FormatCellsContain>ئەو خانانە فۆرمات بکە کە ئەمانەیان تێدایە:</FormatCellsContain>
+    <FormatCellsContainDate>ئەو خانانە فۆرمات بکە کە بەروارێکیان تێدایە لە:</FormatCellsContainDate>
+    <FormatCellsContainText>ئەو خانانە فۆرمات بکە کە ئەم دەقەیان تێدایە:</FormatCellsContainText>
+    <FormatCellsRankBottom>ئەو خانانە فۆرمات بکە کە لە پلەکانی خوارەوەن:</FormatCellsRankBottom>
+    <FormatCellsRankTop>ئەو خانانە فۆرمات بکە کە لە پلەکانی سەرەوەن:</FormatCellsRankTop>
+    <FormatCellsThatAre>ئەو خانانە فۆرمات بکە کە {0}:</FormatCellsThatAre>
+    <FormatCellsWithText>ئەو خانانە فۆرمات بکە کە دەقێکیان {0}:</FormatCellsWithText>
+    <FormatGreenFillDarkGreenText>پڕکردنەوەی سەوز لەگەڵ دەقی سەوزی تۆخ</FormatGreenFillDarkGreenText>
+    <FormatLightRedFill>پڕکردنەوەی سوری کاڵ</FormatLightRedFill>
+    <FormatLightRedFillDarkRedText>پڕکردنەوەی سوری کاڵ لەگەڵ دەقی سوری تۆخ</FormatLightRedFillDarkRedText>
+    <FormatOnlyCellsWith>تەنها ئەو خانانە فۆرمات بکە کە:</FormatOnlyCellsWith>
+    <FormatRedBorder>سنووری سور</FormatRedBorder>
+    <FormatRedText>دەقی سور</FormatRedText>
+    <FormatStyle>شێوازی فۆرمات:</FormatStyle>
+    <FormatValuesRank>ئەو بەهایانە فۆرمات بکە کە پلەیان لە:</FormatValuesRank>
+    <FormatValuesThatAre>ئەو بەهایانە فۆرمات بکە کە:</FormatValuesThatAre>
+    <FormatValuesWhereFormula>ئەو بەهایانە فۆرمات بکە کە ئەم فۆرمولەیان بۆ ڕاستە:</FormatValuesWhereFormula>
+    <FormatYellowFillDarkYellowText>پڕکردنەوەی زەرد لەگەڵ دەقی زەردی تۆخ</FormatYellowFillDarkYellowText>
+    <Formula>فۆرمولە</Formula>
+    <GradedColorScale>پێوەری ڕەنگی پلەبەندی</GradedColorScale>
+    <GradientFill>پڕکردنەوەی گرادیەنت</GradientFill>
+    <GreaterThan>گەورەترە لە</GreaterThan>
+    <HighestValue>بەرزترین بەها</HighestValue>
+    <HighlightCells>هایلایتکردنی خانەکان</HighlightCells>
+    <HighlightCellsRules>یاساکانی هایلایتکردنی خانەکان</HighlightCellsRules>
+    <IconSets>کۆمەڵە ئایکۆنەکان</IconSets>
+    <IconStyle>شێوازی ئایکۆن:</IconStyle>
+    <Indicators>نیشاندەرەکان</Indicators>
+    <Last7Days>لە 7 ڕۆژی ڕابردوودا</Last7Days>
+    <LastMonth>مانگی ڕابردوو</LastMonth>
+    <LastWeek>هەفتەی ڕابردوو</LastWeek>
+    <LeftToRight>چەپ بۆ ڕاست</LeftToRight>
+    <LessThan>کەمترە لە</LessThan>
+    <LowestValue>نزمترین بەها</LowestValue>
+    <ManageRules>بەڕێوەبردنی یاساکان...</ManageRules>
+    <MenuBottom10Percent>10 %ی خوارەوە</MenuBottom10Percent>
+    <MenuTextThatContains>دەقێک کە لەخۆدەگرێت</MenuTextThatContains>
+    <MenuTop10Percent>10 %ی سەرەوە</MenuTop10Percent>
+    <Midpoint>خاڵی ناوەڕاست</Midpoint>
+    <MoreRules>یاسای زیاتر...</MoreRules>
+    <NegativeBarBorderColor>ڕەنگی سنووری شریتی نەرێنی</NegativeBarBorderColor>
+    <NegativeBarFillColor>ڕەنگی پڕکردنەوەی شریتی نەرێنی</NegativeBarFillColor>
+    <NegativeValueAndAxis>بەهای نەرێنی و تەوەرە...</NegativeValueAndAxis>
+    <NegativeValueAndAxisSettings>ڕێکخستنەکانی بەهای نەرێنی و تەوەرە</NegativeValueAndAxisSettings>
+    <NewFormattingRule>یاسای فۆرماتکردنی نوێ</NewFormattingRule>
+    <NewRule>یاسای نوێ...</NewRule>
+    <NextMonth>مانگی داهاتوو</NextMonth>
+    <NextWeek>هەفتەی داهاتوو</NextWeek>
+    <NoBlanks>بێ بۆشایی</NoBlanks>
+    <NoBorder>بێ سنوور</NoBorder>
     <NoConditions>هیچ مەرجێک نیە</NoConditions>
+    <NoErrors>بێ هەڵە</NoErrors>
+    <NoFormatSet>هیچ فۆرماتێک دانەنراوە</NoFormatSet>
+    <Percent>ڕێژەی سەدی</Percent>
+    <Percentile>سەدیک</Percentile>
+    <PercentOfSelectedRange>%ی مەودای دیاریکراو</PercentOfSelectedRange>
+    <PercentWith>% لەگەڵ</PercentWith>
+    <Ratings>هەڵسەنگاندنەکان</Ratings>
+    <ReferenceNotAllowed>ئەم جۆرە ئاماژەیە ناتوانرێت لە فۆرمولەی فۆرماتکردنی مەرجداردا بەکاربهێنرێت.</ReferenceNotAllowed>
+    <ReferenceUseSingleCell>ئاماژەکە بگۆڕە بۆ یەک خانە، یان ئاماژەکە لەگەڵ فەنکشنێکی شیت بەکاربهێنە، وەک =SUM(A1:E5).</ReferenceUseSingleCell>
     <RemoveCondition>&amp;لابردنی مەرج</RemoveCondition>
+    <ReverseIconOrder>پێچەوانەکردنەوەی ڕیزبەندی ئایکۆنەکان</ReverseIconOrder>
+    <RightToLeft>ڕاست بۆ چەپ</RightToLeft>
+    <RuleColumn>یاسا (بەو ڕیزبەندییەی پیشاندراوە جێبەجێ دەکرێت)</RuleColumn>
+    <RulesManager>بەڕێوەبەری یاساکانی فۆرماتکردنی مەرجدار</RulesManager>
+    <RuleTypeAllCells>هەموو خانەکان بەپێی بەهاکانیان فۆرمات بکە</RuleTypeAllCells>
+    <RuleTypeAverage>تەنها ئەو بەهایانە فۆرمات بکە کە سەرووی یان خوارووی ناوەندن</RuleTypeAverage>
+    <RuleTypeContain>تەنها ئەو خانانە فۆرمات بکە کە لەخۆدەگرن</RuleTypeContain>
+    <RuleTypeFormula>فۆرمولەیەک بەکاربهێنە بۆ دیاریکردنی ئەو خانانەی فۆرمات دەکرێن</RuleTypeFormula>
+    <RuleTypeRanked>تەنها بەها پلە سەرەوە یان خوارەوەکان فۆرمات بکە</RuleTypeRanked>
+    <RuleTypeUnique>تەنها بەها تاک یان دووبارەکان فۆرمات بکە</RuleTypeUnique>
+    <SelectedRangeWith>بۆ مەودای دیاریکراو لەگەڵ</SelectedRangeWith>
+    <SelectRuleType>جۆری یاسا دیاری بکە:</SelectRuleType>
     <SelectStyle>شێواز دیاریبکە</SelectStyle>
+    <ShowBarOnly>تەنها شریت پیشان بدە</ShowBarOnly>
+    <ShowIconOnly>تەنها ئایکۆن پیشان بدە</ShowIconOnly>
+    <ShowRulesFor>پیشاندانی یاساکانی فۆرماتکردن بۆ:</ShowRulesFor>
+    <SolidBorder>سنووری پڕ</SolidBorder>
+    <SolidFill>پڕکردنەوەی پڕ</SolidFill>
+    <SpecificText>دەقی دیاریکراو</SpecificText>
+    <StdDevAboveAverage>{0} لادانی پێوانەیی سەرووی ناوەند</StdDevAboveAverage>
+    <StdDevBelowAverage>{0} لادانی پێوانەیی خوارووی ناوەند</StdDevBelowAverage>
+    <StopIfTrue>وەستان ئەگەر ڕاست بوو</StopIfTrue>
+    <TextThatContains>دەقێک کە لەخۆدەگرێت</TextThatContains>
+    <ThisMonth>ئەم مانگە</ThisMonth>
+    <ThisWeek>ئەم هەفتەیە</ThisWeek>
+    <ThisWorksheet>ئەم شیتە</ThisWorksheet>
     <title>مەرجەکان</title>
+    <Top10Items>10 بڕگەی سەرەوە</Top10Items>
+    <Top10Percent>10%ی سەرەوە</Top10Percent>
+    <TopBottomRules>یاساکانی سەرەوە/خوارەوە</TopBottomRules>
+    <Unique>تاک</Unique>
+    <UniqueValues>بەها تاکەکان</UniqueValues>
+    <ValuesInSelectedRange>بەهاکانی مەودای دیاریکراو</ValuesInSelectedRange>
+    <ValuesWith>بەهاکان لەگەڵ</ValuesWith>
+    <With>لەگەڵ</With>
   </FormConditions>
   <FormCrossTabDesigner>
     <Columns>ستوونەکان:</Columns>
@@ -1618,22 +1884,130 @@
     <ViewData>پیشاندانی داتا</ViewData>
     <ViewQuery>پیشاندانی کیوری</ViewQuery>
   </FormDictionaryDesigner>
+  <FormEditing>
+    <AToZ>ئ بۆ ی</AToZ>
+    <AutoFill>پڕکردنەوەی خۆکار</AutoFill>
+    <AutoSum>کۆکردنەوەی خۆکار</AutoSum>
+    <ByColumns>بەپێی ستوونەکان</ByColumns>
+    <ByRows>بەپێی ڕیزەکان</ByRows>
+    <CaseSensitive>هەستیار بە پیتی گەورە و بچووک</CaseSensitive>
+    <CellColor>ڕەنگی خانە</CellColor>
+    <CellValues>بەهاکانی خانە</CellValues>
+    <CellsFound>{0} خانە دۆزرایەوە</CellsFound>
+    <ClearAll>سڕینەوەی هەموو</ClearAll>
+    <ClearCommentsAndNotes>سڕینەوەی لێدوان و تێبینییەکان</ClearCommentsAndNotes>
+    <ClearFormats>سڕینەوەی فۆرماتەکان</ClearFormats>
+    <ClearHyperlinks>سڕینەوەی بەستەرەکان</ClearHyperlinks>
+    <ConditionalFormattingIcon>ئایکۆنی فۆرماتکردنی مەرجدار</ConditionalFormattingIcon>
+    <Constants>نەگۆڕەکان</Constants>
+    <ContinueWithCurrentSelection>بەردەوامبوون لەگەڵ دیاریکراوی ئێستا</ContinueWithCurrentSelection>
+    <CopyLevel>کۆپیکردنی ئاست</CopyLevel>
+    <CustomSort>ڕیزکردنی تایبەت</CustomSort>
+    <DataValidation>پشکنینی داتا</DataValidation>
+    <DateUnit>یەکەی بەروار</DateUnit>
+    <DeleteLevel>سڕینەوەی ئاست</DeleteLevel>
+    <Editing>دەستکاریکردن</Editing>
+    <ExpandSelection>فراوانکردنی دیاریکراو</ExpandSelection>
+    <FindAll>دۆزینەوەی هەموو</FindAll>
+    <FindAndReplace>دۆزینەوە و گۆڕین</FindAndReplace>
+    <FindAndSelect>دۆزینەوە و دیاریکردن</FindAndSelect>
+    <FontColor>ڕەنگی فۆنت</FontColor>
+    <GoTo>بڕۆ بۆ</GoTo>
+    <GoToLabel>بڕۆ بۆ:</GoToLabel>
+    <GoToSpecial>بڕۆ بۆ تایبەت</GoToSpecial>
+    <Growth>گەشە</Growth>
+    <LargestToSmallest>گەورەترین بۆ بچووکترین</LargestToSmallest>
+    <LookIn>گەڕان لە:</LookIn>
+    <MatchCase>گونجاندنی پیتی گەورە و بچووک</MatchCase>
+    <MatchEntireCell>گونجاندنی تەواوی ناوەڕۆکی خانە</MatchEntireCell>
+    <MoreFunctions>فەنکشنی زیاتر</MoreFunctions>
+    <MyDataHasHeaders>داتاکەم سەرپەڕەی هەیە</MyDataHasHeaders>
+    <NewestToOldest>نوێترین بۆ کۆنترین</NewestToOldest>
+    <NoCellFill>بێ پڕکردنەوەی خانە</NoCellFill>
+    <NoCellIcon>بێ ئایکۆنی خانە</NoCellIcon>
+    <NotFound>ئەوەی بەدوایدا دەگەڕایت نەماندۆزییەوە.</NotFound>
+    <Notes>تێبینییەکان</Notes>
+    <OldestToNewest>کۆنترین بۆ نوێترین</OldestToNewest>
+    <OnBottom>لە خوارەوە</OnBottom>
+    <OnTop>لە سەرەوە</OnTop>
+    <Reapply>دووبارە جێبەجێکردنەوە</Reapply>
+    <Reference>ئاماژە:</Reference>
+    <ReferenceNotValid>ئاماژەکە دروست نییە.</ReferenceNotValid>
+    <RemoveHyperlinks>لابردنی بەستەرەکان</RemoveHyperlinks>
+    <ReplaceAll>گۆڕینی هەموو</ReplaceAll>
+    <Replacements>تەواو بوو. {0} گۆڕینمان کرد.</Replacements>
+    <Row>ڕیز</Row>
+    <Search>گەڕان:</Search>
+    <SelectObjects>دیاریکردنی ئۆبجێکتەکان</SelectObjects>
+    <SelectionPane>پەنجەرەی دیاریکردن</SelectionPane>
+    <Series>زنجیرە</Series>
+    <SeriesIn>زنجیرە لە</SeriesIn>
+    <Sheet>شیت</Sheet>
+    <SmallestToLargest>بچووکترین بۆ گەورەترین</SmallestToLargest>
+    <SortAndFilter>ڕیزکردن و فلتەر</SortAndFilter>
+    <SortLeftToRight>ڕیزکردن لە چەپەوە بۆ ڕاست</SortLeftToRight>
+    <SortMergedCells>بۆ ئەنجامدانی ئەمە، دەبێت هەموو خانە یەکخراوەکان هەمان قەبارەیان هەبێت.</SortMergedCells>
+    <SortOn>ڕیزکردن بەپێی</SortOn>
+    <SortOptions>هەڵبژاردنەکانی ڕیزکردن</SortOptions>
+    <SortTopToBottom>ڕیزکردن لە سەرەوە بۆ خوارەوە</SortTopToBottom>
+    <SortWarning>ئاگادارکردنەوەی ڕیزکردن</SortWarning>
+    <SortWarningText>داتا لە تەنیشت دیاریکراوەکەتەوە هەیە. لەبەر ئەوەی ئەم داتایەت دیاری نەکردووە، ڕیز ناکرێت.</SortWarningText>
+    <StepValue>بەهای هەنگاو:</StepValue>
+    <StopValue>بەهای وەستان:</StopValue>
+    <Weekday>ڕۆژی هەفتە</Weekday>
+    <WhatDoYouWantToDo>دەتەوێت چی بکەیت؟</WhatDoYouWantToDo>
+    <Within>لە نێو:</Within>
+    <Workbook>کتێبی کار</Workbook>
+    <ZToA>ی بۆ ئ</ZToA>
+  </FormEditing>
   <FormFormatEditor>
+    <Accounting>ژمێریاری دارایی</Accounting>
+    <AccountingDescription>فۆرماتەکانی ژمێریاری دارایی هێماکانی دراو و خاڵە دەییەکان لە ستوونێکدا ڕێک دەخەن.</AccountingDescription>
+    <AlignCenterAcrossSelection>ناوەڕاست بە درێژایی دیاریکراو</AlignCenterAcrossSelection>
+    <AlignDistributed>دابەشکراو</AlignDistributed>
     <Boolean>بوولیەن</Boolean>
     <BooleanDisplay>پیشاندان:</BooleanDisplay>
     <BooleanValue>بەها:</BooleanValue>
+    <Cep>CEP</Cep>
+    <ChineseLowercaseNumerals>ژمارەی چینی بە پیتی بچووک</ChineseLowercaseNumerals>
+    <ChineseUppercaseNumerals>ژمارەی چینی بە پیتی گەورە</ChineseUppercaseNumerals>
+    <Cnpj>CNPJ</Cnpj>
+    <Cpf>CPF</Cpf>
     <Currency>دراو</Currency>
+    <CurrencyDescription>فۆرماتەکانی دراو بۆ بەها داراییە گشتییەکان بەکاردێن. فۆرماتەکانی ژمێریاری دارایی بەکاربهێنە بۆ ڕێکخستنی خاڵە دەییەکان لە ستوونێکدا.</CurrencyDescription>
     <CurrencySymbol>هێمای دراو:</CurrencySymbol>
     <Custom>خواستیار</Custom>
+    <CustomDescription>کۆدی فۆرماتی ژمارە بنووسە و یەکێک لە کۆدە هەبووەکان وەک خاڵی دەستپێک بەکاربهێنە.</CustomDescription>
     <Date>بەروار</Date>
+    <DateDescription>فۆرماتەکانی بەروار ژمارە زنجیرەییەکانی بەروار و کات وەک بەهای بەروار پیشان دەدەن. ئەو فۆرماتانەی بەروار کە بە ئەستێرە (*) دەست پێدەکەن، بەپێی گۆڕانکارییەکانی ڕێکخستنە هەرێمییەکانی بەروار و کاتی سیستەمی کارپێکردن دەگۆڕێن.</DateDescription>
     <DateTimeFormat>فۆرماتی کات و بەروار</DateTimeFormat>
     <DecimalDigits>ژمارەی دەیی:</DecimalDigits>
     <DecimalSeparator>جیاکەرەوەی دەیی:</DecimalSeparator>
+    <Degrees>پلە</Degrees>
+    <DirectionContext>بەپێی دەق</DirectionContext>
+    <FormatCells>فۆرماتکردنی خانەکان</FormatCells>
     <FormatMask>شێوەکانی ماسک:</FormatMask>
     <Formats>إێوەکان</Formats>
+    <Fraction>کەرت</Fraction>
+    <FractionEighths>وەک هەشتیەک (4/8)</FractionEighths>
+    <FractionHalves>وەک نیوە (1/2)</FractionHalves>
+    <FractionHundredths>وەک سەدیەک (30/100)</FractionHundredths>
+    <FractionOneDigit>تا یەک ژمارە (1/4)</FractionOneDigit>
+    <FractionQuarters>وەک چارەک (2/4)</FractionQuarters>
+    <FractionSixteenths>وەک شانزەیەک (8/16)</FractionSixteenths>
+    <FractionTenths>وەک دەیەک (3/10)</FractionTenths>
+    <FractionThreeDigits>تا سێ ژمارە (312/943)</FractionThreeDigits>
+    <FractionTwoDigits>تا دوو ژمارە (21/25)</FractionTwoDigits>
+    <FullWidthNumerals>ژمارەی پانی تەواو</FullWidthNumerals>
     <General>گشتی</General>
+    <GeneralDescription>خانەکانی فۆرماتی گشتی هیچ فۆرماتێکی ژمارەی دیاریکراویان نییە.</GeneralDescription>
     <GroupSeparator>جیاکەرەوەی گروپ:</GroupSeparator>
     <GroupSize>قەبارەی گروپ:</GroupSize>
+    <JapaneseFormalNumerals>ژمارەی فەرمی ژاپۆنی</JapaneseFormalNumerals>
+    <JapaneseNumerals>ژمارەی ژاپۆنی</JapaneseNumerals>
+    <JustifyDistributed>ڕێکخستنی دوولایەنەی دابەشکراو</JustifyDistributed>
+    <Locale>ناوچە (شوێن)</Locale>
+    <MobilePhoneNumber>ژمارەی مۆبایل</MobilePhoneNumber>
     <nameFalse>هيڵە</nameFalse>
     <nameNo>نەخێر</nameNo>
     <nameOff>کوژاوە</nameOff>
@@ -1641,16 +2015,35 @@
     <nameTrue>ڕاست</nameTrue>
     <nameYes>بەڵێ</nameYes>
     <NegativeInRed>نەرێنی بە سوور</NegativeInRed>
+    <NegativeNumbers>ژمارە نەرێنییەکان</NegativeNumbers>
     <NegativePattern>شێوازی نەرێنی:</NegativePattern>
     <Number>ژمارە</Number>
+    <NumberDescription>ژمارە بۆ پیشاندانی گشتی ژمارەکان بەکاردێت. دراو و ژمێریاری دارایی فۆرماتکردنی تایبەت بۆ بەهای دارایی پێشکەش دەکەن.</NumberDescription>
     <Percentage>ڕێژەی سەدی</Percentage>
+    <PercentageDescription>فۆرماتەکانی ڕێژەی سەدی بەهای خانە لە 100 دەدەن و ئەنجامەکە لەگەڵ هێمای ڕێژەی سەدی پیشان دەدەن.</PercentageDescription>
     <PercentageSymbol>هێمای سەدی:</PercentageSymbol>
+    <PhoneNumber>ژمارەی تەلەفۆن</PhoneNumber>
+    <PhoneNumber8Digits>ژمارەی تەلەفۆن (8 ژمارە)</PhoneNumber8Digits>
+    <PhoneNumberTokyo>ژمارەی تەلەفۆن (تۆکیۆ)</PhoneNumberTokyo>
     <PositivePattern>نموونەی ئەرێنی:</PositivePattern>
+    <PostalCode>کۆدی پۆستە</PostalCode>
+    <PostalCode3Digits>کۆدی پۆستە (3 ژمارە)</PostalCode3Digits>
+    <PostalCode5Digits>کۆدی پۆستە (5 ژمارە)</PostalCode5Digits>
+    <PostalCodeD>کۆدی پۆستە (D)</PostalCodeD>
     <Properties>خاسیەتەکان</Properties>
+    <ResidentRegistrationNumber>ژمارەی تۆماری نیشتەجێبوون</ResidentRegistrationNumber>
     <Sample>نموونە</Sample>
     <SampleText>تێکستی نموونەیی</SampleText>
+    <Scientific>زانستی</Scientific>
+    <SocialSecurityNumber>ژمارەی دەستەبەری کۆمەڵایەتی</SocialSecurityNumber>
+    <Special>تایبەت</Special>
+    <SpecialDescription>فۆرماتە تایبەتەکان بۆ بەدواداچوونی بەهاکانی لیست و داتابەیس بەسوودن.</SpecialDescription>
+    <TextControl>کۆنترۆڵی دەق</TextControl>
+    <TextDescription>خانەکانی فۆرماتی دەق وەک دەق مامەڵەیان لەگەڵ دەکرێت تەنانەت ئەگەر ژمارەش لە خانەکەدا بێت. خانەکە ڕێک وەک ئەوەی نووسراوە پیشان دەدرێت.</TextDescription>
+    <TextDirection>ئاڕاستەی دەق:</TextDirection>
     <TextFormat>فۆرماتی دەق</TextFormat>
     <Time>کات</Time>
+    <TimeDescription>فۆرماتەکانی کات ژمارە زنجیرەییەکانی بەروار و کات وەک بەهای کات پیشان دەدەن. ئەو فۆرماتانەی کات کە بە ئەستێرە (*) دەست پێدەکەن، بەپێی گۆڕانکارییەکانی ڕێکخستنە هەرێمییەکانی بەروار و کاتی سیستەمی کارپێکردن دەگۆڕێن.</TimeDescription>
     <TimeFormat>فۆرماتی کات</TimeFormat>
     <title>فۆرمات</title>
     <UseAbbreviation>کورتکراوە بەکاربهێنە</UseAbbreviation>
@@ -1692,6 +2085,25 @@
     <UploadSizeWarning>ئەم وێنەیە {0} بۆ فایلی ڕاپۆرتەکە زیاد دەکات. ڕوونییەکەی لەوەی ڕاپۆرتەکە پێویستی پێیەتی زیاترە، و وێنە گەورەکان ڕاپۆرتەکە خاو دەکەنەوە.</UploadSizeWarning>
     <UploadStoredHint>وێنەکە لەناو ڕاپۆرتەکەدا هەڵدەگیرێت</UploadStoredHint>
   </FormImageEditor>
+  <FormInsertCells>
+    <EntireColumn>تەواوی ستوون</EntireColumn>
+    <EntireRow>تەواوی ڕیز</EntireRow>
+    <ShiftCellsDown>گواستنەوەی خانەکان بۆ خوارەوە</ShiftCellsDown>
+    <ShiftCellsLeft>گواستنەوەی خانەکان بۆ چەپ</ShiftCellsLeft>
+    <ShiftCellsRight>گواستنەوەی خانەکان بۆ ڕاست</ShiftCellsRight>
+    <ShiftCellsUp>گواستنەوەی خانەکان بۆ سەرەوە</ShiftCellsUp>
+  </FormInsertCells>
+  <FormInsertFunction>
+    <FormulaResult>ئەنجامی فۆرمولە =</FormulaResult>
+    <FunctionArguments>ئەڕگوومێنتەکانی فەنکشن</FunctionArguments>
+    <MostRecentlyUsed>دوایین بەکارهاتووەکان</MostRecentlyUsed>
+    <NoArguments>{0}() هیچ ئەڕگوومێنتێک وەرناگرێت.</NoArguments>
+    <SearchFunction>گەڕان بۆ فەنکشنێک</SearchFunction>
+    <SelectFunction>فەنکشنێک دیاری بکە</SelectFunction>
+    <title>دانانی فەنکشن</title>
+    <TooFewArguments>ئەڕگوومێنتی زۆر کەمت بۆ ئەم فەنکشنە نووسیوە.</TooFewArguments>
+    <TooManyArguments>ئەڕگوومێنتی زۆر زۆرت بۆ ئەم فەنکشنە نووسیوە.</TooManyArguments>
+  </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>هەموو گرووپەکان کۆکراوەن. دەربڕینی کۆکراوە بریتییە لە {0}.</CollapsedGroupHint>
     <CollapsedRowHint>هەموو ڕیزەکان کۆکراوەن. دەربڕینی کۆکراوە بریتییە لە {0}.</CollapsedRowHint>
@@ -1918,6 +2330,23 @@
     <Transparency>شەفافییەت</Transparency>
     <Width>پانی:</Width>
   </FormPageSetup>
+  <FormPivotTable>
+    <AllFieldsInUse>هەموو فیلدەکان بەکاردێن</AllFieldsInUse>
+    <ColumnGrandTotals>کۆی گشتی ستوونەکان</ColumnGrandTotals>
+    <ColumnNumber>ستوونی {0}</ColumnNumber>
+    <CountNumbers>ژماردنی ژمارەکان</CountNumbers>
+    <DragFieldsToColumns>فیلدەکان ڕابکێشە ئێرە بۆ گرووپکردنی ستوونەکان</DragFieldsToColumns>
+    <DragFieldsToFilter>فیلدەکان ڕابکێشە ئێرە بۆ فلتەرکردنی ڕاپۆرت</DragFieldsToFilter>
+    <DragFieldsToRows>فیلدەکان ڕابکێشە ئێرە بۆ گرووپکردنی ڕیزەکان</DragFieldsToRows>
+    <DragFieldsToValues>فیلدەکان ڕابکێشە ئێرە بۆ پوختەکردنیان</DragFieldsToValues>
+    <EnterTargetCell>خانەیەکی ئامانجی دروست بنووسە، بۆ نموونە E1.</EnterTargetCell>
+    <Product>لێکدان</Product>
+    <RowGrandTotals>کۆی گشتی ڕیزەکان</RowGrandTotals>
+    <SourceRange>مەودای سەرچاوە</SourceRange>
+    <TargetCell>خانەی ئامانج</TargetCell>
+    <title>خشتەی Pivot</title>
+    <ValueOf>{0}ی {1}</ValueOf>
+  </FormPivotTable>
   <FormProcessingDuplicates>
     <AcrossAllComponents>لە هەموو پێکهاتەکاندا</AcrossAllComponents>
     <AcrossAllComponentsDescription>لەگەڵ خانەکانی پێکهاتەکانی تریش بەراورد دەکات، نەک تەنها ئەم پێکهاتەیە.</AcrossAllComponentsDescription>
@@ -2457,6 +2886,7 @@
     <menuViewShowOrder>پیشاندانی ڕیزبەندی پێکهاتەکان.</menuViewShowOrder>
     <menuViewShowRulers>پیشاندانی ڕاستەکان.</menuViewShowRulers>
     <menuViewShowSmartGuides>پیشاندانی ڕێنماییە زیرەکەکان.</menuViewShowSmartGuides>
+    <MergeCells>خانە دیاریکراوەکان لە یەک خانەدا یەکدەخات و دەقەکە دەخاتە ناوەڕاست.</MergeCells>
     <MoveBackward>گواستنەوەی یەک ئاست بۆ دواوە.</MoveBackward>
     <MoveDown>گواستنەوەی ئایتمی دیاریکراو بۆ خوارەوە.</MoveDown>
     <MoveForward>گواستنەوەی یەک ئاست بۆ پێشەوە.</MoveForward>
@@ -3713,6 +4143,26 @@
     <StiIconAlignmentNone>هیچ</StiIconAlignmentNone>
     <StiIconAlignmentRight>ڕاست</StiIconAlignmentRight>
     <StiIconAlignmentTop>سەرەوە</StiIconAlignmentTop>
+    <StiIconSetArrowsColored3>3 تیر (ڕەنگاوڕەنگ)</StiIconSetArrowsColored3>
+    <StiIconSetArrowsColored4>4 تیر (ڕەنگاوڕەنگ)</StiIconSetArrowsColored4>
+    <StiIconSetArrowsColored5>5 تیر (ڕەنگاوڕەنگ)</StiIconSetArrowsColored5>
+    <StiIconSetArrowsGray3>3 تیر (ڕەساسی)</StiIconSetArrowsGray3>
+    <StiIconSetArrowsGray4>4 تیر (ڕەساسی)</StiIconSetArrowsGray4>
+    <StiIconSetArrowsGray5>5 تیر (ڕەساسی)</StiIconSetArrowsGray5>
+    <StiIconSetFlags3>3 ئاڵا</StiIconSetFlags3>
+    <StiIconSetQuarters5>5 چارەک</StiIconSetQuarters5>
+    <StiIconSetRatings4>4 هەڵسەنگاندن</StiIconSetRatings4>
+    <StiIconSetRatings5>5 هەڵسەنگاندن</StiIconSetRatings5>
+    <StiIconSetRedToBlack4>4 سور بۆ ڕەش</StiIconSetRedToBlack4>
+    <StiIconSetSigns3>3 نیشانە</StiIconSetSigns3>
+    <StiIconSetSquares5>5 چوارگۆشە</StiIconSetSquares5>
+    <StiIconSetStars3>3 ئەستێرە</StiIconSetStars3>
+    <StiIconSetSymbolsCircled3>3 هێما (بازنەدار)</StiIconSetSymbolsCircled3>
+    <StiIconSetSymbolsUncircled3>3 هێما (بێ بازنە)</StiIconSetSymbolsUncircled3>
+    <StiIconSetTrafficLights4>4 گڵۆپی هاتوچۆ</StiIconSetTrafficLights4>
+    <StiIconSetTrafficLightsRimmed3>3 گڵۆپی هاتوچۆ (چوارچێوەدار)</StiIconSetTrafficLightsRimmed3>
+    <StiIconSetTrafficLightsUnrimmed3>3 گڵۆپی هاتوچۆ (بێ چوارچێوە)</StiIconSetTrafficLightsUnrimmed3>
+    <StiIconSetTriangles3>3 سێگۆشە</StiIconSetTriangles3>
     <StiImageProcessingDuplicatesTypeGlobalHide>شاردنەوەی عام</StiImageProcessingDuplicatesTypeGlobalHide>
     <StiImageProcessingDuplicatesTypeGlobalMerge>یەکخستنی عام</StiImageProcessingDuplicatesTypeGlobalMerge>
     <StiImageProcessingDuplicatesTypeGlobalRemoveImage>لابردنی وێنە بەشێوەیەکی عام</StiImageProcessingDuplicatesTypeGlobalRemoveImage>
@@ -4460,6 +4910,7 @@
     <DateTimeMode>دۆخی کات و بەروار</DateTimeMode>
     <DateTimeStep>هەنگاوی کات و بەروار</DateTimeStep>
     <DecimalDigits>ژمارەی دەیی</DecimalDigits>
+    <DecimalSeparator>جیاکەرەوەی دەیی</DecimalSeparator>
     <Default>بنەڕەت</Default>
     <DefaultColor>ڕەنگی بنەڕەت</DefaultColor>
     <DefaultHeightCell>بەرزی بنەڕەتی خانە</DefaultHeightCell>
@@ -5259,6 +5710,7 @@
     <TextRightToLeft>دەق ڕاست بۆ چەپ</TextRightToLeft>
     <TextShowBehind>پیشاندانی دەق لە پشتەوە</TextShowBehind>
     <Third>سێیەم</Third>
+    <ThousandsSeparator>جیاکەرەوەی هەزاران</ThousandsSeparator>
     <ThousandthsOfInch>هەزارەکانی ئینچ</ThousandthsOfInch>
     <ThumbBorderColor>ڕەنگی لێواری پەنجە</ThumbBorderColor>
     <ThumbColor>ڕەنگی پەنجە</ThumbColor>
@@ -5334,6 +5786,7 @@
     <UseSeriesColor>ڕەنگی زنجیرە بەکاربهێنە</UseSeriesColor>
     <UseStyleOfSummaryInColumnTotal>بەکارهێنانی شێوازی پوختە لە کۆی ستوونی</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>بەکارهێنانی شێوازی پوختە لە کۆی ریز</UseStyleOfSummaryInRowTotal>
+    <UseSystemSeparators>بەکارهێنانی جیاکەرەوەکانی سیستەم</UseSystemSeparators>
     <UseUserPicture>بەکارهێنانی وێنەی بەکارهێنەر</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>بەهاکان بەکاربهێنە لە مەودای دیاریکراو</UseValuesFromTheSpecifiedRange>
     <Validation>پشکنین</Validation>
@@ -5959,10 +6412,14 @@
     <AlignToGrid>لاچەنکردن بۆ Grid</AlignToGrid>
     <AlignTop>لاچەنکردن بۆ سەرەوە</AlignTop>
     <AlignWidth>ڕێکبکە</AlignWidth>
+    <AngleClockwise>گۆشە بە ئاڕاستەی میلی کاتژمێر</AngleClockwise>
+    <AngleCounterclockwise>گۆشە پێچەوانەی میلی کاتژمێر</AngleCounterclockwise>
     <BringToFront>بیهێنە پێشەوە</BringToFront>
     <CenterHorizontally>ناوەندی بە ئاسۆیی</CenterHorizontally>
     <CenterVertically>ناوەڕاستی ئەستوونی</CenterVertically>
+    <ConditionalFormatting>فۆرماتکردنی مەرجدار</ConditionalFormatting>
     <Conditions>ئەگەرەکان</Conditions>
+    <DeleteSheet>سڕینەوەی شیت</DeleteSheet>
     <FontGrow>گەورەکردنی فۆنت</FontGrow>
     <FontName>ناوی فۆنت</FontName>
     <FontShrink>بچووککردنەوەی فۆنت</FontShrink>
@@ -5971,6 +6428,8 @@
     <FontStyleItalic>شێوازی فۆنت لاربووە</FontStyleItalic>
     <FontStyleStrikeout>شێوازی فۆنت (هێڵ بەسەردا هاتوو)</FontStyleStrikeout>
     <FontStyleUnderline>شێوازی فۆنت خەتبەژێردا هاتوو</FontStyleUnderline>
+    <FormatCellAlignment>فۆرماتکردنی ڕێکخستنی خانە</FormatCellAlignment>
+    <InsertSheet>دانانی شیت</InsertSheet>
     <Link>بەستەر</Link>
     <Lock>قوفڵکردن</Lock>
     <MakeHorizontalSpacingEqual>بۆشایی ئاسۆیی یەکسان بکە</MakeHorizontalSpacingEqual>
@@ -5978,12 +6437,18 @@
     <MakeSameSize>هەمان قەبارە دروست بکە وەک {0}</MakeSameSize>
     <MakeSameWidth>هەمان پانی بکە وەک {0}</MakeSameWidth>
     <MakeVerticalSpacingEqual>بۆشایی ستوونی یەکسان بکە</MakeVerticalSpacingEqual>
+    <MergeAcross>یەکخستنی ئاسۆیی</MergeAcross>
+    <MergeCells>یەکخستنی خانەکان</MergeCells>
+    <MergeCenter>یەکخستن و ناوەڕاستکردن</MergeCenter>
     <MoveBackward>بجوڵێنە بەرەو دواوە</MoveBackward>
     <MoveForward>بجوڵێنە بەرەو پێشەوە</MoveForward>
     <Order>ڕیزکردن</Order>
+    <RenameSheet>ناوگۆڕینی شیت</RenameSheet>
     <RibbonClassic>شریتی کلاسیک</RibbonClassic>
     <RibbonLayout>لەیئاوتی شریتی</RibbonLayout>
     <RibbonSingleLine>شریتی هێڵی تاک</RibbonSingleLine>
+    <RotateTextDown>سووڕاندنی دەق بۆ خوارەوە</RotateTextDown>
+    <RotateTextUp>سووڕاندنی دەق بۆ سەرەوە</RotateTextUp>
     <SendToBack>ناردن بۆ دواوە</SendToBack>
     <Size>قەبارە</Size>
     <StyleDesigner>دیزاینەری شێواز</StyleDesigner>
@@ -6009,6 +6474,8 @@
     <ToolbarViewOptions>پیشاندانی هەڵبژاردنەکان</ToolbarViewOptions>
     <ToolbarWatermarkImage>ڕەسمی مافیپاراستن</ToolbarWatermarkImage>
     <ToolbarWatermarkText>دەقی مافی پاراستن</ToolbarWatermarkText>
+    <UnmergeCells>جیاکردنەوەی خانە یەکخراوەکان</UnmergeCells>
+    <VerticalText>دەقی ستوونی</VerticalText>
   </Toolbars>
   <Toolbox>
     <Create>پێکهاتەکانی دروستکردن</Create>

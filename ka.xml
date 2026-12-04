@@ -1067,6 +1067,7 @@
     <RelationsNotFound>კავშირები არ არის ნაპოვნი.</RelationsNotFound>
     <ReportCannotBeSaveDueToErrors>შეუძლებელია რეპორტის შენახვა შეცდომების გამო!</ReportCannotBeSaveDueToErrors>
     <ServiceNotFound>'{0}' სერვისი არ არის ნაპოვნი.</ServiceNotFound>
+    <SpreadsheetsNotSupported>ელცხრილები მიუწვდომელია: კრებული "Stimulsoft.Spreadsheet" არ არის ჩატვირთული.</SpreadsheetsNotSupported>
   </Errors>
   <ExceptionProvider>
     <Assemblies>ნაკრები</Assemblies>
@@ -1383,6 +1384,113 @@
     <SidesAnd>{0} და {1}</SidesAnd>
     <TopmostHint>საზღვრის დახატვა მეზობელი კომპონენტების ზემოთ.</TopmostHint>
   </FormBorderEditor>
+  <FormCells>
+    <AutoFitColumnWidth>სვეტის სიგანის ავტომორგება</AutoFitColumnWidth>
+    <AutoFitRowHeight>სტრიქონის სიმაღლის ავტომორგება</AutoFitRowHeight>
+    <BeforeSheet>ფურცლის წინ:</BeforeSheet>
+    <ColumnWidthRange>სვეტის სიგანე უნდა იყოს 0-დან 255-მდე.</ColumnWidthRange>
+    <CreateCopy>ასლის შექმნა</CreateCopy>
+    <DefaultWidth>ნაგულისხმევი სიგანე</DefaultWidth>
+    <DeleteCells>უჯრედების წაშლა</DeleteCells>
+    <DeleteSheetColumns>ფურცლის სვეტების წაშლა</DeleteSheetColumns>
+    <DeleteSheetRows>ფურცლის სტრიქონების წაშლა</DeleteSheetRows>
+    <HideAndUnhide>დამალვა და გამოჩენა</HideAndUnhide>
+    <HideColumns>სვეტების დამალვა</HideColumns>
+    <HideRows>სტრიქონების დამალვა</HideRows>
+    <HideSheet>ფურცლის დამალვა</HideSheet>
+    <InsertCells>უჯრედების ჩასმა</InsertCells>
+    <InsertSheetColumns>ფურცლის სვეტების ჩასმა</InsertSheetColumns>
+    <InsertSheetRows>ფურცლის სტრიქონების ჩასმა</InsertSheetRows>
+    <LockCell>უჯრედის დაბლოკვა</LockCell>
+    <MoveOrCopy>გადატანა ან კოპირება</MoveOrCopy>
+    <MoveOrCopySheet>ფურცლის გადატანა ან კოპირება</MoveOrCopySheet>
+    <MoveToEnd>(ბოლოში გადატანა)</MoveToEnd>
+    <ProtectSheet>ფურცლის დაცვა</ProtectSheet>
+    <RowHeight>სტრიქონის სიმაღლე</RowHeight>
+    <RowHeightLabel>სტრიქონის სიმაღლე:</RowHeightLabel>
+    <RowHeightRange>სტრიქონის სიმაღლე უნდა იყოს 0-დან 409-მდე.</RowHeightRange>
+    <StandardColumnWidth>სვეტის სტანდარტული სიგანე:</StandardColumnWidth>
+    <StandardWidth>სტანდარტული სიგანე</StandardWidth>
+    <TabColor>ჩანართის ფერი</TabColor>
+    <Unhide>გამოჩენა</Unhide>
+    <UnhideColumns>სვეტების გამოჩენა</UnhideColumns>
+    <UnhideRows>სტრიქონების გამოჩენა</UnhideRows>
+    <UnhideSheet>ფურცლის გამოჩენა</UnhideSheet>
+  </FormCells>
+  <FormCellStyles>
+    <Accent>აქცენტი</Accent>
+    <AlignCenterAcross>ცენტრირება გასწვრივ</AlignCenterAcross>
+    <AlignCenterHorizontal>ჰორიზონტალური ცენტრირება</AlignCenterHorizontal>
+    <AlignCenterVertical>ვერტიკალური ცენტრირება</AlignCenterVertical>
+    <AlignDistributedHorizontal>ჰორიზონტალური განაწილება</AlignDistributedHorizontal>
+    <AlignDistributedVertical>ვერტიკალური განაწილება</AlignDistributedVertical>
+    <AlignFill>შევსება</AlignFill>
+    <AlignGeneral>ზოგადი</AlignGeneral>
+    <AlignIndent>{0} (1 გამოწევა)</AlignIndent>
+    <AlignIndents>{0} ({1} გამოწევა)</AlignIndents>
+    <AlignJustifyHorizontal>ჰორიზონტალური გათანაბრება</AlignJustifyHorizontal>
+    <AlignJustifyVertical>ვერტიკალური გათანაბრება</AlignJustifyVertical>
+    <AlignRotatedDown>{0} გრადუსით ქვემოთ მობრუნებული</AlignRotatedDown>
+    <AlignRotatedUp>{0} გრადუსით ზემოთ მობრუნებული</AlignRotatedUp>
+    <AlignRotatedVertical>ვერტიკალურად მობრუნებული</AlignRotatedVertical>
+    <AlignShrinkToFit>საჭირო ზომამდე შემცირება</AlignShrinkToFit>
+    <AlignWrap>{0} (გადატანა)</AlignWrap>
+    <Aligned>{0}, {1} სწორება</Aligned>
+    <BorderMany>საზღვრები: {0}</BorderMany>
+    <BorderNone>საზღვრების გარეშე</BorderNone>
+    <BorderOne>საზღვარი: {0}</BorderOne>
+    <Calculation>გამოთვლა</Calculation>
+    <CellStyles>უჯრედის სტილები</CellStyles>
+    <CheckCell>შესამოწმებელი უჯრედი</CheckCell>
+    <ColorAccent>აქცენტი {0}</ColorAccent>
+    <ColorBackground>ფონი {0}</ColorBackground>
+    <ColorDarker>{0}, {1}%-ით მუქი</ColorDarker>
+    <ColorLighter>{0}, {1}%-ით ღია</ColorLighter>
+    <ColorRgb>RGB({0}, {1}, {2})</ColorRgb>
+    <ColorText>ტექსტი {0}</ColorText>
+    <Comma>მძიმე</Comma>
+    <Comma0>მძიმე [0]</Comma0>
+    <Currency>ფულადი</Currency>
+    <Currency0>ფულადი [0]</Currency0>
+    <Custom>მომხმარებლის</Custom>
+    <DataAndModel>მონაცემები და მოდელი</DataAndModel>
+    <ExplanatoryText>განმარტებითი ტექსტი</ExplanatoryText>
+    <FillNone>დაჩრდილვის გარეშე</FillNone>
+    <FillShaded>დაჩრდილული</FillShaded>
+    <FontBody>{0} (ძირითადი ტექსტი)</FontBody>
+    <FontHeadings>{0} (სათაურები)</FontHeadings>
+    <FontStrikethrough>გადახაზული</FontStrikethrough>
+    <FormatButton>ფორმატი (&amp;O)...</FormatButton>
+    <GoodBadNeutral>კარგი, ცუდი და ნეიტრალური</GoodBadNeutral>
+    <Heading1>სათაური 1</Heading1>
+    <Heading2>სათაური 2</Heading2>
+    <Heading3>სათაური 3</Heading3>
+    <Heading4>სათაური 4</Heading4>
+    <Input>შეყვანა</Input>
+    <LinkedCell>დაკავშირებული უჯრედი</LinkedCell>
+    <NewCellStyle>უჯრედის ახალი სტილი...</NewCellStyle>
+    <NumberFormat>რიცხვის ფორმატი</NumberFormat>
+    <Output>გამოტანა</Output>
+    <PartAlignment>სწორება (&amp;L)</PartAlignment>
+    <PartBorder>საზღვარი (&amp;B)</PartBorder>
+    <PartDescription>{0}: {1}</PartDescription>
+    <PartFill>შევსება (&amp;I)</PartFill>
+    <PartFont>შრიფტი (&amp;F)</PartFont>
+    <PartNumber>რიცხვი (&amp;N)</PartNumber>
+    <PartProtection>დაცვა (&amp;R)</PartProtection>
+    <Percent>პროცენტი</Percent>
+    <StyleIncludes>სტილი შეიცავს</StyleIncludes>
+    <StyleIncludesByExample>სტილი შეიცავს (ნიმუშის მიხედვით)</StyleIncludesByExample>
+    <StyleName>სტილის სახელი (&amp;S):</StyleName>
+    <StyleNameEmpty>შეიყვანეთ სტილის სახელი.</StyleNameEmpty>
+    <StyleNameExists>სტილი სახელით "{0}" უკვე არსებობს. შეიყვანეთ სხვა სახელი.</StyleNameExists>
+    <StyleNumber>სტილი {0}</StyleNumber>
+    <ThemedCellStyles>თემის უჯრედის სტილები</ThemedCellStyles>
+    <Title>სათაური</Title>
+    <TitlesAndHeadings>სათაურები და ქვესათაურები</TitlesAndHeadings>
+    <Total>ჯამი</Total>
+    <WarningText>გაფრთხილების ტექსტი</WarningText>
+  </FormCellStyles>
   <FormColorBoxPopup>
     <Color>ფერი</Color>
     <Custom>არჩევითი</Custom>
@@ -1393,18 +1501,176 @@
   </FormColorBoxPopup>
   <FormConditions>
     <AaBbCcYyZz>AaBbCcZz</AaBbCcYyZz>
+    <AboveAverage>საშუალოზე მეტი</AboveAverage>
     <AddCondition>პირობის დამატება</AddCondition>
     <AddLevel>დონის დამატება</AddLevel>
+    <AppliesTo>გამოიყენება</AppliesTo>
+    <ApplySameBorderColor>დადებითი ზოლის საზღვრის ფერის გამოყენება</ApplySameBorderColor>
+    <ApplySameFillColor>დადებითი ზოლის შევსების ფერის გამოყენება</ApplySameFillColor>
     <AssignExpression>გამოთქმის დანიშვნა</AssignExpression>
+    <Automatic>ავტომატური</Automatic>
+    <AverageAbove>მეტი</AverageAbove>
+    <AverageBelow>ნაკლები</AverageBelow>
+    <AverageEqualOrAbove>ტოლი ან მეტი</AverageEqualOrAbove>
+    <AverageEqualOrBelow>ტოლი ან ნაკლები</AverageEqualOrBelow>
+    <AverageForSelectedRange>მონიშნული დიაპაზონის საშუალოზე</AverageForSelectedRange>
+    <AverageStdDevAbove>{0} სტანდ. გადახრით მეტი</AverageStdDevAbove>
+    <AverageStdDevBelow>{0} სტანდ. გადახრით ნაკლები</AverageStdDevBelow>
+    <AxisAutomatic>ავტომატური (ჩვენება ცვლად პოზიციაზე უარყოფითი მნიშვნელობების მიხედვით)</AxisAutomatic>
+    <AxisColor>ღერძის ფერი:</AxisColor>
+    <AxisMidpoint>უჯრედის შუა წერტილი</AxisMidpoint>
+    <AxisNone>არცერთი (უარყოფითი მნიშვნელობების ზოლები ჩანს იმავე მიმართულებით, როგორც დადებითის)</AxisNone>
+    <AxisPositionDescription>აირჩიეთ ღერძის პოზიცია უჯრედში, რათა შეცვალოთ უარყოფითი მნიშვნელობების ზოლების იერსახე</AxisPositionDescription>
+    <AxisSettings>ღერძის პარამეტრები</AxisSettings>
+    <BarAppearance>ზოლის იერსახე:</BarAppearance>
+    <BarDirection>ზოლის მიმართულება:</BarDirection>
+    <BelowAverage>საშუალოზე ნაკლები</BelowAverage>
+    <Between>შუალედში</Between>
+    <Blanks>ცარიელი</Blanks>
+    <BorderColor>საზღვრის ფერი:</BorderColor>
+    <Bottom10Items>ქვედა 10 ელემენტი</Bottom10Items>
+    <Bottom10Percent>ქვედა 10%</Bottom10Percent>
     <BreakIfTrue>დამუშავების შეწყვეტა</BreakIfTrue>
     <BreakIfTrueToolTip>მონაცემების დამუშავების შეწყვეტა, თუ სრულდება მიმდინარე პირობა.</BreakIfTrueToolTip>
+    <CellContainsBlank>უჯრედი შეიცავს ცარიელ მნიშვნელობას</CellContainsBlank>
+    <CellContainsError>უჯრედი შეიცავს შეცდომას</CellContainsError>
+    <CellNotContainsBlank>უჯრედი არ შეიცავს ცარიელ მნიშვნელობას</CellNotContainsBlank>
+    <CellNotContainsError>უჯრედი არ შეიცავს შეცდომას</CellNotContainsError>
+    <CellValue>უჯრედის მნიშვნელობა</CellValue>
+    <CellValueBeginsWith>უჯრედის მნიშვნელობა იწყება: {0}</CellValueBeginsWith>
+    <CellValueBetween>უჯრედის მნიშვნელობა {0}-სა და {1}-ს შორის</CellValueBetween>
+    <CellValueContains>უჯრედის მნიშვნელობა შეიცავს: {0}</CellValueContains>
+    <CellValueEndsWith>უჯრედის მნიშვნელობა მთავრდება: {0}</CellValueEndsWith>
+    <CellValueNotBetween>უჯრედის მნიშვნელობა არ არის {0}-სა და {1}-ს შორის</CellValueNotBetween>
+    <CellValueNotContains>უჯრედის მნიშვნელობა არ შეიცავს: {0}</CellValueNotContains>
     <ChangeBorder>საზღვრის ცვლილება...</ChangeBorder>
     <ChangeFont>ფონტის შეცვლა</ChangeFont>
+    <ClearRules>წესების გასუფთავება</ClearRules>
+    <ClearRulesEntireSheet>წესების გასუფთავება მთელი ფურცლიდან</ClearRulesEntireSheet>
+    <ClearRulesSelectedCells>წესების გასუფთავება მონიშნული უჯრედებიდან</ClearRulesSelectedCells>
+    <ClearRulesThisPivotTable>წესების გასუფთავება ამ Pivot ცხრილიდან</ClearRulesThisPivotTable>
+    <ClearRulesThisTable>წესების გასუფთავება ამ ცხრილიდან</ClearRulesThisTable>
+    <ColorScaleOf>{0} ფერთა გამა</ColorScaleOf>
+    <ColorScales>ფერთა გამები</ColorScales>
     <ComponentIsEnabled>კომპონენტი ჩართულია</ComponentIsEnabled>
+    <CurrentSelection>მიმდინარე მონიშვნა</CurrentSelection>
+    <DataBar>მონაცემთა ზოლი</DataBar>
+    <DataBarOf>{0} მონაცემთა ზოლი</DataBarOf>
+    <DateOccurring>თარიღი პერიოდში</DateOccurring>
+    <DatesOccurring>თარიღები პერიოდში</DatesOccurring>
+    <DeleteRule>წესის წაშლა</DeleteRule>
+    <DisplayEachIcon>თითოეული პიქტოგრამის ჩვენება ამ წესების მიხედვით:</DisplayEachIcon>
+    <DuplicateRule>წესის დუბლირება</DuplicateRule>
+    <DuplicateValues>განმეორებადი მნიშვნელობები</DuplicateValues>
+    <EditFormattingRule>დაფორმატების წესის შეცვლა</EditFormattingRule>
+    <EditRule>წესის შეცვლა...</EditRule>
+    <EditRuleDescription>შეცვალეთ წესის აღწერა:</EditRuleDescription>
+    <EnterFormula>შეიყვანეთ ფორმულა, რომლის მიხედვითაც წესი უჯრედებს დააფორმატებს.</EnterFormula>
+    <EnterText>შეიყვანეთ ტექსტი, რომელსაც უჯრედები უნდა შეიცავდნენ.</EnterText>
+    <EnterValue>შეიყვანეთ მნიშვნელობა, რომელსაც უჯრედები უნდა შეედაროს.</EnterValue>
+    <EqualOrAboveAverage>საშუალოს ტოლი ან მეტი</EqualOrAboveAverage>
+    <EqualOrBelowAverage>საშუალოს ტოლი ან ნაკლები</EqualOrBelowAverage>
+    <EqualTo>ტოლია</EqualTo>
+    <FillColor>შევსების ფერი:</FillColor>
+    <FormatAll>დააფორმატეთ ყველა:</FormatAll>
+    <FormatCellsAboveAverage>დააფორმატეთ საშუალოზე მეტი უჯრედები:</FormatCellsAboveAverage>
+    <FormatCellsBelowAverage>დააფორმატეთ საშუალოზე ნაკლები უჯრედები:</FormatCellsBelowAverage>
+    <FormatCellsContain>დააფორმატეთ უჯრედები, რომლებიც შეიცავს:</FormatCellsContain>
+    <FormatCellsContainDate>დააფორმატეთ უჯრედები, რომლებიც შეიცავს თარიღს:</FormatCellsContainDate>
+    <FormatCellsContainText>დააფორმატეთ უჯრედები, რომლებიც შეიცავს ტექსტს:</FormatCellsContainText>
+    <FormatCellsRankBottom>დააფორმატეთ ქვედა რანგის უჯრედები:</FormatCellsRankBottom>
+    <FormatCellsRankTop>დააფორმატეთ ზედა რანგის უჯრედები:</FormatCellsRankTop>
+    <FormatCellsThatAre>დააფორმატეთ უჯრედები, რომლებიც არის {0}:</FormatCellsThatAre>
+    <FormatCellsWithText>დააფორმატეთ უჯრედები ტექსტით {0}:</FormatCellsWithText>
+    <FormatGreenFillDarkGreenText>მწვანე შევსება მუქი მწვანე ტექსტით</FormatGreenFillDarkGreenText>
+    <FormatLightRedFill>ღია წითელი შევსება</FormatLightRedFill>
+    <FormatLightRedFillDarkRedText>ღია წითელი შევსება მუქი წითელი ტექსტით</FormatLightRedFillDarkRedText>
+    <FormatOnlyCellsWith>დააფორმატეთ მხოლოდ უჯრედები, რომლებსაც აქვს:</FormatOnlyCellsWith>
+    <FormatRedBorder>წითელი საზღვარი</FormatRedBorder>
+    <FormatRedText>წითელი ტექსტი</FormatRedText>
+    <FormatStyle>ფორმატის სტილი:</FormatStyle>
+    <FormatValuesRank>დააფორმატეთ მნიშვნელობები, რომელთა რანგია:</FormatValuesRank>
+    <FormatValuesThatAre>დააფორმატეთ მნიშვნელობები, რომლებიც არის:</FormatValuesThatAre>
+    <FormatValuesWhereFormula>დააფორმატეთ მნიშვნელობები, სადაც ეს ფორმულა ჭეშმარიტია:</FormatValuesWhereFormula>
+    <FormatYellowFillDarkYellowText>ყვითელი შევსება მუქი ყვითელი ტექსტით</FormatYellowFillDarkYellowText>
+    <Formula>ფორმულა</Formula>
+    <GradedColorScale>საფეხურებრივი ფერთა გამა</GradedColorScale>
+    <GradientFill>გრადიენტული შევსება</GradientFill>
+    <GreaterThan>მეტია</GreaterThan>
+    <HighestValue>უდიდესი მნიშვნელობა</HighestValue>
+    <HighlightCells>უჯრედების გამოყოფა</HighlightCells>
+    <HighlightCellsRules>უჯრედების გამოყოფის წესები</HighlightCellsRules>
+    <IconSets>პიქტოგრამების კოლექციები</IconSets>
+    <IconStyle>პიქტოგრამის სტილი:</IconStyle>
+    <Indicators>ინდიკატორები</Indicators>
+    <Last7Days>ბოლო 7 დღეში</Last7Days>
+    <LastMonth>გასული თვე</LastMonth>
+    <LastWeek>გასული კვირა</LastWeek>
+    <LeftToRight>მარცხნიდან მარჯვნივ</LeftToRight>
+    <LessThan>ნაკლებია</LessThan>
+    <LowestValue>უმცირესი მნიშვნელობა</LowestValue>
+    <ManageRules>წესების მართვა...</ManageRules>
+    <MenuBottom10Percent>ქვედა 10 %</MenuBottom10Percent>
+    <MenuTextThatContains>ტექსტი, რომელიც შეიცავს</MenuTextThatContains>
+    <MenuTop10Percent>ზედა 10 %</MenuTop10Percent>
+    <Midpoint>შუა წერტილი</Midpoint>
+    <MoreRules>სხვა წესები...</MoreRules>
+    <NegativeBarBorderColor>უარყოფითი ზოლის საზღვრის ფერი</NegativeBarBorderColor>
+    <NegativeBarFillColor>უარყოფითი ზოლის შევსების ფერი</NegativeBarFillColor>
+    <NegativeValueAndAxis>უარყოფითი მნიშვნელობა და ღერძი...</NegativeValueAndAxis>
+    <NegativeValueAndAxisSettings>უარყოფითი მნიშვნელობისა და ღერძის პარამეტრები</NegativeValueAndAxisSettings>
+    <NewFormattingRule>დაფორმატების ახალი წესი</NewFormattingRule>
+    <NewRule>ახალი წესი...</NewRule>
+    <NextMonth>შემდეგი თვე</NextMonth>
+    <NextWeek>შემდეგი კვირა</NextWeek>
+    <NoBlanks>ცარიელის გარეშე</NoBlanks>
+    <NoBorder>საზღვრის გარეშე</NoBorder>
     <NoConditions>პირობების გარეშე</NoConditions>
+    <NoErrors>შეცდომების გარეშე</NoErrors>
+    <NoFormatSet>ფორმატი არ არის მითითებული</NoFormatSet>
+    <Percent>პროცენტი</Percent>
+    <Percentile>პროცენტილი</Percentile>
+    <PercentOfSelectedRange>% მონიშნული დიაპაზონიდან</PercentOfSelectedRange>
+    <PercentWith>% ფორმატით</PercentWith>
+    <Ratings>შეფასებები</Ratings>
+    <ReferenceNotAllowed>ამ ტიპის მიმართვის გამოყენება პირობითი დაფორმატების ფორმულაში შეუძლებელია.</ReferenceNotAllowed>
+    <ReferenceUseSingleCell>შეცვალეთ მიმართვა ერთ უჯრედზე, ან გამოიყენეთ მიმართვა ფურცლის ფუნქციასთან ერთად, მაგალითად =SUM(A1:E5).</ReferenceUseSingleCell>
     <RemoveCondition>პირობის წაშლა</RemoveCondition>
+    <ReverseIconOrder>პიქტოგრამების რიგის შებრუნება</ReverseIconOrder>
+    <RightToLeft>მარჯვნიდან მარცხნივ</RightToLeft>
+    <RuleColumn>წესი (გამოიყენება ნაჩვენები რიგით)</RuleColumn>
+    <RulesManager>პირობითი დაფორმატების წესების მენეჯერი</RulesManager>
+    <RuleTypeAllCells>ყველა უჯრედის დაფორმატება მათი მნიშვნელობების მიხედვით</RuleTypeAllCells>
+    <RuleTypeAverage>მხოლოდ საშუალოზე მეტი ან ნაკლები მნიშვნელობების დაფორმატება</RuleTypeAverage>
+    <RuleTypeContain>მხოლოდ იმ უჯრედების დაფორმატება, რომლებიც შეიცავს</RuleTypeContain>
+    <RuleTypeFormula>ფორმულის გამოყენება დასაფორმატებელი უჯრედების განსასაზღვრად</RuleTypeFormula>
+    <RuleTypeRanked>მხოლოდ ზედა ან ქვედა რანგის მნიშვნელობების დაფორმატება</RuleTypeRanked>
+    <RuleTypeUnique>მხოლოდ უნიკალური ან განმეორებადი მნიშვნელობების დაფორმატება</RuleTypeUnique>
+    <SelectedRangeWith>მონიშნული დიაპაზონისთვის ფორმატით</SelectedRangeWith>
+    <SelectRuleType>აირჩიეთ წესის ტიპი:</SelectRuleType>
     <SelectStyle>სტილის ამორჩევა</SelectStyle>
+    <ShowBarOnly>მხოლოდ ზოლის ჩვენება</ShowBarOnly>
+    <ShowIconOnly>მხოლოდ პიქტოგრამის ჩვენება</ShowIconOnly>
+    <ShowRulesFor>დაფორმატების წესების ჩვენება:</ShowRulesFor>
+    <SolidBorder>მთლიანი საზღვარი</SolidBorder>
+    <SolidFill>მთლიანი შევსება</SolidFill>
+    <SpecificText>კონკრეტული ტექსტი</SpecificText>
+    <StdDevAboveAverage>საშუალოზე {0} სტანდ. გადახრით მეტი</StdDevAboveAverage>
+    <StdDevBelowAverage>საშუალოზე {0} სტანდ. გადახრით ნაკლები</StdDevBelowAverage>
+    <StopIfTrue>შეჩერება, თუ ჭეშმარიტია</StopIfTrue>
+    <TextThatContains>ტექსტი, რომელიც შეიცავს</TextThatContains>
+    <ThisMonth>მიმდინარე თვე</ThisMonth>
+    <ThisWeek>მიმდინარე კვირა</ThisWeek>
+    <ThisWorksheet>ეს ფურცელი</ThisWorksheet>
     <title>პირობა</title>
+    <Top10Items>ზედა 10 ელემენტი</Top10Items>
+    <Top10Percent>ზედა 10%</Top10Percent>
+    <TopBottomRules>ზედა/ქვედა წესები</TopBottomRules>
+    <Unique>უნიკალური</Unique>
+    <UniqueValues>უნიკალური მნიშვნელობები</UniqueValues>
+    <ValuesInSelectedRange>მნიშვნელობა მონიშნულ დიაპაზონში</ValuesInSelectedRange>
+    <ValuesWith>მნიშვნელობა ფორმატით</ValuesWith>
+    <With>ფორმატით</With>
   </FormConditions>
   <FormCrossTabDesigner>
     <Columns>სვეტები:</Columns>
@@ -1626,22 +1892,130 @@
     <ViewData>მონაცემების დათვალიერება</ViewData>
     <ViewQuery>მოთხოვნის პასუხის დათვალიერება</ViewQuery>
   </FormDictionaryDesigner>
+  <FormEditing>
+    <AToZ>A-დან Z-მდე</AToZ>
+    <AutoFill>ავტოშევსება</AutoFill>
+    <AutoSum>ავტოჯამი</AutoSum>
+    <ByColumns>სვეტების მიხედვით</ByColumns>
+    <ByRows>სტრიქონების მიხედვით</ByRows>
+    <CaseSensitive>რეგისტრის გათვალისწინება</CaseSensitive>
+    <CellColor>უჯრედის ფერი</CellColor>
+    <CellValues>უჯრედის მნიშვნელობები</CellValues>
+    <CellsFound>ნაპოვნია {0} უჯრედი</CellsFound>
+    <ClearAll>ყველაფრის გასუფთავება</ClearAll>
+    <ClearCommentsAndNotes>კომენტარებისა და შენიშვნების გასუფთავება</ClearCommentsAndNotes>
+    <ClearFormats>ფორმატების გასუფთავება</ClearFormats>
+    <ClearHyperlinks>ბმულების გასუფთავება</ClearHyperlinks>
+    <ConditionalFormattingIcon>პირობითი დაფორმატების პიქტოგრამა</ConditionalFormattingIcon>
+    <Constants>მუდმივები</Constants>
+    <ContinueWithCurrentSelection>მიმდინარე მონიშვნით გაგრძელება</ContinueWithCurrentSelection>
+    <CopyLevel>დონის კოპირება</CopyLevel>
+    <CustomSort>მორგებული სორტირება</CustomSort>
+    <DataValidation>მონაცემთა შემოწმება</DataValidation>
+    <DateUnit>თარიღის ერთეული</DateUnit>
+    <DeleteLevel>დონის წაშლა</DeleteLevel>
+    <Editing>რედაქტირება</Editing>
+    <ExpandSelection>მონიშვნის გაფართოება</ExpandSelection>
+    <FindAll>ყველას მოძებნა</FindAll>
+    <FindAndReplace>ძებნა და ჩანაცვლება</FindAndReplace>
+    <FindAndSelect>ძებნა და მონიშვნა</FindAndSelect>
+    <FontColor>შრიფტის ფერი</FontColor>
+    <GoTo>გადასვლა</GoTo>
+    <GoToLabel>გადასვლა:</GoToLabel>
+    <GoToSpecial>სპეციალური გადასვლა</GoToSpecial>
+    <Growth>ზრდა</Growth>
+    <LargestToSmallest>უდიდესიდან უმცირესამდე</LargestToSmallest>
+    <LookIn>ძებნის არე:</LookIn>
+    <MatchCase>რეგისტრის დამთხვევა</MatchCase>
+    <MatchEntireCell>უჯრედის მთელი შიგთავსის დამთხვევა</MatchEntireCell>
+    <MoreFunctions>სხვა ფუნქციები</MoreFunctions>
+    <MyDataHasHeaders>ჩემს მონაცემებს აქვს სათაურები</MyDataHasHeaders>
+    <NewestToOldest>ახლიდან ძველისკენ</NewestToOldest>
+    <NoCellFill>უჯრედის შევსების გარეშე</NoCellFill>
+    <NoCellIcon>უჯრედის პიქტოგრამის გარეშე</NoCellIcon>
+    <NotFound>ვერ ვიპოვეთ ის, რასაც ეძებდით.</NotFound>
+    <Notes>შენიშვნები</Notes>
+    <OldestToNewest>ძველიდან ახლისკენ</OldestToNewest>
+    <OnBottom>ქვემოთ</OnBottom>
+    <OnTop>ზემოთ</OnTop>
+    <Reapply>ხელახლა გამოყენება</Reapply>
+    <Reference>მიმართვა:</Reference>
+    <ReferenceNotValid>მიმართვა არასწორია.</ReferenceNotValid>
+    <RemoveHyperlinks>ბმულების წაშლა</RemoveHyperlinks>
+    <ReplaceAll>ყველას ჩანაცვლება</ReplaceAll>
+    <Replacements>მზადაა. შესრულდა {0} ჩანაცვლება.</Replacements>
+    <Row>სტრიქონი</Row>
+    <Search>ძებნა:</Search>
+    <SelectObjects>ობიექტების მონიშვნა</SelectObjects>
+    <SelectionPane>მონიშვნის პანელი</SelectionPane>
+    <Series>პროგრესია</Series>
+    <SeriesIn>პროგრესიის განლაგება</SeriesIn>
+    <Sheet>ფურცელი</Sheet>
+    <SmallestToLargest>უმცირესიდან უდიდესამდე</SmallestToLargest>
+    <SortAndFilter>სორტირება და ფილტრი</SortAndFilter>
+    <SortLeftToRight>სორტირება მარცხნიდან მარჯვნივ</SortLeftToRight>
+    <SortMergedCells>ამისათვის ყველა გაერთიანებული უჯრედი ერთი ზომის უნდა იყოს.</SortMergedCells>
+    <SortOn>სორტირების საფუძველი</SortOn>
+    <SortOptions>სორტირების პარამეტრები</SortOptions>
+    <SortTopToBottom>სორტირება ზემოდან ქვემოთ</SortTopToBottom>
+    <SortWarning>სორტირების გაფრთხილება</SortWarning>
+    <SortWarningText>თქვენი მონიშვნის გვერდით არის მონაცემები. რადგან ეს მონაცემები არ მოგინიშნავთ, ისინი არ დასორტირდება.</SortWarningText>
+    <StepValue>ბიჯის მნიშვნელობა:</StepValue>
+    <StopValue>ბოლო მნიშვნელობა:</StopValue>
+    <Weekday>სამუშაო დღე</Weekday>
+    <WhatDoYouWantToDo>რისი გაკეთება გსურთ?</WhatDoYouWantToDo>
+    <Within>არე:</Within>
+    <Workbook>წიგნი</Workbook>
+    <ZToA>Z-დან A-მდე</ZToA>
+  </FormEditing>
   <FormFormatEditor>
+    <Accounting>საბუღალტრო</Accounting>
+    <AccountingDescription>საბუღალტრო ფორმატები სვეტში ერთ ხაზზე ასწორებს ვალუტის სიმბოლოებსა და ათწილადის წერტილებს.</AccountingDescription>
+    <AlignCenterAcrossSelection>ცენტრირება მონიშვნის გასწვრივ</AlignCenterAcrossSelection>
+    <AlignDistributed>განაწილებული</AlignDistributed>
     <Boolean>ლოგიკური</Boolean>
     <BooleanDisplay>წარმოდგენა:</BooleanDisplay>
     <BooleanValue>მნიშვნელობა:</BooleanValue>
+    <Cep>CEP</Cep>
+    <ChineseLowercaseNumerals>ჩინური ციფრები ქვედა რეგისტრში</ChineseLowercaseNumerals>
+    <ChineseUppercaseNumerals>ჩინური ციფრები ზედა რეგისტრში</ChineseUppercaseNumerals>
+    <Cnpj>CNPJ</Cnpj>
+    <Cpf>CPF</Cpf>
     <Currency>ფულადი</Currency>
+    <CurrencyDescription>ფულადი ფორმატები გამოიყენება ზოგადი ფულადი მნიშვნელობებისთვის. სვეტში ათწილადის წერტილების გასასწორებლად გამოიყენეთ საბუღალტრო ფორმატები.</CurrencyDescription>
     <CurrencySymbol>ვალუტის სიმბოლო:</CurrencySymbol>
     <Custom>არჩევითი</Custom>
+    <CustomDescription>შეიყვანეთ რიცხვის ფორმატის კოდი, საწყისად არსებული კოდებიდან ერთ-ერთის გამოყენებით.</CustomDescription>
     <Date>რიცხვი</Date>
+    <DateDescription>თარიღის ფორმატები თარიღისა და დროის რიგით ნომრებს თარიღის მნიშვნელობებად აჩვენებს. ვარსკვლავით (*) დაწყებული თარიღის ფორმატები რეაგირებს ოპერაციული სისტემისთვის მითითებული რეგიონალური თარიღისა და დროის პარამეტრების ცვლილებებზე.</DateDescription>
     <DateTimeFormat>ფორმატი თარიღი/დრო</DateTimeFormat>
     <DecimalDigits>წილადი ნაწილი:</DecimalDigits>
     <DecimalSeparator>წილადი ნიშანი:</DecimalSeparator>
+    <Degrees>გრადუსი</Degrees>
+    <DirectionContext>კონტექსტი</DirectionContext>
+    <FormatCells>უჯრედების ფორმატი</FormatCells>
     <FormatMask>ნიღაბი</FormatMask>
     <Formats>ფორმატი</Formats>
+    <Fraction>წილადი</Fraction>
+    <FractionEighths>მერვედებად (4/8)</FractionEighths>
+    <FractionHalves>ნახევრებად (1/2)</FractionHalves>
+    <FractionHundredths>მეასედებად (30/100)</FractionHundredths>
+    <FractionOneDigit>ერთ ციფრამდე (1/4)</FractionOneDigit>
+    <FractionQuarters>მეოთხედებად (2/4)</FractionQuarters>
+    <FractionSixteenths>მეთექვსმეტედებად (8/16)</FractionSixteenths>
+    <FractionTenths>მეათედებად (3/10)</FractionTenths>
+    <FractionThreeDigits>სამ ციფრამდე (312/943)</FractionThreeDigits>
+    <FractionTwoDigits>ორ ციფრამდე (21/25)</FractionTwoDigits>
+    <FullWidthNumerals>სრული სიგანის ციფრები</FullWidthNumerals>
     <General>სტანდარტი</General>
+    <GeneralDescription>ზოგადი ფორმატის უჯრედებს არ აქვს კონკრეტული რიცხვის ფორმატი.</GeneralDescription>
     <GroupSeparator>ჯგუფის გამყოფი:</GroupSeparator>
     <GroupSize>ჯგუფის ზომა:</GroupSize>
+    <JapaneseFormalNumerals>იაპონური ოფიციალური ციფრები</JapaneseFormalNumerals>
+    <JapaneseNumerals>იაპონური ციფრები</JapaneseNumerals>
+    <JustifyDistributed>გათანაბრება განაწილებით</JustifyDistributed>
+    <Locale>ლოკალი (მდებარეობა)</Locale>
+    <MobilePhoneNumber>მობილური ტელეფონის ნომერი</MobilePhoneNumber>
     <nameFalse>არა</nameFalse>
     <nameNo>არა</nameNo>
     <nameOff>გამორთულია</nameOff>
@@ -1649,16 +2023,35 @@
     <nameTrue>კი</nameTrue>
     <nameYes>კი</nameYes>
     <NegativeInRed>უარყოფითები წითლად</NegativeInRed>
+    <NegativeNumbers>უარყოფითი რიცხვები</NegativeNumbers>
     <NegativePattern>უარყოფითი შაბლონი:</NegativePattern>
     <Number>რიცხვობრივი</Number>
+    <NumberDescription>რიცხვითი ფორმატი გამოიყენება რიცხვების ზოგადი ჩვენებისთვის. ფულადი და საბუღალტრო ფორმატები ფულადი მნიშვნელობების სპეციალურ დაფორმატებას გვთავაზობს.</NumberDescription>
     <Percentage>პროცენტული</Percentage>
+    <PercentageDescription>პროცენტული ფორმატები უჯრედის მნიშვნელობას ამრავლებს 100-ზე და შედეგს პროცენტის სიმბოლოთი აჩვენებს.</PercentageDescription>
     <PercentageSymbol>პროცენტის ნიშანი:</PercentageSymbol>
+    <PhoneNumber>ტელეფონის ნომერი</PhoneNumber>
+    <PhoneNumber8Digits>ტელეფონის ნომერი (8 ციფრი)</PhoneNumber8Digits>
+    <PhoneNumberTokyo>ტელეფონის ნომერი (ტოკიო)</PhoneNumberTokyo>
     <PositivePattern>დადებითი შაბლონი:</PositivePattern>
+    <PostalCode>საფოსტო ინდექსი</PostalCode>
+    <PostalCode3Digits>საფოსტო ინდექსი (3 ციფრი)</PostalCode3Digits>
+    <PostalCode5Digits>საფოსტო ინდექსი (5 ციფრი)</PostalCode5Digits>
+    <PostalCodeD>საფოსტო ინდექსი (D)</PostalCodeD>
     <Properties>თვისებები</Properties>
+    <ResidentRegistrationNumber>რეზიდენტის სარეგისტრაციო ნომერი</ResidentRegistrationNumber>
     <Sample>მაგალითი</Sample>
     <SampleText>ტექსტი</SampleText>
+    <Scientific>ექსპონენციალური</Scientific>
+    <SocialSecurityNumber>სოციალური დაზღვევის ნომერი</SocialSecurityNumber>
+    <Special>სპეციალური</Special>
+    <SpecialDescription>სპეციალური ფორმატები სასარგებლოა სიებისა და მონაცემთა ბაზის მნიშვნელობების აღრიცხვისთვის.</SpecialDescription>
+    <TextControl>ტექსტის მართვა</TextControl>
+    <TextDescription>ტექსტური ფორმატის უჯრედები განიხილება როგორც ტექსტი მაშინაც კი, როცა უჯრედში რიცხვია. უჯრედი ნაჩვენებია ზუსტად ისე, როგორც შეყვანილია.</TextDescription>
+    <TextDirection>ტექსტის მიმართულება:</TextDirection>
     <TextFormat>ტექსტის ფორმატი</TextFormat>
     <Time>დრო</Time>
+    <TimeDescription>დროის ფორმატები თარიღისა და დროის რიგით ნომრებს დროის მნიშვნელობებად აჩვენებს. ვარსკვლავით (*) დაწყებული დროის ფორმატები რეაგირებს ოპერაციული სისტემისთვის მითითებული რეგიონალური თარიღისა და დროის პარამეტრების ცვლილებებზე.</TimeDescription>
     <TimeFormat>დროის ფორმატი</TimeFormat>
     <title>ფორმატი</title>
     <UseAbbreviation>აბრევიატურის გამოყენება</UseAbbreviation>
@@ -1700,6 +2093,25 @@
     <UploadSizeWarning>ეს სურათი რეპორტის ფაილს {0}-ით ზრდის. მისი გარჩევადობა რეპორტისთვის საჭიროზე მაღალია, დიდი სურათები კი რეპორტს ანელებს.</UploadSizeWarning>
     <UploadStoredHint>სურათი ინახება რეპორტის შიგნით</UploadStoredHint>
   </FormImageEditor>
+  <FormInsertCells>
+    <EntireColumn>მთელი სვეტი</EntireColumn>
+    <EntireRow>მთელი სტრიქონი</EntireRow>
+    <ShiftCellsDown>უჯრედების გადაწევა ქვემოთ</ShiftCellsDown>
+    <ShiftCellsLeft>უჯრედების გადაწევა მარცხნივ</ShiftCellsLeft>
+    <ShiftCellsRight>უჯრედების გადაწევა მარჯვნივ</ShiftCellsRight>
+    <ShiftCellsUp>უჯრედების გადაწევა ზემოთ</ShiftCellsUp>
+  </FormInsertCells>
+  <FormInsertFunction>
+    <FormulaResult>ფორმულის შედეგი =</FormulaResult>
+    <FunctionArguments>ფუნქციის არგუმენტები</FunctionArguments>
+    <MostRecentlyUsed>ბოლოს გამოყენებული</MostRecentlyUsed>
+    <NoArguments>{0}() არგუმენტებს არ იღებს.</NoArguments>
+    <SearchFunction>ფუნქციის ძებნა</SearchFunction>
+    <SelectFunction>აირჩიეთ ფუნქცია</SelectFunction>
+    <title>ფუნქციის ჩასმა</title>
+    <TooFewArguments>ამ ფუნქციისთვის ძალიან ცოტა არგუმენტი შეიყვანეთ.</TooFewArguments>
+    <TooManyArguments>ამ ფუნქციისთვის ძალიან ბევრი არგუმენტი შეიყვანეთ.</TooManyArguments>
+  </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>ყველა ჯგუფი აკეცილია. გამოთქმა აკეცილი უდრის {0}.</CollapsedGroupHint>
     <CollapsedRowHint>ყველა სტრიქონი აკეცილია. გამოთქმა აკეცილი უდრის {0}.</CollapsedRowHint>
@@ -1926,6 +2338,23 @@
     <Transparency>გამჭვირვალობა</Transparency>
     <Width>სიგანე:</Width>
   </FormPageSetup>
+  <FormPivotTable>
+    <AllFieldsInUse>ყველა ველი გამოყენებულია</AllFieldsInUse>
+    <ColumnGrandTotals>სვეტების საერთო ჯამები</ColumnGrandTotals>
+    <ColumnNumber>სვეტი {0}</ColumnNumber>
+    <CountNumbers>რიცხვების რაოდენობა</CountNumbers>
+    <DragFieldsToColumns>გადმოიტანეთ ველები აქ სვეტების დასაჯგუფებლად</DragFieldsToColumns>
+    <DragFieldsToFilter>გადმოიტანეთ ველები აქ რეპორტის გასაფილტრად</DragFieldsToFilter>
+    <DragFieldsToRows>გადმოიტანეთ ველები აქ სტრიქონების დასაჯგუფებლად</DragFieldsToRows>
+    <DragFieldsToValues>გადმოიტანეთ ველები აქ მათი შესაჯამებლად</DragFieldsToValues>
+    <EnterTargetCell>შეიყვანეთ სწორი სამიზნე უჯრედი, მაგალითად E1.</EnterTargetCell>
+    <Product>ნამრავლი</Product>
+    <RowGrandTotals>სტრიქონების საერთო ჯამები</RowGrandTotals>
+    <SourceRange>წყაროს დიაპაზონი</SourceRange>
+    <TargetCell>სამიზნე უჯრედი</TargetCell>
+    <title>Pivot ცხრილი</title>
+    <ValueOf>{0}: {1}</ValueOf>
+  </FormPivotTable>
   <FormProcessingDuplicates>
     <AcrossAllComponents>ყველა კომპონენტში</AcrossAllComponents>
     <AcrossAllComponentsDescription>ადარებს სხვა კომპონენტების უჯრებთანაც, არა მხოლოდ ამის.</AcrossAllComponentsDescription>
@@ -2467,6 +2896,7 @@
     <menuViewShowOrder>კომპონენტების თანმიმდევრობის ჩვენება.</menuViewShowOrder>
     <menuViewShowRulers>სახაზავების ჩვენება.</menuViewShowRulers>
     <menuViewShowSmartGuides>სწრაფი გიდების ჩვენება.</menuViewShowSmartGuides>
+    <MergeCells>მონიშნული უჯრედების გაერთიანება ერთ უჯრედად და ტექსტის ცენტრირება.</MergeCells>
     <MoveBackward>ერთი დონით უკან გადატანა.</MoveBackward>
     <MoveDown>მონიშნული ელემენტის ჩამოწევა.</MoveDown>
     <MoveForward>ერთი დონით წინ გადატანა.</MoveForward>
@@ -3778,6 +4208,26 @@
     <StiIconAlignmentNone>არა</StiIconAlignmentNone>
     <StiIconAlignmentRight>მარჯნივ</StiIconAlignmentRight>
     <StiIconAlignmentTop>ზემოთ</StiIconAlignmentTop>
+    <StiIconSetArrowsColored3>3 ისარი (ფერადი)</StiIconSetArrowsColored3>
+    <StiIconSetArrowsColored4>4 ისარი (ფერადი)</StiIconSetArrowsColored4>
+    <StiIconSetArrowsColored5>5 ისარი (ფერადი)</StiIconSetArrowsColored5>
+    <StiIconSetArrowsGray3>3 ისარი (ნაცრისფერი)</StiIconSetArrowsGray3>
+    <StiIconSetArrowsGray4>4 ისარი (ნაცრისფერი)</StiIconSetArrowsGray4>
+    <StiIconSetArrowsGray5>5 ისარი (ნაცრისფერი)</StiIconSetArrowsGray5>
+    <StiIconSetFlags3>3 დროშა</StiIconSetFlags3>
+    <StiIconSetQuarters5>5 მეოთხედი</StiIconSetQuarters5>
+    <StiIconSetRatings4>4 შეფასება</StiIconSetRatings4>
+    <StiIconSetRatings5>5 შეფასება</StiIconSetRatings5>
+    <StiIconSetRedToBlack4>4 წითლიდან შავამდე</StiIconSetRedToBlack4>
+    <StiIconSetSigns3>3 ნიშანი</StiIconSetSigns3>
+    <StiIconSetSquares5>5 კვადრატი</StiIconSetSquares5>
+    <StiIconSetStars3>3 ვარსკვლავი</StiIconSetStars3>
+    <StiIconSetSymbolsCircled3>3 სიმბოლო (წრეში)</StiIconSetSymbolsCircled3>
+    <StiIconSetSymbolsUncircled3>3 სიმბოლო (წრის გარეშე)</StiIconSetSymbolsUncircled3>
+    <StiIconSetTrafficLights4>4 შუქნიშანი</StiIconSetTrafficLights4>
+    <StiIconSetTrafficLightsRimmed3>3 შუქნიშანი (ჩარჩოთი)</StiIconSetTrafficLightsRimmed3>
+    <StiIconSetTrafficLightsUnrimmed3>3 შუქნიშანი (ჩარჩოს გარეშე)</StiIconSetTrafficLightsUnrimmed3>
+    <StiIconSetTriangles3>3 სამკუთხედი</StiIconSetTriangles3>
     <StiImageProcessingDuplicatesTypeGlobalHide>გლობალური დამალვა</StiImageProcessingDuplicatesTypeGlobalHide>
     <StiImageProcessingDuplicatesTypeGlobalMerge>გლობალური გაერთიანება</StiImageProcessingDuplicatesTypeGlobalMerge>
     <StiImageProcessingDuplicatesTypeGlobalRemoveImage>სურათის გლობალური წაშლა</StiImageProcessingDuplicatesTypeGlobalRemoveImage>
@@ -4549,6 +4999,7 @@
     <DateTimeMode>DateTime რეჟიმი</DateTimeMode>
     <DateTimeStep>დროის ბიჯი</DateTimeStep>
     <DecimalDigits>წილადი ნაწილების ნიშნები</DecimalDigits>
+    <DecimalSeparator>ათწილადის გამყოფი</DecimalSeparator>
     <Default>ნაგულისხმევი</Default>
     <DefaultColor>ნაგულისხმები ფერი</DefaultColor>
     <DefaultHeightCell>უჯრის ნაგულისხმევი სიმაღლე</DefaultHeightCell>
@@ -5353,6 +5804,7 @@
     <TextRightToLeft>ტექსტი მარჯვნიდან მარცხნივ</TextRightToLeft>
     <TextShowBehind>ტექსტის ჩვენება უკანა ფონზე</TextShowBehind>
     <Third>მესამე</Third>
+    <ThousandsSeparator>ათასეულების გამყოფი</ThousandsSeparator>
     <ThousandthsOfInch>დიუმის მეათასედები</ThousandthsOfInch>
     <ThumbBorderColor>სლაიდერის მაჩვენებლის საზღვრის ფერი</ThumbBorderColor>
     <ThumbColor>სლაიდერის მაჩვენებლის ფერი</ThumbColor>
@@ -5428,6 +5880,7 @@
     <UseSeriesColor>სერიების ფერების გამოყენება</UseSeriesColor>
     <UseStyleOfSummaryInColumnTotal>სვეტის ჯამური სტილის გამოყენება სვეტის ჯამში</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>სტრიქონის ჯამური სტილის გამოყენება სტრიქონის ჯამში</UseStyleOfSummaryInRowTotal>
+    <UseSystemSeparators>სისტემური გამყოფების გამოყენება</UseSystemSeparators>
     <UseUserPicture>მომხმარებლის გამოსახულების გამოყენება</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>მნიშვნელობების გამოყენება მითითებული დიაპაზონიდან</UseValuesFromTheSpecifiedRange>
     <Validation>შემოწმება</Validation>
@@ -6058,10 +6511,14 @@
     <AlignToGrid>ბადის კვანძებზე სწორება</AlignToGrid>
     <AlignTop>ზედა მხარეზე სწორება</AlignTop>
     <AlignWidth>სწორება სიგანეზე</AlignWidth>
+    <AngleClockwise>დახრა საათის ისრის მიმართულებით</AngleClockwise>
+    <AngleCounterclockwise>დახრა საათის ისრის საწინააღმდეგოდ</AngleCounterclockwise>
     <BringToFront>თავში გადმოტანა</BringToFront>
     <CenterHorizontally>ჰორიზონტალური ცენტრირება</CenterHorizontally>
     <CenterVertically>ვერტიკალური ცენტრირება</CenterVertically>
+    <ConditionalFormatting>პირობითი დაფორმატება</ConditionalFormatting>
     <Conditions>პირობები</Conditions>
+    <DeleteSheet>ფურცლის წაშლა</DeleteSheet>
     <FontGrow>ფონტის ზომის გაზრდა</FontGrow>
     <FontName>ფონტის სახელი</FontName>
     <FontShrink>ფონტის ზომის შემცირება</FontShrink>
@@ -6070,6 +6527,8 @@
     <FontStyleItalic>დახრილი</FontStyleItalic>
     <FontStyleStrikeout>შრიფტის გადახაზული სტილი</FontStyleStrikeout>
     <FontStyleUnderline>ხაზგასმული</FontStyleUnderline>
+    <FormatCellAlignment>უჯრედის სწორების ფორმატი</FormatCellAlignment>
+    <InsertSheet>ფურცლის ჩასმა</InsertSheet>
     <Link>კავშირი</Link>
     <Lock>საკეტი</Lock>
     <MakeHorizontalSpacingEqual>ჰორიზონტალური სივრცის თანაბრად განაწილება</MakeHorizontalSpacingEqual>
@@ -6077,12 +6536,18 @@
     <MakeSameSize>იგივე ზომის დაყენება, რაც  {0}</MakeSameSize>
     <MakeSameWidth>იგივე სიგანის დაყენება, რაც  {0}</MakeSameWidth>
     <MakeVerticalSpacingEqual>ვერტიკალური სივრცის თანაბრად განაწილება</MakeVerticalSpacingEqual>
+    <MergeAcross>გაერთიანება სტრიქონებად</MergeAcross>
+    <MergeCells>უჯრედების გაერთიანება</MergeCells>
+    <MergeCenter>გაერთიანება და ცენტრირება</MergeCenter>
     <MoveBackward>უკან გადატანა</MoveBackward>
     <MoveForward>წინ გადმოტანა</MoveForward>
     <Order>თანმიმდევრობა</Order>
+    <RenameSheet>ფურცლის სახელის შეცვლა</RenameSheet>
     <RibbonClassic>კლასიკური Ribbon</RibbonClassic>
     <RibbonLayout>ლენტის მაკეტი</RibbonLayout>
     <RibbonSingleLine>Ribbon ერთ ხაზად</RibbonSingleLine>
+    <RotateTextDown>ტექსტის ქვემოთ მობრუნება</RotateTextDown>
+    <RotateTextUp>ტექსტის ზემოთ მობრუნება</RotateTextUp>
     <SendToBack>ბოლოში გადატანა</SendToBack>
     <Size>ზომა</Size>
     <StyleDesigner>სტილების რედაქტორი</StyleDesigner>
@@ -6108,6 +6573,8 @@
     <ToolbarViewOptions>ხედის თვისებები</ToolbarViewOptions>
     <ToolbarWatermarkImage>წყლის ნიშანი  - სურათი</ToolbarWatermarkImage>
     <ToolbarWatermarkText>წყლის ნიშანი - ტექსტი</ToolbarWatermarkText>
+    <UnmergeCells>უჯრედების გაყოფა</UnmergeCells>
+    <VerticalText>ვერტიკალური ტექსტი</VerticalText>
   </Toolbars>
   <Toolbox>
     <Create>კომპონენტის შექმნა</Create>

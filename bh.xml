@@ -1063,6 +1063,7 @@
     <RelationsNotFound>Ralacije nisu pronađene.</RelationsNotFound>
     <ReportCannotBeSaveDueToErrors>Izvještaj nije mogući sačuvati zbog grešaka!</ReportCannotBeSaveDueToErrors>
     <ServiceNotFound>'{0}' Servis nije pronađe.</ServiceNotFound>
+    <SpreadsheetsNotSupported>Proračunske tabele nisu dostupne: sklop "Stimulsoft.Spreadsheet" nije učitan.</SpreadsheetsNotSupported>
   </Errors>
   <ExceptionProvider>
     <Assemblies>Sklopovi</Assemblies>
@@ -1378,6 +1379,113 @@
     <SidesAnd>{0} i {1}</SidesAnd>
     <TopmostHint>Crta okvir iznad susjednih komponenti.</TopmostHint>
   </FormBorderEditor>
+  <FormCells>
+    <AutoFitColumnWidth>Automatski prilagodi širinu kolone</AutoFitColumnWidth>
+    <AutoFitRowHeight>Automatski prilagodi visinu reda</AutoFitRowHeight>
+    <BeforeSheet>Ispred lista:</BeforeSheet>
+    <ColumnWidthRange>Širina kolone mora biti između 0 i 255.</ColumnWidthRange>
+    <CreateCopy>Napravi kopiju</CreateCopy>
+    <DefaultWidth>Zadana širina</DefaultWidth>
+    <DeleteCells>Izbriši ćelije</DeleteCells>
+    <DeleteSheetColumns>Izbriši kolone lista</DeleteSheetColumns>
+    <DeleteSheetRows>Izbriši redove lista</DeleteSheetRows>
+    <HideAndUnhide>Sakrij i otkrij</HideAndUnhide>
+    <HideColumns>Sakrij kolone</HideColumns>
+    <HideRows>Sakrij redove</HideRows>
+    <HideSheet>Sakrij list</HideSheet>
+    <InsertCells>Umetni ćelije</InsertCells>
+    <InsertSheetColumns>Umetni kolone lista</InsertSheetColumns>
+    <InsertSheetRows>Umetni redove lista</InsertSheetRows>
+    <LockCell>Zaključaj ćeliju</LockCell>
+    <MoveOrCopy>Premjesti ili kopiraj</MoveOrCopy>
+    <MoveOrCopySheet>Premjesti ili kopiraj list</MoveOrCopySheet>
+    <MoveToEnd>(premjesti na kraj)</MoveToEnd>
+    <ProtectSheet>Zaštiti list</ProtectSheet>
+    <RowHeight>Visina reda</RowHeight>
+    <RowHeightLabel>Visina reda:</RowHeightLabel>
+    <RowHeightRange>Visina reda mora biti između 0 i 409.</RowHeightRange>
+    <StandardColumnWidth>Standardna širina kolone:</StandardColumnWidth>
+    <StandardWidth>Standardna širina</StandardWidth>
+    <TabColor>Boja kartice</TabColor>
+    <Unhide>Otkrij</Unhide>
+    <UnhideColumns>Otkrij kolone</UnhideColumns>
+    <UnhideRows>Otkrij redove</UnhideRows>
+    <UnhideSheet>Otkrij list</UnhideSheet>
+  </FormCells>
+  <FormCellStyles>
+    <Accent>Naglasak</Accent>
+    <AlignCenterAcross>Centrirano preko odabira</AlignCenterAcross>
+    <AlignCenterHorizontal>Horizontalno centrirano</AlignCenterHorizontal>
+    <AlignCenterVertical>Vertikalno centrirano</AlignCenterVertical>
+    <AlignDistributedHorizontal>Horizontalno raspoređeno</AlignDistributedHorizontal>
+    <AlignDistributedVertical>Vertikalno raspoređeno</AlignDistributedVertical>
+    <AlignFill>Ispuni</AlignFill>
+    <AlignGeneral>Opće</AlignGeneral>
+    <AlignIndent>{0} (1 uvlačenje)</AlignIndent>
+    <AlignIndents>{0} ({1} uvlačenja)</AlignIndents>
+    <AlignJustifyHorizontal>Horizontalno obostrano</AlignJustifyHorizontal>
+    <AlignJustifyVertical>Vertikalno obostrano</AlignJustifyVertical>
+    <AlignRotatedDown>Rotirano nadolje za {0} stepeni</AlignRotatedDown>
+    <AlignRotatedUp>Rotirano nagore za {0} stepeni</AlignRotatedUp>
+    <AlignRotatedVertical>Rotirano vertikalno</AlignRotatedVertical>
+    <AlignShrinkToFit>Smanji do uklapanja</AlignShrinkToFit>
+    <AlignWrap>{0} (prelamanje)</AlignWrap>
+    <Aligned>{0}, {1} poravnanje</Aligned>
+    <BorderMany>{0} okviri</BorderMany>
+    <BorderNone>Bez okvira</BorderNone>
+    <BorderOne>{0} okvir</BorderOne>
+    <Calculation>Izračunavanje</Calculation>
+    <CellStyles>Stilovi ćelija</CellStyles>
+    <CheckCell>Ćelija za provjeru</CheckCell>
+    <ColorAccent>Naglasak {0}</ColorAccent>
+    <ColorBackground>Pozadina {0}</ColorBackground>
+    <ColorDarker>{0}, tamnije {1}%</ColorDarker>
+    <ColorLighter>{0}, svjetlije {1}%</ColorLighter>
+    <ColorRgb>RGB({0}, {1}, {2})</ColorRgb>
+    <ColorText>Tekst {0}</ColorText>
+    <Comma>Zarez</Comma>
+    <Comma0>Zarez [0]</Comma0>
+    <Currency>Valuta</Currency>
+    <Currency0>Valuta [0]</Currency0>
+    <Custom>Prilagođeno</Custom>
+    <DataAndModel>Podaci i model</DataAndModel>
+    <ExplanatoryText>Tekst objašnjenja</ExplanatoryText>
+    <FillNone>Bez sjenčenja</FillNone>
+    <FillShaded>Osjenčeno</FillShaded>
+    <FontBody>{0} (tijelo)</FontBody>
+    <FontHeadings>{0} (naslovi)</FontHeadings>
+    <FontStrikethrough>Precrtano</FontStrikethrough>
+    <FormatButton>Fo&amp;rmat...</FormatButton>
+    <GoodBadNeutral>Dobro, loše i neutralno</GoodBadNeutral>
+    <Heading1>Naslov 1</Heading1>
+    <Heading2>Naslov 2</Heading2>
+    <Heading3>Naslov 3</Heading3>
+    <Heading4>Naslov 4</Heading4>
+    <Input>Ulaz</Input>
+    <LinkedCell>Povezana ćelija</LinkedCell>
+    <NewCellStyle>Novi stil ćelije...</NewCellStyle>
+    <NumberFormat>Format broja</NumberFormat>
+    <Output>Izlaz</Output>
+    <PartAlignment>&amp;Poravnanje</PartAlignment>
+    <PartBorder>&amp;Okvir</PartBorder>
+    <PartDescription>{0}: {1}</PartDescription>
+    <PartFill>&amp;Ispuna</PartFill>
+    <PartFont>&amp;Font</PartFont>
+    <PartNumber>&amp;Broj</PartNumber>
+    <PartProtection>&amp;Zaštita</PartProtection>
+    <Percent>Postotak</Percent>
+    <StyleIncludes>Stil obuhvata</StyleIncludes>
+    <StyleIncludesByExample>Stil obuhvata (prema primjeru)</StyleIncludesByExample>
+    <StyleName>&amp;Naziv stila:</StyleName>
+    <StyleNameEmpty>Unesite naziv stila.</StyleNameEmpty>
+    <StyleNameExists>Stil s nazivom "{0}" već postoji. Unesite drugi naziv.</StyleNameExists>
+    <StyleNumber>Stil {0}</StyleNumber>
+    <ThemedCellStyles>Stilovi ćelija s temom</ThemedCellStyles>
+    <Title>Naslov</Title>
+    <TitlesAndHeadings>Naslovi i zaglavlja</TitlesAndHeadings>
+    <Total>Ukupno</Total>
+    <WarningText>Tekst upozorenja</WarningText>
+  </FormCellStyles>
   <FormColorBoxPopup>
     <Color>Boja</Color>
     <Custom>Ručno</Custom>
@@ -1388,18 +1496,176 @@
   </FormColorBoxPopup>
   <FormConditions>
     <AaBbCcYyZz>AaBbCcYyZz</AaBbCcYyZz>
+    <AboveAverage>Iznad prosjeka</AboveAverage>
     <AddCondition>&amp;Dodaj uslov</AddCondition>
     <AddLevel>Dodaj nivo</AddLevel>
+    <AppliesTo>Primjenjuje se na</AppliesTo>
+    <ApplySameBorderColor>Primijeni istu boju okvira kao kod pozitivne trake</ApplySameBorderColor>
+    <ApplySameFillColor>Primijeni istu boju ispune kao kod pozitivne trake</ApplySameFillColor>
     <AssignExpression>Dodijeli izraz</AssignExpression>
+    <Automatic>Automatski</Automatic>
+    <AverageAbove>iznad</AverageAbove>
+    <AverageBelow>ispod</AverageBelow>
+    <AverageEqualOrAbove>jednako ili iznad</AverageEqualOrAbove>
+    <AverageEqualOrBelow>jednako ili ispod</AverageEqualOrBelow>
+    <AverageForSelectedRange>prosjeka za odabrani opseg</AverageForSelectedRange>
+    <AverageStdDevAbove>{0} std. dev. iznad</AverageStdDevAbove>
+    <AverageStdDevBelow>{0} std. dev. ispod</AverageStdDevBelow>
+    <AxisAutomatic>Automatski (prikaz na promjenljivoj poziciji ovisno o negativnim vrijednostima)</AxisAutomatic>
+    <AxisColor>Boja ose:</AxisColor>
+    <AxisMidpoint>Sredina ćelije</AxisMidpoint>
+    <AxisNone>Nijedna (trake negativnih vrijednosti prikazuju se u istom smjeru kao pozitivne)</AxisNone>
+    <AxisPositionDescription>Odaberite poziciju ose u ćeliji da biste promijenili izgled traka za negativne vrijednosti</AxisPositionDescription>
+    <AxisSettings>Postavke ose</AxisSettings>
+    <BarAppearance>Izgled trake:</BarAppearance>
+    <BarDirection>Smjer trake:</BarDirection>
+    <BelowAverage>Ispod prosjeka</BelowAverage>
+    <Between>Između</Between>
+    <Blanks>Prazne ćelije</Blanks>
+    <BorderColor>Boja okvira:</BorderColor>
+    <Bottom10Items>Donjih 10 stavki</Bottom10Items>
+    <Bottom10Percent>Donjih 10%</Bottom10Percent>
     <BreakIfTrue>Prelomi ako je tačno</BreakIfTrue>
     <BreakIfTrueToolTip>Prekida obradu uslova ako je trenutni ispunjen.</BreakIfTrueToolTip>
+    <CellContainsBlank>Ćelija sadrži praznu vrijednost</CellContainsBlank>
+    <CellContainsError>Ćelija sadrži grešku</CellContainsError>
+    <CellNotContainsBlank>Ćelija ne sadrži praznu vrijednost</CellNotContainsBlank>
+    <CellNotContainsError>Ćelija ne sadrži grešku</CellNotContainsError>
+    <CellValue>Vrijednost ćelije</CellValue>
+    <CellValueBeginsWith>Vrijednost ćelije počinje s {0}</CellValueBeginsWith>
+    <CellValueBetween>Vrijednost ćelije između {0} i {1}</CellValueBetween>
+    <CellValueContains>Vrijednost ćelije sadrži {0}</CellValueContains>
+    <CellValueEndsWith>Vrijednost ćelije završava s {0}</CellValueEndsWith>
+    <CellValueNotBetween>Vrijednost ćelije nije između {0} i {1}</CellValueNotBetween>
+    <CellValueNotContains>Vrijednost ćelije ne sadrži {0}</CellValueNotContains>
     <ChangeBorder>Promijenite okvir...</ChangeBorder>
     <ChangeFont>Promijeni font...</ChangeFont>
+    <ClearRules>Obriši pravila</ClearRules>
+    <ClearRulesEntireSheet>Obriši pravila s cijelog lista</ClearRulesEntireSheet>
+    <ClearRulesSelectedCells>Obriši pravila iz odabranih ćelija</ClearRulesSelectedCells>
+    <ClearRulesThisPivotTable>Obriši pravila iz ove pivot tabele</ClearRulesThisPivotTable>
+    <ClearRulesThisTable>Obriši pravila iz ove tabele</ClearRulesThisTable>
+    <ColorScaleOf>Skala boja {0}</ColorScaleOf>
+    <ColorScales>Skale boja</ColorScales>
     <ComponentIsEnabled>Komponenta je omogućena</ComponentIsEnabled>
+    <CurrentSelection>Trenutni odabir</CurrentSelection>
+    <DataBar>Traka podataka</DataBar>
+    <DataBarOf>Traka podataka {0}</DataBarOf>
+    <DateOccurring>Datum koji pada</DateOccurring>
+    <DatesOccurring>Datumi koji padaju</DatesOccurring>
+    <DeleteRule>Izbriši pravilo</DeleteRule>
+    <DisplayEachIcon>Prikaži svaku ikonu prema ovim pravilima:</DisplayEachIcon>
+    <DuplicateRule>Dupliciraj pravilo</DuplicateRule>
+    <DuplicateValues>Duplicirane vrijednosti</DuplicateValues>
+    <EditFormattingRule>Uređivanje pravila formatiranja</EditFormattingRule>
+    <EditRule>Uredi pravilo...</EditRule>
+    <EditRuleDescription>Uredite opis pravila:</EditRuleDescription>
+    <EnterFormula>Unesite formulu prema kojoj pravilo formatira ćelije.</EnterFormula>
+    <EnterText>Unesite tekst koji ćelije trebaju sadržavati.</EnterText>
+    <EnterValue>Unesite vrijednost s kojom se ćelije porede.</EnterValue>
+    <EqualOrAboveAverage>Jednako ili iznad prosjeka</EqualOrAboveAverage>
+    <EqualOrBelowAverage>Jednako ili ispod prosjeka</EqualOrBelowAverage>
+    <EqualTo>Jednako</EqualTo>
+    <FillColor>Boja ispune:</FillColor>
+    <FormatAll>Formatiraj sve:</FormatAll>
+    <FormatCellsAboveAverage>Formatiraj ćelije koje su IZNAD PROSJEKA:</FormatCellsAboveAverage>
+    <FormatCellsBelowAverage>Formatiraj ćelije koje su ISPOD PROSJEKA:</FormatCellsBelowAverage>
+    <FormatCellsContain>Formatiraj ćelije koje sadrže:</FormatCellsContain>
+    <FormatCellsContainDate>Formatiraj ćelije koje sadrže datum koji pada:</FormatCellsContainDate>
+    <FormatCellsContainText>Formatiraj ćelije koje sadrže tekst:</FormatCellsContainText>
+    <FormatCellsRankBottom>Formatiraj ćelije koje se rangiraju među DONJIH:</FormatCellsRankBottom>
+    <FormatCellsRankTop>Formatiraj ćelije koje se rangiraju među GORNJIH:</FormatCellsRankTop>
+    <FormatCellsThatAre>Formatiraj ćelije koje su {0}:</FormatCellsThatAre>
+    <FormatCellsWithText>Formatiraj ćelije s tekstom {0}:</FormatCellsWithText>
+    <FormatGreenFillDarkGreenText>Zelena ispuna s tamnozelenim tekstom</FormatGreenFillDarkGreenText>
+    <FormatLightRedFill>Svijetlocrvena ispuna</FormatLightRedFill>
+    <FormatLightRedFillDarkRedText>Svijetlocrvena ispuna s tamnocrvenim tekstom</FormatLightRedFillDarkRedText>
+    <FormatOnlyCellsWith>Formatiraj samo ćelije s:</FormatOnlyCellsWith>
+    <FormatRedBorder>Crveni okvir</FormatRedBorder>
+    <FormatRedText>Crveni tekst</FormatRedText>
+    <FormatStyle>Stil formata:</FormatStyle>
+    <FormatValuesRank>Formatiraj vrijednosti koje se rangiraju među:</FormatValuesRank>
+    <FormatValuesThatAre>Formatiraj vrijednosti koje su:</FormatValuesThatAre>
+    <FormatValuesWhereFormula>Formatiraj vrijednosti za koje je ova formula tačna:</FormatValuesWhereFormula>
+    <FormatYellowFillDarkYellowText>Žuta ispuna s tamnožutim tekstom</FormatYellowFillDarkYellowText>
+    <Formula>Formula</Formula>
+    <GradedColorScale>Stepenasta skala boja</GradedColorScale>
+    <GradientFill>Gradijentna ispuna</GradientFill>
+    <GreaterThan>Veće od</GreaterThan>
+    <HighestValue>Najveća vrijednost</HighestValue>
+    <HighlightCells>Istakni ćelije</HighlightCells>
+    <HighlightCellsRules>Pravila za isticanje ćelija</HighlightCellsRules>
+    <IconSets>Skupovi ikona</IconSets>
+    <IconStyle>Stil ikona:</IconStyle>
+    <Indicators>Indikatori</Indicators>
+    <Last7Days>U posljednjih 7 dana</Last7Days>
+    <LastMonth>Prošlog mjeseca</LastMonth>
+    <LastWeek>Prošle sedmice</LastWeek>
+    <LeftToRight>Slijeva nadesno</LeftToRight>
+    <LessThan>Manje od</LessThan>
+    <LowestValue>Najmanja vrijednost</LowestValue>
+    <ManageRules>Upravljaj pravilima...</ManageRules>
+    <MenuBottom10Percent>Donjih 10 %</MenuBottom10Percent>
+    <MenuTextThatContains>Tekst koji sadrži</MenuTextThatContains>
+    <MenuTop10Percent>Gornjih 10 %</MenuTop10Percent>
+    <Midpoint>Srednja tačka</Midpoint>
+    <MoreRules>Još pravila...</MoreRules>
+    <NegativeBarBorderColor>Boja okvira negativne trake</NegativeBarBorderColor>
+    <NegativeBarFillColor>Boja ispune negativne trake</NegativeBarFillColor>
+    <NegativeValueAndAxis>Negativna vrijednost i osa...</NegativeValueAndAxis>
+    <NegativeValueAndAxisSettings>Postavke negativne vrijednosti i ose</NegativeValueAndAxisSettings>
+    <NewFormattingRule>Novo pravilo formatiranja</NewFormattingRule>
+    <NewRule>Novo pravilo...</NewRule>
+    <NextMonth>Sljedećeg mjeseca</NextMonth>
+    <NextWeek>Sljedeće sedmice</NextWeek>
+    <NoBlanks>Bez praznih ćelija</NoBlanks>
+    <NoBorder>Bez okvira</NoBorder>
     <NoConditions>Nema uslova</NoConditions>
+    <NoErrors>Bez grešaka</NoErrors>
+    <NoFormatSet>Format nije postavljen</NoFormatSet>
+    <Percent>Postotak</Percent>
+    <Percentile>Percentil</Percentile>
+    <PercentOfSelectedRange>% odabranog opsega</PercentOfSelectedRange>
+    <PercentWith>% s</PercentWith>
+    <Ratings>Ocjene</Ratings>
+    <ReferenceNotAllowed>Ova vrsta reference ne može se koristiti u formuli uslovnog formatiranja.</ReferenceNotAllowed>
+    <ReferenceUseSingleCell>Promijenite referencu na jednu ćeliju ili koristite referencu u funkciji radnog lista, na primjer =SUM(A1:E5).</ReferenceUseSingleCell>
     <RemoveCondition>&amp;Ukloni uslov</RemoveCondition>
+    <ReverseIconOrder>Obrni redoslijed ikona</ReverseIconOrder>
+    <RightToLeft>Zdesna nalijevo</RightToLeft>
+    <RuleColumn>Pravilo (primjenjuje se prikazanim redoslijedom)</RuleColumn>
+    <RulesManager>Upravljanje pravilima uslovnog formatiranja</RulesManager>
+    <RuleTypeAllCells>Formatiraj sve ćelije na osnovu njihovih vrijednosti</RuleTypeAllCells>
+    <RuleTypeAverage>Formatiraj samo vrijednosti koje su iznad ili ispod prosjeka</RuleTypeAverage>
+    <RuleTypeContain>Formatiraj samo ćelije koje sadrže</RuleTypeContain>
+    <RuleTypeFormula>Koristi formulu za određivanje ćelija koje treba formatirati</RuleTypeFormula>
+    <RuleTypeRanked>Formatiraj samo vrijednosti rangirane na vrhu ili dnu</RuleTypeRanked>
+    <RuleTypeUnique>Formatiraj samo jedinstvene ili duplicirane vrijednosti</RuleTypeUnique>
+    <SelectedRangeWith>za odabrani opseg s</SelectedRangeWith>
+    <SelectRuleType>Odaberite vrstu pravila:</SelectRuleType>
     <SelectStyle>Odaberi stil</SelectStyle>
+    <ShowBarOnly>Prikaži samo traku</ShowBarOnly>
+    <ShowIconOnly>Prikaži samo ikonu</ShowIconOnly>
+    <ShowRulesFor>Prikaži pravila formatiranja za:</ShowRulesFor>
+    <SolidBorder>Puni okvir</SolidBorder>
+    <SolidFill>Puna ispuna</SolidFill>
+    <SpecificText>Određeni tekst</SpecificText>
+    <StdDevAboveAverage>{0} std. dev. iznad prosjeka</StdDevAboveAverage>
+    <StdDevBelowAverage>{0} std. dev. ispod prosjeka</StdDevBelowAverage>
+    <StopIfTrue>Zaustavi ako je tačno</StopIfTrue>
+    <TextThatContains>Tekst koji sadrži</TextThatContains>
+    <ThisMonth>Ovog mjeseca</ThisMonth>
+    <ThisWeek>Ove sedmice</ThisWeek>
+    <ThisWorksheet>Ovaj radni list</ThisWorksheet>
     <title>Uslovi</title>
+    <Top10Items>Gornjih 10 stavki</Top10Items>
+    <Top10Percent>Gornjih 10%</Top10Percent>
+    <TopBottomRules>Pravila za gornje/donje vrijednosti</TopBottomRules>
+    <Unique>Jedinstvene</Unique>
+    <UniqueValues>Jedinstvene vrijednosti</UniqueValues>
+    <ValuesInSelectedRange>vrijednosti u odabranom opsegu</ValuesInSelectedRange>
+    <ValuesWith>vrijednosti s</ValuesWith>
+    <With>s</With>
   </FormConditions>
   <FormCrossTabDesigner>
     <Columns>Kolone:</Columns>
@@ -1619,22 +1885,130 @@
     <ViewData>Pogledaj podatke</ViewData>
     <ViewQuery>Pogledaj upit</ViewQuery>
   </FormDictionaryDesigner>
+  <FormEditing>
+    <AToZ>Od A do Ž</AToZ>
+    <AutoFill>Automatsko popunjavanje</AutoFill>
+    <AutoSum>Automatski zbir</AutoSum>
+    <ByColumns>Po kolonama</ByColumns>
+    <ByRows>Po redovima</ByRows>
+    <CaseSensitive>Razlikuj velika i mala slova</CaseSensitive>
+    <CellColor>Boja ćelije</CellColor>
+    <CellValues>Vrijednosti ćelija</CellValues>
+    <CellsFound>Pronađeno ćelija: {0}</CellsFound>
+    <ClearAll>Obriši sve</ClearAll>
+    <ClearCommentsAndNotes>Obriši komentare i bilješke</ClearCommentsAndNotes>
+    <ClearFormats>Obriši formate</ClearFormats>
+    <ClearHyperlinks>Obriši hiperveze</ClearHyperlinks>
+    <ConditionalFormattingIcon>Ikona uslovnog formatiranja</ConditionalFormattingIcon>
+    <Constants>Konstante</Constants>
+    <ContinueWithCurrentSelection>Nastavi s trenutnim odabirom</ContinueWithCurrentSelection>
+    <CopyLevel>Kopiraj nivo</CopyLevel>
+    <CustomSort>Prilagođeno sortiranje</CustomSort>
+    <DataValidation>Validacija podataka</DataValidation>
+    <DateUnit>Jedinica datuma</DateUnit>
+    <DeleteLevel>Izbriši nivo</DeleteLevel>
+    <Editing>Uređivanje</Editing>
+    <ExpandSelection>Proširi odabir</ExpandSelection>
+    <FindAll>Pronađi sve</FindAll>
+    <FindAndReplace>Pronalaženje i zamjena</FindAndReplace>
+    <FindAndSelect>Pronađi i odaberi</FindAndSelect>
+    <FontColor>Boja fonta</FontColor>
+    <GoTo>Idi na</GoTo>
+    <GoToLabel>Idi na:</GoToLabel>
+    <GoToSpecial>Idi na posebno</GoToSpecial>
+    <Growth>Rast</Growth>
+    <LargestToSmallest>Od najvećeg do najmanjeg</LargestToSmallest>
+    <LookIn>Traži u:</LookIn>
+    <MatchCase>Podudaranje velikih i malih slova</MatchCase>
+    <MatchEntireCell>Podudaranje cijelog sadržaja ćelije</MatchEntireCell>
+    <MoreFunctions>Još funkcija</MoreFunctions>
+    <MyDataHasHeaders>Moji podaci imaju zaglavlja</MyDataHasHeaders>
+    <NewestToOldest>Od najnovijeg do najstarijeg</NewestToOldest>
+    <NoCellFill>Bez ispune ćelije</NoCellFill>
+    <NoCellIcon>Bez ikone ćelije</NoCellIcon>
+    <NotFound>Nismo pronašli ono što tražite.</NotFound>
+    <Notes>Bilješke</Notes>
+    <OldestToNewest>Od najstarijeg do najnovijeg</OldestToNewest>
+    <OnBottom>Na dnu</OnBottom>
+    <OnTop>Na vrhu</OnTop>
+    <Reapply>Ponovo primijeni</Reapply>
+    <Reference>Referenca:</Reference>
+    <ReferenceNotValid>Referenca nije važeća.</ReferenceNotValid>
+    <RemoveHyperlinks>Ukloni hiperveze</RemoveHyperlinks>
+    <ReplaceAll>Zamijeni sve</ReplaceAll>
+    <Replacements>Gotovo. Napravili smo {0} zamjena.</Replacements>
+    <Row>Red</Row>
+    <Search>Pretraga:</Search>
+    <SelectObjects>Odaberi objekte</SelectObjects>
+    <SelectionPane>Okno za odabir</SelectionPane>
+    <Series>Niz</Series>
+    <SeriesIn>Niz u</SeriesIn>
+    <Sheet>List</Sheet>
+    <SmallestToLargest>Od najmanjeg do najvećeg</SmallestToLargest>
+    <SortAndFilter>Sortiraj i filtriraj</SortAndFilter>
+    <SortLeftToRight>Sortiraj slijeva nadesno</SortLeftToRight>
+    <SortMergedCells>Da biste ovo uradili, sve spojene ćelije moraju biti iste veličine.</SortMergedCells>
+    <SortOn>Sortiraj po</SortOn>
+    <SortOptions>Opcije sortiranja</SortOptions>
+    <SortTopToBottom>Sortiraj odozgo nadolje</SortTopToBottom>
+    <SortWarning>Upozorenje o sortiranju</SortWarning>
+    <SortWarningText>Pored odabira postoje podaci. Budući da te podatke niste odabrali, oni neće biti sortirani.</SortWarningText>
+    <StepValue>Vrijednost koraka:</StepValue>
+    <StopValue>Krajnja vrijednost:</StopValue>
+    <Weekday>Radni dan</Weekday>
+    <WhatDoYouWantToDo>Šta želite uraditi?</WhatDoYouWantToDo>
+    <Within>Unutar:</Within>
+    <Workbook>Radna knjiga</Workbook>
+    <ZToA>Od Ž do A</ZToA>
+  </FormEditing>
   <FormFormatEditor>
+    <Accounting>Računovodstveni</Accounting>
+    <AccountingDescription>Računovodstveni formati poravnavaju simbole valute i decimalne zareze u koloni.</AccountingDescription>
+    <AlignCenterAcrossSelection>Centriraj preko odabira</AlignCenterAcrossSelection>
+    <AlignDistributed>Raspoređeno</AlignDistributed>
     <Boolean>Logički</Boolean>
     <BooleanDisplay>Prikaži:</BooleanDisplay>
     <BooleanValue>Vrijednost:</BooleanValue>
+    <Cep>CEP</Cep>
+    <ChineseLowercaseNumerals>Kineski brojevi (mala slova)</ChineseLowercaseNumerals>
+    <ChineseUppercaseNumerals>Kineski brojevi (velika slova)</ChineseUppercaseNumerals>
+    <Cnpj>CNPJ</Cnpj>
+    <Cpf>CPF</Cpf>
     <Currency>Valuta</Currency>
+    <CurrencyDescription>Formati valute koriste se za opće novčane vrijednosti. Koristite računovodstvene formate da biste poravnali decimalne zareze u koloni.</CurrencyDescription>
     <CurrencySymbol>Simbol valute:</CurrencySymbol>
     <Custom>Ručno</Custom>
+    <CustomDescription>Upišite kod formata broja, koristeći neki od postojećih kodova kao polaznu tačku.</CustomDescription>
     <Date>Datum</Date>
+    <DateDescription>Formati datuma prikazuju serijske brojeve datuma i vremena kao vrijednosti datuma. Formati datuma koji počinju zvjezdicom (*) reaguju na promjene regionalnih postavki datuma i vremena navedenih za operativni sistem.</DateDescription>
     <DateTimeFormat>Format datuma i vremena</DateTimeFormat>
     <DecimalDigits>Broj decimala:</DecimalDigits>
     <DecimalSeparator>Decimalni separator:</DecimalSeparator>
+    <Degrees>Stepeni</Degrees>
+    <DirectionContext>Kontekst</DirectionContext>
+    <FormatCells>Formatiranje ćelija</FormatCells>
     <FormatMask>Maska formata:</FormatMask>
     <Formats>Formati</Formats>
+    <Fraction>Razlomak</Fraction>
+    <FractionEighths>U osminama (4/8)</FractionEighths>
+    <FractionHalves>U polovinama (1/2)</FractionHalves>
+    <FractionHundredths>U stotinkama (30/100)</FractionHundredths>
+    <FractionOneDigit>Do jedne cifre (1/4)</FractionOneDigit>
+    <FractionQuarters>U četvrtinama (2/4)</FractionQuarters>
+    <FractionSixteenths>U šesnaestinama (8/16)</FractionSixteenths>
+    <FractionTenths>U desetinama (3/10)</FractionTenths>
+    <FractionThreeDigits>Do tri cifre (312/943)</FractionThreeDigits>
+    <FractionTwoDigits>Do dvije cifre (21/25)</FractionTwoDigits>
+    <FullWidthNumerals>Brojevi pune širine</FullWidthNumerals>
     <General>Generalno</General>
+    <GeneralDescription>Ćelije općeg formata nemaju određeni format broja.</GeneralDescription>
     <GroupSeparator>Separator grupe:</GroupSeparator>
     <GroupSize>Veličina grupe:</GroupSize>
+    <JapaneseFormalNumerals>Japanski formalni brojevi</JapaneseFormalNumerals>
+    <JapaneseNumerals>Japanski brojevi</JapaneseNumerals>
+    <JustifyDistributed>Obostrano raspoređeno</JustifyDistributed>
+    <Locale>Lokalni standard (lokacija)</Locale>
+    <MobilePhoneNumber>Broj mobilnog telefona</MobilePhoneNumber>
     <nameFalse>Netačno</nameFalse>
     <nameNo>Ne</nameNo>
     <nameOff>Ugašeno</nameOff>
@@ -1642,16 +2016,35 @@
     <nameTrue>Tačno</nameTrue>
     <nameYes>Da</nameYes>
     <NegativeInRed>Prikaži negativne crvenim</NegativeInRed>
+    <NegativeNumbers>Negativni brojevi</NegativeNumbers>
     <NegativePattern>Uzorak za negativne:</NegativePattern>
     <Number>Broj</Number>
+    <NumberDescription>Format broja koristi se za opći prikaz brojeva. Formati valute i računovodstveni formati nude specijalizirano formatiranje novčanih vrijednosti.</NumberDescription>
     <Percentage>Postotak</Percentage>
+    <PercentageDescription>Formati postotka množe vrijednost ćelije sa 100 i prikazuju rezultat sa simbolom postotka.</PercentageDescription>
     <PercentageSymbol>Simbol postotka:</PercentageSymbol>
+    <PhoneNumber>Broj telefona</PhoneNumber>
+    <PhoneNumber8Digits>Broj telefona (8 cifara)</PhoneNumber8Digits>
+    <PhoneNumberTokyo>Broj telefona (Tokio)</PhoneNumberTokyo>
     <PositivePattern>Uzorak za pozitivne:</PositivePattern>
+    <PostalCode>Poštanski broj</PostalCode>
+    <PostalCode3Digits>Poštanski broj (3 cifre)</PostalCode3Digits>
+    <PostalCode5Digits>Poštanski broj (5 cifara)</PostalCode5Digits>
+    <PostalCodeD>Poštanski broj (D)</PostalCodeD>
     <Properties>Osobine</Properties>
+    <ResidentRegistrationNumber>Matični broj rezidenta</ResidentRegistrationNumber>
     <Sample>Primjer</Sample>
     <SampleText>Primjer teksta</SampleText>
+    <Scientific>Naučni</Scientific>
+    <SocialSecurityNumber>Broj socijalnog osiguranja</SocialSecurityNumber>
+    <Special>Poseban</Special>
+    <SpecialDescription>Posebni formati korisni su za praćenje vrijednosti u listama i bazama podataka.</SpecialDescription>
+    <TextControl>Kontrola teksta</TextControl>
+    <TextDescription>Ćelije tekstualnog formata tretiraju se kao tekst čak i kada se u ćeliji nalazi broj. Ćelija se prikazuje tačno onako kako je unesena.</TextDescription>
+    <TextDirection>Smjer teksta:</TextDirection>
     <TextFormat>Format teksta</TextFormat>
     <Time>Vrijeme</Time>
+    <TimeDescription>Formati vremena prikazuju serijske brojeve datuma i vremena kao vrijednosti vremena. Formati vremena koji počinju zvjezdicom (*) reaguju na promjene regionalnih postavki datuma i vremena navedenih za operativni sistem.</TimeDescription>
     <TimeFormat>Format za vrijeme</TimeFormat>
     <title>Naslov</title>
     <UseAbbreviation>Koristi kratice</UseAbbreviation>
@@ -1693,6 +2086,25 @@
     <UploadSizeWarning>Ova slika dodaje {0} datoteci izvještaja. Njena rezolucija je veća nego što izvještaju treba, a velike slike usporavaju izvještaj.</UploadSizeWarning>
     <UploadStoredHint>Slika se čuva unutar izvještaja</UploadStoredHint>
   </FormImageEditor>
+  <FormInsertCells>
+    <EntireColumn>Cijela kolona</EntireColumn>
+    <EntireRow>Cijeli red</EntireRow>
+    <ShiftCellsDown>Pomjeri ćelije nadolje</ShiftCellsDown>
+    <ShiftCellsLeft>Pomjeri ćelije nalijevo</ShiftCellsLeft>
+    <ShiftCellsRight>Pomjeri ćelije nadesno</ShiftCellsRight>
+    <ShiftCellsUp>Pomjeri ćelije nagore</ShiftCellsUp>
+  </FormInsertCells>
+  <FormInsertFunction>
+    <FormulaResult>Rezultat formule =</FormulaResult>
+    <FunctionArguments>Argumenti funkcije</FunctionArguments>
+    <MostRecentlyUsed>Nedavno korištene</MostRecentlyUsed>
+    <NoArguments>{0}() nema argumente.</NoArguments>
+    <SearchFunction>Potražite funkciju</SearchFunction>
+    <SelectFunction>Odaberite funkciju</SelectFunction>
+    <title>Umetanje funkcije</title>
+    <TooFewArguments>Unijeli ste premalo argumenata za ovu funkciju.</TooFewArguments>
+    <TooManyArguments>Unijeli ste previše argumenata za ovu funkciju.</TooManyArguments>
+  </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Sve grupe su skupljene. Izraz za Skupljeno je {0}.</CollapsedGroupHint>
     <CollapsedRowHint>Svi redovi su skupljeni. Izraz za Skupljeno je {0}.</CollapsedRowHint>
@@ -1919,6 +2331,23 @@
     <Transparency>Prozirnost</Transparency>
     <Width>Širina:</Width>
   </FormPageSetup>
+  <FormPivotTable>
+    <AllFieldsInUse>Sva polja su u upotrebi</AllFieldsInUse>
+    <ColumnGrandTotals>Ukupni zbirovi kolona</ColumnGrandTotals>
+    <ColumnNumber>Kolona {0}</ColumnNumber>
+    <CountNumbers>Broj brojeva</CountNumbers>
+    <DragFieldsToColumns>Prevucite polja ovdje da biste grupisali kolone</DragFieldsToColumns>
+    <DragFieldsToFilter>Prevucite polja ovdje da biste filtrirali izvještaj</DragFieldsToFilter>
+    <DragFieldsToRows>Prevucite polja ovdje da biste grupisali redove</DragFieldsToRows>
+    <DragFieldsToValues>Prevucite polja ovdje da biste ih saželi</DragFieldsToValues>
+    <EnterTargetCell>Unesite važeću odredišnu ćeliju, na primjer E1.</EnterTargetCell>
+    <Product>Proizvod</Product>
+    <RowGrandTotals>Ukupni zbirovi redova</RowGrandTotals>
+    <SourceRange>Izvorni opseg</SourceRange>
+    <TargetCell>Odredišna ćelija</TargetCell>
+    <title>Pivot tabela</title>
+    <ValueOf>{0} od {1}</ValueOf>
+  </FormPivotTable>
   <FormProcessingDuplicates>
     <AcrossAllComponents>U svim komponentama</AcrossAllComponents>
     <AcrossAllComponentsDescription>Poredi i sa ćelijama drugih komponenti, ne samo ove.</AcrossAllComponentsDescription>
@@ -2459,6 +2888,7 @@
     <menuViewShowOrder>Prikaži redoslijed komponenti.</menuViewShowOrder>
     <menuViewShowRulers>Prikaži ravnala.</menuViewShowRulers>
     <menuViewShowSmartGuides>Prikaži pametne vodiče.</menuViewShowSmartGuides>
+    <MergeCells>Spoji odabrane ćelije u jednu ćeliju i centriraj tekst.</MergeCells>
     <MoveBackward>Pomjeri za jedan nivo nazad.</MoveBackward>
     <MoveDown>Pomjeri odabranu stavku dolje.</MoveDown>
     <MoveForward>Pomjeri za jedan nivo naprijed.</MoveForward>
@@ -3713,6 +4143,26 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiIconAlignmentNone>Bez poravnanja</StiIconAlignmentNone>
     <StiIconAlignmentRight>Na desno</StiIconAlignmentRight>
     <StiIconAlignmentTop>Prema vrhu</StiIconAlignmentTop>
+    <StiIconSetArrowsColored3>3 strelice (u boji)</StiIconSetArrowsColored3>
+    <StiIconSetArrowsColored4>4 strelice (u boji)</StiIconSetArrowsColored4>
+    <StiIconSetArrowsColored5>5 strelica (u boji)</StiIconSetArrowsColored5>
+    <StiIconSetArrowsGray3>3 strelice (sive)</StiIconSetArrowsGray3>
+    <StiIconSetArrowsGray4>4 strelice (sive)</StiIconSetArrowsGray4>
+    <StiIconSetArrowsGray5>5 strelica (sivih)</StiIconSetArrowsGray5>
+    <StiIconSetFlags3>3 zastavice</StiIconSetFlags3>
+    <StiIconSetQuarters5>5 četvrtina</StiIconSetQuarters5>
+    <StiIconSetRatings4>4 ocjene</StiIconSetRatings4>
+    <StiIconSetRatings5>5 ocjena</StiIconSetRatings5>
+    <StiIconSetRedToBlack4>4 od crvene do crne</StiIconSetRedToBlack4>
+    <StiIconSetSigns3>3 znaka</StiIconSetSigns3>
+    <StiIconSetSquares5>5 kvadrata</StiIconSetSquares5>
+    <StiIconSetStars3>3 zvjezdice</StiIconSetStars3>
+    <StiIconSetSymbolsCircled3>3 simbola (zaokružena)</StiIconSetSymbolsCircled3>
+    <StiIconSetSymbolsUncircled3>3 simbola (nezaokružena)</StiIconSetSymbolsUncircled3>
+    <StiIconSetTrafficLights4>4 semafora</StiIconSetTrafficLights4>
+    <StiIconSetTrafficLightsRimmed3>3 semafora (s okvirom)</StiIconSetTrafficLightsRimmed3>
+    <StiIconSetTrafficLightsUnrimmed3>3 semafora (bez okvira)</StiIconSetTrafficLightsUnrimmed3>
+    <StiIconSetTriangles3>3 trougla</StiIconSetTriangles3>
     <StiImageProcessingDuplicatesTypeGlobalHide>Globalno sakrij</StiImageProcessingDuplicatesTypeGlobalHide>
     <StiImageProcessingDuplicatesTypeGlobalMerge>Globalno spoji</StiImageProcessingDuplicatesTypeGlobalMerge>
     <StiImageProcessingDuplicatesTypeGlobalRemoveImage>Globalno ukloni sliku</StiImageProcessingDuplicatesTypeGlobalRemoveImage>
@@ -4476,6 +4926,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <DateTimeMode>Način prikaza datum-vrijeme</DateTimeMode>
     <DateTimeStep>Datum Vrijeme korak</DateTimeStep>
     <DecimalDigits>Decimalne cifre</DecimalDigits>
+    <DecimalSeparator>Decimalni separator</DecimalSeparator>
     <Default>Zadano</Default>
     <DefaultColor>Predefinisana boja</DefaultColor>
     <DefaultHeightCell>Zadana visina ćelije</DefaultHeightCell>
@@ -5276,6 +5727,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <TextRightToLeft>Tekst s desna na lijevo</TextRightToLeft>
     <TextShowBehind>Prikaži tekst u pozadini</TextShowBehind>
     <Third>Treći</Third>
+    <ThousandsSeparator>Separator hiljada</ThousandsSeparator>
     <ThousandthsOfInch>Hiljaditi inča</ThousandthsOfInch>
     <ThumbBorderColor>Boja ivice za sličicu</ThumbBorderColor>
     <ThumbColor>Boja sličice</ThumbColor>
@@ -5351,6 +5803,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <UseSeriesColor>Koristi nizove boja</UseSeriesColor>
     <UseStyleOfSummaryInColumnTotal>Koristi stil sažetka u zbiru kolona</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>Koristi stil sažetka u zbiru redova</UseStyleOfSummaryInRowTotal>
+    <UseSystemSeparators>Koristi sistemske separatore</UseSystemSeparators>
     <UseUserPicture>Koristi korisničku sliku</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>Koristi vrijednosti iz odabranog raspona</UseValuesFromTheSpecifiedRange>
     <Validation>Validacija</Validation>
@@ -5978,10 +6431,14 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <AlignToGrid>Poredaj uz mrežu</AlignToGrid>
     <AlignTop>Poredaj gore</AlignTop>
     <AlignWidth>Obostrano poravnati</AlignWidth>
+    <AngleClockwise>Ugao u smjeru kazaljke na satu</AngleClockwise>
+    <AngleCounterclockwise>Ugao suprotno od smjera kazaljke na satu</AngleCounterclockwise>
     <BringToFront>Stavi naprijed</BringToFront>
     <CenterHorizontally>Centriraj horizontalno</CenterHorizontally>
     <CenterVertically>Centriraj vertikalno</CenterVertically>
+    <ConditionalFormatting>Uslovno formatiranje</ConditionalFormatting>
     <Conditions>Uslovi</Conditions>
+    <DeleteSheet>Izbriši list</DeleteSheet>
     <FontGrow>Povećaj font</FontGrow>
     <FontName>Naziv fonta</FontName>
     <FontShrink>Smanji font</FontShrink>
@@ -5990,6 +6447,8 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <FontStyleItalic>Stil fonta kurziv</FontStyleItalic>
     <FontStyleStrikeout>Stil fonta precrtano</FontStyleStrikeout>
     <FontStyleUnderline>Stil fonta podvučeno</FontStyleUnderline>
+    <FormatCellAlignment>Formatiraj poravnanje ćelije</FormatCellAlignment>
+    <InsertSheet>Umetni list</InsertSheet>
     <Link>Veza</Link>
     <Lock>Zaključaj</Lock>
     <MakeHorizontalSpacingEqual>Napravi jednak horizontalni razmak</MakeHorizontalSpacingEqual>
@@ -5997,12 +6456,18 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <MakeSameSize>Napravi jednake veličine kao {0}</MakeSameSize>
     <MakeSameWidth>Napravi jednake širine kao {0}</MakeSameWidth>
     <MakeVerticalSpacingEqual>Napravi jednak vertikalni razmak</MakeVerticalSpacingEqual>
+    <MergeAcross>Spoji po redovima</MergeAcross>
+    <MergeCells>Spoji ćelije</MergeCells>
+    <MergeCenter>Spoji i centriraj</MergeCenter>
     <MoveBackward>Premjesti unazad</MoveBackward>
     <MoveForward>Premjesti naprijed</MoveForward>
     <Order>Redoslijed</Order>
+    <RenameSheet>Preimenuj list</RenameSheet>
     <RibbonClassic>Klasična traka</RibbonClassic>
     <RibbonLayout>Raspored elemenata na traci</RibbonLayout>
     <RibbonSingleLine>Jednolinijska traka</RibbonSingleLine>
+    <RotateTextDown>Rotiraj tekst nadolje</RotateTextDown>
+    <RotateTextUp>Rotiraj tekst nagore</RotateTextUp>
     <SendToBack>Premjesti u pozadinu</SendToBack>
     <Size>Veličina</Size>
     <StyleDesigner>Dizajner stilova</StyleDesigner>
@@ -6028,6 +6493,8 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <ToolbarViewOptions>Opcije pregleda</ToolbarViewOptions>
     <ToolbarWatermarkImage>Slika vodenog žiga</ToolbarWatermarkImage>
     <ToolbarWatermarkText>Tekst vodenog žiga</ToolbarWatermarkText>
+    <UnmergeCells>Razdvoji ćelije</UnmergeCells>
+    <VerticalText>Vertikalni tekst</VerticalText>
   </Toolbars>
   <Toolbox>
     <Create>Kreiranje komponenti</Create>

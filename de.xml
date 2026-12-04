@@ -1061,6 +1061,7 @@
     <RelationsNotFound>Beziehungen wurden nicht gefunden.</RelationsNotFound>
     <ReportCannotBeSaveDueToErrors>Es sind Fehler aufgetreten. Der Bericht konnte nicht gespeichert werden!</ReportCannotBeSaveDueToErrors>
     <ServiceNotFound>'{0}'-Dienst wurde nicht gefunden.</ServiceNotFound>
+    <SpreadsheetsNotSupported>Tabellenkalkulationen sind nicht verfügbar: Die Assembly "Stimulsoft.Spreadsheet" ist nicht geladen.</SpreadsheetsNotSupported>
   </Errors>
   <ExceptionProvider>
     <Assemblies>Assemblierungen</Assemblies>
@@ -1376,6 +1377,113 @@
     <SidesAnd>{0} und {1}</SidesAnd>
     <TopmostHint>Den Rahmen über benachbarten Komponenten zeichnen.</TopmostHint>
   </FormBorderEditor>
+  <FormCells>
+    <AutoFitColumnWidth>Spaltenbreite automatisch anpassen</AutoFitColumnWidth>
+    <AutoFitRowHeight>Zeilenhöhe automatisch anpassen</AutoFitRowHeight>
+    <BeforeSheet>Einfügen vor:</BeforeSheet>
+    <ColumnWidthRange>Die Spaltenbreite muss zwischen 0 und 255 liegen.</ColumnWidthRange>
+    <CreateCopy>Kopie erstellen</CreateCopy>
+    <DefaultWidth>Standardbreite</DefaultWidth>
+    <DeleteCells>Zellen löschen</DeleteCells>
+    <DeleteSheetColumns>Blattspalten löschen</DeleteSheetColumns>
+    <DeleteSheetRows>Blattzeilen löschen</DeleteSheetRows>
+    <HideAndUnhide>Ausblenden &amp; Einblenden</HideAndUnhide>
+    <HideColumns>Spalten ausblenden</HideColumns>
+    <HideRows>Zeilen ausblenden</HideRows>
+    <HideSheet>Blatt ausblenden</HideSheet>
+    <InsertCells>Zellen einfügen</InsertCells>
+    <InsertSheetColumns>Blattspalten einfügen</InsertSheetColumns>
+    <InsertSheetRows>Blattzeilen einfügen</InsertSheetRows>
+    <LockCell>Zelle sperren</LockCell>
+    <MoveOrCopy>Verschieben oder kopieren</MoveOrCopy>
+    <MoveOrCopySheet>Blatt verschieben oder kopieren</MoveOrCopySheet>
+    <MoveToEnd>(ans Ende stellen)</MoveToEnd>
+    <ProtectSheet>Blatt schützen</ProtectSheet>
+    <RowHeight>Zeilenhöhe</RowHeight>
+    <RowHeightLabel>Zeilenhöhe:</RowHeightLabel>
+    <RowHeightRange>Die Zeilenhöhe muss zwischen 0 und 409 liegen.</RowHeightRange>
+    <StandardColumnWidth>Standardspaltenbreite:</StandardColumnWidth>
+    <StandardWidth>Standardbreite</StandardWidth>
+    <TabColor>Registerfarbe</TabColor>
+    <Unhide>Einblenden</Unhide>
+    <UnhideColumns>Spalten einblenden</UnhideColumns>
+    <UnhideRows>Zeilen einblenden</UnhideRows>
+    <UnhideSheet>Blatt einblenden</UnhideSheet>
+  </FormCells>
+  <FormCellStyles>
+    <Accent>Akzent</Accent>
+    <AlignCenterAcross>Über Auswahl zentriert</AlignCenterAcross>
+    <AlignCenterHorizontal>Horizontal zentriert</AlignCenterHorizontal>
+    <AlignCenterVertical>Vertikal zentriert</AlignCenterVertical>
+    <AlignDistributedHorizontal>Horizontal verteilt</AlignDistributedHorizontal>
+    <AlignDistributedVertical>Vertikal verteilt</AlignDistributedVertical>
+    <AlignFill>Ausfüllen</AlignFill>
+    <AlignGeneral>Standard</AlignGeneral>
+    <AlignIndent>{0} (1 Einzug)</AlignIndent>
+    <AlignIndents>{0} ({1} Einzüge)</AlignIndents>
+    <AlignJustifyHorizontal>Horizontal Blocksatz</AlignJustifyHorizontal>
+    <AlignJustifyVertical>Vertikal Blocksatz</AlignJustifyVertical>
+    <AlignRotatedDown>Um {0} Grad nach unten gedreht</AlignRotatedDown>
+    <AlignRotatedUp>Um {0} Grad nach oben gedreht</AlignRotatedUp>
+    <AlignRotatedVertical>Vertikal gedreht</AlignRotatedVertical>
+    <AlignShrinkToFit>An Zellgröße anpassen</AlignShrinkToFit>
+    <AlignWrap>{0} (Zeilenumbruch)</AlignWrap>
+    <Aligned>{0}, {1} ausgerichtet</Aligned>
+    <BorderMany>{0} Rahmenlinien</BorderMany>
+    <BorderNone>Keine Rahmenlinien</BorderNone>
+    <BorderOne>{0} Rahmenlinie</BorderOne>
+    <Calculation>Berechnung</Calculation>
+    <CellStyles>Zellenformatvorlagen</CellStyles>
+    <CheckCell>Zelle überprüfen</CheckCell>
+    <ColorAccent>Akzent {0}</ColorAccent>
+    <ColorBackground>Hintergrund {0}</ColorBackground>
+    <ColorDarker>{0}, dunkler {1}%</ColorDarker>
+    <ColorLighter>{0}, heller {1}%</ColorLighter>
+    <ColorRgb>RGB({0}, {1}, {2})</ColorRgb>
+    <ColorText>Text {0}</ColorText>
+    <Comma>Komma</Comma>
+    <Comma0>Komma [0]</Comma0>
+    <Currency>Währung</Currency>
+    <Currency0>Währung [0]</Currency0>
+    <Custom>Benutzerdefiniert</Custom>
+    <DataAndModel>Daten und Modell</DataAndModel>
+    <ExplanatoryText>Erklärender Text</ExplanatoryText>
+    <FillNone>Keine Schattierung</FillNone>
+    <FillShaded>Schattiert</FillShaded>
+    <FontBody>{0} (Textkörper)</FontBody>
+    <FontHeadings>{0} (Überschriften)</FontHeadings>
+    <FontStrikethrough>Durchgestrichen</FontStrikethrough>
+    <FormatButton>F&amp;ormatieren...</FormatButton>
+    <GoodBadNeutral>Gut, Schlecht und Neutral</GoodBadNeutral>
+    <Heading1>Überschrift 1</Heading1>
+    <Heading2>Überschrift 2</Heading2>
+    <Heading3>Überschrift 3</Heading3>
+    <Heading4>Überschrift 4</Heading4>
+    <Input>Eingabe</Input>
+    <LinkedCell>Verknüpfte Zelle</LinkedCell>
+    <NewCellStyle>Neue Zellenformatvorlage...</NewCellStyle>
+    <NumberFormat>Zahlenformat</NumberFormat>
+    <Output>Ausgabe</Output>
+    <PartAlignment>&amp;Ausrichtung</PartAlignment>
+    <PartBorder>&amp;Rahmen</PartBorder>
+    <PartDescription>{0}: {1}</PartDescription>
+    <PartFill>Ausfü&amp;llen</PartFill>
+    <PartFont>&amp;Schriftart</PartFont>
+    <PartNumber>&amp;Zahl</PartNumber>
+    <PartProtection>Sch&amp;utz</PartProtection>
+    <Percent>Prozent</Percent>
+    <StyleIncludes>Formatvorlage enthält</StyleIncludes>
+    <StyleIncludesByExample>Formatvorlage enthält (Beispiel)</StyleIncludesByExample>
+    <StyleName>&amp;Name der Formatvorlage:</StyleName>
+    <StyleNameEmpty>Geben Sie einen Namen für die Formatvorlage ein.</StyleNameEmpty>
+    <StyleNameExists>Eine Formatvorlage namens "{0}" ist bereits vorhanden. Geben Sie einen anderen Namen ein.</StyleNameExists>
+    <StyleNumber>Formatvorlage {0}</StyleNumber>
+    <ThemedCellStyles>Zellenformatvorlagen mit Designs</ThemedCellStyles>
+    <Title>Titel</Title>
+    <TitlesAndHeadings>Titel und Überschriften</TitlesAndHeadings>
+    <Total>Ergebnis</Total>
+    <WarningText>Warnender Text</WarningText>
+  </FormCellStyles>
   <FormColorBoxPopup>
     <Color>Farbe</Color>
     <Custom>Benutzerdefiniert...</Custom>
@@ -1386,18 +1494,176 @@
   </FormColorBoxPopup>
   <FormConditions>
     <AaBbCcYyZz>AaBbCcYyZz</AaBbCcYyZz>
+    <AboveAverage>Über dem Durchschnitt</AboveAverage>
     <AddCondition>&amp;Bedingung hinzufügen</AddCondition>
     <AddLevel>Schicht hinzufügen</AddLevel>
+    <AppliesTo>Wird angewendet auf</AppliesTo>
+    <ApplySameBorderColor>Gleiche Rahmenfarbe wie für positiven Balken anwenden</ApplySameBorderColor>
+    <ApplySameFillColor>Gleiche Füllfarbe wie für positiven Balken anwenden</ApplySameFillColor>
     <AssignExpression>Ausdruck zuweisen</AssignExpression>
+    <Automatic>Automatisch</Automatic>
+    <AverageAbove>über</AverageAbove>
+    <AverageBelow>unter</AverageBelow>
+    <AverageEqualOrAbove>gleich oder über</AverageEqualOrAbove>
+    <AverageEqualOrBelow>gleich oder unter</AverageEqualOrBelow>
+    <AverageForSelectedRange>dem Durchschnitt des ausgewählten Bereichs</AverageForSelectedRange>
+    <AverageStdDevAbove>{0} Std.abw. über</AverageStdDevAbove>
+    <AverageStdDevBelow>{0} Std.abw. unter</AverageStdDevBelow>
+    <AxisAutomatic>Automatisch (Anzeige an variabler Position basierend auf negativen Werten)</AxisAutomatic>
+    <AxisColor>Achsenfarbe:</AxisColor>
+    <AxisMidpoint>Zellmittelpunkt</AxisMidpoint>
+    <AxisNone>Keine (Balken mit negativen Werten in derselben Richtung wie positive anzeigen)</AxisNone>
+    <AxisPositionDescription>Wählen Sie die Achsenposition in der Zelle aus, um die Darstellung der Balken für negative Werte zu ändern</AxisPositionDescription>
+    <AxisSettings>Achseneinstellungen</AxisSettings>
+    <BarAppearance>Balkendarstellung:</BarAppearance>
+    <BarDirection>Balkenrichtung:</BarDirection>
+    <BelowAverage>Unter dem Durchschnitt</BelowAverage>
+    <Between>Zwischen</Between>
+    <Blanks>Leere Zellen</Blanks>
+    <BorderColor>Rahmenfarbe:</BorderColor>
+    <Bottom10Items>Untere 10 Elemente</Bottom10Items>
+    <Bottom10Percent>Untere 10%</Bottom10Percent>
     <BreakIfTrue>Brechen wenn True</BreakIfTrue>
     <BreakIfTrueToolTip>Brechen die Bedingungsverarbeitung, wenn eine aktuelle schon erfüllt ist.</BreakIfTrueToolTip>
+    <CellContainsBlank>Zelle enthält einen leeren Wert</CellContainsBlank>
+    <CellContainsError>Zelle enthält einen Fehler</CellContainsError>
+    <CellNotContainsBlank>Zelle enthält keinen leeren Wert</CellNotContainsBlank>
+    <CellNotContainsError>Zelle enthält keinen Fehler</CellNotContainsError>
+    <CellValue>Zellwert</CellValue>
+    <CellValueBeginsWith>Zellwert beginnt mit {0}</CellValueBeginsWith>
+    <CellValueBetween>Zellwert zwischen {0} und {1}</CellValueBetween>
+    <CellValueContains>Zellwert enthält {0}</CellValueContains>
+    <CellValueEndsWith>Zellwert endet mit {0}</CellValueEndsWith>
+    <CellValueNotBetween>Zellwert nicht zwischen {0} und {1}</CellValueNotBetween>
+    <CellValueNotContains>Zellwert enthält nicht {0}</CellValueNotContains>
     <ChangeBorder>Grenze ändern...</ChangeBorder>
     <ChangeFont>Schriftart ändern</ChangeFont>
+    <ClearRules>Regeln löschen</ClearRules>
+    <ClearRulesEntireSheet>Regeln in gesamtem Blatt löschen</ClearRulesEntireSheet>
+    <ClearRulesSelectedCells>Regeln in ausgewählten Zellen löschen</ClearRulesSelectedCells>
+    <ClearRulesThisPivotTable>Regeln in dieser PivotTable löschen</ClearRulesThisPivotTable>
+    <ClearRulesThisTable>Regeln in dieser Tabelle löschen</ClearRulesThisTable>
+    <ColorScaleOf>Farbskala {0}</ColorScaleOf>
+    <ColorScales>Farbskalen</ColorScales>
     <ComponentIsEnabled>Komponente aktiviert</ComponentIsEnabled>
+    <CurrentSelection>Aktuelle Auswahl</CurrentSelection>
+    <DataBar>Datenbalken</DataBar>
+    <DataBarOf>Datenbalken {0}</DataBarOf>
+    <DateOccurring>Datumswert</DateOccurring>
+    <DatesOccurring>Datumswerte</DatesOccurring>
+    <DeleteRule>Regel löschen</DeleteRule>
+    <DisplayEachIcon>Jedes Symbol gemäß diesen Regeln anzeigen:</DisplayEachIcon>
+    <DuplicateRule>Regel duplizieren</DuplicateRule>
+    <DuplicateValues>Doppelte Werte</DuplicateValues>
+    <EditFormattingRule>Formatierungsregel bearbeiten</EditFormattingRule>
+    <EditRule>Regel bearbeiten...</EditRule>
+    <EditRuleDescription>Regelbeschreibung bearbeiten:</EditRuleDescription>
+    <EnterFormula>Geben Sie die Formel ein, nach der die Regel Zellen formatieren soll.</EnterFormula>
+    <EnterText>Geben Sie den Text ein, den die Zellen enthalten sollen.</EnterText>
+    <EnterValue>Geben Sie den Wert ein, mit dem die Zellen verglichen werden sollen.</EnterValue>
+    <EqualOrAboveAverage>Gleich oder über dem Durchschnitt</EqualOrAboveAverage>
+    <EqualOrBelowAverage>Gleich oder unter dem Durchschnitt</EqualOrBelowAverage>
+    <EqualTo>Gleich</EqualTo>
+    <FillColor>Füllfarbe:</FillColor>
+    <FormatAll>Alle formatieren:</FormatAll>
+    <FormatCellsAboveAverage>Zellen formatieren, die ÜBER DEM DURCHSCHNITT liegen:</FormatCellsAboveAverage>
+    <FormatCellsBelowAverage>Zellen formatieren, die UNTER DEM DURCHSCHNITT liegen:</FormatCellsBelowAverage>
+    <FormatCellsContain>Zellen formatieren, die Folgendes enthalten:</FormatCellsContain>
+    <FormatCellsContainDate>Zellen formatieren, die folgendes Datum enthalten:</FormatCellsContainDate>
+    <FormatCellsContainText>Zellen formatieren, die folgenden Text enthalten:</FormatCellsContainText>
+    <FormatCellsRankBottom>Zellen formatieren, die zu den UNTERSTEN gehören:</FormatCellsRankBottom>
+    <FormatCellsRankTop>Zellen formatieren, die zu den OBERSTEN gehören:</FormatCellsRankTop>
+    <FormatCellsThatAre>Zellen formatieren mit Wert {0}:</FormatCellsThatAre>
+    <FormatCellsWithText>Zellen mit einem Text formatieren, der {0}:</FormatCellsWithText>
+    <FormatGreenFillDarkGreenText>Grüne Füllung mit dunkelgrünem Text</FormatGreenFillDarkGreenText>
+    <FormatLightRedFill>Hellrote Füllung</FormatLightRedFill>
+    <FormatLightRedFillDarkRedText>Hellrote Füllung mit dunkelrotem Text</FormatLightRedFillDarkRedText>
+    <FormatOnlyCellsWith>Nur Zellen formatieren mit:</FormatOnlyCellsWith>
+    <FormatRedBorder>Roter Rahmen</FormatRedBorder>
+    <FormatRedText>Roter Text</FormatRedText>
+    <FormatStyle>Formatstil:</FormatStyle>
+    <FormatValuesRank>Werte formatieren, die an folgender Rangposition stehen:</FormatValuesRank>
+    <FormatValuesThatAre>Werte formatieren, die:</FormatValuesThatAre>
+    <FormatValuesWhereFormula>Werte formatieren, für die diese Formel wahr ist:</FormatValuesWhereFormula>
+    <FormatYellowFillDarkYellowText>Gelbe Füllung mit dunkelgelbem Text</FormatYellowFillDarkYellowText>
+    <Formula>Formel</Formula>
+    <GradedColorScale>Abgestufte Farbskala</GradedColorScale>
+    <GradientFill>Farbverlauf</GradientFill>
+    <GreaterThan>Größer als</GreaterThan>
+    <HighestValue>Höchster Wert</HighestValue>
+    <HighlightCells>Zellen hervorheben</HighlightCells>
+    <HighlightCellsRules>Regeln zum Hervorheben von Zellen</HighlightCellsRules>
+    <IconSets>Symbolsätze</IconSets>
+    <IconStyle>Symbolart:</IconStyle>
+    <Indicators>Indikatoren</Indicators>
+    <Last7Days>In den letzten 7 Tagen</Last7Days>
+    <LastMonth>Letzter Monat</LastMonth>
+    <LastWeek>Letzte Woche</LastWeek>
+    <LeftToRight>Von links nach rechts</LeftToRight>
+    <LessThan>Kleiner als</LessThan>
+    <LowestValue>Niedrigster Wert</LowestValue>
+    <ManageRules>Regeln verwalten...</ManageRules>
+    <MenuBottom10Percent>Untere 10 %</MenuBottom10Percent>
+    <MenuTextThatContains>Textinhalt</MenuTextThatContains>
+    <MenuTop10Percent>Obere 10 %</MenuTop10Percent>
+    <Midpoint>Mittelpunkt</Midpoint>
+    <MoreRules>Weitere Regeln...</MoreRules>
+    <NegativeBarBorderColor>Rahmenfarbe für negative Balken</NegativeBarBorderColor>
+    <NegativeBarFillColor>Füllfarbe für negative Balken</NegativeBarFillColor>
+    <NegativeValueAndAxis>Negativer Wert und Achse...</NegativeValueAndAxis>
+    <NegativeValueAndAxisSettings>Einstellungen für negativen Wert und Achse</NegativeValueAndAxisSettings>
+    <NewFormattingRule>Neue Formatierungsregel</NewFormattingRule>
+    <NewRule>Neue Regel...</NewRule>
+    <NextMonth>Nächster Monat</NextMonth>
+    <NextWeek>Nächste Woche</NextWeek>
+    <NoBlanks>Keine leeren Zellen</NoBlanks>
+    <NoBorder>Kein Rahmen</NoBorder>
     <NoConditions>Keine Bedingungen</NoConditions>
+    <NoErrors>Keine Fehler</NoErrors>
+    <NoFormatSet>Kein Format festgelegt</NoFormatSet>
+    <Percent>Prozent</Percent>
+    <Percentile>Quantil</Percentile>
+    <PercentOfSelectedRange>% des ausgewählten Bereichs</PercentOfSelectedRange>
+    <PercentWith>% mit</PercentWith>
+    <Ratings>Bewertungen</Ratings>
+    <ReferenceNotAllowed>Dieser Bezugstyp kann in einer Formel für die bedingte Formatierung nicht verwendet werden.</ReferenceNotAllowed>
+    <ReferenceUseSingleCell>Ändern Sie den Bezug in eine einzelne Zelle, oder verwenden Sie den Bezug mit einer Tabellenfunktion, z. B. =SUM(A1:E5).</ReferenceUseSingleCell>
     <RemoveCondition>&amp;Bedingung entfernen</RemoveCondition>
+    <ReverseIconOrder>Symbolreihenfolge umkehren</ReverseIconOrder>
+    <RightToLeft>Von rechts nach links</RightToLeft>
+    <RuleColumn>Regel (in angezeigter Reihenfolge angewendet)</RuleColumn>
+    <RulesManager>Manager für Regeln zur bedingten Formatierung</RulesManager>
+    <RuleTypeAllCells>Alle Zellen basierend auf ihren Werten formatieren</RuleTypeAllCells>
+    <RuleTypeAverage>Nur Werte über oder unter dem Durchschnitt formatieren</RuleTypeAverage>
+    <RuleTypeContain>Nur Zellen formatieren, die enthalten</RuleTypeContain>
+    <RuleTypeFormula>Formel zur Ermittlung der zu formatierenden Zellen verwenden</RuleTypeFormula>
+    <RuleTypeRanked>Nur obere oder untere Werte formatieren</RuleTypeRanked>
+    <RuleTypeUnique>Nur eindeutige oder doppelte Werte formatieren</RuleTypeUnique>
+    <SelectedRangeWith>für den ausgewählten Bereich mit</SelectedRangeWith>
+    <SelectRuleType>Regeltyp auswählen:</SelectRuleType>
     <SelectStyle>Stil auswählen</SelectStyle>
+    <ShowBarOnly>Nur Balken anzeigen</ShowBarOnly>
+    <ShowIconOnly>Nur Symbol anzeigen</ShowIconOnly>
+    <ShowRulesFor>Formatierungsregeln anzeigen für:</ShowRulesFor>
+    <SolidBorder>Durchgehender Rahmen</SolidBorder>
+    <SolidFill>Einfarbige Füllung</SolidFill>
+    <SpecificText>Bestimmter Text</SpecificText>
+    <StdDevAboveAverage>{0} Std.abw. über dem Durchschnitt</StdDevAboveAverage>
+    <StdDevBelowAverage>{0} Std.abw. unter dem Durchschnitt</StdDevBelowAverage>
+    <StopIfTrue>Anhalten, wenn wahr</StopIfTrue>
+    <TextThatContains>Text, der Folgendes enthält</TextThatContains>
+    <ThisMonth>Dieser Monat</ThisMonth>
+    <ThisWeek>Diese Woche</ThisWeek>
+    <ThisWorksheet>Dieses Arbeitsblatt</ThisWorksheet>
     <title>Bedingungen</title>
+    <Top10Items>Obere 10 Elemente</Top10Items>
+    <Top10Percent>Obere 10%</Top10Percent>
+    <TopBottomRules>Obere/untere Regeln</TopBottomRules>
+    <Unique>Eindeutig</Unique>
+    <UniqueValues>Eindeutige Werte</UniqueValues>
+    <ValuesInSelectedRange>Werte im ausgewählten Bereich</ValuesInSelectedRange>
+    <ValuesWith>Werte mit</ValuesWith>
+    <With>mit</With>
   </FormConditions>
   <FormCrossTabDesigner>
     <Columns>Spalten:</Columns>
@@ -1617,22 +1883,130 @@
     <ViewData>Daten anzeigen</ViewData>
     <ViewQuery>Abfrage-Ergebnisse anzeigen</ViewQuery>
   </FormDictionaryDesigner>
+  <FormEditing>
+    <AToZ>A bis Z</AToZ>
+    <AutoFill>AutoAusfüllen</AutoFill>
+    <AutoSum>AutoSumme</AutoSum>
+    <ByColumns>Nach Spalten</ByColumns>
+    <ByRows>Nach Zeilen</ByRows>
+    <CaseSensitive>Groß-/Kleinschreibung beachten</CaseSensitive>
+    <CellColor>Zellenfarbe</CellColor>
+    <CellValues>Zellwerte</CellValues>
+    <CellsFound>{0} Zelle(n) gefunden</CellsFound>
+    <ClearAll>Alle löschen</ClearAll>
+    <ClearCommentsAndNotes>Kommentare und Notizen löschen</ClearCommentsAndNotes>
+    <ClearFormats>Formate löschen</ClearFormats>
+    <ClearHyperlinks>Hyperlinks löschen</ClearHyperlinks>
+    <ConditionalFormattingIcon>Symbol für bedingte Formatierung</ConditionalFormattingIcon>
+    <Constants>Konstanten</Constants>
+    <ContinueWithCurrentSelection>Mit bestehender Auswahl fortfahren</ContinueWithCurrentSelection>
+    <CopyLevel>Ebene kopieren</CopyLevel>
+    <CustomSort>Benutzerdefiniertes Sortieren</CustomSort>
+    <DataValidation>Datenüberprüfung</DataValidation>
+    <DateUnit>Zeiteinheit</DateUnit>
+    <DeleteLevel>Ebene löschen</DeleteLevel>
+    <Editing>Bearbeiten</Editing>
+    <ExpandSelection>Markierung erweitern</ExpandSelection>
+    <FindAll>Alle suchen</FindAll>
+    <FindAndReplace>Suchen und Ersetzen</FindAndReplace>
+    <FindAndSelect>Suchen &amp; Auswählen</FindAndSelect>
+    <FontColor>Schriftfarbe</FontColor>
+    <GoTo>Gehe zu</GoTo>
+    <GoToLabel>Gehe zu:</GoToLabel>
+    <GoToSpecial>Inhalte auswählen</GoToSpecial>
+    <Growth>Geometrisch</Growth>
+    <LargestToSmallest>Nach Größe (absteigend)</LargestToSmallest>
+    <LookIn>Suchen in:</LookIn>
+    <MatchCase>Groß-/Kleinschreibung beachten</MatchCase>
+    <MatchEntireCell>Gesamten Zellinhalt vergleichen</MatchEntireCell>
+    <MoreFunctions>Weitere Funktionen</MoreFunctions>
+    <MyDataHasHeaders>Daten haben Überschriften</MyDataHasHeaders>
+    <NewestToOldest>Vom neuesten zum ältesten</NewestToOldest>
+    <NoCellFill>Keine Zellenfüllung</NoCellFill>
+    <NoCellIcon>Kein Zellensymbol</NoCellIcon>
+    <NotFound>Wir konnten nicht finden, wonach Sie gesucht haben.</NotFound>
+    <Notes>Notizen</Notes>
+    <OldestToNewest>Vom ältesten zum neuesten</OldestToNewest>
+    <OnBottom>Unten</OnBottom>
+    <OnTop>Oben</OnTop>
+    <Reapply>Erneut anwenden</Reapply>
+    <Reference>Bezug:</Reference>
+    <ReferenceNotValid>Der Bezug ist ungültig.</ReferenceNotValid>
+    <RemoveHyperlinks>Hyperlinks entfernen</RemoveHyperlinks>
+    <ReplaceAll>Alle ersetzen</ReplaceAll>
+    <Replacements>Fertig. Es wurden {0} Ersetzungen vorgenommen.</Replacements>
+    <Row>Zeile</Row>
+    <Search>Suchen:</Search>
+    <SelectObjects>Objekte auswählen</SelectObjects>
+    <SelectionPane>Auswahlbereich</SelectionPane>
+    <Series>Reihe</Series>
+    <SeriesIn>Reihe in</SeriesIn>
+    <Sheet>Blatt</Sheet>
+    <SmallestToLargest>Nach Größe (aufsteigend)</SmallestToLargest>
+    <SortAndFilter>Sortieren und Filtern</SortAndFilter>
+    <SortLeftToRight>Von links nach rechts sortieren</SortLeftToRight>
+    <SortMergedCells>Dazu müssen alle verbundenen Zellen dieselbe Größe haben.</SortMergedCells>
+    <SortOn>Sortieren nach</SortOn>
+    <SortOptions>Sortieroptionen</SortOptions>
+    <SortTopToBottom>Von oben nach unten sortieren</SortTopToBottom>
+    <SortWarning>Sortierwarnung</SortWarning>
+    <SortWarningText>Neben Ihrer Auswahl befinden sich Daten. Da Sie diese Daten nicht ausgewählt haben, werden sie nicht sortiert.</SortWarningText>
+    <StepValue>Inkrement:</StepValue>
+    <StopValue>Endwert:</StopValue>
+    <Weekday>Wochentag</Weekday>
+    <WhatDoYouWantToDo>Wie möchten Sie vorgehen?</WhatDoYouWantToDo>
+    <Within>Durchsuchen:</Within>
+    <Workbook>Arbeitsmappe</Workbook>
+    <ZToA>Z bis A</ZToA>
+  </FormEditing>
   <FormFormatEditor>
+    <Accounting>Buchhaltung</Accounting>
+    <AccountingDescription>Buchhaltungsformate richten die Währungssymbole und Dezimaltrennzeichen in einer Spalte aus.</AccountingDescription>
+    <AlignCenterAcrossSelection>Über Auswahl zentrieren</AlignCenterAcrossSelection>
+    <AlignDistributed>Verteilt</AlignDistributed>
     <Boolean>Boolescher Wert</Boolean>
     <BooleanDisplay>Anzeige:</BooleanDisplay>
     <BooleanValue>Wert:</BooleanValue>
+    <Cep>CEP</Cep>
+    <ChineseLowercaseNumerals>Chinesische Zahlzeichen (Kleinschreibung)</ChineseLowercaseNumerals>
+    <ChineseUppercaseNumerals>Chinesische Zahlzeichen (Großschreibung)</ChineseUppercaseNumerals>
+    <Cnpj>CNPJ</Cnpj>
+    <Cpf>CPF</Cpf>
     <Currency>Währung</Currency>
+    <CurrencyDescription>Währungsformate werden für allgemeine Geldbeträge verwendet. Verwenden Sie Buchhaltungsformate, um Dezimaltrennzeichen in einer Spalte auszurichten.</CurrencyDescription>
     <CurrencySymbol>Währungssymbol:</CurrencySymbol>
     <Custom>Benutzerdefiniert</Custom>
+    <CustomDescription>Geben Sie den Zahlenformatcode ein, und verwenden Sie dabei einen der vorhandenen Codes als Ausgangspunkt.</CustomDescription>
     <Date>Datum</Date>
+    <DateDescription>Datumsformate zeigen fortlaufende Datums- und Uhrzeitzahlen als Datumswerte an. Datumsformate, die mit einem Sternchen (*) beginnen, reagieren auf Änderungen der regionalen Datums- und Uhrzeiteinstellungen, die für das Betriebssystem festgelegt sind.</DateDescription>
     <DateTimeFormat>Datum-/Zeitanzeigeformat</DateTimeFormat>
     <DecimalDigits>Nachkommastellen:</DecimalDigits>
     <DecimalSeparator>Dezimalzeichen:</DecimalSeparator>
+    <Degrees>Grad</Degrees>
+    <DirectionContext>Kontext</DirectionContext>
+    <FormatCells>Zellen formatieren</FormatCells>
     <FormatMask>Format-Maske:</FormatMask>
     <Formats>Formate</Formats>
+    <Fraction>Bruch</Fraction>
+    <FractionEighths>Als Achtel (4/8)</FractionEighths>
+    <FractionHalves>Als Halbe (1/2)</FractionHalves>
+    <FractionHundredths>Als Hundertstel (30/100)</FractionHundredths>
+    <FractionOneDigit>Einstellig (1/4)</FractionOneDigit>
+    <FractionQuarters>Als Viertel (2/4)</FractionQuarters>
+    <FractionSixteenths>Als Sechzehntel (8/16)</FractionSixteenths>
+    <FractionTenths>Als Zehntel (3/10)</FractionTenths>
+    <FractionThreeDigits>Dreistellig (312/943)</FractionThreeDigits>
+    <FractionTwoDigits>Zweistellig (21/25)</FractionTwoDigits>
+    <FullWidthNumerals>Ziffern voller Breite</FullWidthNumerals>
     <General>Allgemein</General>
+    <GeneralDescription>Zellen im Format Standard haben kein bestimmtes Zahlenformat.</GeneralDescription>
     <GroupSeparator>Gruppen-Trennzeichen:</GroupSeparator>
     <GroupSize>Gruppen-Größe:</GroupSize>
+    <JapaneseFormalNumerals>Japanische Zahlzeichen (formell)</JapaneseFormalNumerals>
+    <JapaneseNumerals>Japanische Zahlzeichen</JapaneseNumerals>
+    <JustifyDistributed>Verteilter Blocksatz</JustifyDistributed>
+    <Locale>Gebietsschema (Standort)</Locale>
+    <MobilePhoneNumber>Mobiltelefonnummer</MobilePhoneNumber>
     <nameFalse>Falsch</nameFalse>
     <nameNo>Nein</nameNo>
     <nameOff>Aus</nameOff>
@@ -1640,16 +2014,35 @@
     <nameTrue>Wahr</nameTrue>
     <nameYes>Ja</nameYes>
     <NegativeInRed>Negative in Rot</NegativeInRed>
+    <NegativeNumbers>Negative Zahlen</NegativeNumbers>
     <NegativePattern>Negative Maske:</NegativePattern>
     <Number>Zahl</Number>
+    <NumberDescription>Das Format Zahl wird für die allgemeine Darstellung von Zahlen verwendet. Währung und Buchhaltung bieten spezielle Formate für Geldbeträge.</NumberDescription>
     <Percentage>Prozentsatz</Percentage>
+    <PercentageDescription>Prozentformate multiplizieren den Zellwert mit 100 und zeigen das Ergebnis mit einem Prozentzeichen an.</PercentageDescription>
     <PercentageSymbol>Prozent-Zeichen:</PercentageSymbol>
+    <PhoneNumber>Telefonnummer</PhoneNumber>
+    <PhoneNumber8Digits>Telefonnummer (8-stellig)</PhoneNumber8Digits>
+    <PhoneNumberTokyo>Telefonnummer (Tokio)</PhoneNumberTokyo>
     <PositivePattern>Positive Maske:</PositivePattern>
+    <PostalCode>Postleitzahl</PostalCode>
+    <PostalCode3Digits>Postleitzahl (3-stellig)</PostalCode3Digits>
+    <PostalCode5Digits>Postleitzahl (5-stellig)</PostalCode5Digits>
+    <PostalCodeD>Postleitzahl (D)</PostalCodeD>
     <Properties>Eigenschaften</Properties>
+    <ResidentRegistrationNumber>Melderegisternummer</ResidentRegistrationNumber>
     <Sample>Beispiel</Sample>
     <SampleText>Beispieltext</SampleText>
+    <Scientific>Wissenschaft</Scientific>
+    <SocialSecurityNumber>Sozialversicherungsnummer</SocialSecurityNumber>
+    <Special>Sonderformat</Special>
+    <SpecialDescription>Sonderformate sind nützlich, um Listen- und Datenbankwerte zu verwalten.</SpecialDescription>
+    <TextControl>Textsteuerung</TextControl>
+    <TextDescription>Zellen im Textformat werden auch dann als Text behandelt, wenn sich eine Zahl in der Zelle befindet. Die Zelle wird genau so angezeigt, wie sie eingegeben wurde.</TextDescription>
+    <TextDirection>Textrichtung:</TextDirection>
     <TextFormat>Textformat</TextFormat>
     <Time>Zeit</Time>
+    <TimeDescription>Zeitformate zeigen fortlaufende Datums- und Uhrzeitzahlen als Zeitwerte an. Zeitformate, die mit einem Sternchen (*) beginnen, reagieren auf Änderungen der regionalen Datums- und Uhrzeiteinstellungen, die für das Betriebssystem festgelegt sind.</TimeDescription>
     <TimeFormat>Zeitformat</TimeFormat>
     <title>Format</title>
     <UseAbbreviation>Abkürzung verwenden</UseAbbreviation>
@@ -1691,6 +2084,25 @@
     <UploadSizeWarning>Dieses Bild vergrößert die Berichtsdatei um {0}. Seine Auflösung ist höher, als der Bericht benötigt, und große Bilder verlangsamen den Bericht.</UploadSizeWarning>
     <UploadStoredHint>Das Bild wird im Bericht gespeichert</UploadStoredHint>
   </FormImageEditor>
+  <FormInsertCells>
+    <EntireColumn>Ganze Spalte</EntireColumn>
+    <EntireRow>Ganze Zeile</EntireRow>
+    <ShiftCellsDown>Zellen nach unten verschieben</ShiftCellsDown>
+    <ShiftCellsLeft>Zellen nach links verschieben</ShiftCellsLeft>
+    <ShiftCellsRight>Zellen nach rechts verschieben</ShiftCellsRight>
+    <ShiftCellsUp>Zellen nach oben verschieben</ShiftCellsUp>
+  </FormInsertCells>
+  <FormInsertFunction>
+    <FormulaResult>Formelergebnis =</FormulaResult>
+    <FunctionArguments>Funktionsargumente</FunctionArguments>
+    <MostRecentlyUsed>Zuletzt verwendet</MostRecentlyUsed>
+    <NoArguments>{0}() hat keine Argumente.</NoArguments>
+    <SearchFunction>Funktion suchen</SearchFunction>
+    <SelectFunction>Funktion auswählen</SelectFunction>
+    <title>Funktion einfügen</title>
+    <TooFewArguments>Sie haben zu wenige Argumente für diese Funktion eingegeben.</TooFewArguments>
+    <TooManyArguments>Sie haben zu viele Argumente für diese Funktion eingegeben.</TooManyArguments>
+  </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Alle Gruppen sind zusammengeklappt. Der Ausdruck für Zusammenklappen ist {0}.</CollapsedGroupHint>
     <CollapsedRowHint>Alle Zeilen sind zusammengeklappt. Der Ausdruck für Zusammenklappen ist {0}.</CollapsedRowHint>
@@ -1917,6 +2329,23 @@
     <Transparency>Transparenz</Transparency>
     <Width>Breite:</Width>
   </FormPageSetup>
+  <FormPivotTable>
+    <AllFieldsInUse>Alle Felder werden verwendet</AllFieldsInUse>
+    <ColumnGrandTotals>Gesamtergebnisse für Spalten</ColumnGrandTotals>
+    <ColumnNumber>Spalte {0}</ColumnNumber>
+    <CountNumbers>Anzahl Zahlen</CountNumbers>
+    <DragFieldsToColumns>Felder hierher ziehen, um Spalten zu gruppieren</DragFieldsToColumns>
+    <DragFieldsToFilter>Felder hierher ziehen, um den Bericht zu filtern</DragFieldsToFilter>
+    <DragFieldsToRows>Felder hierher ziehen, um Zeilen zu gruppieren</DragFieldsToRows>
+    <DragFieldsToValues>Felder hierher ziehen, um sie zusammenzufassen</DragFieldsToValues>
+    <EnterTargetCell>Geben Sie eine gültige Zielzelle ein, zum Beispiel E1.</EnterTargetCell>
+    <Product>Produkt</Product>
+    <RowGrandTotals>Gesamtergebnisse für Zeilen</RowGrandTotals>
+    <SourceRange>Quellbereich</SourceRange>
+    <TargetCell>Zielzelle</TargetCell>
+    <title>PivotTable</title>
+    <ValueOf>{0} von {1}</ValueOf>
+  </FormPivotTable>
   <FormProcessingDuplicates>
     <AcrossAllComponents>In allen Komponenten</AcrossAllComponents>
     <AcrossAllComponentsDescription>Vergleicht auch mit Zellen anderer Komponenten, nicht nur mit dieser.</AcrossAllComponentsDescription>
@@ -2456,6 +2885,7 @@
     <menuViewShowOrder>Reihenfolge der Komponenten anzeigen.</menuViewShowOrder>
     <menuViewShowRulers>Lineale anzeigen.</menuViewShowRulers>
     <menuViewShowSmartGuides>Intelligente Hilfslinien anzeigen.</menuViewShowSmartGuides>
+    <MergeCells>Ausgewählte Zellen zu einer Zelle verbinden und den Text zentrieren.</MergeCells>
     <MoveBackward>Eine Ebene nach hinten verschieben.</MoveBackward>
     <MoveDown>Auswahl nach unten verschieben.</MoveDown>
     <MoveForward>Eine Ebene nach vorne verschieben.</MoveForward>
@@ -3710,6 +4140,26 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <StiIconAlignmentNone>Kein</StiIconAlignmentNone>
     <StiIconAlignmentRight>Rechts</StiIconAlignmentRight>
     <StiIconAlignmentTop>Oben</StiIconAlignmentTop>
+    <StiIconSetArrowsColored3>3 Pfeile (farbig)</StiIconSetArrowsColored3>
+    <StiIconSetArrowsColored4>4 Pfeile (farbig)</StiIconSetArrowsColored4>
+    <StiIconSetArrowsColored5>5 Pfeile (farbig)</StiIconSetArrowsColored5>
+    <StiIconSetArrowsGray3>3 Pfeile (grau)</StiIconSetArrowsGray3>
+    <StiIconSetArrowsGray4>4 Pfeile (grau)</StiIconSetArrowsGray4>
+    <StiIconSetArrowsGray5>5 Pfeile (grau)</StiIconSetArrowsGray5>
+    <StiIconSetFlags3>3 Flaggen</StiIconSetFlags3>
+    <StiIconSetQuarters5>5 Viertel</StiIconSetQuarters5>
+    <StiIconSetRatings4>4 Bewertungen</StiIconSetRatings4>
+    <StiIconSetRatings5>5 Bewertungen</StiIconSetRatings5>
+    <StiIconSetRedToBlack4>4 Rot bis Schwarz</StiIconSetRedToBlack4>
+    <StiIconSetSigns3>3 Zeichen</StiIconSetSigns3>
+    <StiIconSetSquares5>5 Felder</StiIconSetSquares5>
+    <StiIconSetStars3>3 Sterne</StiIconSetStars3>
+    <StiIconSetSymbolsCircled3>3 Symbole (mit Kreis)</StiIconSetSymbolsCircled3>
+    <StiIconSetSymbolsUncircled3>3 Symbole (ohne Kreis)</StiIconSetSymbolsUncircled3>
+    <StiIconSetTrafficLights4>4 Ampeln</StiIconSetTrafficLights4>
+    <StiIconSetTrafficLightsRimmed3>3 Ampeln (mit Rand)</StiIconSetTrafficLightsRimmed3>
+    <StiIconSetTrafficLightsUnrimmed3>3 Ampeln (ohne Rand)</StiIconSetTrafficLightsUnrimmed3>
+    <StiIconSetTriangles3>3 Dreiecke</StiIconSetTriangles3>
     <StiImageProcessingDuplicatesTypeGlobalHide>Alles verbergen</StiImageProcessingDuplicatesTypeGlobalHide>
     <StiImageProcessingDuplicatesTypeGlobalMerge>Alles zusammenführen</StiImageProcessingDuplicatesTypeGlobalMerge>
     <StiImageProcessingDuplicatesTypeGlobalRemoveImage>Alle Bilder entfernen</StiImageProcessingDuplicatesTypeGlobalRemoveImage>
@@ -4457,6 +4907,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <DateTimeMode>DateTime-Modus</DateTimeMode>
     <DateTimeStep>Datum/Uhrzeit Schritt</DateTimeStep>
     <DecimalDigits>Nachkommastellen</DecimalDigits>
+    <DecimalSeparator>Dezimalzeichen</DecimalSeparator>
     <Default>Standard</Default>
     <DefaultColor>Standardfarbe</DefaultColor>
     <DefaultHeightCell>Default-Zellenhöhe</DefaultHeightCell>
@@ -5256,6 +5707,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <TextRightToLeft>Text von rechts nach links</TextRightToLeft>
     <TextShowBehind>Der Text hinter anzeigen</TextShowBehind>
     <Third>Dritte</Third>
+    <ThousandsSeparator>Tausendertrennzeichen</ThousandsSeparator>
     <ThousandthsOfInch>Tausendstel Zoll</ThousandthsOfInch>
     <ThumbBorderColor>Schieberknopf-Randfarbe</ThumbBorderColor>
     <ThumbColor>Schieberknopffarbe</ThumbColor>
@@ -5331,6 +5783,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <UseSeriesColor>Reihen-Farben verwenden</UseSeriesColor>
     <UseStyleOfSummaryInColumnTotal>Für die 'Kreuz Spalte Gesamt' den Stil der 'Kreuz Zelle' verwenden</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>Für die 'Kreuz Zeile Gesamt' den Stil der 'Kreuz Zelle' verwenden</UseStyleOfSummaryInRowTotal>
+    <UseSystemSeparators>Systemtrennzeichen verwenden</UseSystemSeparators>
     <UseUserPicture>Benutzer-Bild verwenden</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>Werte aus angegebenem Bereich verwenden</UseValuesFromTheSpecifiedRange>
     <Validation>Validierung</Validation>
@@ -5956,10 +6409,14 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <AlignToGrid>Am Raster ausrichten</AlignToGrid>
     <AlignTop>Am oberen Rand ausrichten</AlignTop>
     <AlignWidth>Breite angleichen</AlignWidth>
+    <AngleClockwise>Im Uhrzeigersinn drehen</AngleClockwise>
+    <AngleCounterclockwise>Gegen den Uhrzeigersinn drehen</AngleCounterclockwise>
     <BringToFront>In den Vordergrund</BringToFront>
     <CenterHorizontally>Horizontal zentrieren</CenterHorizontally>
     <CenterVertically>Vertikal zentrieren</CenterVertically>
+    <ConditionalFormatting>Bedingte Formatierung</ConditionalFormatting>
     <Conditions>Bedingungen</Conditions>
+    <DeleteSheet>Blatt löschen</DeleteSheet>
     <FontGrow>Schrift kann wachsen</FontGrow>
     <FontName>Schriftartname</FontName>
     <FontShrink>Schrift kann schrumpfen</FontShrink>
@@ -5968,6 +6425,8 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <FontStyleItalic>Kursiv</FontStyleItalic>
     <FontStyleStrikeout>Schriftart: Durchgestrichen</FontStyleStrikeout>
     <FontStyleUnderline>Unterstrichen</FontStyleUnderline>
+    <FormatCellAlignment>Zellenausrichtung formatieren</FormatCellAlignment>
+    <InsertSheet>Blatt einfügen</InsertSheet>
     <Link>Verbinden</Link>
     <Lock>Sperren</Lock>
     <MakeHorizontalSpacingEqual>Horizontalabstand angleichen</MakeHorizontalSpacingEqual>
@@ -5975,12 +6434,18 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <MakeSameSize>Gleiche Größe wie {0}</MakeSameSize>
     <MakeSameWidth>Gleiche Breite wie {0}</MakeSameWidth>
     <MakeVerticalSpacingEqual>Vertikalabstand angleichen</MakeVerticalSpacingEqual>
+    <MergeAcross>Verbinden über</MergeAcross>
+    <MergeCells>Zellen verbinden</MergeCells>
+    <MergeCenter>Verbinden und zentrieren</MergeCenter>
     <MoveBackward>Nach hinten</MoveBackward>
     <MoveForward>Nach vorne</MoveForward>
     <Order>Reihenfolge</Order>
+    <RenameSheet>Blatt umbenennen</RenameSheet>
     <RibbonClassic>Klassisches Ribbon</RibbonClassic>
     <RibbonLayout>Ribbon-Layout</RibbonLayout>
     <RibbonSingleLine>Einzeiliges Ribbon</RibbonSingleLine>
+    <RotateTextDown>Text nach unten drehen</RotateTextDown>
+    <RotateTextUp>Text nach oben drehen</RotateTextUp>
     <SendToBack>In den Hintergrund</SendToBack>
     <Size>Größe</Size>
     <StyleDesigner>Stil-Editor</StyleDesigner>
@@ -6006,6 +6471,8 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ToolbarViewOptions>Vorschau Optionen</ToolbarViewOptions>
     <ToolbarWatermarkImage>Wasserzeichen-Bild</ToolbarWatermarkImage>
     <ToolbarWatermarkText>Wasserzeichen-Text</ToolbarWatermarkText>
+    <UnmergeCells>Zellverbund aufheben</UnmergeCells>
+    <VerticalText>Vertikaler Text</VerticalText>
   </Toolbars>
   <Toolbox>
     <Create>Komponenten erstellen</Create>
