@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>從 VistaDB 連接獲取資料</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>數字，任意長度</AnyDigitsRule>
+    <AnyLengthRule>任意長度</AnyLengthRule>
+    <AustraliaPostRule>字母、數字、空格和 #</AustraliaPostRule>
+    <AutoScaleDescription>縮放條碼以填滿元件。</AutoScaleDescription>
+    <Back>背景</Back>
+    <Bytes>位元組</Bytes>
+    <CapacityError>{0} 最多可容納 {1:N0} {2}。目前為 {3:N0}。</CapacityError>
+    <CapacityShortError>最多 {0:N0} {1}。目前為 {2:N0}。</CapacityShortError>
+    <Characters>個字元</Characters>
+    <CheckDigitAdded>將自動加入檢查碼 {0}。</CheckDigitAdded>
+    <CheckDigitCorrect>檢查碼 {0} 正確。</CheckDigitCorrect>
+    <CheckDigitError>檢查碼應為 {0}，而非 {1}。</CheckDigitError>
+    <CheckedLengthError>{0} 需要 {1} 位數字，或含檢查碼的 {2} 位。目前為 {3} 位。</CheckedLengthError>
+    <CheckedWhenBuilt>在產生報表時檢查</CheckedWhenBuilt>
+    <CodabarRule>數字和 - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>數字和連字號</Code11Rule>
+    <Code128ARule>大寫字母、數字和符號</Code128ARule>
+    <Code39Rule>大寫字母、數字和 - . $ / + % 空格</Code39Rule>
+    <Digits>個數字</Digits>
+    <DigitsOnlyError>{0} 僅接受數字。</DigitsOnlyError>
+    <DigitsOnlyShortError>僅限數字。</DigitsOnlyShortError>
+    <DigitsRule>{0} 位數字</DigitsRule>
+    <FimError>{0} 需要 A 到 D 中的一個字母。</FimError>
+    <FimRule>A 到 D 中的一個字母</FimRule>
+    <Fore>線條</Fore>
+    <GS1Rule>應用識別碼及其資料</GS1Rule>
+    <HardToScan>難以掃描</HardToScan>
+    <HexDigitsRule>數字和字母 A 到 F</HexDigitsRule>
+    <IntelligentMailRule>20、25、29 或 31 位數字</IntelligentMailRule>
+    <InvalidCode>無效的代碼</InvalidCode>
+    <InvalidDataError>條碼無法顯示此代碼。</InvalidDataError>
+    <InvertedReason>深色背景上的淺色線條：許多掃描器無法讀取。</InvertedReason>
+    <JanError>{0} 以 45 或 49 開頭。</JanError>
+    <LengthError>{0} 需要 {1} 位數字。目前為 {2} 位。</LengthError>
+    <LengthsSeparator>{0} 或 {1}</LengthsSeparator>
     <Linear>一維</Linear>
+    <LinearSize>寬 {0} 個模組</LinearSize>
+    <LowContrastReason>線條與背景之間的對比度低。</LowContrastReason>
+    <MatrixSize>{0} × {1} 模組</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} 模組</MicroQRCodeSize>
+    <NoQuietZonesReason>靜區已關閉：請在條碼周圍保留空白邊界。</NoQuietZonesReason>
+    <NotAcceptedError>{0} 不接受 {1}。</NotAcceptedError>
+    <NotAcceptedShortError>不接受：{0}。</NotAcceptedShortError>
+    <PharmacodeError>{0} 需要 3 到 131,070 之間的數字。</PharmacodeError>
+    <PharmacodeRule>3 到 131,070 之間的數字</PharmacodeRule>
     <Post>郵政</Post>
+    <PostRule>大寫字母和數字</PostRule>
+    <QRCodeSize>版本 {0} · {1} × {1} 模組</QRCodeSize>
+    <QuietZoneEdge>靜區邊界</QuietZoneEdge>
+    <ReadyToScan>可以掃描</ReadyToScan>
+    <RemoveOtherCharacters>移除其他字元</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>掃描器所需的空白邊界。</ShowQuietZonesDescription>
+    <Swap>交換</Swap>
     <TwoDimensional>二維</TwoDimensional>
+    <UpToCapacity>最多 {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>使用 {0}</UseCheckDigit>
+    <UsedCapacity>已使用 {0:N0} / {1:N0} {2}</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>所有元件</AllComponents>

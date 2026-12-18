@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>Δεδομένα από Σύνδεση VistaDB</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>Ψηφία, Οποιοδήποτε Μήκος</AnyDigitsRule>
+    <AnyLengthRule>Οποιοδήποτε Μήκος</AnyLengthRule>
+    <AustraliaPostRule>Γράμματα, Ψηφία, Κενό και #</AustraliaPostRule>
+    <AutoScaleDescription>Ο κωδικός γεμίζει το στοιχείο.</AutoScaleDescription>
+    <Back>Φόντο</Back>
+    <Bytes>byte</Bytes>
+    <CapacityError>{0} δέχεται έως {1:N0} {2}. Ο κωδικός έχει {3:N0}.</CapacityError>
+    <CapacityShortError>Έως {0:N0} {1}. Ο κωδικός έχει {2:N0}.</CapacityShortError>
+    <Characters>χαρακτήρες</Characters>
+    <CheckDigitAdded>Το ψηφίο ελέγχου {0} θα προστεθεί αυτόματα.</CheckDigitAdded>
+    <CheckDigitCorrect>Το ψηφίο ελέγχου {0} είναι σωστό.</CheckDigitCorrect>
+    <CheckDigitError>Το ψηφίο ελέγχου πρέπει να είναι {0}, όχι {1}.</CheckDigitError>
+    <CheckedLengthError>{0} απαιτεί {1} ψηφία ή {2} με το ψηφίο ελέγχου. Ο κωδικός έχει {3}.</CheckedLengthError>
+    <CheckedWhenBuilt>Έλεγχος κατά τη Δημιουργία</CheckedWhenBuilt>
+    <CodabarRule>Ψηφία και - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>Ψηφία και Παύλες</Code11Rule>
+    <Code128ARule>Κεφαλαία Γράμματα, Ψηφία και Σύμβολα</Code128ARule>
+    <Code39Rule>Κεφαλαία Γράμματα, Ψηφία και - . $ / + % Κενό</Code39Rule>
+    <Digits>ψηφία</Digits>
+    <DigitsOnlyError>{0} δέχεται μόνο ψηφία.</DigitsOnlyError>
+    <DigitsOnlyShortError>Μόνο ψηφία.</DigitsOnlyShortError>
+    <DigitsRule>{0} Ψηφία</DigitsRule>
+    <FimError>{0} απαιτεί ένα γράμμα από A έως D.</FimError>
+    <FimRule>Ένα Γράμμα από A έως D</FimRule>
+    <Fore>Γραμμές</Fore>
+    <GS1Rule>Αναγνωριστικά Εφαρμογής και τα Δεδομένα τους</GS1Rule>
+    <HardToScan>Δύσκολη Σάρωση</HardToScan>
+    <HexDigitsRule>Ψηφία και Γράμματα A έως F</HexDigitsRule>
+    <IntelligentMailRule>20, 25, 29 ή 31 Ψηφία</IntelligentMailRule>
+    <InvalidCode>Μη Έγκυρος Κωδικός</InvalidCode>
+    <InvalidDataError>Ο γραμμωτός κωδικός δεν μπορεί να εμφανίσει αυτόν τον κωδικό.</InvalidDataError>
+    <InvertedReason>Ανοιχτόχρωμες γραμμές σε σκούρο φόντο: πολλοί σαρωτές δεν μπορούν να τις διαβάσουν.</InvertedReason>
+    <JanError>{0} ξεκινά με 45 ή 49.</JanError>
+    <LengthError>{0} απαιτεί {1} ψηφία. Ο κωδικός έχει {2}.</LengthError>
+    <LengthsSeparator>{0} ή {1}</LengthsSeparator>
     <Linear>Γραμμικός</Linear>
+    <LinearSize>Πλάτος {0} Μονάδων</LinearSize>
+    <LowContrastReason>Χαμηλή αντίθεση μεταξύ γραμμών και φόντου.</LowContrastReason>
+    <MatrixSize>{0} × {1} Μονάδες</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} Μονάδες</MicroQRCodeSize>
+    <NoQuietZonesReason>Οι ζώνες ησυχίας είναι απενεργοποιημένες: αφήστε ένα κενό περιθώριο γύρω από τον κωδικό.</NoQuietZonesReason>
+    <NotAcceptedError>{0} δεν δέχεται: {1}.</NotAcceptedError>
+    <NotAcceptedShortError>Δεν επιτρέπονται: {0}.</NotAcceptedShortError>
+    <PharmacodeError>{0} απαιτεί αριθμό από 3 έως 131.070.</PharmacodeError>
+    <PharmacodeRule>Αριθμός από 3 έως 131.070</PharmacodeRule>
     <Post>Ταχυδρομικός</Post>
+    <PostRule>Κεφαλαία Γράμματα και Ψηφία</PostRule>
+    <QRCodeSize>Έκδοση {0} · {1} × {1} Μονάδες</QRCodeSize>
+    <QuietZoneEdge>Όριο Ζώνης Ησυχίας</QuietZoneEdge>
+    <ReadyToScan>Έτοιμο για Σάρωση</ReadyToScan>
+    <RemoveOtherCharacters>Αφαίρεση Άλλων Χαρακτήρων</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>Το κενό περιθώριο για τους σαρωτές.</ShowQuietZonesDescription>
+    <Swap>Εναλλαγή</Swap>
     <TwoDimensional>Διδιάστατος</TwoDimensional>
+    <UpToCapacity>Έως {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>Χρήση {0}</UseCheckDigit>
+    <UsedCapacity>Χρησιμοποιούνται {0:N0} από {1:N0} {2}</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>Όλα τα στοιχεία</AllComponents>

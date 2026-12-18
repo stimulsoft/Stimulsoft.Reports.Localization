@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>Data z VistaDB připojení</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>Číslice, libovolná délka</AnyDigitsRule>
+    <AnyLengthRule>Libovolná délka</AnyLengthRule>
+    <AustraliaPostRule>Písmena, číslice, mezera a #</AustraliaPostRule>
+    <AutoScaleDescription>Přizpůsobí kód velikosti komponenty.</AutoScaleDescription>
+    <Back>Pozadí</Back>
+    <Bytes>bajtů</Bytes>
+    <CapacityError>{0} pojme až {1:N0} {2}. Zadaný kód má {3:N0}.</CapacityError>
+    <CapacityShortError>Až {0:N0} {1}. Zadaný kód má {2:N0}.</CapacityShortError>
+    <Characters>znaků</Characters>
+    <CheckDigitAdded>Kontrolní číslice {0} bude přidána automaticky.</CheckDigitAdded>
+    <CheckDigitCorrect>Kontrolní číslice {0} je správná.</CheckDigitCorrect>
+    <CheckDigitError>Kontrolní číslice má být {0}, ne {1}.</CheckDigitError>
+    <CheckedLengthError>{0} vyžaduje {1} číslic, nebo {2} s kontrolní číslicí. Zadaný kód má {3}.</CheckedLengthError>
+    <CheckedWhenBuilt>Kontroluje se při sestavení</CheckedWhenBuilt>
+    <CodabarRule>Číslice a - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>Číslice a pomlčky</Code11Rule>
+    <Code128ARule>Velká písmena, číslice a symboly</Code128ARule>
+    <Code39Rule>Velká písmena, číslice a - . $ / + % mezera</Code39Rule>
+    <Digits>číslic</Digits>
+    <DigitsOnlyError>{0} přijímá pouze číslice.</DigitsOnlyError>
+    <DigitsOnlyShortError>Pouze číslice.</DigitsOnlyShortError>
+    <DigitsRule>{0} číslic</DigitsRule>
+    <FimError>{0} vyžaduje jedno písmeno od A do D.</FimError>
+    <FimRule>Jedno písmeno od A do D</FimRule>
+    <Fore>Čáry</Fore>
+    <GS1Rule>Identifikátory aplikací a jejich data</GS1Rule>
+    <HardToScan>Obtížně čitelný</HardToScan>
+    <HexDigitsRule>Číslice a písmena A až F</HexDigitsRule>
+    <IntelligentMailRule>20, 25, 29 nebo 31 číslic</IntelligentMailRule>
+    <InvalidCode>Neplatný kód</InvalidCode>
+    <InvalidDataError>Čárový kód nemůže zobrazit tento kód.</InvalidDataError>
+    <InvertedReason>Světlé čáry na tmavém pozadí: mnoho skenerů je nepřečte.</InvertedReason>
+    <JanError>{0} začíná číslem 45 nebo 49.</JanError>
+    <LengthError>{0} vyžaduje {1} číslic. Zadaný kód má {2}.</LengthError>
+    <LengthsSeparator>{0} nebo {1}</LengthsSeparator>
     <Linear>Lineární</Linear>
+    <LinearSize>Šířka {0} modulů</LinearSize>
+    <LowContrastReason>Nízký kontrast mezi čárami a pozadím.</LowContrastReason>
+    <MatrixSize>{0} × {1} modulů</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} modulů</MicroQRCodeSize>
+    <NoQuietZonesReason>Klidové zóny jsou vypnuté: ponechte kolem kódu prázdný okraj.</NoQuietZonesReason>
+    <NotAcceptedError>{0} nepřijímá {1}.</NotAcceptedError>
+    <NotAcceptedShortError>Nepovoleno: {0}.</NotAcceptedShortError>
+    <PharmacodeError>{0} vyžaduje číslo od 3 do 131 070.</PharmacodeError>
+    <PharmacodeRule>Číslo od 3 do 131 070</PharmacodeRule>
     <Post>Poštovní</Post>
+    <PostRule>Velká písmena a číslice</PostRule>
+    <QRCodeSize>Verze {0} · {1} × {1} modulů</QRCodeSize>
+    <QuietZoneEdge>Okraj klidové zóny</QuietZoneEdge>
+    <ReadyToScan>Připraveno ke skenování</ReadyToScan>
+    <RemoveOtherCharacters>Odebrat ostatní znaky</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>Prázdný okraj, který skenery potřebují.</ShowQuietZonesDescription>
+    <Swap>Prohodit</Swap>
     <TwoDimensional>Dvourozměrný</TwoDimensional>
+    <UpToCapacity>Až {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>Použít {0}</UseCheckDigit>
+    <UsedCapacity>Využito {0:N0} z {1:N0} {2}</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>Všechny komponenty</AllComponents>

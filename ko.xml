@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>VistaDB 연결에서 데이터</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>숫자, 임의 길이</AnyDigitsRule>
+    <AnyLengthRule>임의 길이</AnyLengthRule>
+    <AustraliaPostRule>영문자, 숫자, 공백 및 #</AustraliaPostRule>
+    <AutoScaleDescription>구성 요소를 채우도록 코드 크기를 조정합니다.</AutoScaleDescription>
+    <Back>배경</Back>
+    <Bytes>바이트</Bytes>
+    <CapacityError>{0}에는 최대 {1:N0} {2}까지 입력할 수 있습니다. 현재 {3:N0}입니다.</CapacityError>
+    <CapacityShortError>최대 {0:N0} {1}. 현재 {2:N0}입니다.</CapacityShortError>
+    <Characters>자</Characters>
+    <CheckDigitAdded>체크 디지트 {0}이(가) 자동으로 추가됩니다.</CheckDigitAdded>
+    <CheckDigitCorrect>체크 디지트 {0}이(가) 올바릅니다.</CheckDigitCorrect>
+    <CheckDigitError>체크 디지트는 {1}이(가) 아니라 {0}이어야 합니다.</CheckDigitError>
+    <CheckedLengthError>{0}에는 {1}자리 또는 체크 디지트를 포함하여 {2}자리가 필요합니다. 현재 {3}자리입니다.</CheckedLengthError>
+    <CheckedWhenBuilt>보고서 생성 시 검사</CheckedWhenBuilt>
+    <CodabarRule>숫자 및 - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>숫자 및 하이픈</Code11Rule>
+    <Code128ARule>대문자, 숫자 및 기호</Code128ARule>
+    <Code39Rule>대문자, 숫자 및 - . $ / + % 공백</Code39Rule>
+    <Digits>자리</Digits>
+    <DigitsOnlyError>{0}에는 숫자만 입력할 수 있습니다.</DigitsOnlyError>
+    <DigitsOnlyShortError>숫자만 입력할 수 있습니다.</DigitsOnlyShortError>
+    <DigitsRule>{0}자리</DigitsRule>
+    <FimError>{0}에는 A부터 D까지의 문자 하나가 필요합니다.</FimError>
+    <FimRule>A부터 D까지의 문자 하나</FimRule>
+    <Fore>바</Fore>
+    <GS1Rule>응용 식별자 및 해당 데이터</GS1Rule>
+    <HardToScan>스캔하기 어려움</HardToScan>
+    <HexDigitsRule>숫자 및 A부터 F까지의 문자</HexDigitsRule>
+    <IntelligentMailRule>20, 25, 29 또는 31자리</IntelligentMailRule>
+    <InvalidCode>잘못된 코드</InvalidCode>
+    <InvalidDataError>바코드에 이 코드를 표시할 수 없습니다.</InvalidDataError>
+    <InvertedReason>어두운 배경에 밝은 바: 많은 스캐너가 읽을 수 없습니다.</InvertedReason>
+    <JanError>{0}은(는) 45 또는 49로 시작해야 합니다.</JanError>
+    <LengthError>{0}에는 {1}자리가 필요합니다. 현재 {2}자리입니다.</LengthError>
+    <LengthsSeparator>{0} 또는 {1}</LengthsSeparator>
     <Linear>1차원</Linear>
+    <LinearSize>너비 {0} 모듈</LinearSize>
+    <LowContrastReason>바와 배경 사이의 대비가 낮습니다.</LowContrastReason>
+    <MatrixSize>{0} × {1} 모듈</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} 모듈</MicroQRCodeSize>
+    <NoQuietZonesReason>여백 영역이 꺼져 있습니다. 코드 주위에 빈 여백을 두십시오.</NoQuietZonesReason>
+    <NotAcceptedError>{0}에서는 {1}을(를) 사용할 수 없습니다.</NotAcceptedError>
+    <NotAcceptedShortError>허용되지 않음: {0}.</NotAcceptedShortError>
+    <PharmacodeError>{0}에는 3에서 131,070 사이의 숫자가 필요합니다.</PharmacodeError>
+    <PharmacodeRule>3에서 131,070 사이의 숫자</PharmacodeRule>
     <Post>우편</Post>
+    <PostRule>대문자 및 숫자</PostRule>
+    <QRCodeSize>버전 {0} · {1} × {1} 모듈</QRCodeSize>
+    <QuietZoneEdge>여백 영역 경계</QuietZoneEdge>
+    <ReadyToScan>스캔 준비됨</ReadyToScan>
+    <RemoveOtherCharacters>기타 문자 제거</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>스캐너에 필요한 빈 여백입니다.</ShowQuietZonesDescription>
+    <Swap>바꾸기</Swap>
     <TwoDimensional>2차원</TwoDimensional>
+    <UpToCapacity>최대 {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>{0} 사용</UseCheckDigit>
+    <UsedCapacity>{1:N0} {2} 중 {0:N0} 사용</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>모든 구성 요소</AllComponents>

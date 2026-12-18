@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>Данные из VistaDB соединения</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>Цифры, любая длина</AnyDigitsRule>
+    <AnyLengthRule>Любая длина</AnyLengthRule>
+    <AustraliaPostRule>Буквы, цифры, пробел и #</AustraliaPostRule>
+    <AutoScaleDescription>Масштабирует код по размеру компонента.</AutoScaleDescription>
+    <Back>Фон</Back>
+    <Bytes>байт</Bytes>
+    <CapacityError>{0} вмещает до {1:N0} {2}. Сейчас {3:N0}.</CapacityError>
+    <CapacityShortError>До {0:N0} {1}. Сейчас {2:N0}.</CapacityShortError>
+    <Characters>символов</Characters>
+    <CheckDigitAdded>Контрольная цифра {0} будет добавлена автоматически.</CheckDigitAdded>
+    <CheckDigitCorrect>Контрольная цифра {0} верна.</CheckDigitCorrect>
+    <CheckDigitError>Контрольная цифра должна быть {0}, а не {1}.</CheckDigitError>
+    <CheckedLengthError>{0}: нужно {1} цифр или {2} с контрольной цифрой. Сейчас {3}.</CheckedLengthError>
+    <CheckedWhenBuilt>Проверяется при построении</CheckedWhenBuilt>
+    <CodabarRule>Цифры и - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>Цифры и дефисы</Code11Rule>
+    <Code128ARule>Заглавные буквы, цифры и символы</Code128ARule>
+    <Code39Rule>Заглавные буквы, цифры и - . $ / + % пробел</Code39Rule>
+    <Digits>цифр</Digits>
+    <DigitsOnlyError>{0} принимает только цифры.</DigitsOnlyError>
+    <DigitsOnlyShortError>Только цифры.</DigitsOnlyShortError>
+    <DigitsRule>{0} цифр</DigitsRule>
+    <FimError>{0}: нужна одна буква от A до D.</FimError>
+    <FimRule>Одна буква от A до D</FimRule>
+    <Fore>Штрихи</Fore>
+    <GS1Rule>Идентификаторы применения и их данные</GS1Rule>
+    <HardToScan>Трудно сканировать</HardToScan>
+    <HexDigitsRule>Цифры и буквы от A до F</HexDigitsRule>
+    <IntelligentMailRule>20, 25, 29 или 31 цифра</IntelligentMailRule>
+    <InvalidCode>Недопустимый код</InvalidCode>
+    <InvalidDataError>Штрихкод не может отобразить этот код.</InvalidDataError>
+    <InvertedReason>Светлые штрихи на темном фоне: многие сканеры их не читают.</InvertedReason>
+    <JanError>{0} должен начинаться с 45 или 49.</JanError>
+    <LengthError>{0}: нужно {1} цифр. Сейчас {2}.</LengthError>
+    <LengthsSeparator>{0} или {1}</LengthsSeparator>
     <Linear>Линейный</Linear>
+    <LinearSize>{0} модулей в ширину</LinearSize>
+    <LowContrastReason>Низкий контраст между штрихами и фоном.</LowContrastReason>
+    <MatrixSize>{0} × {1} модулей</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} модулей</MicroQRCodeSize>
+    <NoQuietZonesReason>Тихие зоны отключены: оставьте пустое поле вокруг кода.</NoQuietZonesReason>
+    <NotAcceptedError>{0} не принимает символы: {1}.</NotAcceptedError>
+    <NotAcceptedShortError>Недопустимо: {0}.</NotAcceptedShortError>
+    <PharmacodeError>{0}: нужно число от 3 до 131 070.</PharmacodeError>
+    <PharmacodeRule>Число от 3 до 131 070</PharmacodeRule>
     <Post>Почтовый</Post>
+    <PostRule>Заглавные буквы и цифры</PostRule>
+    <QRCodeSize>Версия {0} · {1} × {1} модулей</QRCodeSize>
+    <QuietZoneEdge>Граница тихой зоны</QuietZoneEdge>
+    <ReadyToScan>Готов к сканированию</ReadyToScan>
+    <RemoveOtherCharacters>Удалить прочие символы</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>Пустое поле, которое нужно сканерам.</ShowQuietZonesDescription>
+    <Swap>Поменять местами</Swap>
     <TwoDimensional>Двухмерный</TwoDimensional>
+    <UpToCapacity>До {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>Использовать {0}</UseCheckDigit>
+    <UsedCapacity>Использовано {0:N0} из {1:N0} {2}</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>Все компоненты</AllComponents>

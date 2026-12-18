@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>Données à partir d'une connexion VistaDB</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>Chiffres, longueur quelconque</AnyDigitsRule>
+    <AnyLengthRule>Longueur quelconque</AnyLengthRule>
+    <AustraliaPostRule>Lettres, chiffres, espace et #</AustraliaPostRule>
+    <AutoScaleDescription>Ajuste le code pour remplir le composant.</AutoScaleDescription>
+    <Back>Fond</Back>
+    <Bytes>octets</Bytes>
+    <CapacityError>{0} accepte jusqu'à {1:N0} {2}. Ce code en a {3:N0}.</CapacityError>
+    <CapacityShortError>Jusqu'à {0:N0} {1}. Ce code en a {2:N0}.</CapacityShortError>
+    <Characters>caractères</Characters>
+    <CheckDigitAdded>Le chiffre de contrôle {0} sera ajouté automatiquement.</CheckDigitAdded>
+    <CheckDigitCorrect>Le chiffre de contrôle {0} est correct.</CheckDigitCorrect>
+    <CheckDigitError>Le chiffre de contrôle devrait être {0}, et non {1}.</CheckDigitError>
+    <CheckedLengthError>{0} exige {1} chiffres, ou {2} avec le chiffre de contrôle. Ce code en a {3}.</CheckedLengthError>
+    <CheckedWhenBuilt>Vérifié lors de la génération</CheckedWhenBuilt>
+    <CodabarRule>Chiffres et - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>Chiffres et tirets</Code11Rule>
+    <Code128ARule>Majuscules, chiffres et symboles</Code128ARule>
+    <Code39Rule>Majuscules, chiffres et - . $ / + % espace</Code39Rule>
+    <Digits>chiffres</Digits>
+    <DigitsOnlyError>{0} n'accepte que des chiffres.</DigitsOnlyError>
+    <DigitsOnlyShortError>Chiffres uniquement.</DigitsOnlyShortError>
+    <DigitsRule>{0} chiffres</DigitsRule>
+    <FimError>{0} exige une lettre de A à D.</FimError>
+    <FimRule>Une lettre de A à D</FimRule>
+    <Fore>Barres</Fore>
+    <GS1Rule>Identifiants d'application et leurs données</GS1Rule>
+    <HardToScan>Difficile à scanner</HardToScan>
+    <HexDigitsRule>Chiffres et lettres de A à F</HexDigitsRule>
+    <IntelligentMailRule>20, 25, 29 ou 31 chiffres</IntelligentMailRule>
+    <InvalidCode>Code non valide</InvalidCode>
+    <InvalidDataError>Le code-barres ne peut pas afficher ce code.</InvalidDataError>
+    <InvertedReason>Barres claires sur fond sombre : beaucoup de scanners ne peuvent pas les lire.</InvertedReason>
+    <JanError>{0} commence par 45 ou 49.</JanError>
+    <LengthError>{0} exige {1} chiffres. Ce code en a {2}.</LengthError>
+    <LengthsSeparator>{0} ou {1}</LengthsSeparator>
     <Linear>Linéaire</Linear>
+    <LinearSize>Largeur de {0} modules</LinearSize>
+    <LowContrastReason>Contraste faible entre les barres et le fond.</LowContrastReason>
+    <MatrixSize>{0} × {1} modules</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} modules</MicroQRCodeSize>
+    <NoQuietZonesReason>Les zones de silence sont désactivées : laissez une marge vide autour du code.</NoQuietZonesReason>
+    <NotAcceptedError>{0} n'accepte pas {1}.</NotAcceptedError>
+    <NotAcceptedShortError>Non accepté : {0}.</NotAcceptedShortError>
+    <PharmacodeError>{0} exige un nombre de 3 à 131 070.</PharmacodeError>
+    <PharmacodeRule>Nombre de 3 à 131 070</PharmacodeRule>
     <Post>Postal</Post>
+    <PostRule>Majuscules et chiffres</PostRule>
+    <QRCodeSize>Version {0} · {1} × {1} modules</QRCodeSize>
+    <QuietZoneEdge>Limite de la zone de silence</QuietZoneEdge>
+    <ReadyToScan>Prêt à scanner</ReadyToScan>
+    <RemoveOtherCharacters>Supprimer les autres caractères</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>La marge vide dont les scanners ont besoin.</ShowQuietZonesDescription>
+    <Swap>Intervertir</Swap>
     <TwoDimensional>Deux dimensions</TwoDimensional>
+    <UpToCapacity>Jusqu'à {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>Utiliser {0}</UseCheckDigit>
+    <UsedCapacity>{0:N0} sur {1:N0} {2} utilisés</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>Tous les composants</AllComponents>

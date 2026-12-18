@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>Dane z połączenia z bazą VistaDB</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>Cyfry, dowolna długość</AnyDigitsRule>
+    <AnyLengthRule>Dowolna długość</AnyLengthRule>
+    <AustraliaPostRule>Litery, cyfry, spacja i #</AustraliaPostRule>
+    <AutoScaleDescription>Skaluje kod, aby wypełnił komponent.</AutoScaleDescription>
+    <Back>Tło</Back>
+    <Bytes>bajtów</Bytes>
+    <CapacityError>{0} mieści do {1:N0} {2}. Obecnie: {3:N0}.</CapacityError>
+    <CapacityShortError>Do {0:N0} {1}. Obecnie: {2:N0}.</CapacityShortError>
+    <Characters>znaków</Characters>
+    <CheckDigitAdded>Cyfra kontrolna {0} zostanie dodana automatycznie.</CheckDigitAdded>
+    <CheckDigitCorrect>Cyfra kontrolna {0} jest poprawna.</CheckDigitCorrect>
+    <CheckDigitError>Cyfra kontrolna powinna wynosić {0}, a nie {1}.</CheckDigitError>
+    <CheckedLengthError>{0} wymaga {1} cyfr lub {2} z cyfrą kontrolną. Obecnie: {3}.</CheckedLengthError>
+    <CheckedWhenBuilt>Sprawdzany przy budowaniu</CheckedWhenBuilt>
+    <CodabarRule>Cyfry i - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>Cyfry i łączniki</Code11Rule>
+    <Code128ARule>Wielkie litery, cyfry i symbole</Code128ARule>
+    <Code39Rule>Wielkie litery, cyfry i - . $ / + % spacja</Code39Rule>
+    <Digits>cyfr</Digits>
+    <DigitsOnlyError>{0} akceptuje tylko cyfry.</DigitsOnlyError>
+    <DigitsOnlyShortError>Tylko cyfry.</DigitsOnlyShortError>
+    <DigitsRule>{0} cyfr</DigitsRule>
+    <FimError>{0} wymaga jednej litery od A do D.</FimError>
+    <FimRule>Jedna litera od A do D</FimRule>
+    <Fore>Kreski</Fore>
+    <GS1Rule>Identyfikatory zastosowania i ich dane</GS1Rule>
+    <HardToScan>Trudny do zeskanowania</HardToScan>
+    <HexDigitsRule>Cyfry i litery od A do F</HexDigitsRule>
+    <IntelligentMailRule>20, 25, 29 lub 31 cyfr</IntelligentMailRule>
+    <InvalidCode>Nieprawidłowy kod</InvalidCode>
+    <InvalidDataError>Kod kreskowy nie może przedstawić tego kodu.</InvalidDataError>
+    <InvertedReason>Jasne kreski na ciemnym tle: wiele skanerów ich nie odczyta.</InvertedReason>
+    <JanError>{0} musi zaczynać się od 45 lub 49.</JanError>
+    <LengthError>{0} wymaga {1} cyfr. Obecnie: {2}.</LengthError>
+    <LengthsSeparator>{0} lub {1}</LengthsSeparator>
     <Linear>Liniowy</Linear>
+    <LinearSize>Szerokość: {0} modułów</LinearSize>
+    <LowContrastReason>Niski kontrast między kreskami a tłem.</LowContrastReason>
+    <MatrixSize>{0} × {1} modułów</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} modułów</MicroQRCodeSize>
+    <NoQuietZonesReason>Strefy ciszy są wyłączone: zostaw pusty margines wokół kodu.</NoQuietZonesReason>
+    <NotAcceptedError>{0} nie akceptuje znaków: {1}.</NotAcceptedError>
+    <NotAcceptedShortError>Niedozwolone: {0}.</NotAcceptedShortError>
+    <PharmacodeError>{0} wymaga liczby od 3 do 131 070.</PharmacodeError>
+    <PharmacodeRule>Liczba od 3 do 131 070</PharmacodeRule>
     <Post>Pocztowy</Post>
+    <PostRule>Wielkie litery i cyfry</PostRule>
+    <QRCodeSize>Wersja {0} · {1} × {1} modułów</QRCodeSize>
+    <QuietZoneEdge>Krawędź strefy ciszy</QuietZoneEdge>
+    <ReadyToScan>Gotowy do skanowania</ReadyToScan>
+    <RemoveOtherCharacters>Usuń inne znaki</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>Pusty margines potrzebny skanerom.</ShowQuietZonesDescription>
+    <Swap>Zamień</Swap>
     <TwoDimensional>Dwuwymiarowy</TwoDimensional>
+    <UpToCapacity>Do {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>Użyj {0}</UseCheckDigit>
+    <UsedCapacity>Użyto {0:N0} z {1:N0} {2}</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>Wszystkie komponenty</AllComponents>

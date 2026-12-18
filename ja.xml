@@ -91,9 +91,63 @@
     <AdapterVistaDBConnection>VistaDB接続からのデータ</AdapterVistaDBConnection>
   </Adapters>
   <BarCode>
+    <AnyDigitsRule>数字、任意の長さ</AnyDigitsRule>
+    <AnyLengthRule>任意の長さ</AnyLengthRule>
+    <AustraliaPostRule>英字、数字、スペース、#</AustraliaPostRule>
+    <AutoScaleDescription>コンポーネントに合わせてコードを拡大縮小します。</AutoScaleDescription>
+    <Back>背景</Back>
+    <Bytes>バイト</Bytes>
+    <CapacityError>{0} に入力できるのは最大 {1:N0} {2}です。現在は {3:N0} です。</CapacityError>
+    <CapacityShortError>最大 {0:N0} {1}。現在は {2:N0} です。</CapacityShortError>
+    <Characters>文字</Characters>
+    <CheckDigitAdded>チェックディジット {0} が自動的に追加されます。</CheckDigitAdded>
+    <CheckDigitCorrect>チェックディジット {0} は正しいです。</CheckDigitCorrect>
+    <CheckDigitError>チェックディジットは {1} ではなく {0} である必要があります。</CheckDigitError>
+    <CheckedLengthError>{0} には {1} 桁、またはチェックディジット付きで {2} 桁が必要です。現在は {3} 桁です。</CheckedLengthError>
+    <CheckedWhenBuilt>レポート生成時にチェック</CheckedWhenBuilt>
+    <CodabarRule>数字と - $ : / . + A B C D</CodabarRule>
+    <Code11Rule>数字とハイフン</Code11Rule>
+    <Code128ARule>大文字、数字、記号</Code128ARule>
+    <Code39Rule>大文字、数字、- . $ / + % スペース</Code39Rule>
+    <Digits>桁</Digits>
+    <DigitsOnlyError>{0} には数字のみ入力できます。</DigitsOnlyError>
+    <DigitsOnlyShortError>数字のみ入力できます。</DigitsOnlyShortError>
+    <DigitsRule>{0} 桁</DigitsRule>
+    <FimError>{0} には A から D までの文字が 1 つ必要です。</FimError>
+    <FimRule>A から D までの文字 1 つ</FimRule>
+    <Fore>バー</Fore>
+    <GS1Rule>アプリケーション識別子とそのデータ</GS1Rule>
+    <HardToScan>スキャン困難</HardToScan>
+    <HexDigitsRule>数字と A から F までの文字</HexDigitsRule>
+    <IntelligentMailRule>20、25、29、または 31 桁</IntelligentMailRule>
+    <InvalidCode>無効なコード</InvalidCode>
+    <InvalidDataError>このバーコードではこのコードを表示できません。</InvalidDataError>
+    <InvertedReason>暗い背景に明るいバーがあります。多くのスキャナーでは読み取れません。</InvertedReason>
+    <JanError>{0} は 45 または 49 で始まる必要があります。</JanError>
+    <LengthError>{0} には {1} 桁が必要です。現在は {2} 桁です。</LengthError>
+    <LengthsSeparator>{0} または {1}</LengthsSeparator>
     <Linear>一次元</Linear>
+    <LinearSize>幅 {0} モジュール</LinearSize>
+    <LowContrastReason>バーと背景のコントラストが低すぎます。</LowContrastReason>
+    <MatrixSize>{0} × {1} モジュール</MatrixSize>
+    <MicroQRCodeSize>M{0} · {1} × {1} モジュール</MicroQRCodeSize>
+    <NoQuietZonesReason>クワイエットゾーンがオフです。コードの周囲に余白を確保してください。</NoQuietZonesReason>
+    <NotAcceptedError>{0} では {1} を使用できません。</NotAcceptedError>
+    <NotAcceptedShortError>使用できません: {0}。</NotAcceptedShortError>
+    <PharmacodeError>{0} には 3 から 131,070 までの数値が必要です。</PharmacodeError>
+    <PharmacodeRule>3 から 131,070 までの数値</PharmacodeRule>
     <Post>郵便</Post>
+    <PostRule>大文字と数字</PostRule>
+    <QRCodeSize>バージョン {0} · {1} × {1} モジュール</QRCodeSize>
+    <QuietZoneEdge>クワイエットゾーンの境界</QuietZoneEdge>
+    <ReadyToScan>スキャン可能</ReadyToScan>
+    <RemoveOtherCharacters>その他の文字を削除</RemoveOtherCharacters>
+    <ShowQuietZonesDescription>スキャナーに必要な余白です。</ShowQuietZonesDescription>
+    <Swap>入れ替え</Swap>
     <TwoDimensional>二次元</TwoDimensional>
+    <UpToCapacity>最大 {0:N0} {1}</UpToCapacity>
+    <UseCheckDigit>{0} を使用</UseCheckDigit>
+    <UsedCapacity>{1:N0} {2}中 {0:N0} を使用</UsedCapacity>
   </BarCode>
   <Blockly>
     <AllComponents>すべてのコンポーネント</AllComponents>
