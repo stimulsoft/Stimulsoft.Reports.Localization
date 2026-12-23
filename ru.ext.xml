@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>Применить Общий</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>Задать у компонента значение свойства CanBreak равное true.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>Задать у контейнера значение свойства CanGrow равное true.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>Значение свойства GrowToHeight будет установлено в true для всех компонентов в контейнере. Данное действие не дает 100% гарантию правильного исправления!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>Значение свойства GrowToHeight будет установлено в true для всех указанных компонентов.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>Задать у компонента значение свойства TextQuality равное WYSIWYG.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>Автоматически изменить ширину колонок в зависимости от ширины компонентов.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>Значение свойства ComponentStyle будет очищено.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Разрешить условиям, которые выключают Enabled, менять его, чтобы они скрывали компонент.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>Удалить компонент из отчета.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>Удалить соединение из отчета.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>Удалить связь из отчета.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>Задать у страницы значение свойства PrintOnPreviousPage равное false.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>Выключить у компонента '{0}' свойства, которые не поддерживаются в EngineV2.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>Выключить у компонента свойства, которые не поддерживаются в EngineV1.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>Удалить неиспользуемые идентификаторы бэндов и панелей. Внешний вид отчёта не изменится.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>Задать у страницы значение свойства ResetPageNumber равное false.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>Установить отрицательные размеры границ стиля в 0.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Переключите значение свойства отчета «Расположение параметров» на «Вертикальный».</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>У контейнера значение свойства CanBreak равно false</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>У контейнера '{0}' значение свойства CanGrow равно false, а у некоторых вложенных компонентов значение свойства CanGrow равно true. Это может привести к некорректному построению отчета.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>У контейнера значение свойства CanGrow равно false</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>В контейнере '{0}' у некоторых компонентов значение свойства CanGrow равно true, но не у всех значение свойства GrowToHeight равно true. При построении отчета эти компоненты могут быть не выровнены по нижней границе контейнера.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>Возможно некорректное отображение компонентов</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>В контейнере '{0}' у некоторых компонентов свойство CanGrow равно true, но свойство GrowToHeight равно true не у всех компонентов. При построении отчета компоненты могут оказаться разной высоты и не будут выровнены по нижней границе контейнера. При экспорте в табличном режиме это может дать лишние строки.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>В нижнем ряду контейнера '{0}' у некоторых компонентов свойство CanGrow равно true, но свойство GrowToHeight равно true не у всех компонентов этого ряда. При построении отчета компоненты ряда могут оказаться разной высоты и не будут выровнены по нижней границе контейнера. При экспорте в табличном режиме это может дать лишние строки.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>Компоненты могут оказаться разной высоты</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>При значении свойства TextQuality равном Standard или Typographic отображение текста в превью, при разных масштабах и при печати может отличаться, из-за ошибок округления библиотеки GDI+.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>Возможен некорректный перенос текста</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>Свойство Значение указано для ряда из диаграммы "{0}", но для диаграммы не задано свойство источника данных.</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>У страницы '{0}' задан не существующий стиль.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>У компонента '{0}' задан не существующий стиль.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>Указанный стиль не существует</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>Условие компонента '{0}' выключает свойство Enabled, но этому условию не разрешено менять Enabled, поэтому компонент никогда не скрывается.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>Условие не может скрыть компонент</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>В отчете, в котором применяется EngineV2, найден контейнер '{0}'. Вместо компонента Контейнер в EngineV2 используется компонент Панель. Компонент Панель имеет расширенные возможности по сравнению с компонентом Контейнер.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>Контейнер в EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>Компонент '{0}' имеет тип StiContourText. Компонент StiContourText устарел и более не будет поддерживаться, поэтому не рекомендуем использовать его.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>Ошибка компиляции</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>В отчете '{0}' выявлено предупреждение компиляции:</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>Предупреждение компиляции</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>У бэндов и панелей отчёта ({0} шт.) в шаблоне сохранён внутренний идентификатор (Guid). Движку отчётов он не нужен, но из-за него в построенном отчёте остаются пустые контейнеры, и отчёт занимает больше памяти. Рекомендуем удалить эти идентификаторы, если вы не ищете по ним компоненты.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>У некоторых контейнеров есть неиспользуемый идентификатор</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>Бэнд Данные '{0}' и подчиненный бэнд Данные '{1}' используют один и тот же источник данных '{2}'. Во избежание зацикливания, подчиненный бэнд Данные не будет отображаться.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>Возможно зацикливание данных.</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>Найдены источники данных с одинаковым именем '{0}'. Компиляция отчета невозможна.</StiDuplicatedName2CheckLong>
@@ -1628,7 +1635,7 @@
     <Indent>Отступ от левой стороны бенда для смещения уровней данных.</Indent>
     <KeyDataColumn>Колонка, которая содержит ключ данных.</KeyDataColumn>
     <MasterKeyDataColumn>Колонка, которая содержит главный ключ данных.</MasterKeyDataColumn>
-    <ParentValue>Колонка, которая содержит значение, которое определяет родительские строки.</ParentValue>
+    <ParentValue>Значение главного ключа данных, которое определяет строки верхнего уровня. Может быть выражением в фигурных скобках.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>Видимость основных линий сетки.</Visible>
@@ -1981,7 +1988,7 @@
     <ExportSettings>Параметры экспорта</ExportSettings>
     <GlobalizationStrings>Коллекция, которая содержит GlobalizationStrings.</GlobalizationStrings>
     <NumberOfPass>Количество проходов, которые генератор отчетов делает при построении отчета.</NumberOfPass>
-    <ParametersDisplayMode>Режим отображения панели параметров: Панель - отображение параметров в панели во вьювере, Диалог - отображение параметров в диалоговом окне.</ParametersDisplayMode>
+    <ParametersDisplayMode>Режим отображения панели параметров: Панель — отображение параметров в панели во вьювере, Диалог — отображение параметров в диалоговом окне.</ParametersDisplayMode>
     <ParametersOrientation>Ориентация панели параметров во вьювере отчетов.</ParametersOrientation>
     <ParameterWidth>Определяет ширину параметра во вьювере в пикселях. Значение по умолчанию используется, если указано нулевое значение.</ParameterWidth>
     <PreviewMode>Режим просмотра отчета.</PreviewMode>
@@ -2039,14 +2046,14 @@
     <BackColor>Цвет фона.</BackColor>
     <DataColumn>Имя колонки, которая содержит RTF текст.</DataColumn>
     <DataUrl>Выражение для заполнения RTF текста компонента.</DataUrl>
-    <DetectUrls>Определение гиперссылок в форматированном тексте.</DetectUrls>
+    <DetectUrls>Определение гиперссылок в Rich тексте.</DetectUrls>
     <FullConvertExpression>Значение определяет, что необходимо полностью конвертировать выражение в формат RTF. Полное преобразование выражений замедляет построение отчета.</FullConvertExpression>
     <Margins>Границы текста (слева, справа, сверху, снизу).</Margins>
     <WordWrap>Перенос текста.</WordWrap>
     <Wysiwyg>Значение, которое определяет, что будет использоваться Wysiwyg режим отображения компонента.</Wysiwyg>
   </StiRichText>
   <StiRichTextBoxControl>
-    <Text>Текущий текст в поле форматированного текста.</Text>
+    <Text>Текущий текст в RichTextBox.</Text>
   </StiRichTextBoxControl>
   <StiRoundedRectanglePrimitive>
     <Round>Коэффициент скругления.</Round>

@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>Aplicar Geral</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>Defina o valor da propriedade Pode Quebrar (CanBreak) do componente como verdadeiro.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>Defina o valor da propriedade Pode Crescer (CanGrow) do recipiente como verdadeiro.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>A propriedade Aumentar a Altura (GrowToHeight) será definida como verdadeiro para todos os componentes do recipiente. Esta operação não garante uma correção 100% correta!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>A propriedade Aumentar a Altura (GrowToHeight) será definida como verdadeiro para todos os componentes indicados.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>Defina o valor da propriedade Qualidade do Texto (TextQuality) do componente como WYSIWYG.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>Alterar automaticamente a largura da coluna dependendo da largura dos componentes.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>O valor da propriedade Estilo do Componente (ComponentStyle) será limpo.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Permitir que as condições que desativam Enabled o alterem, para que ocultem o componente.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>Exclua o componente do relatório.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>Exclua a conexão do relatório.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>Exclua a relação do relatório.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>Defina a propriedade Imprimir na Página Anterior (PrintOnPreviousPage) da página como falso.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>Desative as propriedades do componente '{0}' que não são suportadas no EngineV2.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>Desative as propriedades do componente que não são suportadas no EngineV1.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>Remover os identificadores não utilizados das bandas e dos painéis. A aparência do relatório não será alterada.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>Defina a propriedade Reiniciar Número da Página (ResetPageNumber) da página como falso.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>Definir como 0 os tamanhos de borda negativos do estilo.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Altere o valor da propriedade de relatório 'Orientação dos Parâmetros' para 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>A propriedade Pode Quebrar (CanBreak) do recipiente está definida como falso</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>A propriedade Pode Crescer (CanGrow) do componente '{0}' está definida como falso. Alguns componentes aninhados têm a propriedade Pode Crescer definida como verdadeiro. Isso pode causar uma construção incorreta do relatório.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>A propriedade Pode Crescer (CanGrow) do recipiente está definida como falso</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>As propriedades Pode Crescer (CanGrow) de alguns componentes do recipiente '{0}' estão definidas como verdadeiro. Mas a propriedade Aumentar a Altura (GrowToHeight) não está definida como verdadeiro para todos os componentes. Ao construir o relatório, esses componentes podem ser alinhados com a margem inferior do recipiente.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>Os componentes podem ser mostrados incorretamente</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>A propriedade Pode Crescer (CanGrow) de alguns componentes do recipiente '{0}' está definida como verdadeiro, mas a propriedade Aumentar a Altura (GrowToHeight) não está definida como verdadeiro para todos os componentes. Ao construir o relatório, os componentes podem ficar com alturas diferentes e não ficarão alinhados com a borda inferior do recipiente. Na exportação em modo de tabela isso pode gerar linhas extras.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>A propriedade Pode Crescer (CanGrow) de alguns componentes da linha inferior do recipiente '{0}' está definida como verdadeiro, mas a propriedade Aumentar a Altura (GrowToHeight) não está definida como verdadeiro para todos os componentes dessa linha. Ao construir o relatório, os componentes da linha podem ficar com alturas diferentes e não ficarão alinhados com a borda inferior do recipiente. Na exportação em modo de tabela isso pode gerar linhas extras.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>Os componentes podem ficar com alturas diferentes</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>A propriedade Qualidade do Texto (TextQuality) está definida como Standard ou Typographic. A visualização do texto em diferentes modos de zoom e na impressão pode diferir devido a erros de arredondamento da biblioteca GDI+.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>O texto pode quebrar incorretamente</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>A propriedade Valor (Value) está especificada para séries do gráfico "{0}", mas o gráfico não tem a propriedade Fonte de Dados (DataSource) definida.</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>O estilo especificado para a página '{0}' não existe.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>O estilo especificado para o componente '{0}' não existe.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>O estilo especificado não existe</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>Uma condição do componente '{0}' desativa a propriedade Enabled, mas a condição não tem permissão para alterar Enabled, portanto o componente nunca é ocultado.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>Uma condição não pode ocultar o componente</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>O recipiente '{0}' foi encontrado no relatório onde o EngineV2 é usado. No EngineV2, o componente Panel é usado em vez do componente Container. O componente Panel tem mais capacidades em comparação com o Container.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>O recipiente no EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>O componente '{0}' tem o tipo StiContourText. O componente StiContourText é obsoleto e não é mais suportado, portanto não é recomendado usá-lo.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>O erro de compilação</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>Um aviso de compilação foi encontrado no relatório '{0}':</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>Um aviso de compilação</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>{0} bandas e painéis do relatório têm um identificador interno (Guid) salvo no modelo. O mecanismo de relatórios não precisa dele, mas por causa dele contêineres vazios permanecem no relatório gerado, que ocupa mais memória. Recomendamos remover esses identificadores se você não procura componentes por eles.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>Alguns contêineres têm um identificador não utilizado</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>A banda de dados '{0}' e a banda de dados filha '{1}' usam a mesma fonte de dados '{2}'. Para evitar um loop, a banda de dados filha não será mostrada.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>É possível um loop de dados</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>Há várias fontes de dados com o nome '{0}'.</StiDuplicatedName2CheckLong>
@@ -1623,7 +1630,7 @@
     <Indent>Recuo a partir do lado esquerdo da banda para o deslocamento dos níveis de dados.</Indent>
     <KeyDataColumn>Uma coluna que contém a chave dos dados.</KeyDataColumn>
     <MasterKeyDataColumn>Uma coluna que contém a chave mestre dos dados.</MasterKeyDataColumn>
-    <ParentValue>Uma coluna que contém o valor pai que identifica as linhas pai.</ParentValue>
+    <ParentValue>Um valor da chave mestre dos dados que identifica as linhas do nível superior. Pode ser uma expressão entre chaves.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>Visibilidade das linhas de grade principais.</Visible>

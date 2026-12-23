@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>Tillämpa allmänt</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>Ställ in värdet för egenskapen CanBreak av komponenten till true.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>Ställ in värdet för egenskapen CanGrow av behållaren till true.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>Egenskapen GrowToHeight ställs in på true för alla komponenter i behållaren. Denna operation garanterar inte en 100% korrekt fix!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>Egenskapen GrowToHeight ställs in på true för alla angivna komponenter.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>Ställ in värdet för egenskapen TextQuality för komponenten till WYSIWYG.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>Ändra automatiskt kolumnbredden beroende på komponenternas bredd.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>Värdet på egenskapen ComponentStyle kommer att rensas.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Tillåt villkoren som stänger av Enabled att ändra den, så att de döljer komponenten.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>Ta bort komponenten från rapporten.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>Ta bort anslutningen från rapporten.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>Ta bort relationen från rapporten.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>Ställ in egenskapen PrintOnPreviousPage för en sida till false.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>Inaktivera egenskaper för komponenten '{0}' som inte stöds i EngineV2.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>Inaktivera egenskaper hos den komponent som inte stöds i EngineV1.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>Ta bort de oanvända identifierarna för banden och panelerna. Rapportens utseende ändras inte.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>Ställ in egenskapen ResetPageNumber för en sida till false.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>Ställ in stilens negativa kantstorlekar på 0.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Växla värdet för rapportegenskapen 'Parameters Orientation' till 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>Egenskapen CanBreak för behållaren är false</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>Egenskapen CanGrow för komponenten '{0}' är inställd på false. Vissa kapslade komponenter har egenskapen CanGrow inställd på true. Detta kan leda till felaktig rapportrendering.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>Egenskapen CanGrow för behållaren är false</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>Egenskapen CanGrow för vissa komponenter i behållaren '{0}' är inställd på true. Men egenskapen GrowToHeight är inte inställd på true för alla komponenter. När en rapport renderas kan dessa komponenter justeras mot behållarens nedre marginal.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>Komponenter kan visas felaktigt</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>Egenskapen CanGrow för vissa komponenter i behållaren '{0}' är inställd på true, men egenskapen GrowToHeight är inte inställd på true för alla komponenter. När en rapport renderas kan komponenterna få olika höjd och blir då inte justerade mot behållarens nedre kant. Vid export i tabelläge kan detta ge extra rader.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>Egenskapen CanGrow för vissa komponenter i den nedre raden i behållaren '{0}' är inställd på true, men egenskapen GrowToHeight är inte inställd på true för alla komponenter i denna rad. När en rapport renderas kan komponenterna i raden få olika höjd och blir då inte justerade mot behållarens nedre kant. Vid export i tabelläge kan detta ge extra rader.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>Komponenter kan få olika höjd</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>Egenskapen TextQuality är inställd på Standard eller Typographic. Textförhandsgranskning i olika zoomlägen och vid utskrift kan variera på grund av avrundningsfel i GDI+-biblioteket.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>Texten kan radbrytas felaktigt</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>Egenskapen Value är angiven för serier från diagrammet "{0}" men diagrammet har inte egenskapen Data Source inställd.</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>Stilen som angetts för sidan "{0}" finns inte.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>Stilen som angetts för komponenten "{0}" finns inte.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>Den angivna stilen finns inte</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>Ett villkor för komponenten '{0}' stänger av egenskapen Enabled, men villkoret får inte ändra Enabled, så komponenten döljs aldrig.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>Ett villkor kan inte dölja komponenten</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>Behållaren '{0}' finns i rapporten där EngineV2 används. I EngineV2 används Panel-komponenten istället för Container-komponenten. Panel-komponenten har fler möjligheter jämfört med Container.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>Behållaren i EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>Komponenten "{0}" har typen StiContourText. StiContourText-komponenten är föråldrad och stöds inte längre, så det rekommenderas inte att använda den.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>Kompileringsfel</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>En kompileringsvarning har hittats i rapporten '{0}':</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>En kompileringsvarning</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>{0} band och paneler i rapporten har en intern identifierare (Guid) sparad i mallen. Rapportmotorn behöver den inte, men på grund av den blir tomma behållare kvar i den renderade rapporten, som då tar mer minne. Vi rekommenderar att du tar bort dessa identifierare om du inte söker efter komponenter med hjälp av dem.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>Vissa behållare har en oanvänd identifierare</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>Databandet '{0}' och underdatabandet '{1}' använder samma datakälla '{2}'. För att undvika loopning visas inte underdatabandet.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>Dataloopning är möjlig</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>Det finns flera datakällor med namnet '{0}'.</StiDuplicatedName2CheckLong>
@@ -1623,7 +1630,7 @@
     <Indent>Indrag från den vänstra sidan av bandet för förskjutning av datanivåer.</Indent>
     <KeyDataColumn>En kolumn som innehåller datanyckel.</KeyDataColumn>
     <MasterKeyDataColumn>En kolumn som innehåller datahuvudnyckel.</MasterKeyDataColumn>
-    <ParentValue>En kolumn som innehåller överordnat värde som identifierar överordnade rader.</ParentValue>
+    <ParentValue>Ett värde för datahuvudnyckeln som identifierar raderna på den översta nivån. Kan vara ett uttryck inom klammerparenteser.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>Synlighet för huvudrutnätslinjer.</Visible>

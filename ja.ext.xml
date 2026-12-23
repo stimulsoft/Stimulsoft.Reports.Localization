@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>一般的な適用</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>コンポーネントのCanBreakプロパティの値をtrueに設定します。</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>コンテナのCanGrowプロパティの値をtrueに設定します。</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>GrowToHeightプロパティは、コンテナ内のすべてのコンポーネントに対してtrueに設定されます。この操作では、100％の修正が保証されるわけではありません！</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>GrowToHeightプロパティは、指定されたすべてのコンポーネントに対してtrueに設定されます。</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>コンポーネントのTextQualityプロパティの値をWYSIWYGに設定します。</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>コンポーネントの幅に応じて列の幅を自動的に変更します。</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>ComponentStyleプロパティの値がクリアされます。</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Enabled をオフにする条件に Enabled の変更を許可し、コンポーネントを非表示にできるようにします。</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>コンポーネントをレポートから削除します。</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>レポートを接続から削除します。</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>レポートからリレーションを削除します。</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>ページのPrintOnPreviousPageプロパティをfalseに設定します。</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>EngineV2でサポートされていない '{0}'コンポーネントのプロパティを無効にします。</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>EngineV1でサポートされていないコンポーネントのプロパティを無効にします。</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>バンドとパネルの未使用の識別子を削除します。レポートの外観は変わりません。</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>ページのResetPageNumberプロパティをfalseに設定します。</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>スタイルの負の境界線サイズを 0 に設定します。</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>レポートプロパティ「Parameters Orientation」の値を「Vertical」に変更します。</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>コンテナのCanBreakプロパティがfalseに設定されている</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>'{0}'コンポーネントのCanGrowプロパティがfalseに設定されています。ネストされたコンポーネントの中には、CanGrowプロパティがtrueに設定されているものがあります。これにより、レポートのレンダリングが正しく行われないことがあります。</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>コンテナのCanGrowプロパティがfalseに設定されている</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>'{0}'コンテナの一部のコンポーネントのCanGrowプロパティがtrueに設定されています。しかし、GrowToHeightプロパティは、すべてのコンポーネントに対してtrueに設定されていません。レポートをレンダリングするとき、これらのコンポーネントはコンテナの下余白と揃えられます。</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>コンポーネントの表示が正しくない可能性があります。</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>'{0}'コンテナの一部のコンポーネントのCanGrowプロパティがtrueに設定されていますが、GrowToHeightプロパティはすべてのコンポーネントに対してtrueに設定されていません。レポートをレンダリングするとき、コンポーネントの高さが揃わず、コンテナの下端に揃えられない可能性があります。テーブルモードでのエクスポートでは、余分な行が生じることがあります。</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>'{0}'コンテナの最下行にある一部のコンポーネントのCanGrowプロパティがtrueに設定されていますが、GrowToHeightプロパティはこの行のすべてのコンポーネントに対してtrueに設定されていません。レポートをレンダリングするとき、この行のコンポーネントの高さが揃わず、コンテナの下端に揃えられない可能性があります。テーブルモードでのエクスポートでは、余分な行が生じることがあります。</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>コンポーネントの高さが揃わない可能性があります。</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>TextQualityプロパティがStandardまたはTypographicに設定されている場合。テキストプレビュー、異なるズームモード、およびGDI +ライブラリの丸め誤差のため印刷が異なる場合があります。</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>不正なテキストラップがある可能性があります</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>Valueプロパティは、チャート "{0}"からシリーズに指定されていますが、チャートにはデータソースプロパティが設定されていません。</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>'{0}'ページに指定されたスタイルが存在しません。</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>'{0}'コンポーネントに指定されたスタイルが存在しません。</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>指定されたスタイルは存在しません。</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>コンポーネント '{0}' の条件は Enabled プロパティをオフにしますが、この条件には Enabled の変更が許可されていないため、コンポーネントは非表示になりません。</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>条件によってコンポーネントを非表示にできません</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>'{0}'コンテナは、EngineV2が使用されているレポートにあります。 EngineV2では、Containerコンポーネントの代わりにPanelコンポーネントが使用されます。 Panelコンポーネントは、Containerと比較してより多くの機能を備えています。</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>EngineV2のコンテナ</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>'{0}'コンポーネントにはStiContourText型があります。 StiContourTextコンポーネントは廃止され、サポートされなくなりましたので、使用することはお勧めしません。</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>コンパイルエラー</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>'{0}' レポートでコンパイル警告が見つかりました:</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>コンパイル警告</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>レポートの {0} 個のバンドとパネルに、テンプレートに保存された内部識別子 (Guid) があります。レポートエンジンはこの識別子を必要としませんが、そのためにレンダリングされたレポートに空のコンテナが残り、レポートのメモリ使用量が増えます。この識別子でコンポーネントを検索していない場合は、削除することをお勧めします。</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>一部のコンテナに未使用の識別子があります</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>Data band '{0}' and child data band '{1}' use the same data source '{2}'. To avoid looping, the child data band will not be shown.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>Data looping is possible</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>'{0}'という名前のデータソースがいくつかあります。</StiDuplicatedName2CheckLong>
@@ -1633,7 +1640,7 @@
     <Indent>データレベルのオフセットのためにバンドの左側からインデント</Indent>
     <KeyDataColumn>データキーを含む列</KeyDataColumn>
     <MasterKeyDataColumn>データマスターキーを含む列</MasterKeyDataColumn>
-    <ParentValue>親行を識別する親値を含む列</ParentValue>
+    <ParentValue>最上位レベルの行を識別するデータマスターキーの値。波括弧で囲んだ式も指定できます。</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>主要なグリッド線の可視性</Visible>

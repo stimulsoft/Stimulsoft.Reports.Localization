@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>Aplicar General</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>Establezca el valor de la propiedad Permite Interrumpir (CanBreak) del componente en verdadero.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>Establezca el valor de la propiedad Puede Crecer (CanGrow) del contenedor en verdadero.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>La propiedad Aumentar la Altura (GrowToHeight) se establecerá en verdadero para todos los componentes del contenedor. ¡Esta operación no garantiza una corrección al 100%!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>La propiedad Aumentar la Altura (GrowToHeight) se establecerá en verdadero para todos los componentes indicados.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>Establezca el valor de la propiedad Calidad de Texto (TextQuality) del componente en WYSIWYG.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>Cambiar automáticamente el ancho de las columnas en función del ancho de los componentes.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>El valor de la propiedad Estilo del Componente (ComponentStyle) será borrado.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Permitir que las condiciones que desactivan Enabled lo cambien, para que oculten el componente.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>Elimine el componente del informe.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>Elimine la conexión del informe.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>Elimine la relación del informe.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>Establezca la propiedad Imprimir en la Página Anterior (PrintOnPreviousPage) de la página en falso.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>Desactive las propiedades del componente '{0}' que no son compatibles con el EngineV2.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>Desactive las propiedades del componente que no son compatibles con el EngineV1.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>Eliminar los identificadores sin usar de las bandas y los paneles. El aspecto del informe no cambiará.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>Establezca la propiedad Reiniciar Número de Página (ResetPageNumber) de la página en falso.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>Establecer en 0 los tamaños de borde negativos del estilo.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Cambie el valor de la propiedad 'Parámetros de Orientación' (Parameters Orientation) del informe a 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>La propiedad Permite Interrumpir (CanBreak) del contenedor está establecida en falso</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>La propiedad Puede Crecer (CanGrow) del componente '{0}' está establecida en falso. Algunos componentes anidados tienen la propiedad Puede Crecer establecida en verdadero. Esto puede causar una construcción incorrecta del informe.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>La propiedad Puede Crecer (CanGrow) del contenedor está establecida en falso</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>La propiedad Puede Crecer (CanGrow) de algunos componentes del contenedor '{0}' está establecida en verdadero, pero la propiedad Aumentar la Altura (GrowToHeight) no está establecida en verdadero para todos los componentes. Al construir el informe, estos componentes pueden alinearse con el margen inferior del contenedor.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>Los componentes pueden mostrarse incorrectamente</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>La propiedad Puede Crecer (CanGrow) de algunos componentes del contenedor '{0}' está establecida en verdadero, pero la propiedad Aumentar la Altura (GrowToHeight) no está establecida en verdadero para todos los componentes. Al construir el informe, los componentes pueden quedar con alturas diferentes y no estarán alineados con el borde inferior del contenedor. Al exportar en modo de tabla esto puede generar filas adicionales.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>La propiedad Puede Crecer (CanGrow) de algunos componentes de la fila inferior del contenedor '{0}' está establecida en verdadero, pero la propiedad Aumentar la Altura (GrowToHeight) no está establecida en verdadero para todos los componentes de esta fila. Al construir el informe, los componentes de la fila pueden quedar con alturas diferentes y no estarán alineados con el borde inferior del contenedor. Al exportar en modo de tabla esto puede generar filas adicionales.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>Los componentes pueden quedar con alturas diferentes</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>La propiedad Calidad de Texto (TextQuality) está establecida en Standard o Typographic. La vista previa del texto en distintos modos de zoom y al imprimir puede diferir debido a errores de redondeo de la biblioteca GDI+.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>El texto puede ajustarse incorrectamente</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>La propiedad Valor (Value) está especificada para las series del gráfico "{0}", pero el gráfico no tiene establecida la propiedad Fuente de Datos (DataSource).</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>El estilo especificado para la página '{0}' no existe.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>El estilo especificado para el componente '{0}' no existe.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>El estilo especificado no existe</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>Una condición del componente '{0}' desactiva la propiedad Enabled, pero la condición no tiene permiso para cambiar Enabled, por lo que el componente nunca se oculta.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>Una condición no puede ocultar el componente</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>Se encontró el contenedor '{0}' en un informe donde se utiliza el EngineV2. En el EngineV2 se utiliza el componente Panel en lugar del componente Container. El componente Panel tiene más capacidades en comparación con el Container.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>El contenedor en EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>El componente '{0}' es del tipo StiContourText. El componente StiContourText es obsoleto y ya no se admite, por lo que no se recomienda su uso.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>Error de compilación</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>Se encontró una advertencia de compilación en el informe '{0}':</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>Advertencia de compilación</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>{0} bandas y paneles del informe tienen un identificador interno (Guid) guardado en la plantilla. El motor de informes no lo necesita, pero por su causa quedan contenedores vacíos en el informe generado y este ocupa más memoria. Recomendamos eliminar estos identificadores si no busca componentes por ellos.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>Algunos contenedores tienen un identificador sin usar</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>La banda de datos '{0}' y la banda de datos hija '{1}' utilizan la misma fuente de datos '{2}'. Para evitar bucles, la banda de datos hija no se mostrará.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>Es posible un bucle de datos</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>Hay varias fuentes de datos con el nombre '{0}'.</StiDuplicatedName2CheckLong>
@@ -1623,7 +1630,7 @@
     <Indent>La sangría desde el lado izquierdo de la banda para el desplazamiento de los niveles de datos.</Indent>
     <KeyDataColumn>Una columna que contiene la clave de los datos.</KeyDataColumn>
     <MasterKeyDataColumn>Una columna que contiene la clave maestra de los datos.</MasterKeyDataColumn>
-    <ParentValue>Una columna que contiene el valor padre que identifica las filas padre.</ParentValue>
+    <ParentValue>Un valor de la clave maestra de los datos que identifica las filas del nivel superior. Puede ser una expresión entre llaves.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>La visibilidad de las líneas principales de la cuadrícula.</Visible>

@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>Appliquer format général</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>Définir la propriété Cassable du composant à oui.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>Définir la propriété Auto-extensible du conteneur à oui.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>La propriété Agrandir à la hauteur va être définie à oui pour tous les composants dans le conteneur. Cette opération ne garantit pas une correction à 100%!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>La propriété Agrandir à la hauteur va être définie à oui pour tous les composants indiqués.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>Définir la valeur de la propriété Qualité du texte du composant à WYSIWYG.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>Modifier automatiquement la largeur de la colonne en fonction de la largeur des composants.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>La valeur de la propriété Style de composant va être effacée.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Autoriser les conditions qui désactivent Enabled à le modifier, afin qu'elles masquent le composant.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>Supprimer le composant du rapport.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>Supprimer la connexion du rapport.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>Supprimer la relation du rapport.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>Définir la propriété Imprimer sur la page précédente à non.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>Désactiver les propriétés du composant '{0}' qui ne sont pas supportées par l'EngineV2.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>Désactiver les propriétés du composant qui ne sont pas supportées par l'EngineV1.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>Supprimer les identifiants inutilisés des bandes et des panneaux. L'apparence du rapport ne changera pas.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>Définir la propriété Réinitialiser le nombre de pages à non.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>Mettre à 0 les tailles de bordure négatives du style.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Basculer la valeur de la propriété du rapport 'Orientation des paramètres' sur 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>La propriété Cassable du conteneur est définie à non</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>La propriété Auto-extensible du composant '{0}' est définie à non. Certains composants imbriqués ont la propriété Auto-extensible définie à oui. Cela peut causer un rendu incorrect du rapport.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>La propriété Auto-extensible du conteneur est définie à non</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>Les propriétés Auto-extensible de certains composants du conteneur '{0}' sont définies à oui alors que la propriété Agrandir à la hauteur n’est pas définie à oui pour tous les composants. Pendant le rendu d'un rapport, ces composants pourraient être alignés avec la marge du bas du conteneur.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>Il est possible que certains composants soient mal affichés</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>La propriété Auto-extensible de certains composants du conteneur '{0}' est définie à oui alors que la propriété Agrandir à la hauteur n'est pas définie à oui pour tous les composants. Pendant le rendu d'un rapport, les composants pourraient avoir des hauteurs différentes et ne seraient pas alignés sur le bord inférieur du conteneur. Lors de l'export en mode tableau, cela peut produire des lignes supplémentaires.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>La propriété Auto-extensible de certains composants de la rangée inférieure du conteneur '{0}' est définie à oui alors que la propriété Agrandir à la hauteur n'est pas définie à oui pour tous les composants de cette rangée. Pendant le rendu d'un rapport, les composants de la rangée pourraient avoir des hauteurs différentes et ne seraient pas alignés sur le bord inférieur du conteneur. Lors de l'export en mode tableau, cela peut produire des lignes supplémentaires.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>Les composants pourraient avoir des hauteurs différentes</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>Quand la qualité du texte est définie à Standard ou Typographique, l'aperçu du texte dans différents modes de zoom et l'impression peuvent différer à cause des erreurs d'arrondi dans GDI+.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>Possibilité de retour à la ligne automatique du texte incorrect</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>La propriété Value est spécifiée pour les séries du graphique "{0}" mais le graphique n'a pas la propriété Data Source définie.</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>Le style spécifié pour la page '{0}' n'existe pas.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>Le style spécifié pour le composant '{0}' n'existe pas.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>Le style spécifié n'existe pas</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>Une condition du composant '{0}' désactive la propriété Enabled, mais la condition n'est pas autorisée à modifier Enabled, donc le composant n'est jamais masqué.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>Une condition ne peut pas masquer le composant</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>Le conteneur '{0}' a été trouvé dans le rapport alors que l'EngineV2 est utilisé. Dans l'EngineV2, le panneau est utilisé à la place du conteneur. Le panneau a plus de fonctionnalités que le conteneur.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>Conteneur dans l'EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>Le composant '{0}' est de type StiContourText. Le composant StiContourText est obsolète et n'est plus supporté, il est recommandé de ne plus l'utiliser.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>Erreur de compilation</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>Un avertissement de compilation est trouvé dans le rapport '{0}' :</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>Un avertissement de compilation</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>{0} bandes et panneaux du rapport ont un identifiant interne (Guid) enregistré dans le modèle. Le moteur de rapports n'en a pas besoin, mais à cause de lui des conteneurs vides restent dans le rapport généré, qui occupe alors plus de mémoire. Nous recommandons de supprimer ces identifiants si vous ne les utilisez pas pour rechercher des composants.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>Certains conteneurs ont un identifiant inutilisé</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>La bande de données '{0}' et la bande de données enfant '{1}' utilisent la même source de données '{2}'. Pour éviter une boucle, la bande de données enfant ne sera pas affichée.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>Une boucle de données est possible</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>Il y a plusieurs sources de données nommées '{0}'.</StiDuplicatedName2CheckLong>
@@ -1628,7 +1635,7 @@
     <Indent>Indentation à gauche pour décaler les données sur les niveaux.</Indent>
     <KeyDataColumn>Colonne contenant la clé de données.</KeyDataColumn>
     <MasterKeyDataColumn>Colonne contenant la clé de données maître.</MasterKeyDataColumn>
-    <ParentValue>Colonne contenant la valeur parent qui identifie la ligne parent.</ParentValue>
+    <ParentValue>Valeur de la clé de données maître qui identifie les lignes du niveau supérieur. Peut être une expression entre accolades.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>Visibilité des lignes majeures.</Visible>

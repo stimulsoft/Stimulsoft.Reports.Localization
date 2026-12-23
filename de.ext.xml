@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>Allgemein übernehmen</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>Den Wert der Eigenschaft 'Kann unterbrochen werden' der Komponente auf wahr setzen.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>Den Wert der Eigenschaft 'Kann wachsen' des Containers auf wahr setzen.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>Die Eigenschaft 'In die Höhe wachsen' wird für alle Komponenten im Container auf wahr gesetzt. Diese Operation garantiert keine 100%ige korrekte Darstellung!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>Die Eigenschaft 'In die Höhe wachsen' wird für alle angegebenen Komponenten auf wahr gesetzt.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>Die Text-Qualität einer Komponente auf WYSIWYG setzen.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>Automatische Änderung der Spalten-Breite, abhängig von der Breite der Komponenten.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>Der Wert der Komponenten-Eigenschaft wird zurückgesetzt.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Den Bedingungen, die Enabled ausschalten, erlauben, Enabled zu ändern, damit sie die Komponente ausblenden.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>Die Komponente aus dem Report löschen.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>Die Datenbankverbindung aus dem Report löschen.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>Beziehung im Report löschen.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>Die Eigenschaft 'Auf der vorherigen Seite drucken' auf falsch setzen.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>Diejenigen Eigenschaften der Komponente '{0}' deaktivieren, die nicht in der EngineV2 unterstützt werden.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>Diejenigen Eigenschaften der Komponente '{0}' deaktivieren, die nicht in der EngineV1 unterstützt werden.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>Die ungenutzten Bezeichner der Bänder und Panels entfernen. Das Aussehen des Berichts ändert sich nicht.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>Die Eigenschaft 'Seitennummer zurücksetzen' wird auf falsch gesetzt.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>Die negativen Rahmengrößen des Stils auf 0 setzen.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Wechseln Sie den Wert der Eigenschaft des Berichtes 'Orientierung-Parameter' auf 'Vertikal'.</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>Die Eigenschaft 'Kann unterbrochen werden' des Containers ist auf falsch gesetzt</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>Die Eigenschaft 'Kann wachsen' der Komponente '{0}' ist auf falsch gesetzt. Bei verschachtelten Komponenten ist die Eigenschaft 'Kann wachsen' auf wahr gesetzt. Dies kann zu einer fehlerhaften Ausführung des Reports führen.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>Die Eigenschaft 'Kann wachsen' des Containers ist auf falsch gesetzt</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>Die Eigenschaft 'Kann wachsen' einiger Komponenten des Containers '{0}' sind auf wahr gesetzt. Aber die Eigenschaft 'In die Höhe wachsen' ist nicht für alle Komponenten auf wahr gesetzt. Bei der Darstellung eines Reports könnten diese Komponenten mit dem unteren Seitenrand des Containers ausgerichtet werden.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>Möglicherweise werden Komponenten fehlerhaft angezeigt.</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>Die Eigenschaft 'Kann wachsen' einiger Komponenten des Containers '{0}' ist auf wahr gesetzt, aber die Eigenschaft 'In die Höhe wachsen' ist nicht für alle Komponenten auf wahr gesetzt. Bei der Darstellung eines Reports können die Komponenten unterschiedlich hoch werden und sind dann nicht am unteren Rand des Containers ausgerichtet. Beim Export im Tabellenmodus können dadurch zusätzliche Zeilen entstehen.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>Die Eigenschaft 'Kann wachsen' einiger Komponenten in der unteren Reihe des Containers '{0}' ist auf wahr gesetzt, aber die Eigenschaft 'In die Höhe wachsen' ist nicht für alle Komponenten dieser Reihe auf wahr gesetzt. Bei der Darstellung eines Reports können die Komponenten der Reihe unterschiedlich hoch werden und sind dann nicht am unteren Rand des Containers ausgerichtet. Beim Export im Tabellenmodus können dadurch zusätzliche Zeilen entstehen.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>Komponenten können unterschiedlich hoch werden</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>Wenn die Eigenschaft 'Textqualität' auf Standard oder Typografisch gesetzt ist: Die Textvorschau in verschiedenen Zoom-Modi und beim Drucken kann aufgrund von Rundungsfehlern der GDI+-Bibliothek abweichen.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>Möglicherweise gibt es einen fehlerhaften Textumbruch</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>Die Eigenschaft Wert ist für die Reihe aus dem Diagramm "{0}" angegeben, aber für das Diagramm ist die Eigenschaft der Datenquelle nicht eingestellt.</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>Der aufgeführte Stil für die Seite '{0}' existiert nicht.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>Der aufgeführte Stil existiert nicht für die Komponente '{0}'.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>Der aufgeführte Stil existiert nicht</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>Eine Bedingung der Komponente '{0}' schaltet die Eigenschaft Enabled aus, aber die Bedingung darf Enabled nicht ändern, daher wird die Komponente nie ausgeblendet.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>Eine Bedingung kann die Komponente nicht ausblenden</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>Der Container '{0}' wurde im Report benutzt, der die EngineV2 benutzt. In der EngineV2 wird die Panel-Komponente anstelle der Container-Komponente benutzt. Die Panel-Komponente bietet mehr Möglichkeiten im Vergleich zum Container.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>Container in EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>Die Komponente '{0}' hat den StiContourText-Typ. Die StiContourText-Komponente ist veraltet und wird nicht weiter unterstützt, deshalb wird nicht empfohlen, sie weiter zu benutzen.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>Umwandlungsfehler</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>Eine Kompilationswarnung wurde im Bericht '{0}' gefunden:</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>Eine Kompilationswarnung</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>{0} Bänder und Panels des Berichts haben einen internen Bezeichner (Guid), der in der Vorlage gespeichert ist. Die Berichts-Engine benötigt ihn nicht, aber seinetwegen bleiben im gerenderten Bericht leere Container erhalten, und der Bericht belegt mehr Speicher. Wir empfehlen, diese Bezeichner zu entfernen, sofern Sie nicht anhand von ihnen nach Komponenten suchen.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>Einige Container haben einen ungenutzten Bezeichner</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>Datenband '{0}' und untergeordnetes Datenband '{1}' verwenden die gleiche Datenquelle '{2}'. Um die Schleife zu vermeiden, wird das untergeordnete Datenband nicht angezeigt werden.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>Datenschleife ist möglich.</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>Die Datenquellen mit dem gleichen Namen '{0}' sind gefunden.</StiDuplicatedName2CheckLong>
@@ -1628,7 +1635,7 @@
     <Indent>Einzug von der linken Bandseite für den Abstand der Datenebenen.</Indent>
     <KeyDataColumn>Spalte, die den Datenschlüssel enthält.</KeyDataColumn>
     <MasterKeyDataColumn>Spalte die den Hauptschlüssel enthält.</MasterKeyDataColumn>
-    <ParentValue>Spalte, die den übergeordneten Wert enthält, der die übergeordneten Reihen bestimmt.</ParentValue>
+    <ParentValue>Wert des Hauptschlüssels, der die Reihen der obersten Ebene bestimmt. Kann ein Ausdruck in geschweiften Klammern sein.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>Sichtbarkeit der großen Gitterlinien.</Visible>

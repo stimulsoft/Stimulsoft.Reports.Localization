@@ -23,10 +23,11 @@
     <StiApplyGeneralTextFormatShort>일반적인 적용</StiApplyGeneralTextFormatShort>
     <StiCanBreakComponentInContainerActionLong>구성 요소 CanBreak 속성 값을 true로 설정합니다.</StiCanBreakComponentInContainerActionLong>
     <StiCanGrowComponentInContainerActionLong>컨테이너의 CanGrow 속성 값을 true로 설정합니다.</StiCanGrowComponentInContainerActionLong>
-    <StiCanGrowGrowToHeightComponentInContainerLong>GrowToHeight 속성은 컨테이너 내의 모든 구성 요소에 대해 true로 설정됩니다. 이 작업은 100 % 수정이 보장되는 것은 아닙니다!</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong>GrowToHeight 속성은 지정된 모든 구성 요소에 대해 true로 설정됩니다.</StiCanGrowGrowToHeightComponentInContainerLong>
     <StiCanGrowWordWrapTextAndWysiwygActionLong>구성 요소 TextQuality 속성 값을 WYSIWYG로 설정합니다.</StiCanGrowWordWrapTextAndWysiwygActionLong>
     <StiColumnsWidthGreaterContainerWidthActionLong>구성 요소의 폭에 따라 열 너비를 자동으로 변경합니다.</StiColumnsWidthGreaterContainerWidthActionLong>
     <StiComponentStyleIsNotFoundOnComponentActionLong>ComponentStyle 속성 값이 지워집니다.</StiComponentStyleIsNotFoundOnComponentActionLong>
+    <StiConditionEnabledIgnoredActionLong>Enabled를 끄는 조건이 Enabled를 변경할 수 있도록 허용하여 구성 요소를 숨기게 합니다.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>구성 요소를 보고서에서 제거합니다.</StiDeleteComponentActionLong>
     <StiDeleteConnectionActionLong>보고서를 연결에서 제거합니다.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>보고서에서 관계를 제거합니다.</StiDeleteDataRelationActionLong>
@@ -59,6 +60,7 @@
     <StiPrintOnPreviousPageLong>페이지의 PrintOnPreviousPage 속성을 false로 설정합니다.</StiPrintOnPreviousPageLong>
     <StiPropertiesOnlyEngineV1ActionLong>EngineV2에서 지원되지 않는 '{0}'구성 요소의 속성을 해제합니다.</StiPropertiesOnlyEngineV1ActionLong>
     <StiPropertiesOnlyEngineV2ActionLong>EngineV1에서 지원되지 않는 구성 요소의 속성을 해제합니다.</StiPropertiesOnlyEngineV2ActionLong>
+    <StiRemoveContainerGuidActionLong>밴드와 패널의 사용되지 않는 식별자를 제거합니다. 보고서의 모양은 변경되지 않습니다.</StiRemoveContainerGuidActionLong>
     <StiResetPageNumberActionLong>페이지의 ResetPageNumber 속성을 false로 설정합니다.</StiResetPageNumberActionLong>
     <StiStyleNegativeBorderSizeActionLong>스타일의 음수 테두리 크기를 0으로 설정합니다.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>'매개변수 Orientation' 보고서 속성의 값을 '세로'로 전환합니다.</StiSwitchToParametersVerticalOrientationAction>
@@ -75,8 +77,9 @@
     <StiCanBreakComponentInContainerCheckShort>컨테이너 CanBreak 속성이 false로 설정되어있는</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>'{0}'구성 요소의 CanGrow 속성이 false로 설정되어 있습니다. 중첩 된 구성 요소 중 일부는 CanGrow 속성이 true로 설정되어있는 것이 있습니다. 이렇게하면 보고서의 렌더링이 제대로 작동하지 않을 수 있습니다.</StiCanGrowComponentInContainerCheckLong>
     <StiCanGrowComponentInContainerCheckShort>컨테이너의 CanGrow 속성이 false로 설정되어있는</StiCanGrowComponentInContainerCheckShort>
-    <StiCanGrowGrowToHeightComponentInContainerLong>'{0}'컨테이너의 일부 구성 요소의 CanGrow 속성이 true로 설정되어 있습니다. 그러나 GrowToHeight 속성은 모든 구성 요소에 대해 true로 설정되어 있지 않습니다. 보고서를 렌더링 할 때 이러한 구성 요소는 컨테이너 아래 여백 정렬됩니다.</StiCanGrowGrowToHeightComponentInContainerLong>
-    <StiCanGrowGrowToHeightComponentInContainerShort>구성 요소의 표시가 정확하지 않을 수 있습니다.</StiCanGrowGrowToHeightComponentInContainerShort>
+    <StiCanGrowGrowToHeightComponentInContainerLong>'{0}' 컨테이너의 일부 구성 요소의 CanGrow 속성이 true로 설정되어 있지만 GrowToHeight 속성은 모든 구성 요소에 대해 true로 설정되어 있지 않습니다. 보고서를 렌더링할 때 구성 요소의 높이가 서로 달라져 컨테이너의 아래쪽 경계에 맞춰지지 않을 수 있습니다. 테이블 모드로 내보낼 때 불필요한 행이 생길 수 있습니다.</StiCanGrowGrowToHeightComponentInContainerLong>
+    <StiCanGrowGrowToHeightComponentInContainerLong2>'{0}' 컨테이너의 맨 아래 행에 있는 일부 구성 요소의 CanGrow 속성이 true로 설정되어 있지만 GrowToHeight 속성은 이 행의 모든 구성 요소에 대해 true로 설정되어 있지 않습니다. 보고서를 렌더링할 때 이 행의 구성 요소의 높이가 서로 달라져 컨테이너의 아래쪽 경계에 맞춰지지 않을 수 있습니다. 테이블 모드로 내보낼 때 불필요한 행이 생길 수 있습니다.</StiCanGrowGrowToHeightComponentInContainerLong2>
+    <StiCanGrowGrowToHeightComponentInContainerShort>구성 요소의 높이가 서로 다를 수 있습니다.</StiCanGrowGrowToHeightComponentInContainerShort>
     <StiCanGrowWordWrapTextAndWysiwygCheckLong>TextQuality 속성이 Standard 또는 Typographic로 설정되어있는 경우. 텍스트 미리 다른 줌 모드 및 GDI + 라이브러리의 반올림 오류에 대한 인쇄가 다를 수 있습니다.</StiCanGrowWordWrapTextAndWysiwygCheckLong>
     <StiCanGrowWordWrapTextAndWysiwygCheckShort>잘못된 텍스트 랩이있을 수 있습니다</StiCanGrowWordWrapTextAndWysiwygCheckShort>
     <StiChartSeriesValueCheckLong>Value 속성은 차트 "{0}"의 시리즈에 대해 지정되었지만 차트에 데이터 원본 속성 세트가 없습니다.</StiChartSeriesValueCheckLong>
@@ -95,6 +98,8 @@
     <StiComponentStyleIsNotFoundCheckAtPageLong>'{0}'페이지에 지정된 스타일이 존재하지 않습니다.</StiComponentStyleIsNotFoundCheckAtPageLong>
     <StiComponentStyleIsNotFoundCheckLong>'{0}'구성 요소에 지정된 스타일이 존재하지 않습니다.</StiComponentStyleIsNotFoundCheckLong>
     <StiComponentStyleIsNotFoundCheckShort>지정된 스타일은 존재하지 않습니다.</StiComponentStyleIsNotFoundCheckShort>
+    <StiConditionEnabledIgnoredCheckLong>구성 요소 '{0}'의 조건이 Enabled 속성을 끄지만 이 조건은 Enabled를 변경할 수 없으므로 구성 요소가 숨겨지지 않습니다.</StiConditionEnabledIgnoredCheckLong>
+    <StiConditionEnabledIgnoredCheckShort>조건이 구성 요소를 숨길 수 없습니다</StiConditionEnabledIgnoredCheckShort>
     <StiContainerInEngineV2CheckLong>'{0}'컨테이너는 EngineV2가 사용되는 보고서입니다. EngineV2는 Container 구성 요소 대신 Panel 구성 요소가 사용됩니다. Panel 구성 요소는 Container에 비해 더 많은 기능을 제공합니다.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>EngineV2 컨테이너</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>'{0}'구성 요소는 StiContourText 형이 있습니다. StiContourText 구성 요소는 폐지되어 더 이상 지원되지되었으므로 사용하는 것은 권장하지 않습니다.</StiContourTextObsoleteCheckLong>
@@ -277,6 +282,8 @@
     <StiCompilationErrorCheckShort>컴파일 오류</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>'{0}' 보고서에서 컴파일 경고가 발견되었습니다:</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>컴파일 경고</StiCompilationWarningCheckShort>
+    <StiContainerGuidCheckLong>보고서의 밴드와 패널 {0}개에 템플릿에 저장된 내부 식별자(Guid)가 있습니다. 보고서 엔진에는 이 식별자가 필요하지 않지만, 이로 인해 렌더링된 보고서에 빈 컨테이너가 남아 보고서가 더 많은 메모리를 사용합니다. 이 식별자로 구성 요소를 찾지 않는다면 제거하는 것이 좋습니다.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckShort>일부 컨테이너에 사용되지 않는 식별자가 있습니다</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>데이터 밴드 '{0}'과(와) 하위 데이터 밴드 '{1}'이 동일한 데이터 소스 '{2}'를 사용합니다. 루프를 방지하기 위해 하위 데이터 밴드는 표시되지 않습니다..</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>데이터 반복이 가능합니다.</StiDataSourceLoopingCheckShort>
     <StiDuplicatedName2CheckLong>'{0}'라는 데이터 소스가 몇 가지 있습니다.</StiDuplicatedName2CheckLong>
@@ -1628,7 +1635,7 @@
     <Indent>데이터 수준의 오프셋을 위해 밴드의 왼쪽에서 들여 쓰기</Indent>
     <KeyDataColumn>데이터 키를 포함하는 열</KeyDataColumn>
     <MasterKeyDataColumn>데이터 마스터 키를 포함하는 열</MasterKeyDataColumn>
-    <ParentValue>부모 행을 식별하는 부모 값을 포함하는 열</ParentValue>
+    <ParentValue>최상위 수준의 행을 식별하는 데이터 마스터 키의 값. 중괄호로 묶은 식도 지정할 수 있습니다.</ParentValue>
   </StiHierarchicalBand>
   <StiHorChartGridLines>
     <Visible>주요 그리드 선의 표시</Visible>
