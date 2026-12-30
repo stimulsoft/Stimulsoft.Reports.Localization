@@ -848,7 +848,7 @@
     <ProcessChartEvent>Возникает при получении ProcessChart.</ProcessChartEvent>
     <Rotation>Значение определяет угол поворота диаграммы.</Rotation>
     <Series>Список рядов.</Series>
-    <SeriesLabels>Заголовки рядов.</SeriesLabels>
+    <SeriesLabels>Подписи рядов.</SeriesLabels>
     <Strips>Настройки полос диаграммы.</Strips>
     <Style>Стиль диаграммы.</Style>
     <Table>Настройки таблицы диграммы.</Table>
@@ -905,7 +905,7 @@
     <EndValues>Конечные значения диаграммы.</EndValues>
     <Group />
     <HighValues>Максимальные значения диаграммы.</HighValues>
-    <Labels>Заголовки рядов.</Labels>
+    <Labels>Подписи рядов.</Labels>
     <Legend>Настройки легенды.</Legend>
     <LowValues>Минимальные значения диаграммы.</LowValues>
     <Series>Ряды диаграммы.</Series>
@@ -924,11 +924,11 @@
     <Visible>Видимость перемежающихся полос.</Visible>
   </StiChartInterlacing>
   <StiChartLabels>
-    <AutoRotate>Значение, которое включает/выключает режим автоповорота отрисовки заголовков рядов.</AutoRotate>
-    <Font>Шрифт, который будет использоваться для отрисовки заголовков рядов.</Font>
+    <AutoRotate>Значение, которое включает/выключает режим автоповорота отрисовки подписей рядов.</AutoRotate>
+    <Font>Шрифт, который будет использоваться для отрисовки подписей рядов.</Font>
     <ForeColor>Цвет отрисовки подписей.</ForeColor>
-    <Position>Позиция заголовков.</Position>
-    <Style>Стиль заголовков.</Style>
+    <Position>Позиция подписей.</Position>
+    <Style>Стиль подписей.</Style>
     <TextAfter>Текст, который будет показан после текста подписи.</TextAfter>
     <TextBefore>Текст, который будет показан перед текстом подписи.</TextBefore>
   </StiChartLabels>
@@ -952,7 +952,7 @@
     <ChartAreaShowShadow>Свойство определяет, будет ли отображаться тень области или нет.</ChartAreaShowShadow>
     <MarkerVisible>Свойство определяет, будет ли отображаться маркер или нет.</MarkerVisible>
     <SeriesBorderThickness>Свойство определяет толщину границы рядов.</SeriesBorderThickness>
-    <SeriesLabelsLineColor>Свойство определяет цвет, который будет использоваться для заголовков рядов.</SeriesLabelsLineColor>
+    <SeriesLabelsLineColor>Свойство определяет цвет линии подписей рядов.</SeriesLabelsLineColor>
     <SeriesLighting>Свойство определяет, будет ли отображаться подсветка круговой диаграммы или нет.</SeriesLighting>
     <SeriesShowBorder>Свойство определяет, будут ли отображаться границы рядов или нет.</SeriesShowBorder>
     <SeriesShowShadow>Свойство определяет, будет ли отображаться тень рядов или нет.</SeriesShowShadow>
@@ -1828,7 +1828,7 @@
     <ValueChangedEvent>Скрипт события ValueChanged.</ValueChangedEvent>
   </StiNumericUpDownControl>
   <StiOutsidePieLabels>
-    <LineLength>Длина линии между границами заголовков рядов и границей кольцевых рядов.</LineLength>
+    <LineLength>Длина линии между границами подписей рядов и границей кольцевых рядов.</LineLength>
   </StiOutsidePieLabels>
   <StiPadding>
     <Bottom>Значение задает отступ внутри элемента между нижней границей и его содержимым.</Bottom>
@@ -2108,10 +2108,10 @@
     <Marker>Настройки маркера.</Marker>
     <NewAutoSeriesEvent>Возникает, когда создаются новые авторяды.</NewAutoSeriesEvent>
     <PointAtCenter>Значение определяет, где разместить центр сегмента ряда.</PointAtCenter>
-    <SeriesLabels>Настройки заголовков рядов.</SeriesLabels>
+    <SeriesLabels>Настройки подписей рядов.</SeriesLabels>
     <ShowInLegend>Значение определяет, что ряды должны быть показаны в легенде.</ShowInLegend>
     <ShowNulls>Значение определяет, что необходимо показывать элемент ряда, если значение ряда равно null.</ShowNulls>
-    <ShowSeriesLabels>Режим вывода заголовка ряда.</ShowSeriesLabels>
+    <ShowSeriesLabels>Режим вывода подписей ряда.</ShowSeriesLabels>
     <ShowShadow>Значение определяет отрисовку тени.</ShowShadow>
     <ShowZeros>Значение определяет, что необходимо показывать элемент ряда, если значение ряда равно 0.</ShowZeros>
     <SortBy>Режим сортировки значений рядов.</SortBy>
@@ -2146,25 +2146,25 @@
   <StiSeriesLabels>
     <Angle>Угол поворота текста.</Angle>
     <Antialiasing>Значение, которое управляет режимом сглаженной отрисовки заголовка диаграммы.</Antialiasing>
-    <AutoRotate>Значение, которое включает/выключает режим автоповорота отрисовки заголовков рядов.</AutoRotate>
-    <BorderColor>Цвет границы заголовков рядов.</BorderColor>
-    <Brush>Кисть, которая будет использоваться для заливки заголовков рядов.</Brush>
+    <AutoRotate>Значение, которое включает/выключает режим автоповорота отрисовки подписей рядов.</AutoRotate>
+    <BorderColor>Цвет границы подписей рядов.</BorderColor>
+    <Brush>Кисть, которая будет использоваться для заливки подписей рядов.</Brush>
     <Conditions>Коллекция условий, которая будет использована для изменения поведения подписей рядов.</Conditions>
     <DrawBorder>Значение указывает, что данная граница будет рисоваться.</DrawBorder>
-    <Font>Шрифт, который будет использоваться для отрисовки заголовков рядов.</Font>
+    <Font>Шрифт, который будет использоваться для отрисовки подписей рядов.</Font>
     <Format>Строка форматирования, которая используется для форматирования значений рядов.</Format>
-    <LabelColor>Передний цвет заголовков рядов.</LabelColor>
+    <LabelColor>Цвет текста подписей рядов.</LabelColor>
     <LegendValueType>Какой тип информации будет показан в легенде.</LegendValueType>
     <LineColor>Цвет линии.</LineColor>
-    <LineLength>Длина линии между границами заголовков рядов и границей элемента ряда.</LineLength>
+    <LineLength>Длина линии между границами подписей рядов и границей элемента ряда.</LineLength>
     <MarkerAlignment>Выравнивание маркера, связанное с текстом подписей.</MarkerAlignment>
     <MarkerSize>Размер маркера.</MarkerSize>
     <MarkerVisible>Видимость маркера.</MarkerVisible>
-    <PreventIntersection>Значение определяет, необходимо ли избегать пересечения между границами заголовков рядов и границами рядов.</PreventIntersection>
+    <PreventIntersection>Значение определяет, необходимо ли избегать пересечения между границами подписей рядов и границами рядов.</PreventIntersection>
     <ShowInPercent>Значение определяет, что значения должны быть показаны как проценты.</ShowInPercent>
-    <ShowNulls>Значение определяет, что необходимо показывать заголовок ряда, если значение ряда равно null.</ShowNulls>
-    <ShowValue>Значение определяет, что значения из рядов будут показаны в заголовках рядов.</ShowValue>
-    <ShowZeros>Значение определяет, что необходимо показывать заголовок ряда, если значение ряда равно 0.</ShowZeros>
+    <ShowNulls>Значение определяет, что необходимо показывать подпись ряда, если значение ряда равно null.</ShowNulls>
+    <ShowValue>Значение определяет, что значения из рядов будут показаны в подписях рядов.</ShowValue>
+    <ShowZeros>Значение определяет, что необходимо показывать подпись ряда, если значение ряда равно 0.</ShowZeros>
     <Step>Значение определяет, с каким шагом подписи будут показаны.</Step>
     <TextAfter>Текст, который будет показан после текста подписи.</TextAfter>
     <TextAlignment>Выравнивание текста заголовков рядов.</TextAlignment>
@@ -2172,8 +2172,8 @@
     <UseSeriesColor>Значение указывает, что цвета рядов должны быть использованы.</UseSeriesColor>
     <ValueType>Какой тип информации будет отображаться на подписи.</ValueType>
     <ValueTypeSeparator>Строка, которая содержит разделитель для информационного значения.</ValueTypeSeparator>
-    <Visible>Видимость заголовка рядов.</Visible>
-    <Width>Фиксированная ширина заголовков рядов.</Width>
+    <Visible>Видимость подписей рядов.</Visible>
+    <Width>Фиксированная ширина подписей рядов.</Width>
     <WordWrap>Значение определяет, что слова будут переноситься при достижении заданной ширины.</WordWrap>
   </StiSeriesLabels>
   <StiSeriesTopN>
