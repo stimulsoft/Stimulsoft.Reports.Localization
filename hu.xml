@@ -253,6 +253,8 @@
     <Area>Terület</Area>
     <Axes>Tengelyek</Axes>
     <AxisReverse>Fordított</AxisReverse>
+    <AxisTitle>Tengelycím</AxisTitle>
+    <AxisTitles>Tengelycímek</AxisTitles>
     <AxisX>X tengely</AxisX>
     <AxisY>Y tengely</AxisY>
     <Bar>Sáv</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Feltételek</ChartConditionsCollectionForm>
     <ChartEditorForm>Diagram szerkesztő</ChartEditorForm>
     <ChartFiltersCollectionForm>Szűrők</ChartFiltersCollectionForm>
+    <ChartNoData>Jelölje ki a diagram adatait tartalmazó cellákat.</ChartNoData>
+    <ChartStockOrder>Árfolyamdiagram létrehozásához a következő sorrendbe rendezze az adatokat: legmagasabb ár, legalacsonyabb ár, záró ár. Ezek előtt szerepelhet a nyitó ár. Címkeként használjon dátumokat vagy részvényneveket.</ChartStockOrder>
+    <ChartTitle>Diagramcím</ChartTitle>
     <ChartType>Diagram típus</ChartType>
     <CheckBoxAutoRotation>Autó forgatás</CheckBoxAutoRotation>
     <ClusteredBar>Csoportosított sáv</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Állandó vonal</ConstantLine>
     <ConstantLinesEditorForm>Állandó vonal szerkesztő</ConstantLinesEditorForm>
     <DataColumns>Adat oszlop</DataColumns>
+    <DataLabels>Adatcímkék</DataLabels>
+    <Decrease>Csökkenés</Decrease>
     <Doughnut>Fánk</Doughnut>
     <Financial>Pénzügyi</Financial>
     <Flow>Folyam</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Négyzetek</Gantt>
     <GridInterlaced>Váltakozó</GridInterlaced>
     <GridLines>Rács vonal</GridLines>
+    <GridLinesMajorHorizontal>Vízszintes fővonalak</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Függőleges fővonalak</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Vízszintes segédvonalak</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Függőleges segédvonalak</GridLinesMinorVertical>
     <Heatmap>Hőtérkép</Heatmap>
     <Histogram>Hisztogram</Histogram>
+    <Increase>Növekedés</Increase>
     <LabelAlignment>Igazítás:</LabelAlignment>
     <LabelAlignmentHorizontal>Vízszintes:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Függőleges:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Kis osztások száma:</LabelMinorCount>
     <LabelOpenValueDataColumn>Nyitó érték adatoszlop:</LabelOpenValueDataColumn>
     <Labels>Cimke</Labels>
+    <LabelsAbove>Felül</LabelsAbove>
+    <LabelsBelow>Alul</LabelsBelow>
     <LabelsCenter>Középre</LabelsCenter>
     <LabelSeriesName>Sorozat név:</LabelSeriesName>
     <LabelsInside>Belső</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Hálózat</Network>
     <NoConditions>Nincsenek feltételek</NoConditions>
     <NoFilters>Nincsenek szűrők</NoFilters>
+    <PaletteColorful>Színes paletta {0}</PaletteColorful>
+    <PaletteMonochromatic>Egyszínű paletta {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Képi</Pictorial>
     <PictorialStacked>Képverem</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>&amp;lining</Outlining>
     <Paragraph>Bekezdés</Paragraph>
     <PromptOnReplace>Megerősítés kérése cserénél</PromptOnReplace>
+    <PromptReplaceQuestion>Kicseréli ezt az előfordulást?</PromptReplaceQuestion>
     <Replace>&amp;Cserél</Replace>
     <ReplaceAll>&amp;Mind cserél</ReplaceAll>
     <Replaced>Lecserélve: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Legyen másolat</CreateCopy>
     <DefaultWidth>Alapértelmezett szélesség</DefaultWidth>
     <DeleteCells>Cellák törlése</DeleteCells>
+    <DeleteEntireRowQuestion>Törli a teljes munkalapsort?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Munkalaposzlopok törlése</DeleteSheetColumns>
     <DeleteSheetRows>Munkalapsorok törlése</DeleteSheetRows>
     <HideAndUnhide>Elrejtés és felfedés</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Sorok elrejtése</HideRows>
     <HideSheet>Munkalap elrejtése</HideSheet>
     <InsertCells>Cellák beszúrása</InsertCells>
+    <InsertRow>Sor beszúrása</InsertRow>
     <InsertSheetColumns>Munkalaposzlopok beszúrása</InsertSheetColumns>
     <InsertSheetRows>Munkalapsorok beszúrása</InsertSheetRows>
     <LockCell>Cella zárolása</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A-Z</AToZ>
+    <AddSelectionToFilter>Az aktuális kijelölés hozzáadása a szűrőhöz</AddSelectionToFilter>
+    <After>Utána</After>
+    <AllDatesInPeriod>Az időszak összes dátuma</AllDatesInPeriod>
+    <AllLevels>Minden szint</AllLevels>
     <AutoFill>Automatikus kitöltés</AutoFill>
     <AutoSum>AutoSzum</AutoSum>
+    <Before>Előtte</Before>
+    <BeginsWith>Kezdete</BeginsWith>
     <ByColumns>Oszloponként</ByColumns>
     <ByRows>Soronként</ByRows>
     <CaseSensitive>Kis- és nagybetűk megkülönböztetése</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} cella található</CellsFound>
     <ClearAll>Az összes törlése</ClearAll>
     <ClearCommentsAndNotes>Megjegyzések és jegyzetek törlése</ClearCommentsAndNotes>
+    <ClearFilter>Szűrő törlése</ClearFilter>
     <ClearFormats>Formátumok törlése</ClearFormats>
     <ClearHyperlinks>Hivatkozások törlése</ClearHyperlinks>
+    <ColumnDifferences>Oszlopeltérések</ColumnDifferences>
+    <ConditionalFormats>Feltételes formátumok</ConditionalFormats>
     <ConditionalFormattingIcon>Feltételes formázás ikonja</ConditionalFormattingIcon>
     <Constants>Állandók</Constants>
+    <Contains>Tartalmazza</Contains>
     <ContinueWithCurrentSelection>Folytatás az aktuális kijelöléssel</ContinueWithCurrentSelection>
     <CopyLevel>Szint másolása</CopyLevel>
+    <CurrentArray>Aktuális tömb</CurrentArray>
+    <CurrentRegion>Aktuális terület</CurrentRegion>
+    <CustomAutoFilter>Egyéni autoszűrő</CustomAutoFilter>
     <CustomSort>Egyéni rendezés</CustomSort>
     <DataValidation>Adatérvényesítés</DataValidation>
     <DateUnit>Időegység</DateUnit>
     <DeleteLevel>Szint törlése</DeleteLevel>
+    <Dependents>Utódcellák</Dependents>
+    <DirectOnly>Csak a közvetlenek</DirectOnly>
+    <DoesNotBeginWith>Kezdete nem</DoesNotBeginWith>
+    <DoesNotContain>Nem tartalmazza</DoesNotContain>
+    <DoesNotEndWith>Vége nem</DoesNotEndWith>
+    <DoesNotEqual>Nem egyenlő</DoesNotEqual>
     <Editing>Szerkesztés</Editing>
+    <EndsWith>Vége</EndsWith>
+    <Equals>Egyenlő</Equals>
     <ExpandSelection>A kijelölés kibővítése</ExpandSelection>
+    <FilterByColor>Szűrés szín szerint</FilterByColor>
+    <FilterBySelectedCellColor>Szűrés a kijelölt cella színe szerint</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Szűrés a kijelölt cella betűszíne szerint</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Szűrés a kijelölt cella ikonja szerint</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Szűrés a kijelölt cella értéke szerint</FilterBySelectedCellValue>
+    <FilterCannotChange>Ez a művelet megváltoztatná a munkalap egyik szűrt tartományát. A végrehajtásához távolítsa el az autoszűrőket.</FilterCannotChange>
+    <FilterNoData>Ez nem alkalmazható a kijelölt tartományra. Jelöljön ki egyetlen cellát egy tartományban, és próbálja újra.</FilterNoData>
     <FindAll>Összes keresése</FindAll>
     <FindAndReplace>Keresés és csere</FindAndReplace>
     <FindAndSelect>Keresés és kijelölés</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Ugrás</GoTo>
     <GoToLabel>Ugrás:</GoToLabel>
     <GoToSpecial>Irányított kijelölés</GoToSpecial>
+    <GreaterThanOrEqualTo>Nagyobb vagy egyenlő</GreaterThanOrEqualTo>
     <Growth>Mértani</Growth>
     <LargestToSmallest>Legnagyobbtól a legkisebbig</LargestToSmallest>
+    <LastCell>Utolsó cella</LastCell>
+    <LessThanOrEqualTo>Kisebb vagy egyenlő</LessThanOrEqualTo>
+    <Logicals>Logikai értékek</Logicals>
     <LookIn>Miben:</LookIn>
     <MatchCase>Kis- és nagybetű egyezése</MatchCase>
     <MatchEntireCell>Teljes cellatartalom egyezése</MatchEntireCell>
     <MoreFunctions>További függvények</MoreFunctions>
+    <MultipleSelections>Ez a művelet többszörös kijelölésen nem hajtható végre.</MultipleSelections>
     <MyDataHasHeaders>Az adatok fejlécet tartalmaznak</MyDataHasHeaders>
     <NewestToOldest>Legújabbtól a legrégebbiig</NewestToOldest>
     <NoCellFill>Nincs cellakitöltés</NoCellFill>
     <NoCellIcon>Nincs cellaikon</NoCellIcon>
+    <NoCellsFound>Nem találhatók cellák.</NoCellsFound>
     <NotFound>Nem találtuk, amit keresett.</NotFound>
     <Notes>Jegyzetek</Notes>
+    <Numbers>Számok</Numbers>
     <OldestToNewest>Legrégebbitől a legújabbig</OldestToNewest>
     <OnBottom>Alul</OnBottom>
     <OnTop>Felül</OnTop>
+    <PasteAreaSize>Az adatok ide nem illeszthetők be, mert a másolási és a beillesztési terület mérete eltér. Jelöljön ki egyetlen cellát a beillesztési területen vagy egy azonos méretű területet, és próbálja meg újra a beillesztést.</PasteAreaSize>
+    <Precedents>Elődcellák</Precedents>
+    <PutSelectedCellColorOnTop>A kijelölt cellaszín felülre helyezése</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>A kijelölt betűszín felülre helyezése</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>A kijelölt formázási ikon felülre helyezése</PutSelectedFormattingIconOnTop>
     <Reapply>Újbóli alkalmazás</Reapply>
     <Reference>Hivatkozás:</Reference>
     <ReferenceNotValid>A hivatkozás érvénytelen.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Az összes cseréje</ReplaceAll>
     <Replacements>Kész. {0} cserét végeztünk.</Replacements>
     <Row>Sor</Row>
+    <RowDifferences>Soreltérések</RowDifferences>
+    <Same>Azonosak</Same>
     <Search>Keresés:</Search>
+    <SelectAllSearchResults>(Az összes keresési találat kijelölése)</SelectAllSearchResults>
     <SelectObjects>Objektumok kijelölése</SelectObjects>
     <SelectionPane>Kijelölés panel</SelectionPane>
     <Series>Sorozat</Series>
     <SeriesIn>Sorozat helye</SeriesIn>
     <Sheet>Munkalap</Sheet>
+    <ShowRowsWhere>Azon sorok megjelenítése, ahol</ShowRowsWhere>
     <SmallestToLargest>Legkisebbtől a legnagyobbig</SmallestToLargest>
     <SortAndFilter>Rendezés és szűrés</SortAndFilter>
+    <SortByColor>Rendezés szín szerint</SortByColor>
     <SortLeftToRight>Rendezés balról jobbra</SortLeftToRight>
     <SortMergedCells>Ehhez az összes egyesített cellának azonos méretűnek kell lennie.</SortMergedCells>
     <SortOn>Rendezés alapja</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>A kijelölés mellett adatok találhatók. Mivel ezeket nem jelölte ki, nem lesznek rendezve.</SortWarningText>
     <StepValue>Lépésköz:</StepValue>
     <StopValue>Végérték:</StopValue>
+    <TextFilters>Szövegszűrők</TextFilters>
+    <Top10>Toplista</Top10>
+    <Top10AutoFilter>Toplista autoszűrő</Top10AutoFilter>
+    <VisibleCellsOnly>Csak a látható cellák</VisibleCellsOnly>
     <Weekday>Hétköznap</Weekday>
     <WhatDoYouWantToDo>Mit szeretne tenni?</WhatDoYouWantToDo>
+    <WildcardSeries>A * karakter tetszőleges karaktersorozatot helyettesít</WildcardSeries>
+    <WildcardSingle>A ? karakter egyetlen tetszőleges karaktert helyettesít</WildcardSingle>
     <Within>Hatókör:</Within>
     <Workbook>Munkafüzet</Workbook>
     <ZToA>Z-A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Függvény beszúrása</title>
     <TooFewArguments>Túl kevés argumentumot adott meg ehhez a függvényhez.</TooFewArguments>
     <TooManyArguments>Túl sok argumentumot adott meg ehhez a függvényhez.</TooManyArguments>
+    <WrongFormula>Probléma van ezzel a képlettel.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Minden csoport összezárva. Az Összezárva kifejezés értéke {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Új elemek</NewItems>
     <NewReportDescription>Mi történik az adatszótárral új jelentés létrehozásakor.</NewReportDescription>
     <NugetPackages>NuGet-csomagok</NugetPackages>
+    <RecentItems>Legutóbbi elemek</RecentItems>
+    <RecentItemsDescription>Legutóbb használt jelentések, kapcsolatok, betűtípusok, színek, hivatkozások, fájlok és keresések</RecentItemsDescription>
     <ReportCache>Jelentések gyorsítótára</ReportCache>
     <ReportCacheDescription>Lemezre mentett, elkészült jelentésoldalak.</ReportCacheDescription>
     <RequestChangesDescription>Megkérdezi, mi változott, valahányszor egy jelentést a felhőbe ment.</RequestChangesDescription>
     <SamplePage>Mintaoldal. Az adat sáv Unit Price cellája van kijelölve.</SamplePage>
+    <SavedSignatures>Mentett aláírások</SavedSignatures>
+    <SavedSignaturesDescription>Az aláírás-szerkesztőben mentett aláírások</SavedSignaturesDescription>
     <SaveReportEvery>Jelentés mentése:</SaveReportEvery>
     <ScaleMode>Skálázás</ScaleMode>
     <ScriptSecurityDescription>A biztonságos mód korlátozza, hogy a jelentés szkriptje mihez férhet hozzá ezen a számítógépen.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Indítás és új elemek</StartAndNewItems>
     <StartScreen>Inditó képernyő</StartScreen>
     <Storage>Tárhely</Storage>
+    <StorageClearNote>A(z) „{0}” azonnal érvénybe lép. A(z) „{1}” nem vonja vissza.</StorageClearNote>
     <StorageNote>A(z) „{0}” azonnal eltávolítja a fájlokat. A(z) „{1}” nem hozza vissza őket.</StorageNote>
     <StorageTotal>a tervező által ezen a számítógépen tárolva</StorageTotal>
     <Theme>Téma</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Átlátszóság</Transparency>
     <Width>Szélesség:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Helyettesítő szöveg</AltText>
+    <BringForward>Előrébb hozás</BringForward>
+    <ChangePicture>Kép cseréje</ChangePicture>
+    <DistributeHorizontally>Vízszintes elosztás</DistributeHorizontally>
+    <DistributeVertically>Függőleges elosztás</DistributeVertically>
+    <DontMoveOrSize>Nincs áthelyezés és átméretezés a cellákkal</DontMoveOrSize>
+    <FromClipboard>Vágólapról</FromClipboard>
+    <FromFile>Fájlból</FromFile>
+    <InsertPicture>Kép beszúrása</InsertPicture>
+    <LockAspectRatio>Képarány rögzítése</LockAspectRatio>
+    <MoveAndSize>Áthelyezés és átméretezés a cellákkal</MoveAndSize>
+    <MoveButDontSize>Áthelyezés a cellákkal, átméretezés nélkül</MoveButDontSize>
+    <NotValid>Hiba történt a fájl importálása közben.</NotValid>
+    <OriginalSize>Eredeti méret</OriginalSize>
+    <PicturesHint>Szúrjon be képeket a számítógépéről.</PicturesHint>
+    <PlaceInCell>Elhelyezés a cellában</PlaceInCell>
+    <PlaceOverCells>Elhelyezés a cellák fölött</PlaceOverCells>
+    <ResetPictureAndSize>Kép és méret visszaállítása</ResetPictureAndSize>
+    <Rotate>Forgatás</Rotate>
+    <RotateLeft>Forgatás balra 90°-kal</RotateLeft>
+    <RotateRight>Forgatás jobbra 90°-kal</RotateRight>
+    <SaveAsPicture>Mentés képként</SaveAsPicture>
+    <ScaleHeight>Magasság méretezése</ScaleHeight>
+    <ScaleWidth>Szélesség méretezése</ScaleWidth>
+    <SendBackward>Hátrébb küldés</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Minden mező használatban van</AllFieldsInUse>
     <ColumnGrandTotals>Végösszegek az oszlopokban</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>A szövegből a Ctrl+Tab billentyűvel léphet ki.</TabHint>
     <title>Rich Text szerkesztő</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Növekvő (A-Z)</AscendingAZ>
+    <Caption>Felirat</Caption>
+    <DescendingZA>Csökkenő (Z-A)</DescendingZA>
+    <DisplayHeader>Fejléc megjelenítése</DisplayHeader>
+    <FormulaName>Képletekben használandó név:</FormulaName>
+    <HideNoData>Adatok nélküli elemek elrejtése</HideNoData>
+    <IndicateNoData>Adatok nélküli elemek vizuális jelölése</IndicateNoData>
+    <InsertSlicer>Szeletelő beszúrása</InsertSlicer>
+    <InsertSlicers>Szeletelők beszúrása</InsertSlicers>
+    <InsertSlicersHint>Válassza ki az oszlopokat, amelyek alapján szűrni szeretné a táblázatot.</InsertSlicersHint>
+    <ItemSorting>Elemek rendezése és szűrése</ItemSorting>
+    <MultiSelect>Többszörös kijelölés</MultiSelect>
+    <NameExists>Ez a szeletelőnév már használatban van. Adjon meg egyedi nevet.</NameExists>
+    <NameNotValid>A szeletelő neve érvénytelen.</NameNotValid>
+    <NoDataLast>Adatok nélküli elemek megjelenítése a végén</NoDataLast>
+    <OutOfDate>Elavult</OutOfDate>
+    <RemoveSlicer>„{0}” eltávolítása</RemoveSlicer>
+    <Slicer>Szeletelő</Slicer>
+    <SlicerCaption>Szeletelő felirata</SlicerCaption>
+    <SlicerSettings>Szeletelő beállításai</SlicerSettings>
+    <SlicerStyles>Szeletelőstílusok</SlicerStyles>
+    <SourceName>Forrás neve:</SourceName>
+    <StyleDark>Sötét szeletelőstílus {0}</StyleDark>
+    <StyleLight>Világos szeletelőstílus {0}</StyleLight>
+    <StyleOther>Egyéb szeletelőstílus {0}</StyleOther>
+    <UseCustomLists>Egyéni listák használata rendezéskor</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Stílus hozzáadása</Add>
     <AddCollectionName>Gyüjteménynév hozzáadás</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Oldal</SummaryRunningByPage>
     <SummaryRunningByReport>Jelentés</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Első összegcella</FirstTotalCell>
+    <WholeTable>Teljes táblázat</WholeTable>
+    <FirstRowStripe>Első sorsáv</FirstRowStripe>
+    <SetAsDefault>Beállítás alapértelmezettként</SetAsDefault>
+    <ModifyTableStyle>Táblázatstílus módosítása</ModifyTableStyle>
+    <TableElement>Táblázatelem</TableElement>
+    <SetAsDefaultStyle>Beállítás a dokumentum alapértelmezett táblázatstílusaként</SetAsDefaultStyle>
+    <TableStyleNumber>Táblázatstílus {0}</TableStyleNumber>
+    <FirstHeaderCell>Első fejléccella</FirstHeaderCell>
+    <LastTotalCell>Utolsó összegcella</LastTotalCell>
+    <SecondColumnStripe>Második oszlopsáv</SecondColumnStripe>
+    <StripeSize>Sáv mérete</StripeSize>
+    <FirstColumnStripe>Első oszlopsáv</FirstColumnStripe>
+    <ElementFormatting>Elem formázása</ElementFormatting>
+    <LastHeaderCell>Utolsó fejléccella</LastHeaderCell>
+    <SecondRowStripe>Második sorsáv</SecondRowStripe>
+    <NewTableStyle>Új táblázatstílus</NewTableStyle>
+    <WrongReference>Probléma van ezzel a képlettel. Nem létező táblázatra vagy oszlopra hivatkozik.</WrongReference>
+    <WhereIsData>Hol találhatók a táblázat adatai?</WhereIsData>
+    <Variance>Variancia</Variance>
+    <TotalRow>Összegsor</TotalRow>
+    <TableRowsBelow>Táblázatsorok alá</TableRowsBelow>
+    <TableRowsAbove>Táblázatsorok fölé</TableRowsAbove>
+    <TableRows>Táblázatsorok</TableRows>
+    <TableRow>Táblázatsor</TableRow>
+    <TableName>Táblázat neve</TableName>
+    <TableHint>Hozzon létre táblázatot az összetartozó adatok rendszerezéséhez és elemzéséhez. A táblázatok megkönnyítik a munkalapon lévő adatok rendezését, szűrését és formázását.</TableHint>
+    <TableDesign>Táblázattervezés</TableDesign>
+    <TableColumnsRight>Táblázatoszlopok jobbra</TableColumnsRight>
+    <TableColumnsLeft>Táblázatoszlopok balra</TableColumnsLeft>
+    <TableColumns>Táblázatoszlopok</TableColumns>
+    <TableColumnData>Táblázatoszlop adatai</TableColumnData>
+    <StyleOptions>Táblázatstílus beállításai</StyleOptions>
+    <StandardDeviation>Szórás</StandardDeviation>
+    <SelectNewRange>Jelölje ki a táblázat új adattartományát</SelectNewRange>
+    <ResizeTable>Táblázat átméretezése</ResizeTable>
+    <ResizeHint>A fejléceknek ugyanabban a sorban kell maradniuk, és a táblázat új tartományának átfedésben kell lennie az eredetivel.</ResizeHint>
+    <RemoveDuplicates>Ismétlődések eltávolítása</RemoveDuplicates>
+    <NoRoom>Nincs elég hely a munkalapon ehhez a táblázathoz.</NoRoom>
+    <NoDuplicates>Nem találhatók ismétlődő értékek.</NoDuplicates>
+    <NameNotValid>Ez a táblázatnév érvénytelen. A névnek betűvel vagy aláhúzásjellel kell kezdődnie, nem tartalmazhat szóközt, nem hasonlíthat cellahivatkozásra, és nem lehet azonos egy másik táblázat nevével.</NameNotValid>
+    <MyTableHasHeaders>A táblázat fejlécet tartalmaz</MyTableHasHeaders>
+    <LastColumn>Utolsó oszlop</LastColumn>
+    <InsertTableRowsBelow>Táblázatsorok beszúrása alá</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Táblázatsorok beszúrása fölé</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Táblázatoszlopok beszúrása jobbra</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Táblázatoszlopok beszúrása balra</InsertTableColumnsLeft>
+    <HeaderRow>Fejlécsor</HeaderRow>
+    <FormatAsTableHint>Alakítson át egy cellatartományt saját stílusú táblázattá.</FormatAsTableHint>
+    <FormatAsTable>Formázás táblázatként</FormatAsTable>
+    <FirstColumn>Első oszlop</FirstColumn>
+    <FilterButton>Szűrőgomb</FilterButton>
+    <EntireTableColumn>Teljes táblázatoszlop</EntireTableColumn>
+    <EntireSheetRow>Teljes munkalapsor</EntireSheetRow>
+    <DuplicatesRemoved>A program {0} ismétlődő értéket talált és távolított el; {1} egyedi érték maradt. Ezek a számok az üres cellákat, szóközöket stb. is tartalmazhatják.</DuplicatesRemoved>
+    <DuplicatesHint>Az ismétlődő értékek törléséhez jelöljön ki egy vagy több olyan oszlopot, amely ismétlődéseket tartalmaz.</DuplicatesHint>
+    <DeleteTableRows>Táblázatsorok törlése</DeleteTableRows>
+    <DeleteTableColumns>Táblázatoszlopok törlése</DeleteTableColumns>
+    <CreateTable>Táblázat létrehozása</CreateTable>
+    <ConvertToRange>Átalakítás tartománnyá</ConvertToRange>
+    <ConvertQuestion>Átalakítja a táblázatot normál tartománnyá?</ConvertQuestion>
+    <CannotResize>Ez a tartomány nem használható, mert nem illeszkedik a meglévő táblázathoz. A táblázat fejléceinek ugyanabban a sorban kell maradniuk, a táblázatnak legalább egy adatsort kell tartalmaznia, és az új tartománynak átfedésben kell lennie a meglévő táblázattal.</CannotResize>
+    <CannotOverlap>Egy táblázat nem lehet átfedésben egy másik táblázattal.</CannotOverlap>
+    <CannotMoveCells>Ez a művelet nem hajtható végre, mert áthelyezné a munkalapon lévő táblázat celláit.</CannotMoveCells>
+    <BandedRows>Sávos sorok</BandedRows>
+    <BandedColumns>Sávos oszlopok</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Diagram varázsló</ChartWizardForm>
     <CodeEditorForm>Kódszerkesztő</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Eszköztárak</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Térkép cseréje</ChangeMap>
+    <ColorEachRegion>Minden régió színezése</ColorEachRegion>
+    <GroupLegendHint>Csoportösszegek</GroupLegendHint>
+    <GroupLegendShadesHint>Csoportösszegek. Egy csoporton belül a sötétebb árnyalat magasabb értéket jelent.</GroupLegendShadesHint>
+    <GroupsCount>{0} csoport</GroupsCount>
+    <IndividualMapsOnly>Csak egyedi térképekhez</IndividualMapsOnly>
+    <KeyValuesMatchHint>A kulcsértékeknek pontosan egyezniük kell a térkép kulcsaival, például: {0}.</KeyValuesMatchHint>
     <LinkDataForm>Adat hivatkozása</LinkDataForm>
     <MapEditorForm>Térkép szerkesztő</MapEditorForm>
+    <MapTypeGroupDescription>Az azonos csoportba tartozó régiók közös színt és közös összeget kapnak.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>A régiók árnyalása a legalacsonyabb értéktől a legmagasabbig terjed.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>A régiók csoportokba kerülnek, majd az egyes csoportokon belül érték szerint kapnak árnyalatot.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Minden régió külön objektum, saját értékkel.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Minden adatsorból egy pont lesz a térképen. A koordinátákat tizedes fokban kell megadni, például 55.676 és 12.568.</OnlineCoordinatesHint>
+    <PointsCount>{0} pont</PointsCount>
+    <RegionNames>Régiónevek</RegionNames>
+    <RegionsCount>{0} régió</RegionsCount>
+    <ShowValues>Értékek megjelenítése</ShowValues>
+    <WithValuesCount>{0} értékkel</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Ábécé</Alphabets>
@@ -3525,6 +3741,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <SchedulerCantRunItSelf>Az ütemező nem futtathatja önmagát!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Az előfizetése több fejlesztői helyet használ, mint amennyit tartalmaz. Bővítse csomagját {0} előtt, hogy megszakítás nélkül dolgozhasson tovább.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Az előfizetése több fejlesztői helyet használ, mint amennyit tartalmaz. A folytatáshoz bővítse csomagját. Az ablak bezárásával az alkalmazás is bezárul.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>A kiszolgáló jelenleg nem érhető el. Ellenőrizze a kapcsolatot, és próbálja meg később.</ServerIsNotAvailableNow>
     <SessionTimeOut>Munkamenet időtúllépés</SessionTimeOut>
     <SnapshotAlreadyProcessed>A jelentés pillanatkép már fel lett dolgozva!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>A megadott elem nem "{0}"!</SpecifiedItemIsNot>
@@ -4892,6 +5109,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <CastToColumnType>Átalakítás az oszlop típusára</CastToColumnType>
     <Categories>Kategóriák</Categories>
     <Category>Kategória</Category>
+    <CategoryAxis>Kategóriatengely</CategoryAxis>
     <CategoryConnections>Kapcsolatok</CategoryConnections>
     <CellAlignment>Cellaelhelyezés</CellAlignment>
     <CellBackColor>Cella háttérszín</CellBackColor>
@@ -4903,6 +5121,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <CellWidth>Cella szélesség</CellWidth>
     <Center>Közép</Center>
     <CenterPoint>Középpont</CenterPoint>
+    <ChartArea>Diagramterület</ChartArea>
     <ChartAreaBorderColor>Szegély szín</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Grafikonterület szegélyvastagsága</ChartAreaBorderThickness>
     <ChartAreaBrush>Terület ecset</ChartAreaBrush>
@@ -4942,6 +5161,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Colors>Színek</Colors>
     <ColorScaleCondition>Színskála kondíciók</ColorScaleCondition>
     <ColorScaleType>Színskála típus</ColorScaleType>
+    <ColorScheme>Színséma</ColorScheme>
     <Column>Oszlop</Column>
     <ColumnCount>Oszlopok száma</ColumnCount>
     <ColumnDirection>Oszlop irány</ColumnDirection>
@@ -4995,6 +5215,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <DataColumns>Adat oszlop</DataColumns>
     <DataField>Adat Mező</DataField>
     <DataForeground>Adat előtér</DataForeground>
+    <DataRange>Adattartomány</DataRange>
     <DataRelation>Adat reláció</DataRelation>
     <DataRows>Adat sor</DataRows>
     <DataSource>Adatforrás</DataSource>
@@ -5025,6 +5246,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Direction>Rendezés</Direction>
     <Disabled>Tiltva</Disabled>
     <DisplayNameType>Megjelenési névtípus</DisplayNameType>
+    <DisplayUnit>Megjelenítési egység</DisplayUnit>
     <DisplayValue>Megjelenített érték</DisplayValue>
     <Distance>Távolság</Distance>
     <DistanceBetweenTabs>Térköz tabok között</DistanceBetweenTabs>
@@ -5056,6 +5278,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <EmptyBorderBrush>Üres szegély ecset</EmptyBorderBrush>
     <EmptyBorderWidth>Üres szegély szélesség</EmptyBorderWidth>
     <EmptyBrush>Üres ecset</EmptyBrush>
+    <EmptyCells>Üres cellák</EmptyCells>
     <EmptyValue>Üres érték</EmptyValue>
     <Enabled>Engedélyezve</Enabled>
     <EnableLog>Loggolás bekapcsol</EnableLog>
@@ -5076,6 +5299,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <ExcelSheet>Excel munkalap</ExcelSheet>
     <ExcelValue>Excel érték</ExcelValue>
     <Expand>Kinyit</Expand>
+    <Explosion>Körcikk kiemelése</Explosion>
     <Exponential>Exponenciális</Exponential>
     <ExportAsImage>Exportálás képként</ExportAsImage>
     <ExportSettings>Exportálási beállítások</ExportSettings>
@@ -5149,6 +5373,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Function>Funkció</Function>
     <Functions>Funkciók</Functions>
     <GapAfterLastColumn>Térköz az utolsó oszlop után</GapAfterLastColumn>
+    <GapWidth>Térköz szélessége</GapWidth>
     <GisSettings>Gis beállítások</GisSettings>
     <GlobalizationStrings>Honosítás szövegek</GlobalizationStrings>
     <GlobalizedName>Honosított név</GlobalizedName>
@@ -5156,6 +5381,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <GridColor>Táblázat szín</GridColor>
     <GridColumns>Rács oszlopok</GridColumns>
     <GridLineColor>Rács vonal színe</GridLineColor>
+    <GridLines>Rácsvonalak</GridLines>
     <GridLinesHor>Vízszintes rács vonal</GridLinesHor>
     <GridLinesHorColor>Rácsvonal vízszintes szín</GridLinesHorColor>
     <GridLinesHorRight>Jobb oldali vízszintes rácsvonalak</GridLinesHorRight>
@@ -5199,6 +5425,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <High>Magas</High>
     <HighlightCondition>Kiemelés feltétele</HighlightCondition>
     <HighValues>Magas értékek</HighValues>
+    <HoleSize>Lyuk mérete</HoleSize>
     <HorAlignment>Vízszintes igazítás</HorAlignment>
     <HorSpacing>Vízszintes térköz</HorSpacing>
     <HotBackColor>Forró háttérszín</HotBackColor>
@@ -5264,6 +5491,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <InterlacingVert>Függőleges interlacing</InterlacingVert>
     <InterlacingVertBrush>Átlapoló függőleges ecset</InterlacingVertBrush>
     <Interpolation>Interpoláció</Interpolation>
+    <InvertIfNegative>Inverz, ha negatív</InvertIfNegative>
     <IsReversed>Fordított</IsReversed>
     <Italic>Dőlt</Italic>
     <Item>Elem</Item>
@@ -5288,11 +5516,18 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <KeyMeters>Kulcsok</KeyMeters>
     <Keys>Kulcsok</Keys>
     <Label>Címke</Label>
+    <LabelBackColor>Címke háttérszíne</LabelBackColor>
+    <LabelBorderColor>Címke keretszíne</LabelBorderColor>
     <LabelColor>Címke szín</LabelColor>
+    <LabelFont>Címke betűtípusa</LabelFont>
     <LabelForeground>Címke előtér</LabelForeground>
+    <LabelFormat>Címke formátuma</LabelFormat>
+    <LabelInterval>Címkék intervalluma</LabelInterval>
+    <LabelPosition>Címke pozíciója</LabelPosition>
     <LabelRotationMode>Címke forgatási mód</LabelRotationMode>
     <Labels>Címkék</Labels>
     <LabelsColor>Címkék színe</LabelsColor>
+    <LabelSeparator>Címke elválasztója</LabelSeparator>
     <LabelShadowForeground>Címke árnyék előtér</LabelShadowForeground>
     <LabelsOffset>Címkék eltolása</LabelsOffset>
     <Language>Nyelv</Language>
@@ -5354,6 +5589,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Low>kicsi</Low>
     <LowValues>Alacsony értékek</LowValues>
     <MajorInterval>Jelentős intervallum</MajorInterval>
+    <MajorUnit>Fő egység</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Ázsia</MapAsia>
     <MapCustom>Egyéni</MapCustom>
@@ -5372,6 +5608,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <MarkerAlignment>Jelölő igazítás</MarkerAlignment>
     <MarkerAngle>Jelölés szöge</MarkerAngle>
     <MarkerBorder>Jelölő határ</MarkerBorder>
+    <MarkerBorderColor>Jelölő keretszíne</MarkerBorderColor>
     <MarkerBrush>Jelölő kitöltés</MarkerBrush>
     <MarkerColor>Jelölő szín</MarkerColor>
     <MarkerSize>Jelölő méret</MarkerSize>
@@ -5404,6 +5641,8 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <MinorInterval>Kicsi intervallum</MinorInterval>
     <MinorLength>Minor hossz</MinorLength>
     <MinorStyle>Minor stílus</MinorStyle>
+    <MinorTicks>Segédosztások</MinorTicks>
+    <MinorUnit>Segédegység</MinorUnit>
     <MinorVisible>Minor látszik</MinorVisible>
     <MinRowsInColumn>Min sor az oszlopban</MinRowsInColumn>
     <MinSize>Min méret</MinSize>
@@ -5470,7 +5709,9 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Outline>Körvonal</Outline>
     <OutlineColor>Körvonal színe</OutlineColor>
     <OutlineSize>Körvonal mérete</OutlineSize>
+    <Overlap>Sorozatok átfedése</Overlap>
     <OverlappedColor>Átfedett szín</OverlappedColor>
+    <Overlay>Átfedés a diagrammal</Overlay>
     <Padding>Belső margók</Padding>
     <PageHeight>Oldal magasság</PageHeight>
     <PageNumbers>Oldal szám</PageNumbers>
@@ -5497,12 +5738,16 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <PathData>Útvonal adat</PathData>
     <PathSchema>Útvonal séma</PathSchema>
     <Pattern>Minta</Pattern>
+    <PatternColor>Mintázat színe</PatternColor>
     <PDFPreview>PDF előnézet</PDFPreview>
     <PixelSnapping>Képponthoz igazítás</PixelSnapping>
     <Placeholder>Helykitöltő</Placeholder>
     <Placement>Elhelyezés</Placement>
     <PlaceOnToolbox>Helye az eszköztáron</PlaceOnToolbox>
     <Platform>Platform</Platform>
+    <PlotArea>Rajzterület</PlotArea>
+    <PlotVisibleOnly>Csak a látható cellák ábrázolása</PlotVisibleOnly>
+    <Point>Pont</Point>
     <PointAtCenter>Pont középen</PointAtCenter>
     <Position>Pozició</Position>
     <Positive>Pozitív</Positive>
@@ -5614,6 +5859,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <ScriptTimeout>Szkript időkorlát</ScriptTimeout>
     <ScrollTime>Görgetési idő</ScrollTime>
     <Second>Második</Second>
+    <SecondaryAxis>Másodlagos tengely</SecondaryAxis>
     <Seconds>Másodperc</Seconds>
     <SegmentCount>Szegmensek száma</SegmentCount>
     <SegmentIndex>Szegmens indexe</SegmentIndex>
@@ -5669,6 +5915,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <ShowBehind>Megjelenítés hátul</ShowBehind>
     <ShowBlanks>Üresek megjelenítése</ShowBlanks>
     <ShowBubble>Buborék megjelenítés</ShowBubble>
+    <ShowCategory>Kategória megjelenítése</ShowCategory>
     <ShowDialog>Megjelenítés párbeszédként</ShowDialog>
     <ShowEdgeValues>Határ érték megjelenít</ShowEdgeValues>
     <ShowHyperlink>Hiperhivatkozás megjelenítése</ShowHyperlink>
@@ -5692,6 +5939,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <ShowScrollBar>Scroll Bar mutatása</ShowScrollBar>
     <ShowSelectAll>Összes kiválasztás megjelenítése</ShowSelectAll>
     <ShowSeriesLabels>Széria címkét megmutat</ShowSeriesLabels>
+    <ShowSeriesName>Sorozatnév megjelenítése</ShowSeriesName>
     <ShowShadow>Árnyék megjelenik</ShowShadow>
     <ShowTotal>Összesítés megjelenik</ShowTotal>
     <ShowTotalSummary>Teljes összegzés megjelenítése</ShowTotalSummary>
@@ -5862,8 +6110,11 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <TransparentColor>Átlátszó szín</TransparentColor>
     <TrendLine>Trend vonal</TrendLine>
     <TrendLineColor>Szín</TrendLineColor>
+    <TrendLineName>Trendvonal neve</TrendLineName>
     <TrendLines>Trendvonalak</TrendLines>
     <TrendLineShowShadow>Árnyék mutatása</TrendLineShowShadow>
+    <TrendLineStyle>Trendvonal stílusa</TrendLineStyle>
+    <TrendLineWidth>Trendvonal szélessége</TrendLineWidth>
     <TrimExcessData>Felesleges adatok levágása</TrimExcessData>
     <Trimming>Vágás</Trimming>
     <Type>Típus</Type>
@@ -5893,6 +6144,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <UseValuesFromTheSpecifiedRange>Értékek használata a megadott tartományból</UseValuesFromTheSpecifiedRange>
     <Validation>Ellenőrzés</Validation>
     <Value>Érték</Value>
+    <ValueAxis>Értéktengely</ValueAxis>
     <ValueClose>Záró érték</ValueClose>
     <ValueDataColumn>Érték oszlop</ValueDataColumn>
     <ValueDataColumnClose>Záró adatoszlop érték</ValueDataColumnClose>
@@ -6447,6 +6699,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <CheckQuery>Lekérdezés ellenőrzése</CheckQuery>
     <CheckWithStimulAI>Ellenőrzés a Stimul AI segítségével</CheckWithStimulAI>
     <ClickToPreview>Kattintson az előnézethez</ClickToPreview>
+    <Connecting>Kapcsolódás...</Connecting>
     <ConnectionStringExampleWithAI>Kapcsolati karakterlánc minta a Stimul AI segítségével</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Kapcsolati karakterlánc tesztelése</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Írjon le egy feladatot, vagy tegyen fel egy kérdést</DescribeTaskOrAskQuestion>
@@ -6454,12 +6707,18 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <FixWithAI>Javítás a Stimul AI segítségével</FixWithAI>
     <GenerateNewQuery>Új lekérdezés generálása</GenerateNewQuery>
     <HidePreview>Előnézet elrejtése</HidePreview>
+    <Listening>Figyelés...</Listening>
+    <MicrophoneNotAvailable>A mikrofon nem érhető el.</MicrophoneNotAvailable>
     <OpenInDesigner>Megnyitás a tervezőben</OpenInDesigner>
     <OptimizeQuery>Lekérdezés optimalizálása</OptimizeQuery>
     <QueryWithStimulAI>Lekérdezés a Stimul AI segítségével</QueryWithStimulAI>
+    <SpeechNotRecognized>A beszédet nem sikerült felismerni.</SpeechNotRecognized>
+    <StopVoiceInput>Hangbevitel leállítása</StopVoiceInput>
+    <Transcribing>Átírás...</Transcribing>
     <Translate>Fordítás a Stimul AI segítségével</Translate>
     <Try>Kipróbálás a Stimul AI segítségével</Try>
     <TryConvertScriptToBlockly>Próbálja meg az előző {0} szkriptet {1} szkriptté alakítani.</TryConvertScriptToBlockly>
+    <VoiceInput>Hangbevitel</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>A jelenlegi oszlop száma (1-től kezdődik).</Column>
@@ -6633,6 +6892,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <BlankForm>Üres űrlap</BlankForm>
     <BlankReport>Üres jelentés</BlankReport>
     <BlankScreen>Üres képernyő</BlankScreen>
+    <BlankSpreadsheet>Üres táblázat</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Vissza</ButtonBack>
     <ButtonCancel>Mégsem</ButtonCancel>
     <ButtonFinish>&amp;Befejez</ButtonFinish>

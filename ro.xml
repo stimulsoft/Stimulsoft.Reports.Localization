@@ -255,6 +255,8 @@
     <Area>Arie</Area>
     <Axes>Axe</Axes>
     <AxisReverse>Invers</AxisReverse>
+    <AxisTitle>Titlu axă</AxisTitle>
+    <AxisTitles>Titluri axe</AxisTitles>
     <AxisX>Axa X</AxisX>
     <AxisY>Axa Y</AxisY>
     <Bar>Bare</Bar>
@@ -264,6 +266,9 @@
     <ChartConditionsCollectionForm>Condiții</ChartConditionsCollectionForm>
     <ChartEditorForm>Editor Grafic</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtre</ChartFiltersCollectionForm>
+    <ChartNoData>Selectați celulele cu datele pentru grafic.</ChartNoData>
+    <ChartStockOrder>Pentru a crea un grafic bursier, aranjați datele în această ordine: preț maxim, preț minim, preț de închidere. Prețul de deschidere poate fi plasat înaintea lor. Utilizați ca etichete date calendaristice sau nume de acțiuni.</ChartStockOrder>
+    <ChartTitle>Titlu grafic</ChartTitle>
     <ChartType>Tipul graficului</ChartType>
     <CheckBoxAutoRotation>Rotire automată</CheckBoxAutoRotation>
     <ClusteredBar>Bare condensate</ClusteredBar>
@@ -273,6 +278,8 @@
     <ConstantLine>Linie constantă</ConstantLine>
     <ConstantLinesEditorForm>Editor linii constante</ConstantLinesEditorForm>
     <DataColumns>Coloane de date</DataColumns>
+    <DataLabels>Etichete de date</DataLabels>
+    <Decrease>Scădere</Decrease>
     <Doughnut>Tor</Doughnut>
     <Financial>Financiar</Financial>
     <Flow>Flux</Flow>
@@ -287,8 +294,13 @@
     <Gantt>Punte</Gantt>
     <GridInterlaced>Încrucișate</GridInterlaced>
     <GridLines>Linii în grilă</GridLines>
+    <GridLinesMajorHorizontal>Majore orizontale</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Majore verticale</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Minore orizontale</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Minore verticale</GridLinesMinorVertical>
     <Heatmap>Hartă termografică</Heatmap>
     <Histogram>Histogramă</Histogram>
+    <Increase>Creștere</Increase>
     <LabelAlignment>Aliniere:</LabelAlignment>
     <LabelAlignmentHorizontal>Orizontală:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Verticală:</LabelAlignmentVertical>
@@ -303,6 +315,8 @@
     <LabelMinorCount>Total elemente minore:</LabelMinorCount>
     <LabelOpenValueDataColumn>Coloană Valoare Deschidere:</LabelOpenValueDataColumn>
     <Labels>Etichete</Labels>
+    <LabelsAbove>Deasupra</LabelsAbove>
+    <LabelsBelow>Dedesubt</LabelsBelow>
     <LabelsCenter>Centru</LabelsCenter>
     <LabelSeriesName>Nume serie:</LabelSeriesName>
     <LabelsInside>Interior</LabelsInside>
@@ -342,6 +356,8 @@
     <Network>Rețea</Network>
     <NoConditions>Fără condiții</NoConditions>
     <NoFilters>Fără filtre</NoFilters>
+    <PaletteColorful>Paletă colorată {0}</PaletteColorful>
+    <PaletteMonochromatic>Paletă monocromatică {0}</PaletteMonochromatic>
     <Pareto>Diagramă Pareto</Pareto>
     <Pictorial>Pictural</Pictorial>
     <PictorialStacked>Pictorial Stivuit</PictorialStacked>
@@ -1095,6 +1111,7 @@
     <Outlining>Linii generale</Outlining>
     <Paragraph>Paragraf</Paragraph>
     <PromptOnReplace>Cere confirmare la înlocuire</PromptOnReplace>
+    <PromptReplaceQuestion>Înlocuiți această apariție?</PromptReplaceQuestion>
     <Replace>Înlocuiește</Replace>
     <ReplaceAll>Înlocuiește tot</ReplaceAll>
     <Replaced>Înlocuit: {0}</Replaced>
@@ -1473,6 +1490,7 @@
     <CreateCopy>Se creează o copie</CreateCopy>
     <DefaultWidth>Lățime implicită</DefaultWidth>
     <DeleteCells>Ștergere celule</DeleteCells>
+    <DeleteEntireRowQuestion>Doriți să ștergeți întregul rând al foii?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Ștergere coloane din foaie</DeleteSheetColumns>
     <DeleteSheetRows>Ștergere rânduri din foaie</DeleteSheetRows>
     <HideAndUnhide>Ascundere și reafișare</HideAndUnhide>
@@ -1480,6 +1498,7 @@
     <HideRows>Ascundere rânduri</HideRows>
     <HideSheet>Ascundere foaie</HideSheet>
     <InsertCells>Inserare celule</InsertCells>
+    <InsertRow>Inserare rând</InsertRow>
     <InsertSheetColumns>Inserare coloane în foaie</InsertSheetColumns>
     <InsertSheetRows>Inserare rânduri în foaie</InsertSheetRows>
     <LockCell>Blocare celulă</LockCell>
@@ -1986,8 +2005,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>De la A la Z</AToZ>
+    <AddSelectionToFilter>Adăugare selecție curentă la filtru</AddSelectionToFilter>
+    <After>După</After>
+    <AllDatesInPeriod>Toate datele din perioadă</AllDatesInPeriod>
+    <AllLevels>Toate nivelurile</AllLevels>
     <AutoFill>Umplere automată</AutoFill>
     <AutoSum>Însumare automată</AutoSum>
+    <Before>Înainte de</Before>
+    <BeginsWith>Începe cu</BeginsWith>
     <ByColumns>Pe coloane</ByColumns>
     <ByRows>Pe rânduri</ByRows>
     <CaseSensitive>Sensibil la litere mari și mici</CaseSensitive>
@@ -1996,18 +2021,40 @@
     <CellsFound>Celule găsite: {0}</CellsFound>
     <ClearAll>Golire totală</ClearAll>
     <ClearCommentsAndNotes>Golire comentarii și note</ClearCommentsAndNotes>
+    <ClearFilter>Golire filtru</ClearFilter>
     <ClearFormats>Golire formate</ClearFormats>
     <ClearHyperlinks>Golire hyperlinkuri</ClearHyperlinks>
+    <ColumnDifferences>Diferențe pe coloane</ColumnDifferences>
+    <ConditionalFormats>Formatări condiționate</ConditionalFormats>
     <ConditionalFormattingIcon>Pictogramă formatare condiționată</ConditionalFormattingIcon>
     <Constants>Constante</Constants>
+    <Contains>Conține</Contains>
     <ContinueWithCurrentSelection>Continuare cu selecția curentă</ContinueWithCurrentSelection>
     <CopyLevel>Copiere nivel</CopyLevel>
+    <CurrentArray>Matricea curentă</CurrentArray>
+    <CurrentRegion>Regiunea curentă</CurrentRegion>
+    <CustomAutoFilter>Filtrare automată personalizată</CustomAutoFilter>
     <CustomSort>Sortare personalizată</CustomSort>
     <DataValidation>Validare date</DataValidation>
     <DateUnit>Unitate dată</DateUnit>
     <DeleteLevel>Ștergere nivel</DeleteLevel>
+    <Dependents>Dependențe</Dependents>
+    <DirectOnly>Doar directe</DirectOnly>
+    <DoesNotBeginWith>Nu începe cu</DoesNotBeginWith>
+    <DoesNotContain>Nu conține</DoesNotContain>
+    <DoesNotEndWith>Nu se termină cu</DoesNotEndWith>
+    <DoesNotEqual>Nu este egal cu</DoesNotEqual>
     <Editing>Editare</Editing>
+    <EndsWith>Se termină cu</EndsWith>
+    <Equals>Este egal cu</Equals>
     <ExpandSelection>Extinderea selecției</ExpandSelection>
+    <FilterByColor>Filtrare după culoare</FilterByColor>
+    <FilterBySelectedCellColor>Filtrare după culoarea celulei selectate</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrare după culoarea fontului celulei selectate</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrare după pictograma celulei selectate</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrare după valoarea celulei selectate</FilterBySelectedCellValue>
+    <FilterCannotChange>Această acțiune ar modifica o zonă filtrată din foaia de lucru. Pentru a o finaliza, eliminați filtrările automate.</FilterCannotChange>
+    <FilterNoData>Această acțiune nu se poate aplica zonei selectate. Selectați o singură celulă dintr-o zonă și încercați din nou.</FilterNoData>
     <FindAll>Găsire totală</FindAll>
     <FindAndReplace>Găsire și înlocuire</FindAndReplace>
     <FindAndSelect>Găsire și selectare</FindAndSelect>
@@ -2015,21 +2062,33 @@
     <GoTo>Salt la</GoTo>
     <GoToLabel>Salt la:</GoToLabel>
     <GoToSpecial>Salt la special</GoToSpecial>
+    <GreaterThanOrEqualTo>Mai mare sau egal cu</GreaterThanOrEqualTo>
     <Growth>Creștere</Growth>
     <LargestToSmallest>De la cel mai mare la cel mai mic</LargestToSmallest>
+    <LastCell>Ultima celulă</LastCell>
+    <LessThanOrEqualTo>Mai mic sau egal cu</LessThanOrEqualTo>
+    <Logicals>Valori logice</Logicals>
     <LookIn>Privire în:</LookIn>
     <MatchCase>Potrivire litere mari și mici</MatchCase>
     <MatchEntireCell>Potrivire cu întregul conținut al celulei</MatchEntireCell>
     <MoreFunctions>Mai multe funcții</MoreFunctions>
+    <MultipleSelections>Această acțiune nu se poate efectua pe selecții multiple.</MultipleSelections>
     <MyDataHasHeaders>Datele mele au anteturi</MyDataHasHeaders>
     <NewestToOldest>De la cel mai nou la cel mai vechi</NewestToOldest>
     <NoCellFill>Fără umplere celulă</NoCellFill>
     <NoCellIcon>Fără pictogramă celulă</NoCellIcon>
+    <NoCellsFound>Nu s-au găsit celule.</NoCellsFound>
     <NotFound>Nu am găsit ceea ce căutați.</NotFound>
     <Notes>Note</Notes>
+    <Numbers>Numere</Numbers>
     <OldestToNewest>De la cel mai vechi la cel mai nou</OldestToNewest>
     <OnBottom>Jos</OnBottom>
     <OnTop>Sus</OnTop>
+    <PasteAreaSize>Datele nu se pot lipi aici, deoarece zona de copiere și zona de lipire nu au aceeași dimensiune. Selectați o singură celulă din zona de lipire sau o zonă de aceeași dimensiune și încercați să lipiți din nou.</PasteAreaSize>
+    <Precedents>Precedente</Precedents>
+    <PutSelectedCellColorOnTop>Plasare sus a culorii celulei selectate</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Plasare sus a culorii fontului selectat</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Plasare sus a pictogramei de formatare selectate</PutSelectedFormattingIconOnTop>
     <Reapply>Reaplicare</Reapply>
     <Reference>Referință:</Reference>
     <ReferenceNotValid>Referința nu este validă.</ReferenceNotValid>
@@ -2037,14 +2096,19 @@
     <ReplaceAll>Înlocuire totală</ReplaceAll>
     <Replacements>Gata. Am efectuat {0} înlocuiri.</Replacements>
     <Row>Rând</Row>
+    <RowDifferences>Diferențe pe rânduri</RowDifferences>
+    <Same>La fel</Same>
     <Search>Căutare:</Search>
+    <SelectAllSearchResults>(Selectare toate rezultatele căutării)</SelectAllSearchResults>
     <SelectObjects>Selectare obiecte</SelectObjects>
     <SelectionPane>Panou de selecție</SelectionPane>
     <Series>Serie</Series>
     <SeriesIn>Serie în</SeriesIn>
     <Sheet>Foaie</Sheet>
+    <ShowRowsWhere>Afișare rânduri în care</ShowRowsWhere>
     <SmallestToLargest>De la cel mai mic la cel mai mare</SmallestToLargest>
     <SortAndFilter>Sortare și filtrare</SortAndFilter>
+    <SortByColor>Sortare după culoare</SortByColor>
     <SortLeftToRight>Sortare de la stânga la dreapta</SortLeftToRight>
     <SortMergedCells>Pentru aceasta, toate celulele îmbinate trebuie să aibă aceeași dimensiune.</SortMergedCells>
     <SortOn>Sortare după</SortOn>
@@ -2054,8 +2118,14 @@
     <SortWarningText>Există date lângă selecție. Deoarece nu ați selectat aceste date, ele nu vor fi sortate.</SortWarningText>
     <StepValue>Valoare pas:</StepValue>
     <StopValue>Valoare de oprire:</StopValue>
+    <TextFilters>Filtre text</TextFilters>
+    <Top10>Primele 10</Top10>
+    <Top10AutoFilter>Filtrare automată: primele 10</Top10AutoFilter>
+    <VisibleCellsOnly>Doar celulele vizibile</VisibleCellsOnly>
     <Weekday>Zi lucrătoare</Weekday>
     <WhatDoYouWantToDo>Ce doriți să faceți?</WhatDoYouWantToDo>
+    <WildcardSeries>Caracterul * înlocuiește orice serie de caractere</WildcardSeries>
+    <WildcardSingle>Caracterul ? înlocuiește un singur caracter oarecare</WildcardSingle>
     <Within>În:</Within>
     <Workbook>Registru de lucru</Workbook>
     <ZToA>De la Z la A</ZToA>
@@ -2208,6 +2278,7 @@
     <title>Inserare funcție</title>
     <TooFewArguments>Ați introdus prea puține argumente pentru această funcție.</TooFewArguments>
     <TooManyArguments>Ați introdus prea multe argumente pentru această funcție.</TooManyArguments>
+    <WrongFormula>Există o problemă cu această formulă.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Toate grupurile sunt restrânse. Expresia Restrâns este {0}.</CollapsedGroupHint>
@@ -2342,10 +2413,14 @@
     <NewItems>Elemente noi</NewItems>
     <NewReportDescription>Ce se întâmplă cu dicționarul de date când este creat un raport nou.</NewReportDescription>
     <NugetPackages>Pachete NuGet</NugetPackages>
+    <RecentItems>Elemente recente</RecentItems>
+    <RecentItemsDescription>Rapoarte, conexiuni, fonturi, culori, linkuri, fișiere și căutări utilizate recent</RecentItemsDescription>
     <ReportCache>Cache-ul rapoartelor</ReportCache>
     <ReportCacheDescription>Pagini de rapoarte generate și salvate pe disc.</ReportCacheDescription>
     <RequestChangesDescription>Întreabă ce s-a modificat de fiecare dată când un raport este salvat în cloud.</RequestChangesDescription>
     <SamplePage>Pagină exemplu. Este selectată celula Unit Price a benzii de date.</SamplePage>
+    <SavedSignatures>Semnături salvate</SavedSignatures>
+    <SavedSignaturesDescription>Semnături salvate în editorul de semnături</SavedSignaturesDescription>
     <SaveReportEvery>Salvează raport la fiecare</SaveReportEvery>
     <ScaleMode>Mod scară</ScaleMode>
     <ScriptSecurityDescription>Modul sigur limitează la ce poate ajunge un script dintr-un raport pe acest computer.</ScriptSecurityDescription>
@@ -2367,6 +2442,7 @@
     <StartAndNewItems>Start și elemente noi</StartAndNewItems>
     <StartScreen>Ecran de Pornire</StartScreen>
     <Storage>Stocare</Storage>
+    <StorageClearNote>„{0}” are efect imediat. „{1}” nu anulează acest lucru.</StorageClearNote>
     <StorageNote>„{0}” elimină fișierele imediat. „{1}” nu le aduce înapoi.</StorageNote>
     <StorageTotal>păstrați de designer pe acest computer</StorageTotal>
     <Theme>Temă</Theme>
@@ -2441,6 +2517,33 @@
     <Transparency>Transparență</Transparency>
     <Width>Lățime:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Text alternativ</AltText>
+    <BringForward>Aducere în plan apropiat</BringForward>
+    <ChangePicture>Schimbare imagine</ChangePicture>
+    <DistributeHorizontally>Distribuire pe orizontală</DistributeHorizontally>
+    <DistributeVertically>Distribuire pe verticală</DistributeVertically>
+    <DontMoveOrSize>Fără mutare și redimensionare odată cu celulele</DontMoveOrSize>
+    <FromClipboard>Din clipboard</FromClipboard>
+    <FromFile>Din fișier</FromFile>
+    <InsertPicture>Inserare imagine</InsertPicture>
+    <LockAspectRatio>Blocare proporții</LockAspectRatio>
+    <MoveAndSize>Mutare și redimensionare odată cu celulele</MoveAndSize>
+    <MoveButDontSize>Mutare, dar fără redimensionare odată cu celulele</MoveButDontSize>
+    <NotValid>A apărut o eroare la importul acestui fișier.</NotValid>
+    <OriginalSize>Dimensiune originală</OriginalSize>
+    <PicturesHint>Inserați imagini de pe computerul dvs.</PicturesHint>
+    <PlaceInCell>Plasare în celulă</PlaceInCell>
+    <PlaceOverCells>Plasare peste celule</PlaceOverCells>
+    <ResetPictureAndSize>Resetare imagine și dimensiune</ResetPictureAndSize>
+    <Rotate>Rotire</Rotate>
+    <RotateLeft>Rotire la stânga cu 90°</RotateLeft>
+    <RotateRight>Rotire la dreapta cu 90°</RotateRight>
+    <SaveAsPicture>Salvare ca imagine</SaveAsPicture>
+    <ScaleHeight>Scalare înălțime</ScaleHeight>
+    <ScaleWidth>Scalare lățime</ScaleWidth>
+    <SendBackward>Trimitere în plan secundar</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Toate câmpurile sunt utilizate</AllFieldsInUse>
     <ColumnGrandTotals>Totaluri generale pe coloane</ColumnGrandTotals>
@@ -2518,6 +2621,34 @@
     <TabHint>Apăsați Ctrl+Tab pentru a părăsi textul.</TabHint>
     <title>Editor Rich Text</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Crescător (de la A la Z)</AscendingAZ>
+    <Caption>Titlu</Caption>
+    <DescendingZA>Descrescător (de la Z la A)</DescendingZA>
+    <DisplayHeader>Afișare antet</DisplayHeader>
+    <FormulaName>Nume de utilizat în formule:</FormulaName>
+    <HideNoData>Ascundere elemente fără date</HideNoData>
+    <IndicateNoData>Indicare vizuală a elementelor fără date</IndicateNoData>
+    <InsertSlicer>Inserare slicer</InsertSlicer>
+    <InsertSlicers>Inserare slicere</InsertSlicers>
+    <InsertSlicersHint>Selectați coloanele după care doriți să filtrați tabelul.</InsertSlicersHint>
+    <ItemSorting>Sortare și filtrare elemente</ItemSorting>
+    <MultiSelect>Selecție multiplă</MultiSelect>
+    <NameExists>Acest nume de slicer este deja utilizat. Introduceți un nume unic.</NameExists>
+    <NameNotValid>Numele slicerului nu este valid.</NameNotValid>
+    <NoDataLast>Afișare elemente fără date la sfârșit</NoDataLast>
+    <OutOfDate>Neactualizat</OutOfDate>
+    <RemoveSlicer>Eliminare „{0}”</RemoveSlicer>
+    <Slicer>Slicer</Slicer>
+    <SlicerCaption>Titlu slicer</SlicerCaption>
+    <SlicerSettings>Setări slicer</SlicerSettings>
+    <SlicerStyles>Stiluri slicer</SlicerStyles>
+    <SourceName>Nume sursă:</SourceName>
+    <StyleDark>Stil slicer închis {0}</StyleDark>
+    <StyleLight>Stil slicer deschis {0}</StyleLight>
+    <StyleOther>Alt stil slicer {0}</StyleOther>
+    <UseCustomLists>Utilizare liste personalizate la sortare</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Adaugă Stil</Add>
     <AddCollectionName>Adăugare Nume Colecție</AddCollectionName>
@@ -2564,6 +2695,74 @@
     <SummaryRunningByPage>Pagină</SummaryRunningByPage>
     <SummaryRunningByReport>Raport</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Prima celulă de total</FirstTotalCell>
+    <WholeTable>Întregul tabel</WholeTable>
+    <FirstRowStripe>Prima bandă de rânduri</FirstRowStripe>
+    <SetAsDefault>Setare ca implicit</SetAsDefault>
+    <ModifyTableStyle>Modificare stil de tabel</ModifyTableStyle>
+    <TableElement>Element de tabel</TableElement>
+    <SetAsDefaultStyle>Setare ca stil de tabel implicit pentru acest document</SetAsDefaultStyle>
+    <TableStyleNumber>Stil de tabel {0}</TableStyleNumber>
+    <FirstHeaderCell>Prima celulă de antet</FirstHeaderCell>
+    <LastTotalCell>Ultima celulă de total</LastTotalCell>
+    <SecondColumnStripe>A doua bandă de coloane</SecondColumnStripe>
+    <StripeSize>Dimensiune bandă</StripeSize>
+    <FirstColumnStripe>Prima bandă de coloane</FirstColumnStripe>
+    <ElementFormatting>Formatare element</ElementFormatting>
+    <LastHeaderCell>Ultima celulă de antet</LastHeaderCell>
+    <SecondRowStripe>A doua bandă de rânduri</SecondRowStripe>
+    <NewTableStyle>Stil nou de tabel</NewTableStyle>
+    <WrongReference>Există o problemă cu această formulă. Face referire la un tabel sau la o coloană care nu există.</WrongReference>
+    <WhereIsData>Unde sunt datele pentru tabel?</WhereIsData>
+    <Variance>Varianță</Variance>
+    <TotalRow>Rând de total</TotalRow>
+    <TableRowsBelow>Rânduri de tabel dedesubt</TableRowsBelow>
+    <TableRowsAbove>Rânduri de tabel deasupra</TableRowsAbove>
+    <TableRows>Rânduri de tabel</TableRows>
+    <TableRow>Rând de tabel</TableRow>
+    <TableName>Nume tabel</TableName>
+    <TableHint>Creați un tabel pentru a organiza și a analiza datele corelate. Tabelele facilitează sortarea, filtrarea și formatarea datelor dintr-o foaie.</TableHint>
+    <TableDesign>Proiectare tabel</TableDesign>
+    <TableColumnsRight>Coloane de tabel la dreapta</TableColumnsRight>
+    <TableColumnsLeft>Coloane de tabel la stânga</TableColumnsLeft>
+    <TableColumns>Coloane de tabel</TableColumns>
+    <TableColumnData>Datele coloanei din tabel</TableColumnData>
+    <StyleOptions>Opțiuni stil de tabel</StyleOptions>
+    <StandardDeviation>Abatere standard</StandardDeviation>
+    <SelectNewRange>Selectați noua zonă de date pentru tabel</SelectNewRange>
+    <ResizeTable>Redimensionare tabel</ResizeTable>
+    <ResizeHint>Anteturile trebuie să rămână în același rând, iar noua zonă a tabelului trebuie să se suprapună cu zona inițială.</ResizeHint>
+    <RemoveDuplicates>Eliminare dubluri</RemoveDuplicates>
+    <NoRoom>Nu există suficient spațiu în foaie pentru acest tabel.</NoRoom>
+    <NoDuplicates>Nu s-au găsit valori dublate.</NoDuplicates>
+    <NameNotValid>Acest nume de tabel nu este valid. Numele trebuie să înceapă cu o literă sau cu un caracter de subliniere, să nu conțină spații, să nu semene cu o referință la celulă și să nu fie numele altui tabel.</NameNotValid>
+    <MyTableHasHeaders>Tabelul meu are anteturi</MyTableHasHeaders>
+    <LastColumn>Ultima coloană</LastColumn>
+    <InsertTableRowsBelow>Inserare rânduri de tabel dedesubt</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Inserare rânduri de tabel deasupra</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Inserare coloane de tabel la dreapta</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Inserare coloane de tabel la stânga</InsertTableColumnsLeft>
+    <HeaderRow>Rând de antet</HeaderRow>
+    <FormatAsTableHint>Convertiți o zonă de celule într-un tabel cu stil propriu.</FormatAsTableHint>
+    <FormatAsTable>Formatare ca tabel</FormatAsTable>
+    <FirstColumn>Prima coloană</FirstColumn>
+    <FilterButton>Buton de filtrare</FilterButton>
+    <EntireTableColumn>Întreaga coloană a tabelului</EntireTableColumn>
+    <EntireSheetRow>Întregul rând al foii</EntireSheetRow>
+    <DuplicatesRemoved>Valori dublate găsite și eliminate: {0}. Valori unice rămase: {1}. Aceste numere pot include celule goale, spații etc.</DuplicatesRemoved>
+    <DuplicatesHint>Pentru a șterge valorile dublate, selectați una sau mai multe coloane care conțin dubluri.</DuplicatesHint>
+    <DeleteTableRows>Ștergere rânduri de tabel</DeleteTableRows>
+    <DeleteTableColumns>Ștergere coloane de tabel</DeleteTableColumns>
+    <CreateTable>Creare tabel</CreateTable>
+    <ConvertToRange>Conversie în zonă</ConvertToRange>
+    <ConvertQuestion>Doriți să convertiți tabelul într-o zonă normală?</ConvertQuestion>
+    <CannotResize>Această zonă nu se poate utiliza, deoarece nu corespunde tabelului existent. Anteturile tabelului trebuie să rămână în același rând, tabelul trebuie să conțină cel puțin un rând de date, iar noua zonă trebuie să se suprapună cu tabelul existent.</CannotResize>
+    <CannotOverlap>Un tabel nu se poate suprapune cu alt tabel.</CannotOverlap>
+    <CannotMoveCells>Această acțiune nu se poate efectua, deoarece ar muta celulele unui tabel din foaia de lucru.</CannotMoveCells>
+    <BandedRows>Rânduri în benzi</BandedRows>
+    <BandedColumns>Coloane în benzi</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Wizard pentru diagramă</ChartWizardForm>
     <CodeEditorForm>Editor cod</CodeEditorForm>
@@ -3343,6 +3542,13 @@
     <menuViewToolbars>Bare de unelte</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Schimbare hartă</ChangeMap>
+    <ColorEachRegion>Colorează fiecare regiune</ColorEachRegion>
+    <GroupLegendHint>Totaluri pe grupuri</GroupLegendHint>
+    <GroupLegendShadesHint>Totaluri pe grupuri. În cadrul unui grup, o nuanță mai închisă înseamnă o valoare mai mare.</GroupLegendShadesHint>
+    <GroupsCount>Grupuri: {0}</GroupsCount>
+    <IndividualMapsOnly>Doar pentru hărți individuale</IndividualMapsOnly>
+    <KeyValuesMatchHint>Valorile cheii trebuie să corespundă exact cheilor hărții, de exemplu {0}.</KeyValuesMatchHint>
     <GroupAsia>Asia</GroupAsia>
     <GroupEurope>Europa</GroupEurope>
     <GroupNorthAmerica>America de Nord</GroupNorthAmerica>
@@ -3351,6 +3557,16 @@
     <GroupWorld>Lumea</GroupWorld>
     <LinkDataForm>Legatură Date</LinkDataForm>
     <MapEditorForm>Editor Hartă</MapEditorForm>
+    <MapTypeGroupDescription>Regiunile din același grup au aceeași culoare și un total comun.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Regiunile sunt nuanțate de la valoarea cea mai mică la cea mai mare.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Regiunile sunt grupate, apoi nuanțate după valoare în cadrul fiecărui grup.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Fiecare regiune este un obiect separat, cu propria valoare.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Fiecare rând de date devine un punct pe hartă. Coordonatele se indică în grade zecimale, de exemplu 55.676 și 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Puncte: {0}</PointsCount>
+    <RegionNames>Numele regiunilor</RegionNames>
+    <RegionsCount>Regiuni: {0}</RegionsCount>
+    <ShowValues>Afișare valori</ShowValues>
+    <WithValuesCount>Cu valori: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabete</Alphabets>
@@ -3557,6 +3773,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <SchedulerCantRunItSelf>Planificatorul nu se poate rula!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Abonamentul dvs. folosește mai multe locuri de dezvoltator decât include. Extindeți-vă planul înainte de {0} pentru a lucra în continuare fără întreruperi.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Abonamentul dvs. folosește mai multe locuri de dezvoltator decât include. Extindeți-vă planul pentru a continua. Închiderea acestei ferestre închide și aplicația.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Serverul nu este disponibil acum. Verificați conexiunea și încercați din nou mai târziu.</ServerIsNotAvailableNow>
     <SessionTimeOut>Timpul sesiunii a expirat</SessionTimeOut>
     <SnapshotAlreadyProcessed>Raportul instantaneu este deja procesat!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Articolul specificat nu este "{0}"!</SpecifiedItemIsNot>
@@ -4966,6 +5183,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <CastToColumnType>Conversie la tipul coloanei</CastToColumnType>
     <Categories>Categorii</Categories>
     <Category>Categorie</Category>
+    <CategoryAxis>Axa categoriilor</CategoryAxis>
     <CategoryConnections>Conexiuni</CategoryConnections>
     <CellAlignment>Aliniere celulară</CellAlignment>
     <CellBackColor>Culoare Fundal Celulă</CellBackColor>
@@ -4977,6 +5195,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <CellWidth>Lățimea celulei</CellWidth>
     <Center>Centru</Center>
     <CenterPoint>Punct Centru</CenterPoint>
+    <ChartArea>Zonă grafic</ChartArea>
     <ChartAreaBorderColor>Culoare Bordură</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Grosime margine zonă grafică</ChartAreaBorderThickness>
     <ChartAreaBrush>Arie Pensulă</ChartAreaBrush>
@@ -5016,6 +5235,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Colors>Culori</Colors>
     <ColorScaleCondition>Condiție pentru Nuanță Culoare</ColorScaleCondition>
     <ColorScaleType>Tip Nuanță Culoare</ColorScaleType>
+    <ColorScheme>Schemă de culori</ColorScheme>
     <Column>Coloană</Column>
     <ColumnCount>Număr de coloane</ColumnCount>
     <ColumnDirection>Direcția coloanei</ColumnDirection>
@@ -5069,6 +5289,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <DataColumns>Coloane Date</DataColumns>
     <DataField>Câmp date</DataField>
     <DataForeground>Aspect Date</DataForeground>
+    <DataRange>Zonă de date</DataRange>
     <DataRelation>Relație date</DataRelation>
     <DataRows>Rânduri Date</DataRows>
     <DataSource>Sursă de date</DataSource>
@@ -5099,6 +5320,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Direction>Direcție</Direction>
     <Disabled>Dezactivat</Disabled>
     <DisplayNameType>Tipul de Afișare</DisplayNameType>
+    <DisplayUnit>Unitate de afișare</DisplayUnit>
     <DisplayValue>Vizualizează valoare</DisplayValue>
     <Distance>Distanță</Distance>
     <DistanceBetweenTabs>Distanța între Tab-uri</DistanceBetweenTabs>
@@ -5130,6 +5352,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <EmptyBorderBrush>Golire Pensulă Bordură </EmptyBorderBrush>
     <EmptyBorderWidth>Golire Lățime Bordură</EmptyBorderWidth>
     <EmptyBrush>Golire Pensulă</EmptyBrush>
+    <EmptyCells>Celule goale</EmptyCells>
     <EmptyValue>Valoare necompletată</EmptyValue>
     <Enabled>Activat</Enabled>
     <EnableLog>Scrie în Log</EnableLog>
@@ -5150,6 +5373,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ExcelSheet>Foaie de lucru Excel</ExcelSheet>
     <ExcelValue>Valoare Excel</ExcelValue>
     <Expand>Extinde</Expand>
+    <Explosion>Desprindere felie</Explosion>
     <Exponential>Exponențial</Exponential>
     <ExportAsImage>Exportă ca imagine</ExportAsImage>
     <ExportSettings>Setări export</ExportSettings>
@@ -5223,6 +5447,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Function>Funcție</Function>
     <Functions>Funcții</Functions>
     <GapAfterLastColumn>Decalaj după ultima coloană</GapAfterLastColumn>
+    <GapWidth>Lățime spațiu</GapWidth>
     <GisSettings>Setări Gis</GisSettings>
     <GlobalizationStrings>Șiruri globalizare</GlobalizationStrings>
     <GlobalizedName>Denumire globalizată</GlobalizedName>
@@ -5230,6 +5455,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <GridColor>Culoare Grilă</GridColor>
     <GridColumns>Coloane grilă</GridColumns>
     <GridLineColor>Culoare grilă</GridLineColor>
+    <GridLines>Linii de grilă</GridLines>
     <GridLinesHor>Linii orizontale grilă</GridLinesHor>
     <GridLinesHorColor>Culoare Linii Orizontale Grilă</GridLinesHorColor>
     <GridLinesHorRight>Linii grilă orizontale în dreapta</GridLinesHorRight>
@@ -5273,6 +5499,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <High>Înalt</High>
     <HighlightCondition>Evidențiază condiția</HighlightCondition>
     <HighValues>Valori ridicate</HighValues>
+    <HoleSize>Dimensiune gol central</HoleSize>
     <HorAlignment>Aliniere orizontală</HorAlignment>
     <HorSpacing>Distanțiere orizontală</HorSpacing>
     <HotBackColor>Culoare Fundal</HotBackColor>
@@ -5339,6 +5566,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <InterlacingVert>Întrețesere verticală</InterlacingVert>
     <InterlacingVertBrush>Îmbinare Verticală Pensulă</InterlacingVertBrush>
     <Interpolation>Interpolare</Interpolation>
+    <InvertIfNegative>Inversare dacă este negativ</InvertIfNegative>
     <IsReversed>Este Inversată</IsReversed>
     <Italic>Înclinat</Italic>
     <Item>Element</Item>
@@ -5363,11 +5591,18 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <KeyMeters>Chei</KeyMeters>
     <Keys>Chei</Keys>
     <Label>Etichetă</Label>
+    <LabelBackColor>Culoare de fond etichetă</LabelBackColor>
+    <LabelBorderColor>Culoare margine etichetă</LabelBorderColor>
     <LabelColor>Culoare etichetă</LabelColor>
+    <LabelFont>Font etichetă</LabelFont>
     <LabelForeground>Aspect Etichetă</LabelForeground>
+    <LabelFormat>Format etichetă</LabelFormat>
+    <LabelInterval>Interval etichete</LabelInterval>
+    <LabelPosition>Poziție etichetă</LabelPosition>
     <LabelRotationMode>Mod Rotație Etichetă</LabelRotationMode>
     <Labels>Etichete</Labels>
     <LabelsColor>Culoare etichete</LabelsColor>
+    <LabelSeparator>Separator etichetă</LabelSeparator>
     <LabelShadowForeground>Aspect Umbră Etichetă</LabelShadowForeground>
     <LabelsOffset>Decalare etichete</LabelsOffset>
     <Language>Limbaj</Language>
@@ -5429,6 +5664,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Low>Scăzut</Low>
     <LowValues>Valori scăzute</LowValues>
     <MajorInterval>Interval Superior</MajorInterval>
+    <MajorUnit>Unitate majoră</MajorUnit>
     <MapAfrica>Africa</MapAfrica>
     <MapAsia>Asia</MapAsia>
     <MapCustom>Personalizat</MapCustom>
@@ -5447,6 +5683,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <MarkerAlignment>Aliniere marcator</MarkerAlignment>
     <MarkerAngle>Unghi de marcaj</MarkerAngle>
     <MarkerBorder>Bordură Indicator</MarkerBorder>
+    <MarkerBorderColor>Culoare margine marcator</MarkerBorderColor>
     <MarkerBrush>Pensulă Marcare</MarkerBrush>
     <MarkerColor>Culoare marcator</MarkerColor>
     <MarkerSize>Dimesiune marcator</MarkerSize>
@@ -5479,6 +5716,8 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <MinorInterval>Interval Inferior</MinorInterval>
     <MinorLength>Lungime minoră</MinorLength>
     <MinorStyle>Stil minor</MinorStyle>
+    <MinorTicks>Gradații minore</MinorTicks>
+    <MinorUnit>Unitate minoră</MinorUnit>
     <MinorVisible>Vizibil minor</MinorVisible>
     <MinRowsInColumn>Numărul minim de rânduri în coloană</MinRowsInColumn>
     <MinSize>Dimensiune minimă</MinSize>
@@ -5545,7 +5784,9 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Outline>Contur</Outline>
     <OutlineColor>Culoarea conturului</OutlineColor>
     <OutlineSize>Dimensiunea conturului</OutlineSize>
+    <Overlap>Suprapunere serii</Overlap>
     <OverlappedColor>Culoare suprapusă</OverlappedColor>
+    <Overlay>Suprapunere peste grafic</Overlay>
     <Padding>Umplutură</Padding>
     <PageHeight>Înălțime pagină</PageHeight>
     <PageNumbers>Număr pagină</PageNumbers>
@@ -5574,12 +5815,16 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <PathData>Cale Date</PathData>
     <PathSchema>Cale Schemă</PathSchema>
     <Pattern>Model</Pattern>
+    <PatternColor>Culoare model</PatternColor>
     <PDFPreview>Previzualizare PDF</PDFPreview>
     <PixelSnapping>Ajustare la pixeli</PixelSnapping>
     <Placeholder>Substituent</Placeholder>
     <Placement>Amplasare</Placement>
     <PlaceOnToolbox>Amplasează în bara de unelte</PlaceOnToolbox>
     <Platform>Platformă</Platform>
+    <PlotArea>Zonă de trasare</PlotArea>
+    <PlotVisibleOnly>Trasare doar celule vizibile</PlotVisibleOnly>
+    <Point>Punct</Point>
     <PointAtCenter>Indică centrul</PointAtCenter>
     <Position>Poziție</Position>
     <Positive>Pozitiv</Positive>
@@ -5691,6 +5936,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ScriptTimeout>Întrerupere Script</ScriptTimeout>
     <ScrollTime>Timp derulare</ScrollTime>
     <Second>Al doilea</Second>
+    <SecondaryAxis>Axă secundară</SecondaryAxis>
     <Seconds>Secunde</Seconds>
     <SegmentCount>Număr segmente</SegmentCount>
     <SegmentIndex>Index segment</SegmentIndex>
@@ -5746,6 +5992,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ShowBehind>Afișează în spate</ShowBehind>
     <ShowBlanks>Afisare spații libere</ShowBlanks>
     <ShowBubble>Arată Balon</ShowBubble>
+    <ShowCategory>Afișare categorie</ShowCategory>
     <ShowDialog>Arată căsuță</ShowDialog>
     <ShowEdgeValues>Arată valorile marginilor</ShowEdgeValues>
     <ShowHyperlink>Afișare hyperlink</ShowHyperlink>
@@ -5770,6 +6017,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ShowScrollBar>Afișează Bară Derulare</ShowScrollBar>
     <ShowSelectAll>Afișați Selectați Toate</ShowSelectAll>
     <ShowSeriesLabels>Arată etichetele mărimilor</ShowSeriesLabels>
+    <ShowSeriesName>Afișare nume serie</ShowSeriesName>
     <ShowShadow>Afișează umbra</ShowShadow>
     <ShowTotal>Afișează totalul</ShowTotal>
     <ShowTotalSummary>Afișare rezumat total</ShowTotalSummary>
@@ -5941,8 +6189,11 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <TransparentColor>Culoarea de transparență</TransparentColor>
     <TrendLine>Orientare Linie</TrendLine>
     <TrendLineColor>Culoare</TrendLineColor>
+    <TrendLineName>Nume linie de tendință</TrendLineName>
     <TrendLines>Linii tendință</TrendLines>
     <TrendLineShowShadow>Arată Umbră</TrendLineShowShadow>
+    <TrendLineStyle>Stil linie de tendință</TrendLineStyle>
+    <TrendLineWidth>Lățime linie de tendință</TrendLineWidth>
     <TrimExcessData>Ajustare date excesive</TrimExcessData>
     <Trimming>Scurtare text</Trimming>
     <Type>Tip</Type>
@@ -5972,6 +6223,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <UseValuesFromTheSpecifiedRange>Utilizare valori din intervalul specificat</UseValuesFromTheSpecifiedRange>
     <Validation>Validare</Validation>
     <Value>Valoare</Value>
+    <ValueAxis>Axa valorilor</ValueAxis>
     <ValueClose>Valoare Închidere</ValueClose>
     <ValueDataColumn>Coloană de date cu valori</ValueDataColumn>
     <ValueDataColumnClose>Valoare Coloană Închidere</ValueDataColumnClose>
@@ -6531,6 +6783,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <CheckQuery>Verificare interogare</CheckQuery>
     <CheckWithStimulAI>Verificare cu Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Faceți clic pentru previzualizare</ClickToPreview>
+    <Connecting>Conectare...</Connecting>
     <ConnectionStringExampleWithAI>Exemplu șir conectare cu Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Testare șir conectare</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Descrieți o sarcină sau puneți o întrebare</DescribeTaskOrAskQuestion>
@@ -6538,12 +6791,18 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <FixWithAI>Remediere cu Stimul AI</FixWithAI>
     <GenerateNewQuery>Generare interogare nouă</GenerateNewQuery>
     <HidePreview>Ascunde previzualizarea</HidePreview>
+    <Listening>Ascultare...</Listening>
+    <MicrophoneNotAvailable>Microfonul nu este disponibil.</MicrophoneNotAvailable>
     <OpenInDesigner>Deschide în designer</OpenInDesigner>
     <OptimizeQuery>Optimizare interogare</OptimizeQuery>
     <QueryWithStimulAI>Interogare cu Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Vorbirea nu a fost recunoscută.</SpeechNotRecognized>
+    <StopVoiceInput>Oprire introducere vocală</StopVoiceInput>
+    <Transcribing>Transcriere...</Transcribing>
     <Translate>Traducere folosind Stimul AI</Translate>
     <Try>Încercați cu Stimul AI</Try>
     <TryConvertScriptToBlockly>Încercați să convertiți scriptul {0} anterior într-un script {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Introducere vocală</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Număr coloană curentă (începând de la 1).</Column>
@@ -6717,6 +6976,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <BlankForm>Formular gol</BlankForm>
     <BlankReport>Raport necompletat</BlankReport>
     <BlankScreen>Ecran gol</BlankScreen>
+    <BlankSpreadsheet>Foaie de calcul goală</BlankSpreadsheet>
     <ButtonBack>&lt;Înapoi</ButtonBack>
     <ButtonCancel>Abandon</ButtonCancel>
     <ButtonFinish>Termină</ButtonFinish>

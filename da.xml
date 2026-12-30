@@ -253,6 +253,8 @@
     <Area>Område</Area>
     <Axes>Akser</Axes>
     <AxisReverse>Omvendt</AxisReverse>
+    <AxisTitle>Aksetitel</AxisTitle>
+    <AxisTitles>Aksetitler</AxisTitles>
     <AxisX>X-akse</AxisX>
     <AxisY>Y-akse</AxisY>
     <Bar>Liggende søjle</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Betingelser</ChartConditionsCollectionForm>
     <ChartEditorForm>Diagrameditor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtre</ChartFiltersCollectionForm>
+    <ChartNoData>Markér cellerne med dataene til diagrammet.</ChartNoData>
+    <ChartStockOrder>Hvis du vil oprette et aktiediagram, skal du arrangere dataene i denne rækkefølge: højeste kurs, laveste kurs, lukkekurs. Åbningskursen kan stå foran dem. Brug datoer eller aktienavne som etiketter.</ChartStockOrder>
+    <ChartTitle>Diagramtitel</ChartTitle>
     <ChartType>Diagramtype</ChartType>
     <CheckBoxAutoRotation>Automatisk rotation</CheckBoxAutoRotation>
     <ClusteredBar>Grupperet liggende søjle</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Konstant linje</ConstantLine>
     <ConstantLinesEditorForm>Editor for konstante linjer</ConstantLinesEditorForm>
     <DataColumns>Datakolonner</DataColumns>
+    <DataLabels>Dataetiketter</DataLabels>
+    <Decrease>Fald</Decrease>
     <Doughnut>Krans</Doughnut>
     <Financial>Finansielt</Financial>
     <Flow>Flow</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Skiftende striber</GridInterlaced>
     <GridLines>Gitterlinjer</GridLines>
+    <GridLinesMajorHorizontal>Overordnede vandrette</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Overordnede lodrette</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Underordnede vandrette</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Underordnede lodrette</GridLinesMinorVertical>
     <Heatmap>Heatmap</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Stigning</Increase>
     <LabelAlignment>Justering:</LabelAlignment>
     <LabelAlignmentHorizontal>Vandret:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Lodret:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Antal underordnede:</LabelMinorCount>
     <LabelOpenValueDataColumn>Datakolonne for åbningsværdi:</LabelOpenValueDataColumn>
     <Labels>Etiketter</Labels>
+    <LabelsAbove>Over</LabelsAbove>
+    <LabelsBelow>Under</LabelsBelow>
     <LabelsCenter>Centreret</LabelsCenter>
     <LabelSeriesName>Serienavn:</LabelSeriesName>
     <LabelsInside>Indvendig</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Netværk</Network>
     <NoConditions>Ingen betingelser</NoConditions>
     <NoFilters>Ingen filtre</NoFilters>
+    <PaletteColorful>Farverig palet {0}</PaletteColorful>
+    <PaletteMonochromatic>Monokromatisk palet {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Piktogram</Pictorial>
     <PictorialStacked>Stablet piktogram</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Kodefo&amp;ldning</Outlining>
     <Paragraph>Afsnit</Paragraph>
     <PromptOnReplace>Spørg ved erstatning</PromptOnReplace>
+    <PromptReplaceQuestion>Erstat denne forekomst?</PromptReplaceQuestion>
     <Replace>&amp;Erstat</Replace>
     <ReplaceAll>Erstat &amp;alle</ReplaceAll>
     <Replaced>Erstattet: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Opret en kopi</CreateCopy>
     <DefaultWidth>Standardbredde</DefaultWidth>
     <DeleteCells>Slet celler</DeleteCells>
+    <DeleteEntireRowQuestion>Vil du slette hele rækken i arket?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Slet kolonner i ark</DeleteSheetColumns>
     <DeleteSheetRows>Slet rækker i ark</DeleteSheetRows>
     <HideAndUnhide>Skjul og vis</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Skjul rækker</HideRows>
     <HideSheet>Skjul ark</HideSheet>
     <InsertCells>Indsæt celler</InsertCells>
+    <InsertRow>Indsæt række</InsertRow>
     <InsertSheetColumns>Indsæt kolonner i ark</InsertSheetColumns>
     <InsertSheetRows>Indsæt rækker i ark</InsertSheetRows>
     <LockCell>Lås celle</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A til Å</AToZ>
+    <AddSelectionToFilter>Føj den aktuelle markering til filteret</AddSelectionToFilter>
+    <After>Efter</After>
+    <AllDatesInPeriod>Alle datoer i perioden</AllDatesInPeriod>
+    <AllLevels>Alle niveauer</AllLevels>
     <AutoFill>Autofyld</AutoFill>
     <AutoSum>Autosum</AutoSum>
+    <Before>Før</Before>
+    <BeginsWith>Begynder med</BeginsWith>
     <ByColumns>Kolonnevis</ByColumns>
     <ByRows>Rækkevis</ByRows>
     <CaseSensitive>Forskel på store og små bogstaver</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} celle(r) fundet</CellsFound>
     <ClearAll>Ryd alt</ClearAll>
     <ClearCommentsAndNotes>Ryd kommentarer og noter</ClearCommentsAndNotes>
+    <ClearFilter>Ryd filter</ClearFilter>
     <ClearFormats>Ryd formater</ClearFormats>
     <ClearHyperlinks>Ryd hyperlinks</ClearHyperlinks>
+    <ColumnDifferences>Kolonneforskelle</ColumnDifferences>
+    <ConditionalFormats>Betingede formater</ConditionalFormats>
     <ConditionalFormattingIcon>Ikon for betinget formatering</ConditionalFormattingIcon>
     <Constants>Konstanter</Constants>
+    <Contains>Indeholder</Contains>
     <ContinueWithCurrentSelection>Fortsæt med den aktuelle markering</ContinueWithCurrentSelection>
     <CopyLevel>Kopiér niveau</CopyLevel>
+    <CurrentArray>Aktuel matrix</CurrentArray>
+    <CurrentRegion>Aktuelt område</CurrentRegion>
+    <CustomAutoFilter>Brugerdefineret autofilter</CustomAutoFilter>
     <CustomSort>Brugerdefineret sortering</CustomSort>
     <DataValidation>Datavalidering</DataValidation>
     <DateUnit>Datoenhed</DateUnit>
     <DeleteLevel>Slet niveau</DeleteLevel>
+    <Dependents>Underordnede celler</Dependents>
+    <DirectOnly>Kun direkte</DirectOnly>
+    <DoesNotBeginWith>Begynder ikke med</DoesNotBeginWith>
+    <DoesNotContain>Indeholder ikke</DoesNotContain>
+    <DoesNotEndWith>Slutter ikke med</DoesNotEndWith>
+    <DoesNotEqual>Er ikke lig med</DoesNotEqual>
     <Editing>Redigering</Editing>
+    <EndsWith>Slutter med</EndsWith>
+    <Equals>Er lig med</Equals>
     <ExpandSelection>Udvid markeringen</ExpandSelection>
+    <FilterByColor>Filtrer efter farve</FilterByColor>
+    <FilterBySelectedCellColor>Filtrer efter den markerede celles farve</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrer efter den markerede celles skriftfarve</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrer efter den markerede celles ikon</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrer efter den markerede celles værdi</FilterBySelectedCellValue>
+    <FilterCannotChange>Dette ændrer et filtreret område i dit regneark. Fjern autofiltrene for at fuldføre opgaven.</FilterCannotChange>
+    <FilterNoData>Dette kan ikke anvendes på det markerede område. Markér en enkelt celle i et område, og prøv igen.</FilterNoData>
     <FindAll>Find alle</FindAll>
     <FindAndReplace>Find og erstat</FindAndReplace>
     <FindAndSelect>Find og markér</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Gå til</GoTo>
     <GoToLabel>Gå til:</GoToLabel>
     <GoToSpecial>Gå til speciel</GoToSpecial>
+    <GreaterThanOrEqualTo>Større end eller lig med</GreaterThanOrEqualTo>
     <Growth>Vækst</Growth>
     <LargestToSmallest>Største til mindste</LargestToSmallest>
+    <LastCell>Sidste celle</LastCell>
+    <LessThanOrEqualTo>Mindre end eller lig med</LessThanOrEqualTo>
+    <Logicals>Logiske værdier</Logicals>
     <LookIn>Søg i:</LookIn>
     <MatchCase>Forskel på store og små bogstaver</MatchCase>
     <MatchEntireCell>Match hele cellens indhold</MatchEntireCell>
     <MoreFunctions>Flere funktioner</MoreFunctions>
+    <MultipleSelections>Denne handling kan ikke udføres på flere markeringer.</MultipleSelections>
     <MyDataHasHeaders>Mine data har overskrifter</MyDataHasHeaders>
     <NewestToOldest>Nyeste til ældste</NewestToOldest>
     <NoCellFill>Intet cellefyld</NoCellFill>
     <NoCellIcon>Intet celleikon</NoCellIcon>
+    <NoCellsFound>Der blev ikke fundet nogen celler.</NoCellsFound>
     <NotFound>Vi kunne ikke finde det, du søgte efter.</NotFound>
     <Notes>Noter</Notes>
+    <Numbers>Tal</Numbers>
     <OldestToNewest>Ældste til nyeste</OldestToNewest>
     <OnBottom>Nederst</OnBottom>
     <OnTop>Øverst</OnTop>
+    <PasteAreaSize>Du kan ikke indsætte dette her, fordi kopiområdet og indsættelsesområdet ikke har samme størrelse. Markér kun én celle i indsættelsesområdet eller et område med samme størrelse, og prøv at indsætte igen.</PasteAreaSize>
+    <Precedents>Overordnede celler</Precedents>
+    <PutSelectedCellColorOnTop>Placer den markerede cellefarve øverst</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Placer den markerede skriftfarve øverst</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Placer det markerede formateringsikon øverst</PutSelectedFormattingIconOnTop>
     <Reapply>Anvend igen</Reapply>
     <Reference>Reference:</Reference>
     <ReferenceNotValid>Referencen er ugyldig.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Erstat alle</ReplaceAll>
     <Replacements>Færdig. Vi foretog {0} erstatninger.</Replacements>
     <Row>Række</Row>
+    <RowDifferences>Rækkeforskelle</RowDifferences>
+    <Same>Samme</Same>
     <Search>Søg:</Search>
+    <SelectAllSearchResults>(Markér alle søgeresultater)</SelectAllSearchResults>
     <SelectObjects>Markér objekter</SelectObjects>
     <SelectionPane>Markeringsrude</SelectionPane>
     <Series>Serie</Series>
     <SeriesIn>Serie i</SeriesIn>
     <Sheet>Ark</Sheet>
+    <ShowRowsWhere>Vis rækker, hvor</ShowRowsWhere>
     <SmallestToLargest>Mindste til største</SmallestToLargest>
     <SortAndFilter>Sorter og filtrer</SortAndFilter>
+    <SortByColor>Sorter efter farve</SortByColor>
     <SortLeftToRight>Sorter fra venstre mod højre</SortLeftToRight>
     <SortMergedCells>Alle de flettede celler skal have samme størrelse, for at dette kan udføres.</SortMergedCells>
     <SortOn>Sorter på</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Der er data ved siden af din markering. Da du ikke har markeret disse data, bliver de ikke sorteret.</SortWarningText>
     <StepValue>Trinværdi:</StepValue>
     <StopValue>Slutværdi:</StopValue>
+    <TextFilters>Tekstfiltre</TextFilters>
+    <Top10>Top 10</Top10>
+    <Top10AutoFilter>Top 10-autofilter</Top10AutoFilter>
+    <VisibleCellsOnly>Kun synlige celler</VisibleCellsOnly>
     <Weekday>Ugedag</Weekday>
     <WhatDoYouWantToDo>Hvad vil du gøre?</WhatDoYouWantToDo>
+    <WildcardSeries>Brug * til at repræsentere en vilkårlig tegnserie</WildcardSeries>
+    <WildcardSingle>Brug ? til at repræsentere et vilkårligt enkelttegn</WildcardSingle>
     <Within>Inden for:</Within>
     <Workbook>Projektmappe</Workbook>
     <ZToA>Å til A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Indsæt funktion</title>
     <TooFewArguments>Du har angivet for få argumenter til denne funktion.</TooFewArguments>
     <TooManyArguments>Du har angivet for mange argumenter til denne funktion.</TooManyArguments>
+    <WrongFormula>Der er et problem med denne formel.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Alle grupper er foldet sammen. Udtrykket Collapsed er {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Nye elementer</NewItems>
     <NewReportDescription>Hvad der sker med dataordbogen, når der oprettes en ny rapport.</NewReportDescription>
     <NugetPackages>NuGet-pakker</NugetPackages>
+    <RecentItems>Seneste elementer</RecentItems>
+    <RecentItemsDescription>Senest anvendte rapporter, forbindelser, skrifttyper, farver, links, filer og søgninger</RecentItemsDescription>
     <ReportCache>Rapportcache</ReportCache>
     <ReportCacheDescription>Genererede rapportsider, der er gemt på disken.</ReportCacheDescription>
     <RequestChangesDescription>Spørger, hvad der er ændret, hver gang en rapport gemmes i skyen.</RequestChangesDescription>
     <SamplePage>Eksempelside. Cellen Enhedspris i databåndet er markeret.</SamplePage>
+    <SavedSignatures>Gemte signaturer</SavedSignatures>
+    <SavedSignaturesDescription>Signaturer gemt i signatureditoren</SavedSignaturesDescription>
     <SaveReportEvery>Gem rapport hver:</SaveReportEvery>
     <ScaleMode>Skaleringstilstand</ScaleMode>
     <ScriptSecurityDescription>Sikker tilstand begrænser, hvad et script i en rapport kan få adgang til på denne computer.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Start og nye elementer</StartAndNewItems>
     <StartScreen>Startskærm</StartScreen>
     <Storage>Lager</Storage>
+    <StorageClearNote>{0} træder i kraft med det samme. {1} fortryder det ikke.</StorageClearNote>
     <StorageNote>{0} fjerner filerne med det samme. {1} bringer dem ikke tilbage.</StorageNote>
     <StorageTotal>gemt af designeren på denne computer</StorageTotal>
     <Theme>Tema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Gennemsigtighed</Transparency>
     <Width>Bredde:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternativ tekst</AltText>
+    <BringForward>Flyt fremad</BringForward>
+    <ChangePicture>Skift billede</ChangePicture>
+    <DistributeHorizontally>Fordel vandret</DistributeHorizontally>
+    <DistributeVertically>Fordel lodret</DistributeVertically>
+    <DontMoveOrSize>Flyt eller tilpas ikke størrelse med celler</DontMoveOrSize>
+    <FromClipboard>Fra Udklipsholder</FromClipboard>
+    <FromFile>Fra en fil</FromFile>
+    <InsertPicture>Indsæt billede</InsertPicture>
+    <LockAspectRatio>Lås højde-bredde-forhold</LockAspectRatio>
+    <MoveAndSize>Flyt og tilpas størrelse med celler</MoveAndSize>
+    <MoveButDontSize>Flyt, men tilpas ikke størrelse med celler</MoveButDontSize>
+    <NotValid>Der opstod en fejl under importen af denne fil.</NotValid>
+    <OriginalSize>Oprindelig størrelse</OriginalSize>
+    <PicturesHint>Indsæt billeder fra din computer.</PicturesHint>
+    <PlaceInCell>Placer i celle</PlaceInCell>
+    <PlaceOverCells>Placer over celler</PlaceOverCells>
+    <ResetPictureAndSize>Nulstil billede og størrelse</ResetPictureAndSize>
+    <Rotate>Roter</Rotate>
+    <RotateLeft>Roter 90° til venstre</RotateLeft>
+    <RotateRight>Roter 90° til højre</RotateRight>
+    <SaveAsPicture>Gem som billede</SaveAsPicture>
+    <ScaleHeight>Skaler højde</ScaleHeight>
+    <ScaleWidth>Skaler bredde</ScaleWidth>
+    <SendBackward>Flyt bagud</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Alle felter er i brug</AllFieldsInUse>
     <ColumnGrandTotals>Hovedtotaler for kolonner</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Tryk på Ctrl+Tab for at forlade teksten.</TabHint>
     <title>Editor til formateret tekst</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Stigende (A til Å)</AscendingAZ>
+    <Caption>Titel</Caption>
+    <DescendingZA>Faldende (Å til A)</DescendingZA>
+    <DisplayHeader>Vis overskrift</DisplayHeader>
+    <FormulaName>Navn til brug i formler:</FormulaName>
+    <HideNoData>Skjul elementer uden data</HideNoData>
+    <IndicateNoData>Angiv elementer uden data visuelt</IndicateNoData>
+    <InsertSlicer>Indsæt udsnit</InsertSlicer>
+    <InsertSlicers>Indsæt udsnit</InsertSlicers>
+    <InsertSlicersHint>Vælg de kolonner, som tabellen skal filtreres efter.</InsertSlicersHint>
+    <ItemSorting>Sortering og filtrering af elementer</ItemSorting>
+    <MultiSelect>Markér flere</MultiSelect>
+    <NameExists>Navnet på filterkontrolelementet er allerede i brug. Angiv et entydigt navn.</NameExists>
+    <NameNotValid>Navnet på filterkontrolelementet er ugyldigt.</NameNotValid>
+    <NoDataLast>Vis elementer uden data sidst</NoDataLast>
+    <OutOfDate>Forældet</OutOfDate>
+    <RemoveSlicer>Fjern '{0}'</RemoveSlicer>
+    <Slicer>Udsnit</Slicer>
+    <SlicerCaption>Udsnitstitel</SlicerCaption>
+    <SlicerSettings>Udsnitsindstillinger</SlicerSettings>
+    <SlicerStyles>Udsnitstypografier</SlicerStyles>
+    <SourceName>Kildenavn:</SourceName>
+    <StyleDark>Udsnitstypografi, mørk {0}</StyleDark>
+    <StyleLight>Udsnitstypografi, lys {0}</StyleLight>
+    <StyleOther>Udsnitstypografi, anden {0}</StyleOther>
+    <UseCustomLists>Brug brugerdefinerede lister ved sortering</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Tilføj typografi</Add>
     <AddCollectionName>Tilføj samlingsnavn</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Side</SummaryRunningByPage>
     <SummaryRunningByReport>Rapport</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Første totalcelle</FirstTotalCell>
+    <WholeTable>Hele tabellen</WholeTable>
+    <FirstRowStripe>Første rækkestribe</FirstRowStripe>
+    <SetAsDefault>Angiv som standard</SetAsDefault>
+    <ModifyTableStyle>Rediger tabeltypografi</ModifyTableStyle>
+    <TableElement>Tabelelement</TableElement>
+    <SetAsDefaultStyle>Angiv som standardtabeltypografi for dette dokument</SetAsDefaultStyle>
+    <TableStyleNumber>Tabeltypografi {0}</TableStyleNumber>
+    <FirstHeaderCell>Første overskriftscelle</FirstHeaderCell>
+    <LastTotalCell>Sidste totalcelle</LastTotalCell>
+    <SecondColumnStripe>Anden kolonnestribe</SecondColumnStripe>
+    <StripeSize>Stribestørrelse</StripeSize>
+    <FirstColumnStripe>Første kolonnestribe</FirstColumnStripe>
+    <ElementFormatting>Formatering af element</ElementFormatting>
+    <LastHeaderCell>Sidste overskriftscelle</LastHeaderCell>
+    <SecondRowStripe>Anden rækkestribe</SecondRowStripe>
+    <NewTableStyle>Ny tabeltypografi</NewTableStyle>
+    <WrongReference>Der er et problem med denne formel. Den henviser til en tabel eller en kolonne, der ikke findes.</WrongReference>
+    <WhereIsData>Hvor er dataene til tabellen?</WhereIsData>
+    <Variance>Varians</Variance>
+    <TotalRow>Totalrække</TotalRow>
+    <TableRowsBelow>Tabelrækker under</TableRowsBelow>
+    <TableRowsAbove>Tabelrækker over</TableRowsAbove>
+    <TableRows>Tabelrækker</TableRows>
+    <TableRow>Tabelrække</TableRow>
+    <TableName>Tabelnavn</TableName>
+    <TableHint>Opret en tabel for at organisere og analysere relaterede data. Tabeller gør det nemt at sortere, filtrere og formatere data i et ark.</TableHint>
+    <TableDesign>Tabeldesign</TableDesign>
+    <TableColumnsRight>Tabelkolonner til højre</TableColumnsRight>
+    <TableColumnsLeft>Tabelkolonner til venstre</TableColumnsLeft>
+    <TableColumns>Tabelkolonner</TableColumns>
+    <TableColumnData>Data i tabelkolonne</TableColumnData>
+    <StyleOptions>Indstillinger for tabeltypografi</StyleOptions>
+    <StandardDeviation>Stdafv</StandardDeviation>
+    <SelectNewRange>Vælg det nye dataområde til tabellen</SelectNewRange>
+    <ResizeTable>Tilpas tabelstørrelse</ResizeTable>
+    <ResizeHint>Overskrifterne skal blive i samme række, og det nye tabelområde skal overlappe det oprindelige tabelområde.</ResizeHint>
+    <RemoveDuplicates>Fjern dubletter</RemoveDuplicates>
+    <NoRoom>Der er ikke plads nok i arket til denne tabel.</NoRoom>
+    <NoDuplicates>Der blev ikke fundet nogen dublerede værdier.</NoDuplicates>
+    <NameNotValid>Dette tabelnavn er ugyldigt. Et navn starter med et bogstav eller et understregningstegn, har ingen mellemrum, ligner ikke en cellereference og er ikke navnet på en anden tabel.</NameNotValid>
+    <MyTableHasHeaders>Tabellen har overskrifter</MyTableHasHeaders>
+    <LastColumn>Sidste kolonne</LastColumn>
+    <InsertTableRowsBelow>Indsæt tabelrækker under</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Indsæt tabelrækker over</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Indsæt tabelkolonner til højre</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Indsæt tabelkolonner til venstre</InsertTableColumnsLeft>
+    <HeaderRow>Overskriftsrække</HeaderRow>
+    <FormatAsTableHint>Konverter et celleområde til en tabel med sin egen typografi.</FormatAsTableHint>
+    <FormatAsTable>Formater som tabel</FormatAsTable>
+    <FirstColumn>Første kolonne</FirstColumn>
+    <FilterButton>Filterknap</FilterButton>
+    <EntireTableColumn>Hele tabelkolonnen</EntireTableColumn>
+    <EntireSheetRow>Hele rækken i arket</EntireSheetRow>
+    <DuplicatesRemoved>{0} dublerede værdier blev fundet og fjernet; {1} entydige værdier er tilbage. Bemærk, at antallet kan omfatte tomme celler, mellemrum osv.</DuplicatesRemoved>
+    <DuplicatesHint>Hvis du vil slette dublerede værdier, skal du vælge en eller flere kolonner, der indeholder dubletter.</DuplicatesHint>
+    <DeleteTableRows>Slet tabelrækker</DeleteTableRows>
+    <DeleteTableColumns>Slet tabelkolonner</DeleteTableColumns>
+    <CreateTable>Opret tabel</CreateTable>
+    <ConvertToRange>Konverter til område</ConvertToRange>
+    <ConvertQuestion>Vil du konvertere tabellen til et normalt område?</ConvertQuestion>
+    <CannotResize>Dette område kan ikke bruges, fordi det ikke passer til den eksisterende tabel. Tabellens overskrifter skal blive i samme række, der skal være mindst én række med data, og det nye område skal overlappe den eksisterende tabel.</CannotResize>
+    <CannotOverlap>En tabel må ikke overlappe en anden tabel.</CannotOverlap>
+    <CannotMoveCells>Dette kan ikke lade sig gøre, fordi det ville flytte celler i en tabel i dit regneark.</CannotMoveCells>
+    <BandedRows>Stribede rækker</BandedRows>
+    <BandedColumns>Stribede kolonner</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Diagramguide</ChartWizardForm>
     <CodeEditorForm>Kodeeditor</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Værktøjslinjer</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Skift kort</ChangeMap>
+    <ColorEachRegion>Farvelæg hvert område</ColorEachRegion>
+    <GroupLegendHint>Gruppetotaler</GroupLegendHint>
+    <GroupLegendShadesHint>Gruppetotaler. Inden for en gruppe betyder en mørkere nuance en højere værdi.</GroupLegendShadesHint>
+    <GroupsCount>Grupper: {0}</GroupsCount>
+    <IndividualMapsOnly>Kun for individuelle kort</IndividualMapsOnly>
+    <KeyValuesMatchHint>Nøgleværdierne skal svare nøjagtigt til kortets nøgler, for eksempel {0}.</KeyValuesMatchHint>
     <LinkDataForm>Sammenkæd data</LinkDataForm>
     <MapEditorForm>Korteditor</MapEditorForm>
+    <MapTypeGroupDescription>Områder i samme gruppe deler én farve og én total.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Områder farves i nuancer fra den laveste til den højeste værdi.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Områder grupperes og farves derefter i nuancer efter værdi inden for hver gruppe.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Hvert område er et separat objekt med sin egen værdi.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Hver datarække bliver til et punkt på kortet. Koordinater angives i decimalgrader, for eksempel 55.676 og 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punkter: {0}</PointsCount>
+    <RegionNames>Områdenavne</RegionNames>
+    <RegionsCount>Områder: {0}</RegionsCount>
+    <ShowValues>Vis værdier</ShowValues>
+    <WithValuesCount>Med værdier: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabeter</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>Planlæggeren kan ikke køre sig selv!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Dit abonnement bruger flere udviklerlicenser, end det omfatter. Opgrader dit abonnement inden {0} for at fortsætte arbejdet uden afbrydelser.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Dit abonnement bruger flere udviklerlicenser, end det omfatter. Opgrader dit abonnement for at fortsætte. Når du lukker dette vindue, lukkes programmet også.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Serveren er ikke tilgængelig i øjeblikket. Kontroller din forbindelse, og prøv igen senere.</ServerIsNotAvailableNow>
     <SessionTimeOut>Sessionstimeout</SessionTimeOut>
     <SnapshotAlreadyProcessed>Øjebliksbilledet af rapporten er allerede behandlet!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Det angivne element er ikke "{0}"!</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Konverter til kolonnetype</CastToColumnType>
     <Categories>Kategorier</Categories>
     <Category>Kategori</Category>
+    <CategoryAxis>Kategoriakse</CategoryAxis>
     <CategoryConnections>Forbindelser</CategoryConnections>
     <CellAlignment>Cellejustering</CellAlignment>
     <CellBackColor>Baggrundsfarve for celle</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Cellebredde</CellWidth>
     <Center>Centrum</Center>
     <CenterPoint>Midtpunkt</CenterPoint>
+    <ChartArea>Diagramområde</ChartArea>
     <ChartAreaBorderColor>Kantfarve for diagramområde</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Kanttykkelse for diagramområde</ChartAreaBorderThickness>
     <ChartAreaBrush>Pensel for diagramområde</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Farver</Colors>
     <ColorScaleCondition>Farveskalabetingelse</ColorScaleCondition>
     <ColorScaleType>Farveskalatype</ColorScaleType>
+    <ColorScheme>Farveskema</ColorScheme>
     <Column>Kolonne</Column>
     <ColumnCount>Antal kolonner</ColumnCount>
     <ColumnDirection>Kolonneretning</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Datakolonner</DataColumns>
     <DataField>Datafelt</DataField>
     <DataForeground>Dataforgrund</DataForeground>
+    <DataRange>Dataområde</DataRange>
     <DataRelation>Datarelation</DataRelation>
     <DataRows>Datarækker</DataRows>
     <DataSource>Datakilde</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Retning</Direction>
     <Disabled>Deaktiveret</Disabled>
     <DisplayNameType>Type af vist navn</DisplayNameType>
+    <DisplayUnit>Visningsenhed</DisplayUnit>
     <DisplayValue>Vist værdi</DisplayValue>
     <Distance>Afstand</Distance>
     <DistanceBetweenTabs>Afstand mellem tabulatorer</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Kantpensel for tomt område</EmptyBorderBrush>
     <EmptyBorderWidth>Kantbredde for tomt område</EmptyBorderWidth>
     <EmptyBrush>Pensel for tomt område</EmptyBrush>
+    <EmptyCells>Tomme celler</EmptyCells>
     <EmptyValue>Tom værdi</EmptyValue>
     <Enabled>Aktiveret</Enabled>
     <EnableLog>Aktiver log</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Excel-ark</ExcelSheet>
     <ExcelValue>Excel-værdi</ExcelValue>
     <Expand>Udvid</Expand>
+    <Explosion>Punkteksplosion</Explosion>
     <Exponential>Eksponentiel</Exponential>
     <ExportAsImage>Eksporter som billede</ExportAsImage>
     <ExportSettings>Eksportindstillinger</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Funktion</Function>
     <Functions>Funktioner</Functions>
     <GapAfterLastColumn>Afstand efter sidste kolonne</GapAfterLastColumn>
+    <GapWidth>Mellemrumsbredde</GapWidth>
     <GisSettings>GIS-indstillinger</GisSettings>
     <GlobalizationStrings>Globaliseringsstrenge</GlobalizationStrings>
     <GlobalizedName>Globaliseret navn</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Gitterfarve</GridColor>
     <GridColumns>Gitterkolonner</GridColumns>
     <GridLineColor>Gitterlinjefarve</GridLineColor>
+    <GridLines>Gitterlinjer</GridLines>
     <GridLinesHor>Vandrette gitterlinjer</GridLinesHor>
     <GridLinesHorColor>Farve for vandrette gitterlinjer</GridLinesHorColor>
     <GridLinesHorRight>Vandrette gitterlinjer til højre</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>Høj</High>
     <HighlightCondition>Fremhævningsbetingelse</HighlightCondition>
     <HighValues>Højeste værdier</HighValues>
+    <HoleSize>Hulstørrelse</HoleSize>
     <HorAlignment>Vandret justering</HorAlignment>
     <HorSpacing>Vandret afstand</HorSpacing>
     <HotBackColor>Baggrundsfarve ved pegning</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert>Lodrette skiftende striber</InterlacingVert>
     <InterlacingVertBrush>Pensel for lodrette skiftende striber</InterlacingVertBrush>
     <Interpolation>Interpolation</Interpolation>
+    <InvertIfNegative>Inverter, hvis negativ</InvertIfNegative>
     <IsReversed>Omvendt</IsReversed>
     <Italic>Kursiv</Italic>
     <Item>Element</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Nøglefelter</KeyMeters>
     <Keys>Nøgler</Keys>
     <Label>Etiket</Label>
+    <LabelBackColor>Baggrundsfarve for etiket</LabelBackColor>
+    <LabelBorderColor>Kantfarve for etiket</LabelBorderColor>
     <LabelColor>Etiketfarve</LabelColor>
+    <LabelFont>Skrifttype for etiket</LabelFont>
     <LabelForeground>Etiketforgrund</LabelForeground>
+    <LabelFormat>Format for etiket</LabelFormat>
+    <LabelInterval>Etiketinterval</LabelInterval>
+    <LabelPosition>Etiketplacering</LabelPosition>
     <LabelRotationMode>Rotationstilstand for etiketter</LabelRotationMode>
     <Labels>Etiketter</Labels>
     <LabelsColor>Farve for etiketter</LabelsColor>
+    <LabelSeparator>Separator for etiket</LabelSeparator>
     <LabelShadowForeground>Forgrund for etiketskygge</LabelShadowForeground>
     <LabelsOffset>Forskydning af etiketter</LabelsOffset>
     <Language>Sprog</Language>
@@ -5356,6 +5591,7 @@
     <Low>Lav</Low>
     <LowValues>Laveste værdier</LowValues>
     <MajorInterval>Overordnet interval</MajorInterval>
+    <MajorUnit>Overordnet enhed</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Asien</MapAsia>
     <MapCustom>Brugerdefineret</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>Markørjustering</MarkerAlignment>
     <MarkerAngle>Markørvinkel</MarkerAngle>
     <MarkerBorder>Markørkant</MarkerBorder>
+    <MarkerBorderColor>Kantfarve for markør</MarkerBorderColor>
     <MarkerBrush>Markørpensel</MarkerBrush>
     <MarkerColor>Markørfarve</MarkerColor>
     <MarkerSize>Markørstørrelse</MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>Underordnet interval</MinorInterval>
     <MinorLength>Underordnet længde</MinorLength>
     <MinorStyle>Underordnet stil</MinorStyle>
+    <MinorTicks>Underordnede aksemærker</MinorTicks>
+    <MinorUnit>Underordnet enhed</MinorUnit>
     <MinorVisible>Underordnet synlig</MinorVisible>
     <MinRowsInColumn>Min. antal rækker i kolonne</MinRowsInColumn>
     <MinSize>Min. størrelse</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Omrids</Outline>
     <OutlineColor>Omridsfarve</OutlineColor>
     <OutlineSize>Omridsstørrelse</OutlineSize>
+    <Overlap>Overlapning</Overlap>
     <OverlappedColor>Overlapningsfarve</OverlappedColor>
+    <Overlay>Placer oven på diagrammet</Overlay>
     <Padding>Indre margen</Padding>
     <PageHeight>Sidehøjde</PageHeight>
     <PageNumbers>Sidetal</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Datasti</PathData>
     <PathSchema>Skemasti</PathSchema>
     <Pattern>Mønster</Pattern>
+    <PatternColor>Mønsterfarve</PatternColor>
     <PDFPreview>PDF-forhåndsvisning</PDFPreview>
     <PixelSnapping>Fastgørelse til pixel</PixelSnapping>
     <Placeholder>Pladsholder</Placeholder>
     <Placement>Placering</Placement>
     <PlaceOnToolbox>Placer i værktøjskassen</PlaceOnToolbox>
     <Platform>Platform</Platform>
+    <PlotArea>Afbildningsområde</PlotArea>
+    <PlotVisibleOnly>Afbild kun synlige celler</PlotVisibleOnly>
+    <Point>Punkt</Point>
     <PointAtCenter>Punkt i centrum</PointAtCenter>
     <Position>Placering</Position>
     <Positive>Positiv</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Timeout for script</ScriptTimeout>
     <ScrollTime>Rulletid</ScrollTime>
     <Second>Anden</Second>
+    <SecondaryAxis>Sekundær akse</SecondaryAxis>
     <Seconds>Sekunder</Seconds>
     <SegmentCount>Antal segmenter</SegmentCount>
     <SegmentIndex>Segmentindeks</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Vis bagved</ShowBehind>
     <ShowBlanks>Vis tomme</ShowBlanks>
     <ShowBubble>Vis boble</ShowBubble>
+    <ShowCategory>Vis kategori</ShowCategory>
     <ShowDialog>Vis dialogboks</ShowDialog>
     <ShowEdgeValues>Vis kantværdier</ShowEdgeValues>
     <ShowHyperlink>Vis hyperlink</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Vis rullepanel</ShowScrollBar>
     <ShowSelectAll>Vis Markér alt</ShowSelectAll>
     <ShowSeriesLabels>Vis serieetiketter</ShowSeriesLabels>
+    <ShowSeriesName>Vis serienavn</ShowSeriesName>
     <ShowShadow>Vis skygge</ShowShadow>
     <ShowTotal>Vis total</ShowTotal>
     <ShowTotalSummary>Vis samlet opsummering</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Gennemsigtig farve</TransparentColor>
     <TrendLine>Tendenslinje</TrendLine>
     <TrendLineColor>Farve for tendenslinje</TrendLineColor>
+    <TrendLineName>Navn på tendenslinje</TrendLineName>
     <TrendLines>Tendenslinjer</TrendLines>
     <TrendLineShowShadow>Vis skygge for tendenslinje</TrendLineShowShadow>
+    <TrendLineStyle>Stil for tendenslinje</TrendLineStyle>
+    <TrendLineWidth>Bredde på tendenslinje</TrendLineWidth>
     <TrimExcessData>Fjern overskydende data</TrimExcessData>
     <Trimming>Afkortning</Trimming>
     <Type>Type</Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Brug værdier fra det angivne interval</UseValuesFromTheSpecifiedRange>
     <Validation>Validering</Validation>
     <Value>Værdi</Value>
+    <ValueAxis>Værdiakse</ValueAxis>
     <ValueClose>Lukkeværdi</ValueClose>
     <ValueDataColumn>Datakolonne for værdi</ValueDataColumn>
     <ValueDataColumnClose>Datakolonne for lukkeværdi</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Kontroller forespørgsel</CheckQuery>
     <CheckWithStimulAI>Kontroller med Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Klik for forhåndsvisning</ClickToPreview>
+    <Connecting>Opretter forbindelse...</Connecting>
     <ConnectionStringExampleWithAI>Eksempel på forbindelsesstreng med Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Test af forbindelsesstreng</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Beskriv en opgave, eller stil et spørgsmål</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Ret med Stimul AI</FixWithAI>
     <GenerateNewQuery>Generer ny forespørgsel</GenerateNewQuery>
     <HidePreview>Skjul forhåndsvisning</HidePreview>
+    <Listening>Lytter...</Listening>
+    <MicrophoneNotAvailable>Mikrofonen er ikke tilgængelig.</MicrophoneNotAvailable>
     <OpenInDesigner>Åbn i designeren</OpenInDesigner>
     <OptimizeQuery>Optimer forespørgsel</OptimizeQuery>
     <QueryWithStimulAI>Forespørgsel med Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Talen blev ikke genkendt.</SpeechNotRecognized>
+    <StopVoiceInput>Stop taleinput</StopVoiceInput>
+    <Transcribing>Transskriberer...</Transcribing>
     <Translate>Oversæt med Stimul AI</Translate>
     <Try>Prøv med Stimul AI</Try>
     <TryConvertScriptToBlockly>Prøv at konvertere det forrige {0}-script til et {1}-script.</TryConvertScriptToBlockly>
+    <VoiceInput>Taleinput</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Returnerer det aktuelle kolonnenummer (starter fra 1).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Tom formular</BlankForm>
     <BlankReport>Tom rapport</BlankReport>
     <BlankScreen>Tom skærm</BlankScreen>
+    <BlankSpreadsheet>Tomt regneark</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Tilbage</ButtonBack>
     <ButtonCancel>Annuller</ButtonCancel>
     <ButtonFinish>&amp;Udfør</ButtonFinish>

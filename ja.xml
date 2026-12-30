@@ -253,6 +253,8 @@
     <Area>エリア</Area>
     <Axes>軸</Axes>
     <AxisReverse>逆</AxisReverse>
+    <AxisTitle>軸タイトル</AxisTitle>
+    <AxisTitles>軸タイトル</AxisTitles>
     <AxisX>軸X</AxisX>
     <AxisY>軸Y</AxisY>
     <Bar>バー</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>条件</ChartConditionsCollectionForm>
     <ChartEditorForm>グラフエディタ</ChartEditorForm>
     <ChartFiltersCollectionForm>フィルタ</ChartFiltersCollectionForm>
+    <ChartNoData>グラフにするデータが入っているセルを選択してください。</ChartNoData>
+    <ChartStockOrder>株価チャートを作成するには、高値、安値、終値の順にデータを並べてください。その前に始値を置くこともできます。ラベルには日付または銘柄名を使用してください。</ChartStockOrder>
+    <ChartTitle>グラフタイトル</ChartTitle>
     <ChartType>グラフの種類</ChartType>
     <CheckBoxAutoRotation>自動回転</CheckBoxAutoRotation>
     <ClusteredBar>クラスターバー</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>定数線</ConstantLine>
     <ConstantLinesEditorForm>定数線分エディタ</ConstantLinesEditorForm>
     <DataColumns>データ列</DataColumns>
+    <DataLabels>データラベル</DataLabels>
+    <Decrease>減少</Decrease>
     <Doughnut>ドーナツ</Doughnut>
     <Financial>財務</Financial>
     <Flow>フロー</Flow>
@@ -285,8 +292,13 @@
     <Gantt>ガント</Gantt>
     <GridInterlaced>インターレース</GridInterlaced>
     <GridLines>グリッド線</GridLines>
+    <GridLinesMajorHorizontal>横方向の主グリッド線</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>縦方向の主グリッド線</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>横方向の補助グリッド線</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>縦方向の補助グリッド線</GridLinesMinorVertical>
     <Heatmap>ヒートマップ</Heatmap>
     <Histogram>ヒストグラム</Histogram>
+    <Increase>増加</Increase>
     <LabelAlignment>アライメント：</LabelAlignment>
     <LabelAlignmentHorizontal>水平：</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>垂直：</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>マイナーカウント：</LabelMinorCount>
     <LabelOpenValueDataColumn>オープンバリューデータ列：</LabelOpenValueDataColumn>
     <Labels>ラベル</Labels>
+    <LabelsAbove>上</LabelsAbove>
+    <LabelsBelow>下</LabelsBelow>
     <LabelsCenter>センター</LabelsCenter>
     <LabelSeriesName>シリーズ名：</LabelSeriesName>
     <LabelsInside>内部</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>ネットワーク</Network>
     <NoConditions>条件なし</NoConditions>
     <NoFilters>フィルタなし</NoFilters>
+    <PaletteColorful>カラフルなパレット {0}</PaletteColorful>
+    <PaletteMonochromatic>モノクロパレット {0}</PaletteMonochromatic>
     <Pareto>パレット</Pareto>
     <Pictorial>画像</Pictorial>
     <PictorialStacked>積み上げ図</PictorialStacked>
@@ -1079,6 +1095,7 @@
     <Outlining>アウトライニング</Outlining>
     <Paragraph>段落</Paragraph>
     <PromptOnReplace>置換時のプロンプト</PromptOnReplace>
+    <PromptReplaceQuestion>この一致項目を置換しますか?</PromptReplaceQuestion>
     <Replace>置換</Replace>
     <ReplaceAll>すべてを置換</ReplaceAll>
     <Replaced>置換しました: {0}</Replaced>
@@ -1456,6 +1473,7 @@
     <CreateCopy>コピーを作成する</CreateCopy>
     <DefaultWidth>既定の幅</DefaultWidth>
     <DeleteCells>セルの削除</DeleteCells>
+    <DeleteEntireRowQuestion>シートの行全体を削除しますか?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>シートの列を削除</DeleteSheetColumns>
     <DeleteSheetRows>シートの行を削除</DeleteSheetRows>
     <HideAndUnhide>非表示/再表示</HideAndUnhide>
@@ -1463,6 +1481,7 @@
     <HideRows>行を表示しない</HideRows>
     <HideSheet>シートを表示しない</HideSheet>
     <InsertCells>セルの挿入</InsertCells>
+    <InsertRow>行を挿入</InsertRow>
     <InsertSheetColumns>シートの列を挿入</InsertSheetColumns>
     <InsertSheetRows>シートの行を挿入</InsertSheetRows>
     <LockCell>セルのロック</LockCell>
@@ -1969,8 +1988,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A から Z</AToZ>
+    <AddSelectionToFilter>現在の選択範囲をフィルターに追加する</AddSelectionToFilter>
+    <After>指定の値より後</After>
+    <AllDatesInPeriod>期間内の全日付</AllDatesInPeriod>
+    <AllLevels>すべてのレベル</AllLevels>
     <AutoFill>オートフィル</AutoFill>
     <AutoSum>オート SUM</AutoSum>
+    <Before>指定の値より前</Before>
+    <BeginsWith>指定の値で始まる</BeginsWith>
     <ByColumns>列方向</ByColumns>
     <ByRows>行方向</ByRows>
     <CaseSensitive>大文字と小文字を区別する</CaseSensitive>
@@ -1979,18 +2004,40 @@
     <CellsFound>{0} 個のセルが見つかりました</CellsFound>
     <ClearAll>すべてクリア</ClearAll>
     <ClearCommentsAndNotes>コメントとメモのクリア</ClearCommentsAndNotes>
+    <ClearFilter>フィルターのクリア</ClearFilter>
     <ClearFormats>書式のクリア</ClearFormats>
     <ClearHyperlinks>ハイパーリンクのクリア</ClearHyperlinks>
+    <ColumnDifferences>アクティブ行との相違</ColumnDifferences>
+    <ConditionalFormats>条件付き書式</ConditionalFormats>
     <ConditionalFormattingIcon>条件付き書式のアイコン</ConditionalFormattingIcon>
     <Constants>定数</Constants>
+    <Contains>指定の値を含む</Contains>
     <ContinueWithCurrentSelection>現在選択されている範囲を並べ替える</ContinueWithCurrentSelection>
     <CopyLevel>レベルのコピー</CopyLevel>
+    <CurrentArray>アクティブセルの配列</CurrentArray>
+    <CurrentRegion>アクティブセル領域</CurrentRegion>
+    <CustomAutoFilter>カスタムオートフィルター</CustomAutoFilter>
     <CustomSort>ユーザー設定の並べ替え</CustomSort>
     <DataValidation>データの入力規則</DataValidation>
     <DateUnit>日付の単位</DateUnit>
     <DeleteLevel>レベルの削除</DeleteLevel>
+    <Dependents>参照先</Dependents>
+    <DirectOnly>1 レベルのみ</DirectOnly>
+    <DoesNotBeginWith>指定の値で始まらない</DoesNotBeginWith>
+    <DoesNotContain>指定の値を含まない</DoesNotContain>
+    <DoesNotEndWith>指定の値で終わらない</DoesNotEndWith>
+    <DoesNotEqual>指定の値に等しくない</DoesNotEqual>
     <Editing>編集</Editing>
+    <EndsWith>指定の値で終わる</EndsWith>
+    <Equals>指定の値に等しい</Equals>
     <ExpandSelection>選択範囲を拡張する</ExpandSelection>
+    <FilterByColor>色でフィルター</FilterByColor>
+    <FilterBySelectedCellColor>選択したセルの色でフィルター</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>選択したセルのフォントの色でフィルター</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>選択したセルのアイコンでフィルター</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>選択したセルの値でフィルター</FilterBySelectedCellValue>
+    <FilterCannotChange>この操作を行うと、ワークシートのフィルター処理された範囲が変更されます。この操作を完了するには、オートフィルターを解除してください。</FilterCannotChange>
+    <FilterNoData>選択した範囲にこの操作を適用することはできません。範囲内のセルを 1 つ選択して、もう一度お試しください。</FilterNoData>
     <FindAll>すべて検索</FindAll>
     <FindAndReplace>検索と置換</FindAndReplace>
     <FindAndSelect>検索と選択</FindAndSelect>
@@ -1998,21 +2045,33 @@
     <GoTo>ジャンプ</GoTo>
     <GoToLabel>移動先:</GoToLabel>
     <GoToSpecial>条件を選択してジャンプ</GoToSpecial>
+    <GreaterThanOrEqualTo>指定の値以上</GreaterThanOrEqualTo>
     <Growth>乗算</Growth>
     <LargestToSmallest>大きい順</LargestToSmallest>
+    <LastCell>最後のセル</LastCell>
+    <LessThanOrEqualTo>指定の値以下</LessThanOrEqualTo>
+    <Logicals>論理値</Logicals>
     <LookIn>検索対象:</LookIn>
     <MatchCase>大文字と小文字を区別する</MatchCase>
     <MatchEntireCell>セル内容が完全に同一であるものを検索する</MatchEntireCell>
     <MoreFunctions>その他の関数</MoreFunctions>
+    <MultipleSelections>複数の選択範囲に対してこの操作を実行することはできません。</MultipleSelections>
     <MyDataHasHeaders>先頭行をデータの見出しとして使用する</MyDataHasHeaders>
     <NewestToOldest>新しい順</NewestToOldest>
     <NoCellFill>塗りつぶしなし</NoCellFill>
     <NoCellIcon>セルのアイコンなし</NoCellIcon>
+    <NoCellsFound>該当するセルが見つかりません。</NoCellsFound>
     <NotFound>検索対象が見つかりません。</NotFound>
     <Notes>メモ</Notes>
+    <Numbers>数値</Numbers>
     <OldestToNewest>古い順</OldestToNewest>
     <OnBottom>下</OnBottom>
     <OnTop>上</OnTop>
+    <PasteAreaSize>コピー領域と貼り付け領域のサイズが異なるため、ここに貼り付けることはできません。貼り付け領域のセルを 1 つだけ選択するか、同じサイズの領域を選択して、もう一度貼り付けてください。</PasteAreaSize>
+    <Precedents>参照元</Precedents>
+    <PutSelectedCellColorOnTop>選択したセルの色を上に表示</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>選択したフォントの色を上に表示</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>選択した書式アイコンを上に表示</PutSelectedFormattingIconOnTop>
     <Reapply>再適用</Reapply>
     <Reference>参照先:</Reference>
     <ReferenceNotValid>参照が正しくありません。</ReferenceNotValid>
@@ -2020,14 +2079,19 @@
     <ReplaceAll>すべて置換</ReplaceAll>
     <Replacements>完了しました。{0} 件を置換しました。</Replacements>
     <Row>行</Row>
+    <RowDifferences>アクティブ列との相違</RowDifferences>
+    <Same>同じもの</Same>
     <Search>検索方向:</Search>
+    <SelectAllSearchResults>(すべての検索結果を選択)</SelectAllSearchResults>
     <SelectObjects>オブジェクトの選択</SelectObjects>
     <SelectionPane>選択ウィンドウ</SelectionPane>
     <Series>連続データ</Series>
     <SeriesIn>範囲</SeriesIn>
     <Sheet>シート</Sheet>
+    <ShowRowsWhere>抽出条件の指定</ShowRowsWhere>
     <SmallestToLargest>小さい順</SmallestToLargest>
     <SortAndFilter>並べ替えとフィルター</SortAndFilter>
+    <SortByColor>色で並べ替え</SortByColor>
     <SortLeftToRight>列単位 (左から右)</SortLeftToRight>
     <SortMergedCells>この操作を行うには、結合セルのサイズがすべて同じである必要があります。</SortMergedCells>
     <SortOn>並べ替えのキー</SortOn>
@@ -2037,8 +2101,14 @@
     <SortWarningText>選択範囲の隣にデータがあります。このデータは選択されていないため、並べ替えの対象になりません。</SortWarningText>
     <StepValue>増分値:</StepValue>
     <StopValue>停止値:</StopValue>
+    <TextFilters>テキストフィルター</TextFilters>
+    <Top10>トップテン</Top10>
+    <Top10AutoFilter>トップテンオートフィルター</Top10AutoFilter>
+    <VisibleCellsOnly>可視セルのみ</VisibleCellsOnly>
     <Weekday>週日</Weekday>
     <WhatDoYouWantToDo>どの操作を実行しますか?</WhatDoYouWantToDo>
+    <WildcardSeries>* を使うと、任意の文字列を表すことができます</WildcardSeries>
+    <WildcardSingle>? を使うと、任意の 1 文字を表すことができます</WildcardSingle>
     <Within>検索場所:</Within>
     <Workbook>ブック</Workbook>
     <ZToA>Z から A</ZToA>
@@ -2191,6 +2261,7 @@
     <title>関数の挿入</title>
     <TooFewArguments>この関数に対して入力された引数が少なすぎます。</TooFewArguments>
     <TooManyArguments>この関数に対して入力された引数が多すぎます。</TooManyArguments>
+    <WrongFormula>この数式には問題があります。</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>すべてのグループが折りたたまれます。「折りたたまれた」の式は {0} です。</CollapsedGroupHint>
@@ -2325,10 +2396,14 @@
     <NewItems>新しい項目</NewItems>
     <NewReportDescription>新しいレポートを作成したときのデータ辞書の扱い。</NewReportDescription>
     <NugetPackages>NuGet パッケージ</NugetPackages>
+    <RecentItems>最近使用した項目</RecentItems>
+    <RecentItemsDescription>最近使用したレポート、接続、フォント、色、リンク、ファイル、検索</RecentItemsDescription>
     <ReportCache>レポートキャッシュ</ReportCache>
     <ReportCacheDescription>ディスクに保存されたレンダリング済みのレポートページ。</ReportCacheDescription>
     <RequestChangesDescription>レポートをクラウドに保存するたびに変更内容を尋ねます。</RequestChangesDescription>
     <SamplePage>サンプル ページ。データ バンドの Unit Price セルが選択されています。</SamplePage>
+    <SavedSignatures>保存した署名</SavedSignatures>
+    <SavedSignaturesDescription>署名エディターで保存した署名</SavedSignaturesDescription>
     <SaveReportEvery>レポートを毎回保存する：</SaveReportEvery>
     <ScaleMode>スケールモード</ScaleMode>
     <ScriptSecurityDescription>セーフ モードは、レポートのスクリプトがこのコンピューターでアクセスできる範囲を制限します。</ScriptSecurityDescription>
@@ -2350,6 +2425,7 @@
     <StartAndNewItems>スタートと新しい項目</StartAndNewItems>
     <StartScreen>スタート画面</StartScreen>
     <Storage>ストレージ</Storage>
+    <StorageClearNote>「{0}」はすぐに反映されます。「{1}」では元に戻りません。</StorageClearNote>
     <StorageNote>「{0}」はファイルをすぐに削除します。「{1}」では元に戻りません。</StorageNote>
     <StorageTotal>デザイナーがこのコンピューターに保存</StorageTotal>
     <Theme>テーマ</Theme>
@@ -2418,6 +2494,33 @@
     <Transparency>透明度</Transparency>
     <Width>幅：</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>代替テキスト</AltText>
+    <BringForward>前面へ移動</BringForward>
+    <ChangePicture>画像の変更</ChangePicture>
+    <DistributeHorizontally>左右に整列</DistributeHorizontally>
+    <DistributeVertically>上下に整列</DistributeVertically>
+    <DontMoveOrSize>セルに合わせて移動やサイズ変更をしない</DontMoveOrSize>
+    <FromClipboard>クリップボードから</FromClipboard>
+    <FromFile>ファイルから</FromFile>
+    <InsertPicture>画像の挿入</InsertPicture>
+    <LockAspectRatio>縦横比を固定する</LockAspectRatio>
+    <MoveAndSize>セルに合わせて移動やサイズ変更をする</MoveAndSize>
+    <MoveButDontSize>セルに合わせて移動するがサイズ変更はしない</MoveButDontSize>
+    <NotValid>このファイルのインポート中にエラーが発生しました。</NotValid>
+    <OriginalSize>元のサイズ</OriginalSize>
+    <PicturesHint>コンピューターから画像を挿入します。</PicturesHint>
+    <PlaceInCell>セルに配置</PlaceInCell>
+    <PlaceOverCells>セルの上に配置</PlaceOverCells>
+    <ResetPictureAndSize>画像とサイズのリセット</ResetPictureAndSize>
+    <Rotate>回転</Rotate>
+    <RotateLeft>左へ 90° 回転</RotateLeft>
+    <RotateRight>右へ 90° 回転</RotateRight>
+    <SaveAsPicture>画像として保存</SaveAsPicture>
+    <ScaleHeight>高さの倍率</ScaleHeight>
+    <ScaleWidth>幅の倍率</ScaleWidth>
+    <SendBackward>背面へ移動</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>すべてのフィールドが使用されています</AllFieldsInUse>
     <ColumnGrandTotals>列の総計</ColumnGrandTotals>
@@ -2495,6 +2598,34 @@
     <TabHint>テキストから移動するには Ctrl+Tab を押します。</TabHint>
     <title>リッチテキストエディタ</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>昇順 (A から Z)</AscendingAZ>
+    <Caption>タイトル</Caption>
+    <DescendingZA>降順 (Z から A)</DescendingZA>
+    <DisplayHeader>ヘッダーを表示する</DisplayHeader>
+    <FormulaName>数式で使用する名前:</FormulaName>
+    <HideNoData>データのないアイテムを非表示にする</HideNoData>
+    <IndicateNoData>データのないアイテムを視覚的に示す</IndicateNoData>
+    <InsertSlicer>スライサーの挿入</InsertSlicer>
+    <InsertSlicers>スライサーの挿入</InsertSlicers>
+    <InsertSlicersHint>テーブルのフィルターに使用する列を選択してください。</InsertSlicersHint>
+    <ItemSorting>アイテムの並べ替えとフィルター</ItemSorting>
+    <MultiSelect>複数選択</MultiSelect>
+    <NameExists>このフィルターコントロール名は既に使用されています。一意の名前を入力してください。</NameExists>
+    <NameNotValid>フィルターコントロール名が無効です。</NameNotValid>
+    <NoDataLast>データのないアイテムを最後に表示する</NoDataLast>
+    <OutOfDate>最新ではありません</OutOfDate>
+    <RemoveSlicer>「{0}」の削除</RemoveSlicer>
+    <Slicer>スライサー</Slicer>
+    <SlicerCaption>スライサーのタイトル</SlicerCaption>
+    <SlicerSettings>スライサーの設定</SlicerSettings>
+    <SlicerStyles>スライサースタイル</SlicerStyles>
+    <SourceName>ソース名:</SourceName>
+    <StyleDark>スライサースタイル (濃色) {0}</StyleDark>
+    <StyleLight>スライサースタイル (淡色) {0}</StyleLight>
+    <StyleOther>スライサースタイル (その他) {0}</StyleOther>
+    <UseCustomLists>並べ替え時にユーザー設定リストを使用する</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>スタイルを追加</Add>
     <AddCollectionName>コレクション名を追加</AddCollectionName>
@@ -2540,6 +2671,74 @@
     <SummaryRunningByPage>ページ</SummaryRunningByPage>
     <SummaryRunningByReport>レポート</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>最初の集計セル</FirstTotalCell>
+    <WholeTable>テーブル全体</WholeTable>
+    <FirstRowStripe>1 番目の行の縞模様</FirstRowStripe>
+    <SetAsDefault>既定に設定</SetAsDefault>
+    <ModifyTableStyle>テーブルスタイルの変更</ModifyTableStyle>
+    <TableElement>テーブル要素</TableElement>
+    <SetAsDefaultStyle>このドキュメントの既定のテーブルスタイルに設定</SetAsDefaultStyle>
+    <TableStyleNumber>テーブルスタイル {0}</TableStyleNumber>
+    <FirstHeaderCell>最初の見出しセル</FirstHeaderCell>
+    <LastTotalCell>最後の集計セル</LastTotalCell>
+    <SecondColumnStripe>2 番目の列の縞模様</SecondColumnStripe>
+    <StripeSize>縞模様のサイズ</StripeSize>
+    <FirstColumnStripe>1 番目の列の縞模様</FirstColumnStripe>
+    <ElementFormatting>要素の書式</ElementFormatting>
+    <LastHeaderCell>最後の見出しセル</LastHeaderCell>
+    <SecondRowStripe>2 番目の行の縞模様</SecondRowStripe>
+    <NewTableStyle>新しいテーブルスタイル</NewTableStyle>
+    <WrongReference>この数式には問題があります。存在しないテーブルまたは列を参照しています。</WrongReference>
+    <WhereIsData>テーブルに変換するデータ範囲を指定してください</WhereIsData>
+    <Variance>標本分散</Variance>
+    <TotalRow>集計行</TotalRow>
+    <TableRowsBelow>テーブルの行 (下)</TableRowsBelow>
+    <TableRowsAbove>テーブルの行 (上)</TableRowsAbove>
+    <TableRows>テーブルの行</TableRows>
+    <TableRow>テーブルの行</TableRow>
+    <TableName>テーブル名</TableName>
+    <TableHint>関連するデータを整理して分析するためのテーブルを作成します。テーブルを使用すると、シート内のデータの並べ替え、フィルター、書式設定が簡単になります。</TableHint>
+    <TableDesign>テーブルデザイン</TableDesign>
+    <TableColumnsRight>テーブルの列 (右)</TableColumnsRight>
+    <TableColumnsLeft>テーブルの列 (左)</TableColumnsLeft>
+    <TableColumns>テーブルの列</TableColumns>
+    <TableColumnData>テーブルの列のデータ</TableColumnData>
+    <StyleOptions>テーブルスタイルのオプション</StyleOptions>
+    <StandardDeviation>標本標準偏差</StandardDeviation>
+    <SelectNewRange>テーブルの新しいデータ範囲を選択してください</SelectNewRange>
+    <ResizeTable>テーブルのサイズ変更</ResizeTable>
+    <ResizeHint>見出しは同じ行に残し、変更後のテーブル範囲は元のテーブル範囲と重なるようにしてください。</ResizeHint>
+    <RemoveDuplicates>重複の削除</RemoveDuplicates>
+    <NoRoom>シートにこのテーブルを配置するための十分なスペースがありません。</NoRoom>
+    <NoDuplicates>重複する値は見つかりませんでした。</NoDuplicates>
+    <NameNotValid>このテーブル名は無効です。名前の先頭は文字またはアンダースコアにしてください。スペースを含む名前、セル参照と紛らわしい名前、他のテーブルと同じ名前は使用できません。</NameNotValid>
+    <MyTableHasHeaders>先頭行をテーブルの見出しとして使用する</MyTableHasHeaders>
+    <LastColumn>最後の列</LastColumn>
+    <InsertTableRowsBelow>テーブルの行を下に挿入</InsertTableRowsBelow>
+    <InsertTableRowsAbove>テーブルの行を上に挿入</InsertTableRowsAbove>
+    <InsertTableColumnsRight>テーブルの列を右に挿入</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>テーブルの列を左に挿入</InsertTableColumnsLeft>
+    <HeaderRow>見出し行</HeaderRow>
+    <FormatAsTableHint>セル範囲を、独自のスタイルを持つテーブルに変換します。</FormatAsTableHint>
+    <FormatAsTable>テーブルとして書式設定</FormatAsTable>
+    <FirstColumn>最初の列</FirstColumn>
+    <FilterButton>フィルターボタン</FilterButton>
+    <EntireTableColumn>テーブルの列全体</EntireTableColumn>
+    <EntireSheetRow>シートの行全体</EntireSheetRow>
+    <DuplicatesRemoved>重複する値が {0} 個見つかり、削除されました。一意の値が {1} 個残っています。この個数には、空のセルやスペースなどが含まれている場合があります。</DuplicatesRemoved>
+    <DuplicatesHint>重複する値を削除するには、重複を含む列を 1 つ以上選択してください。</DuplicatesHint>
+    <DeleteTableRows>テーブルの行を削除</DeleteTableRows>
+    <DeleteTableColumns>テーブルの列を削除</DeleteTableColumns>
+    <CreateTable>テーブルの作成</CreateTable>
+    <ConvertToRange>範囲に変換</ConvertToRange>
+    <ConvertQuestion>テーブルを標準の範囲に変換しますか?</ConvertQuestion>
+    <CannotResize>この範囲は既存のテーブルと揃っていないため、使用できません。テーブルの見出しは同じ行に残し、データを 1 行以上含める必要があります。また、新しい範囲は既存のテーブルと重なるようにしてください。</CannotResize>
+    <CannotOverlap>テーブルを別のテーブルと重ねることはできません。</CannotOverlap>
+    <CannotMoveCells>ワークシートのテーブル内のセルが移動してしまうため、この操作は実行できません。</CannotMoveCells>
+    <BandedRows>縞模様 (行)</BandedRows>
+    <BandedColumns>縞模様 (列)</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>グラフウィザード</ChartWizardForm>
     <CodeEditorForm>コードエディター</CodeEditorForm>
@@ -3318,8 +3517,25 @@
     <menuViewToolbars>ツールバー</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>地図の変更</ChangeMap>
+    <ColorEachRegion>地域ごとに色分け</ColorEachRegion>
+    <GroupLegendHint>グループの合計</GroupLegendHint>
+    <GroupLegendShadesHint>グループの合計。グループ内では、色が濃いほど値が大きいことを表します。</GroupLegendShadesHint>
+    <GroupsCount>グループ: {0}</GroupsCount>
+    <IndividualMapsOnly>「個人」タイプの地図のみ</IndividualMapsOnly>
+    <KeyValuesMatchHint>キーの値は、地図のキーと完全に一致する必要があります (例: {0})。</KeyValuesMatchHint>
     <LinkDataForm>リンクデータ</LinkDataForm>
     <MapEditorForm>マップエディタ</MapEditorForm>
+    <MapTypeGroupDescription>同じグループの地域は、色と合計を共有します。</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>地域は、最小値から最大値まで色の濃淡で塗り分けられます。</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>地域はグループに分けられ、各グループ内で値に応じた濃淡で塗り分けられます。</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>各地域は、独自の値を持つ個別のオブジェクトです。</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>データの各行が地図上のポイントになります。座標は 10 進数の度で指定します (例: 55.676、12.568)。</OnlineCoordinatesHint>
+    <PointsCount>ポイント: {0}</PointsCount>
+    <RegionNames>地域名</RegionNames>
+    <RegionsCount>地域: {0}</RegionsCount>
+    <ShowValues>値を表示</ShowValues>
+    <WithValuesCount>値あり: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>アルファベット</Alphabets>
@@ -3528,6 +3744,7 @@
     <SchedulerCantRunItSelf>スケジューラは実行できません！</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>サブスクリプションに含まれる数を超える開発者シートが使用されています。中断なく作業を続けるには、{0} までにプランをアップグレードしてください。</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>サブスクリプションに含まれる数を超える開発者シートが使用されています。続行するにはプランをアップグレードしてください。このウィンドウを閉じるとアプリケーションも終了します。</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>サーバーは現在利用できません。接続を確認して、後でもう一度お試しください。</ServerIsNotAvailableNow>
     <SessionTimeOut>セッションタイムアウト</SessionTimeOut>
     <SnapshotAlreadyProcessed>レポートのスナップショットは既に処理されています！</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>指定された項目は "{0}"ではありません！</SpecifiedItemIsNot>
@@ -4896,6 +5113,7 @@
     <CastToColumnType>列タイプにキャスト</CastToColumnType>
     <Categories>カテゴリー</Categories>
     <Category>カテゴリー</Category>
+    <CategoryAxis>カテゴリ軸</CategoryAxis>
     <CategoryConnections>接続</CategoryConnections>
     <CellAlignment>セルアライメント</CellAlignment>
     <CellBackColor>セル背景色</CellBackColor>
@@ -4907,6 +5125,7 @@
     <CellWidth>セル幅</CellWidth>
     <Center>センター</Center>
     <CenterPoint>中心点</CenterPoint>
+    <ChartArea>グラフエリア</ChartArea>
     <ChartAreaBorderColor>ボーダの色</ChartAreaBorderColor>
     <ChartAreaBorderThickness>チャートエリア ボーダーの太さ</ChartAreaBorderThickness>
     <ChartAreaBrush>エリアブラシ</ChartAreaBrush>
@@ -4946,6 +5165,7 @@
     <Colors>色</Colors>
     <ColorScaleCondition>カラースケール条件</ColorScaleCondition>
     <ColorScaleType>カラースケールタイプ</ColorScaleType>
+    <ColorScheme>配色</ColorScheme>
     <Column>カラム</Column>
     <ColumnCount>列数</ColumnCount>
     <ColumnDirection>列方向</ColumnDirection>
@@ -4999,6 +5219,7 @@
     <DataColumns>データ列</DataColumns>
     <DataField>データフィールド</DataField>
     <DataForeground>データ前景</DataForeground>
+    <DataRange>データ範囲</DataRange>
     <DataRelation>データリレーション</DataRelation>
     <DataRows>データ行</DataRows>
     <DataSource>データソース</DataSource>
@@ -5029,6 +5250,7 @@
     <Direction>方向</Direction>
     <Disabled>無効</Disabled>
     <DisplayNameType>表示名タイプ</DisplayNameType>
+    <DisplayUnit>表示単位</DisplayUnit>
     <DisplayValue>表示値</DisplayValue>
     <Distance>距離</Distance>
     <DistanceBetweenTabs>タブ間の距離</DistanceBetweenTabs>
@@ -5060,6 +5282,7 @@
     <EmptyBorderBrush>エンプティボーダーブラシ</EmptyBorderBrush>
     <EmptyBorderWidth>空の枠線の幅</EmptyBorderWidth>
     <EmptyBrush>空のブラシ</EmptyBrush>
+    <EmptyCells>空白セル</EmptyCells>
     <EmptyValue>空の値</EmptyValue>
     <Enabled>有効</Enabled>
     <EnableLog>有効なログ</EnableLog>
@@ -5080,6 +5303,7 @@
     <ExcelSheet>Excelシート</ExcelSheet>
     <ExcelValue>Excelの値</ExcelValue>
     <Expand>拡大</Expand>
+    <Explosion>切り離し</Explosion>
     <Exponential>指数関数的</Exponential>
     <ExportAsImage>イメージとしてエクスポート</ExportAsImage>
     <ExportSettings>エクスポート設定</ExportSettings>
@@ -5153,6 +5377,7 @@
     <Function>関数</Function>
     <Functions>関数</Functions>
     <GapAfterLastColumn>最終列後のギャップ</GapAfterLastColumn>
+    <GapWidth>要素の間隔</GapWidth>
     <GisSettings>GIS設定</GisSettings>
     <GlobalizationStrings>グローバル対応文字列</GlobalizationStrings>
     <GlobalizedName>グローバル対応名</GlobalizedName>
@@ -5160,6 +5385,7 @@
     <GridColor>グリッドカラー</GridColor>
     <GridColumns>グリッドカラム</GridColumns>
     <GridLineColor>グリッド線の色</GridLineColor>
+    <GridLines>グリッド線</GridLines>
     <GridLinesHor>グリッド線水平</GridLinesHor>
     <GridLinesHorColor>グリッド線の水平方向の色</GridLinesHorColor>
     <GridLinesHorRight>グリッド線水平右</GridLinesHorRight>
@@ -5203,6 +5429,7 @@
     <High>高い</High>
     <HighlightCondition>ハイライト条件</HighlightCondition>
     <HighValues>高い価値</HighValues>
+    <HoleSize>穴の大きさ</HoleSize>
     <HorAlignment>水平方向の整列</HorAlignment>
     <HorSpacing>水平間隔</HorSpacing>
     <HotBackColor>ホット背景色</HotBackColor>
@@ -5268,6 +5495,7 @@
     <InterlacingVert>垂直方向のインターレース</InterlacingVert>
     <InterlacingVertBrush>インターレース垂直ブラシ</InterlacingVertBrush>
     <Interpolation>補間</Interpolation>
+    <InvertIfNegative>負の値を反転する</InvertIfNegative>
     <IsReversed>逆転している</IsReversed>
     <Italic>イタリック</Italic>
     <Item>項目</Item>
@@ -5292,11 +5520,18 @@
     <KeyMeters>キー</KeyMeters>
     <Keys>キー</Keys>
     <Label>ラベル</Label>
+    <LabelBackColor>ラベルの背景色</LabelBackColor>
+    <LabelBorderColor>ラベルの枠線の色</LabelBorderColor>
     <LabelColor>ラベルの色</LabelColor>
+    <LabelFont>ラベルのフォント</LabelFont>
     <LabelForeground>ラベル前景</LabelForeground>
+    <LabelFormat>ラベルの表示形式</LabelFormat>
+    <LabelInterval>ラベルの間隔</LabelInterval>
+    <LabelPosition>ラベルの位置</LabelPosition>
     <LabelRotationMode>ラベル回転モード</LabelRotationMode>
     <Labels>ラベル</Labels>
     <LabelsColor>ラベルの色</LabelsColor>
+    <LabelSeparator>ラベルの区切り文字</LabelSeparator>
     <LabelShadowForeground>ラベル影前景</LabelShadowForeground>
     <LabelsOffset>ラベルのオフセット</LabelsOffset>
     <Language>言語</Language>
@@ -5358,6 +5593,7 @@
     <Low>低い</Low>
     <LowValues>低い値</LowValues>
     <MajorInterval>メジャーインターバル</MajorInterval>
+    <MajorUnit>主目盛の単位</MajorUnit>
     <MapAfrica>アフリカ</MapAfrica>
     <MapAsia>アジア</MapAsia>
     <MapCustom>カスタム</MapCustom>
@@ -5376,6 +5612,7 @@
     <MarkerAlignment>マーカーアラインメント</MarkerAlignment>
     <MarkerAngle>マーカー角度</MarkerAngle>
     <MarkerBorder>マーカーボーダー</MarkerBorder>
+    <MarkerBorderColor>マーカーの枠線の色</MarkerBorderColor>
     <MarkerBrush>メーカーブラシ</MarkerBrush>
     <MarkerColor>マーカーの色</MarkerColor>
     <MarkerSize>マーカーサイズ</MarkerSize>
@@ -5408,6 +5645,8 @@
     <MinorInterval>マイナーインターバル</MinorInterval>
     <MinorLength>マイナーな長さ</MinorLength>
     <MinorStyle>マイナースタイル</MinorStyle>
+    <MinorTicks>補助目盛</MinorTicks>
+    <MinorUnit>補助目盛の単位</MinorUnit>
     <MinorVisible>マイナービジブル</MinorVisible>
     <MinRowsInColumn>列の最小行</MinRowsInColumn>
     <MinSize>最小サイズ</MinSize>
@@ -5474,7 +5713,9 @@
     <Outline>輪郭</Outline>
     <OutlineColor>輪郭の色</OutlineColor>
     <OutlineSize>輪郭のサイズ</OutlineSize>
+    <Overlap>重なり</Overlap>
     <OverlappedColor>オーバーラップカラー</OverlappedColor>
+    <Overlay>グラフに重ねて表示</Overlay>
     <Padding>パディング</Padding>
     <PageHeight>ページ高</PageHeight>
     <PageNumbers>ページ番号</PageNumbers>
@@ -5501,12 +5742,16 @@
     <PathData>パスデータ</PathData>
     <PathSchema>パススキーマ</PathSchema>
     <Pattern>パターン</Pattern>
+    <PatternColor>パターンの色</PatternColor>
     <PDFPreview>PDFプレビュー</PDFPreview>
     <PixelSnapping>ピクセルスナップ</PixelSnapping>
     <Placeholder>プレースホルダー</Placeholder>
     <Placement>配置</Placement>
     <PlaceOnToolbox>ツールボックス上の場所</PlaceOnToolbox>
     <Platform>プラットフォーム</Platform>
+    <PlotArea>プロットエリア</PlotArea>
+    <PlotVisibleOnly>可視セルのみをプロット</PlotVisibleOnly>
+    <Point>データ要素</Point>
     <PointAtCenter>センターを指す</PointAtCenter>
     <Position>ポジション</Position>
     <Positive>ポジティブ</Positive>
@@ -5618,6 +5863,7 @@
     <ScriptTimeout>スクリプトのタイムアウト</ScriptTimeout>
     <ScrollTime>スクロールタイム</ScrollTime>
     <Second>2番</Second>
+    <SecondaryAxis>第 2 軸</SecondaryAxis>
     <Seconds>秒</Seconds>
     <SegmentCount>セグメント数</SegmentCount>
     <SegmentIndex>セグメントインデックス</SegmentIndex>
@@ -5673,6 +5919,7 @@
     <ShowBehind>後ろに表示</ShowBehind>
     <ShowBlanks>ブランクを表示</ShowBlanks>
     <ShowBubble>バブルを表示</ShowBubble>
+    <ShowCategory>カテゴリを表示</ShowCategory>
     <ShowDialog>ダイアログ表示</ShowDialog>
     <ShowEdgeValues>エッジ値表示</ShowEdgeValues>
     <ShowHyperlink>ハイパーリンクを表示</ShowHyperlink>
@@ -5696,6 +5943,7 @@
     <ShowScrollBar>スクロールバー表示</ShowScrollBar>
     <ShowSelectAll>すべて選択表示</ShowSelectAll>
     <ShowSeriesLabels>シリーズラベル表示</ShowSeriesLabels>
+    <ShowSeriesName>シリーズ名を表示</ShowSeriesName>
     <ShowShadow>シャドー表示</ShowShadow>
     <ShowTotal>合計表示</ShowTotal>
     <ShowTotalSummary>合計の概要を表示</ShowTotalSummary>
@@ -5866,8 +6114,11 @@
     <TransparentColor>透明な色</TransparentColor>
     <TrendLine>トレンドライン</TrendLine>
     <TrendLineColor>色</TrendLineColor>
+    <TrendLineName>トレンドラインの名前</TrendLineName>
     <TrendLines>トレンドライン</TrendLines>
     <TrendLineShowShadow>シャドーを表示</TrendLineShowShadow>
+    <TrendLineStyle>トレンドラインのスタイル</TrendLineStyle>
+    <TrendLineWidth>トレンドラインの幅</TrendLineWidth>
     <TrimExcessData>余分なデータを削除</TrimExcessData>
     <Trimming>トリミング</Trimming>
     <Type>タイプ</Type>
@@ -5897,6 +6148,7 @@
     <UseValuesFromTheSpecifiedRange>指定された範囲からの値の使用</UseValuesFromTheSpecifiedRange>
     <Validation>検証</Validation>
     <Value>値</Value>
+    <ValueAxis>数値軸</ValueAxis>
     <ValueClose>値閉じる</ValueClose>
     <ValueDataColumn>値のデータ列</ValueDataColumn>
     <ValueDataColumnClose>値のデータ列閉じる</ValueDataColumnClose>
@@ -6455,6 +6707,7 @@
     <CheckQuery>クエリをチェック</CheckQuery>
     <CheckWithStimulAI>Stimul AIでチェック</CheckWithStimulAI>
     <ClickToPreview>クリックしてプレビュー</ClickToPreview>
+    <Connecting>接続中...</Connecting>
     <ConnectionStringExampleWithAI>Stimul AIを使用した接続文字列のサンプル</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>接続文字列のテスト</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>タスクを説明するか、質問を入力してください</DescribeTaskOrAskQuestion>
@@ -6462,12 +6715,18 @@
     <FixWithAI>Stimul AIで修正</FixWithAI>
     <GenerateNewQuery>新しいクエリを生成</GenerateNewQuery>
     <HidePreview>プレビューを非表示</HidePreview>
+    <Listening>聞き取り中...</Listening>
+    <MicrophoneNotAvailable>マイクを使用できません。</MicrophoneNotAvailable>
     <OpenInDesigner>デザイナーで開く</OpenInDesigner>
     <OptimizeQuery>クエリを最適化</OptimizeQuery>
     <QueryWithStimulAI>Stimul AIを使用したクエリ</QueryWithStimulAI>
+    <SpeechNotRecognized>音声を認識できませんでした。</SpeechNotRecognized>
+    <StopVoiceInput>音声入力を停止</StopVoiceInput>
+    <Transcribing>文字起こし中...</Transcribing>
     <Translate>Stimul AIを使用して翻訳</Translate>
     <Try>Stimul AIで試す</Try>
     <TryConvertScriptToBlockly>以前の{0}スクリプトを{1}スクリプトに変換してみてください。</TryConvertScriptToBlockly>
+    <VoiceInput>音声入力</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>現在の列番号を返します（1から始まります）。</Column>
@@ -6641,6 +6900,7 @@
     <BlankForm>空白のフォーム</BlankForm>
     <BlankReport>空白レポート</BlankReport>
     <BlankScreen>空白の画面</BlankScreen>
+    <BlankSpreadsheet>空白のスプレッドシート</BlankSpreadsheet>
     <ButtonBack>戻る</ButtonBack>
     <ButtonCancel>キャンセル</ButtonCancel>
     <ButtonFinish>終了</ButtonFinish>

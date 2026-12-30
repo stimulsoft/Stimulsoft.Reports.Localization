@@ -253,6 +253,8 @@
     <Area>Àrea</Area>
     <Axes>Eixos</Axes>
     <AxisReverse>Inverteix</AxisReverse>
+    <AxisTitle>Títol de l'eix</AxisTitle>
+    <AxisTitles>Títols dels eixos</AxisTitles>
     <AxisX>Eix X</AxisX>
     <AxisY>Eix Y</AxisY>
     <Bar>Barra</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Condicions</ChartConditionsCollectionForm>
     <ChartEditorForm>Editor de gràfics</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtres</ChartFiltersCollectionForm>
+    <ChartNoData>Seleccioneu les cel·les amb les dades per al gràfic.</ChartNoData>
+    <ChartStockOrder>Per crear un gràfic de cotitzacions, organitzeu les dades en aquest ordre: preu màxim, preu mínim, preu de tancament. El preu d'obertura pot anar abans. Utilitzeu dates o noms d'accions com a etiquetes.</ChartStockOrder>
+    <ChartTitle>Títol del gràfic</ChartTitle>
     <ChartType>Tipus de gràfic</ChartType>
     <CheckBoxAutoRotation>Rotació automàtica</CheckBoxAutoRotation>
     <ClusteredBar>Barra composta</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Línia fixa</ConstantLine>
     <ConstantLinesEditorForm>Editor de línies fixes</ConstantLinesEditorForm>
     <DataColumns>Columnes de dades</DataColumns>
+    <DataLabels>Etiquetes de dades</DataLabels>
+    <Decrease>Disminució</Decrease>
     <Doughnut>Anell</Doughnut>
     <Financial>Financer</Financial>
     <Flow>Flux</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Entrellaçat</GridInterlaced>
     <GridLines>Línies de reixeta</GridLines>
+    <GridLinesMajorHorizontal>Principals horitzontals</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Principals verticals</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Secundàries horitzontals</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Secundàries verticals</GridLinesMinorVertical>
     <Heatmap>Heatmap</Heatmap>
     <Histogram>Histograma</Histogram>
+    <Increase>Augment</Increase>
     <LabelAlignment>Alineament:</LabelAlignment>
     <LabelAlignmentHorizontal>Horitzontal:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertical:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Recompte menor:</LabelMinorCount>
     <LabelOpenValueDataColumn>Valor d’obertura de la columna de dades:</LabelOpenValueDataColumn>
     <Labels>Etiquetes</Labels>
+    <LabelsAbove>A sobre</LabelsAbove>
+    <LabelsBelow>A sota</LabelsBelow>
     <LabelsCenter>Centrat</LabelsCenter>
     <LabelSeriesName>Noms de sèries:</LabelSeriesName>
     <LabelsInside>Interior</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Xarxa</Network>
     <NoConditions>Sense condicions</NoConditions>
     <NoFilters>Sense filtres</NoFilters>
+    <PaletteColorful>Paleta multicolor {0}</PaletteColorful>
+    <PaletteMonochromatic>Paleta monocromàtica {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Pictòric</Pictorial>
     <PictorialStacked>Pictòric apilat</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>De&amp;linea</Outlining>
     <Paragraph>Paràgraf</Paragraph>
     <PromptOnReplace>Pregunta abans de reemplaçar</PromptOnReplace>
+    <PromptReplaceQuestion>Voleu substituir aquesta ocurrència?</PromptReplaceQuestion>
     <Replace>&amp;Reemplaça</Replace>
     <ReplaceAll>Reemplaça-ho &amp;tot</ReplaceAll>
     <Replaced>Substituït: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Crea una còpia</CreateCopy>
     <DefaultWidth>Amplada predeterminada</DefaultWidth>
     <DeleteCells>Suprimeix cel·les</DeleteCells>
+    <DeleteEntireRowQuestion>Voleu suprimir tota la fila del full?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Suprimeix columnes del full</DeleteSheetColumns>
     <DeleteSheetRows>Suprimeix files del full</DeleteSheetRows>
     <HideAndUnhide>Amaga i mostra</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Amaga les files</HideRows>
     <HideSheet>Amaga el full</HideSheet>
     <InsertCells>Insereix cel·les</InsertCells>
+    <InsertRow>Insereix una fila</InsertRow>
     <InsertSheetColumns>Insereix columnes al full</InsertSheetColumns>
     <InsertSheetRows>Insereix files al full</InsertSheetRows>
     <LockCell>Bloqueja la cel·la</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>De la A a la Z</AToZ>
+    <AddSelectionToFilter>Afegeix la selecció actual al filtre</AddSelectionToFilter>
+    <After>Després</After>
+    <AllDatesInPeriod>Totes les dates del període</AllDatesInPeriod>
+    <AllLevels>Tots els nivells</AllLevels>
     <AutoFill>Emplenament automàtic</AutoFill>
     <AutoSum>Suma automàtica</AutoSum>
+    <Before>Abans</Before>
+    <BeginsWith>Comença per</BeginsWith>
     <ByColumns>Per columnes</ByColumns>
     <ByRows>Per files</ByRows>
     <CaseSensitive>Distingeix entre majúscules i minúscules</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Cel·les trobades: {0}</CellsFound>
     <ClearAll>Esborra-ho tot</ClearAll>
     <ClearCommentsAndNotes>Esborra els comentaris i les notes</ClearCommentsAndNotes>
+    <ClearFilter>Esborra el filtre</ClearFilter>
     <ClearFormats>Esborra els formats</ClearFormats>
     <ClearHyperlinks>Esborra els hiperenllaços</ClearHyperlinks>
+    <ColumnDifferences>Diferències entre columnes</ColumnDifferences>
+    <ConditionalFormats>Formats condicionals</ConditionalFormats>
     <ConditionalFormattingIcon>Icona de formatació condicional</ConditionalFormattingIcon>
     <Constants>Constants</Constants>
+    <Contains>Conté</Contains>
     <ContinueWithCurrentSelection>Continua amb la selecció actual</ContinueWithCurrentSelection>
     <CopyLevel>Copia el nivell</CopyLevel>
+    <CurrentArray>Matriu actual</CurrentArray>
+    <CurrentRegion>Regió actual</CurrentRegion>
+    <CustomAutoFilter>Filtre automàtic personalitzat</CustomAutoFilter>
     <CustomSort>Ordenació personalitzada</CustomSort>
     <DataValidation>Validació de dades</DataValidation>
     <DateUnit>Unitat de data</DateUnit>
     <DeleteLevel>Suprimeix el nivell</DeleteLevel>
+    <Dependents>Cel·les dependents</Dependents>
+    <DirectOnly>Només directes</DirectOnly>
+    <DoesNotBeginWith>No comença per</DoesNotBeginWith>
+    <DoesNotContain>No conté</DoesNotContain>
+    <DoesNotEndWith>No acaba en</DoesNotEndWith>
+    <DoesNotEqual>Diferent de</DoesNotEqual>
     <Editing>Edició</Editing>
+    <EndsWith>Acaba en</EndsWith>
+    <Equals>Igual a</Equals>
     <ExpandSelection>Amplia la selecció</ExpandSelection>
+    <FilterByColor>Filtra per color</FilterByColor>
+    <FilterBySelectedCellColor>Filtra pel color de la cel·la seleccionada</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtra pel color de la font de la cel·la seleccionada</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtra per la icona de la cel·la seleccionada</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtra pel valor de la cel·la seleccionada</FilterBySelectedCellValue>
+    <FilterCannotChange>Aquesta acció canviarà un rang filtrat del full de càlcul. Per completar-la, suprimiu els filtres automàtics.</FilterCannotChange>
+    <FilterNoData>Això no es pot aplicar al rang seleccionat. Seleccioneu una sola cel·la d'un rang i torneu-ho a provar.</FilterNoData>
     <FindAll>Cerca-ho tot</FindAll>
     <FindAndReplace>Cerca i reemplaça</FindAndReplace>
     <FindAndSelect>Cerca i selecciona</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Ves a</GoTo>
     <GoToLabel>Ves a:</GoToLabel>
     <GoToSpecial>Ves a especial</GoToSpecial>
+    <GreaterThanOrEqualTo>Més gran o igual que</GreaterThanOrEqualTo>
     <Growth>Geomètrica</Growth>
     <LargestToSmallest>De més gran a més petit</LargestToSmallest>
+    <LastCell>Última cel·la</LastCell>
+    <LessThanOrEqualTo>Més petit o igual que</LessThanOrEqualTo>
+    <Logicals>Valors lògics</Logicals>
     <LookIn>Cerca a:</LookIn>
     <MatchCase>Coincidència de majúscules i minúscules</MatchCase>
     <MatchEntireCell>Coincideix amb tot el contingut de la cel·la</MatchEntireCell>
     <MoreFunctions>Més funcions</MoreFunctions>
+    <MultipleSelections>Aquesta acció no funciona en seleccions múltiples.</MultipleSelections>
     <MyDataHasHeaders>Les meves dades tenen capçaleres</MyDataHasHeaders>
     <NewestToOldest>Del més recent al més antic</NewestToOldest>
     <NoCellFill>Sense emplenament de cel·la</NoCellFill>
     <NoCellIcon>Sense icona de cel·la</NoCellIcon>
+    <NoCellsFound>No s'ha trobat cap cel·la.</NoCellsFound>
     <NotFound>No hem trobat el que cercàveu.</NotFound>
     <Notes>Notes</Notes>
+    <Numbers>Nombres</Numbers>
     <OldestToNewest>Del més antic al més recent</OldestToNewest>
     <OnBottom>A la part inferior</OnBottom>
     <OnTop>A la part superior</OnTop>
+    <PasteAreaSize>No es pot enganxar aquí perquè l'àrea de còpia i l'àrea d'enganxament no tenen la mateixa mida. Seleccioneu una sola cel·la de l'àrea d'enganxament o una àrea de la mateixa mida i torneu a provar d'enganxar.</PasteAreaSize>
+    <Precedents>Cel·les precedents</Precedents>
+    <PutSelectedCellColorOnTop>Posa a dalt el color de cel·la seleccionat</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Posa a dalt el color de font seleccionat</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Posa a dalt la icona de format seleccionada</PutSelectedFormattingIconOnTop>
     <Reapply>Torna a aplicar</Reapply>
     <Reference>Referència:</Reference>
     <ReferenceNotValid>La referència no és vàlida.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Reemplaça-ho tot</ReplaceAll>
     <Replacements>Fet. Hem fet {0} reemplaçaments.</Replacements>
     <Row>Fila</Row>
+    <RowDifferences>Diferències entre files</RowDifferences>
+    <Same>Iguals</Same>
     <Search>Cerca:</Search>
+    <SelectAllSearchResults>(Selecciona tots els resultats de la cerca)</SelectAllSearchResults>
     <SelectObjects>Selecciona objectes</SelectObjects>
     <SelectionPane>Subfinestra de selecció</SelectionPane>
     <Series>Sèrie</Series>
     <SeriesIn>Sèrie en</SeriesIn>
     <Sheet>Full</Sheet>
+    <ShowRowsWhere>Mostra les files en què</ShowRowsWhere>
     <SmallestToLargest>De més petit a més gran</SmallestToLargest>
     <SortAndFilter>Ordena i filtra</SortAndFilter>
+    <SortByColor>Ordena per color</SortByColor>
     <SortLeftToRight>Ordena d'esquerra a dreta</SortLeftToRight>
     <SortMergedCells>Per fer-ho, cal que totes les cel·les combinades tinguin la mateixa mida.</SortMergedCells>
     <SortOn>Ordena segons</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Hi ha dades al costat de la selecció. Com que no heu seleccionat aquestes dades, no s'ordenaran.</SortWarningText>
     <StepValue>Increment:</StepValue>
     <StopValue>Límit:</StopValue>
+    <TextFilters>Filtres de text</TextFilters>
+    <Top10>10 primers</Top10>
+    <Top10AutoFilter>Filtre automàtic dels 10 primers</Top10AutoFilter>
+    <VisibleCellsOnly>Només cel·les visibles</VisibleCellsOnly>
     <Weekday>Dia feiner</Weekday>
     <WhatDoYouWantToDo>Què voleu fer?</WhatDoYouWantToDo>
+    <WildcardSeries>Utilitzeu * per representar qualsevol sèrie de caràcters</WildcardSeries>
+    <WildcardSingle>Utilitzeu ? per representar qualsevol caràcter individual</WildcardSingle>
     <Within>Dins de:</Within>
     <Workbook>Llibre</Workbook>
     <ZToA>De la Z a la A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Insereix una funció</title>
     <TooFewArguments>Heu introduït massa pocs arguments per a aquesta funció.</TooFewArguments>
     <TooManyArguments>Heu introduït massa arguments per a aquesta funció.</TooManyArguments>
+    <WrongFormula>Hi ha un problema amb aquesta fórmula.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Tots els grups estan replegats. L'expressió de Replegat és {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Elements nous</NewItems>
     <NewReportDescription>Què passa amb el diccionari de dades quan es crea un informe nou.</NewReportDescription>
     <NugetPackages>Paquets NuGet</NugetPackages>
+    <RecentItems>Elements recents</RecentItems>
+    <RecentItemsDescription>Informes, connexions, tipus de lletra, colors, enllaços, fitxers i cerques utilitzats recentment</RecentItemsDescription>
     <ReportCache>Memòria cau d'informes</ReportCache>
     <ReportCacheDescription>Pàgines d'informes generades i desades al disc.</ReportCacheDescription>
     <RequestChangesDescription>Pregunta què s'ha canviat cada vegada que es desa un informe al núvol.</RequestChangesDescription>
     <SamplePage>Pàgina de mostra. La cel·la Unit Price de la banda de dades està seleccionada.</SamplePage>
+    <SavedSignatures>Signatures desades</SavedSignatures>
+    <SavedSignaturesDescription>Signatures desades a l'editor de signatures</SavedSignaturesDescription>
     <SaveReportEvery>Desa l’informe cada</SaveReportEvery>
     <ScaleMode>Mode d'escala</ScaleMode>
     <ScriptSecurityDescription>El mode segur limita allò a què pot accedir un script d'un informe en aquest ordinador.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Inici i elements nous</StartAndNewItems>
     <StartScreen>Pantalla d'inici</StartScreen>
     <Storage>Emmagatzematge</Storage>
+    <StorageClearNote>«{0}» té efecte immediatament. «{1}» no ho desfà.</StorageClearNote>
     <StorageNote>«{0}» elimina els fitxers immediatament. «{1}» no els recupera.</StorageNote>
     <StorageTotal>desats pel dissenyador en aquest ordinador</StorageTotal>
     <Theme>Tema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Transparència</Transparency>
     <Width>Amplada:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Text alternatiu</AltText>
+    <BringForward>Porta endavant</BringForward>
+    <ChangePicture>Canvia la imatge</ChangePicture>
+    <DistributeHorizontally>Distribueix horitzontalment</DistributeHorizontally>
+    <DistributeVertically>Distribueix verticalment</DistributeVertically>
+    <DontMoveOrSize>No moguis ni canviïs la mida amb les cel·les</DontMoveOrSize>
+    <FromClipboard>Des del porta-retalls</FromClipboard>
+    <FromFile>Des d'un fitxer</FromFile>
+    <InsertPicture>Insereix una imatge</InsertPicture>
+    <LockAspectRatio>Bloqueja la relació d'aspecte</LockAspectRatio>
+    <MoveAndSize>Mou i canvia la mida amb les cel·les</MoveAndSize>
+    <MoveButDontSize>Mou, però no canviïs la mida amb les cel·les</MoveButDontSize>
+    <NotValid>S'ha produït un error en importar aquest fitxer.</NotValid>
+    <OriginalSize>Mida original</OriginalSize>
+    <PicturesHint>Inseriu imatges des de l'ordinador.</PicturesHint>
+    <PlaceInCell>Col·loca a la cel·la</PlaceInCell>
+    <PlaceOverCells>Col·loca sobre les cel·les</PlaceOverCells>
+    <ResetPictureAndSize>Restableix la imatge i la mida</ResetPictureAndSize>
+    <Rotate>Gira</Rotate>
+    <RotateLeft>Gira 90° a l'esquerra</RotateLeft>
+    <RotateRight>Gira 90° a la dreta</RotateRight>
+    <SaveAsPicture>Desa com a imatge</SaveAsPicture>
+    <ScaleHeight>Escala de l'alçada</ScaleHeight>
+    <ScaleWidth>Escala de l'amplada</ScaleWidth>
+    <SendBackward>Envia endarrere</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Tots els camps estan en ús</AllFieldsInUse>
     <ColumnGrandTotals>Totals generals de columnes</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Premeu Ctrl+Tab per sortir del text.</TabHint>
     <title>Editor de text</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Ascendent (de la A a la Z)</AscendingAZ>
+    <Caption>Títol</Caption>
+    <DescendingZA>Descendent (de la Z a la A)</DescendingZA>
+    <DisplayHeader>Mostra la capçalera</DisplayHeader>
+    <FormulaName>Nom per utilitzar en fórmules:</FormulaName>
+    <HideNoData>Amaga els elements sense dades</HideNoData>
+    <IndicateNoData>Indica visualment els elements sense dades</IndicateNoData>
+    <InsertSlicer>Insereix un segmentador</InsertSlicer>
+    <InsertSlicers>Insereix segmentadors</InsertSlicers>
+    <InsertSlicersHint>Seleccioneu les columnes per filtrar la taula.</InsertSlicersHint>
+    <ItemSorting>Ordenació i filtratge d'elements</ItemSorting>
+    <MultiSelect>Selecció múltiple</MultiSelect>
+    <NameExists>El nom del segmentador ja s'està utilitzant. Introduïu un nom únic.</NameExists>
+    <NameNotValid>El nom del segmentador no és vàlid.</NameNotValid>
+    <NoDataLast>Mostra al final els elements sense dades</NoDataLast>
+    <OutOfDate>Sense actualitzar</OutOfDate>
+    <RemoveSlicer>Suprimeix '{0}'</RemoveSlicer>
+    <Slicer>Segmentador</Slicer>
+    <SlicerCaption>Títol del segmentador</SlicerCaption>
+    <SlicerSettings>Configuració del segmentador</SlicerSettings>
+    <SlicerStyles>Estils de segmentador</SlicerStyles>
+    <SourceName>Nom de l'origen:</SourceName>
+    <StyleDark>Estil de segmentador fosc {0}</StyleDark>
+    <StyleLight>Estil de segmentador clar {0}</StyleLight>
+    <StyleOther>Un altre estil de segmentador {0}</StyleOther>
+    <UseCustomLists>Utilitza llistes personalitzades en ordenar</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Inclou l’estil</Add>
     <AddCollectionName>Afegir el nom de la col·lecció</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Pàgina</SummaryRunningByPage>
     <SummaryRunningByReport>Informe</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Primera cel·la de total</FirstTotalCell>
+    <WholeTable>Tota la taula</WholeTable>
+    <FirstRowStripe>Primera banda de files</FirstRowStripe>
+    <SetAsDefault>Defineix com a predeterminat</SetAsDefault>
+    <ModifyTableStyle>Modifica l'estil de taula</ModifyTableStyle>
+    <TableElement>Element de la taula</TableElement>
+    <SetAsDefaultStyle>Defineix com a estil de taula predeterminat per a aquest document</SetAsDefaultStyle>
+    <TableStyleNumber>Estil de taula {0}</TableStyleNumber>
+    <FirstHeaderCell>Primera cel·la de capçalera</FirstHeaderCell>
+    <LastTotalCell>Última cel·la de total</LastTotalCell>
+    <SecondColumnStripe>Segona banda de columnes</SecondColumnStripe>
+    <StripeSize>Mida de la banda</StripeSize>
+    <FirstColumnStripe>Primera banda de columnes</FirstColumnStripe>
+    <ElementFormatting>Format de l'element</ElementFormatting>
+    <LastHeaderCell>Última cel·la de capçalera</LastHeaderCell>
+    <SecondRowStripe>Segona banda de files</SecondRowStripe>
+    <NewTableStyle>Estil de taula nou</NewTableStyle>
+    <WrongReference>Hi ha un problema amb aquesta fórmula. Fa referència a una taula o a una columna que no existeix.</WrongReference>
+    <WhereIsData>On són les dades de la taula?</WhereIsData>
+    <Variance>Var</Variance>
+    <TotalRow>Fila de totals</TotalRow>
+    <TableRowsBelow>Files de la taula a sota</TableRowsBelow>
+    <TableRowsAbove>Files de la taula a sobre</TableRowsAbove>
+    <TableRows>Files de la taula</TableRows>
+    <TableRow>Fila de la taula</TableRow>
+    <TableName>Nom de la taula</TableName>
+    <TableHint>Creeu una taula per organitzar i analitzar dades relacionades. Les taules faciliten ordenar, filtrar i donar format a les dades d'un full.</TableHint>
+    <TableDesign>Disseny de la taula</TableDesign>
+    <TableColumnsRight>Columnes de la taula a la dreta</TableColumnsRight>
+    <TableColumnsLeft>Columnes de la taula a l'esquerra</TableColumnsLeft>
+    <TableColumns>Columnes de la taula</TableColumns>
+    <TableColumnData>Dades de la columna de la taula</TableColumnData>
+    <StyleOptions>Opcions d'estil de taula</StyleOptions>
+    <StandardDeviation>DesvEst</StandardDeviation>
+    <SelectNewRange>Seleccioneu el nou rang de dades per a la taula</SelectNewRange>
+    <ResizeTable>Canvia la mida de la taula</ResizeTable>
+    <ResizeHint>Les capçaleres han de romandre a la mateixa fila i el rang resultant s'ha de superposar al rang original de la taula.</ResizeHint>
+    <RemoveDuplicates>Suprimeix els duplicats</RemoveDuplicates>
+    <NoRoom>No hi ha prou espai al full per a aquesta taula.</NoRoom>
+    <NoDuplicates>No s'ha trobat cap valor duplicat.</NoDuplicates>
+    <NameNotValid>Aquest nom de taula no és vàlid. El nom ha de començar per una lletra o un guió baix, no pot contenir espais, no pot semblar una referència de cel·la ni ser el nom d'una altra taula.</NameNotValid>
+    <MyTableHasHeaders>La meva taula té capçaleres</MyTableHasHeaders>
+    <LastColumn>Última columna</LastColumn>
+    <InsertTableRowsBelow>Insereix files de la taula a sota</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Insereix files de la taula a sobre</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Insereix columnes de la taula a la dreta</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Insereix columnes de la taula a l'esquerra</InsertTableColumnsLeft>
+    <HeaderRow>Fila de capçalera</HeaderRow>
+    <FormatAsTableHint>Convertiu un rang de cel·les en una taula amb un estil propi.</FormatAsTableHint>
+    <FormatAsTable>Dona format de taula</FormatAsTable>
+    <FirstColumn>Primera columna</FirstColumn>
+    <FilterButton>Botó de filtre</FilterButton>
+    <EntireTableColumn>Tota la columna de la taula</EntireTableColumn>
+    <EntireSheetRow>Tota la fila del full</EntireSheetRow>
+    <DuplicatesRemoved>S'han trobat i suprimit {0} valors duplicats; queden {1} valors únics. Tingueu en compte que els recomptes poden incloure cel·les buides, espais, etc.</DuplicatesRemoved>
+    <DuplicatesHint>Per suprimir valors duplicats, seleccioneu una o més columnes que continguin duplicats.</DuplicatesHint>
+    <DeleteTableRows>Suprimeix files de la taula</DeleteTableRows>
+    <DeleteTableColumns>Suprimeix columnes de la taula</DeleteTableColumns>
+    <CreateTable>Crea una taula</CreateTable>
+    <ConvertToRange>Converteix en rang</ConvertToRange>
+    <ConvertQuestion>Voleu convertir la taula en un rang normal?</ConvertQuestion>
+    <CannotResize>Aquest rang no és adequat perquè no està alineat amb la taula existent. Les capçaleres han de romandre a la mateixa fila, la taula ha d'incloure com a mínim una fila de dades i el rang nou s'ha de superposar a la taula existent.</CannotResize>
+    <CannotOverlap>Una taula no es pot superposar a una altra taula.</CannotOverlap>
+    <CannotMoveCells>Això no és possible perquè es mourien cel·les d'una taula del full de càlcul.</CannotMoveCells>
+    <BandedRows>Files amb bandes</BandedRows>
+    <BandedColumns>Columnes amb bandes</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Assistent de gràfics</ChartWizardForm>
     <CodeEditorForm>Editor de codi</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Barres d’eines</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Canvia el mapa</ChangeMap>
+    <ColorEachRegion>Acoloreix cada regió</ColorEachRegion>
+    <GroupLegendHint>Totals dels grups</GroupLegendHint>
+    <GroupLegendShadesHint>Totals dels grups. Dins d'un grup, un to més fosc indica un valor més alt.</GroupLegendShadesHint>
+    <GroupsCount>Grups: {0}</GroupsCount>
+    <IndividualMapsOnly>Només per a mapes de tipus Individual</IndividualMapsOnly>
+    <KeyValuesMatchHint>Els valors de clau han de coincidir exactament amb les claus del mapa, per exemple, {0}.</KeyValuesMatchHint>
     <LinkDataForm>Enllaçar dades</LinkDataForm>
     <MapEditorForm>Editor de mapes</MapEditorForm>
+    <MapTypeGroupDescription>Les regions del mateix grup comparteixen un color i un total.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Les regions s'ombregen del valor més baix al més alt.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Les regions s'agrupen i després s'ombregen per valor dins de cada grup.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Cada regió és un objecte independent amb el seu propi valor.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Cada fila de dades es converteix en un punt al mapa. Les coordenades s'indiquen en graus decimals, per exemple, 55.676 i 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punts: {0}</PointsCount>
+    <RegionNames>Noms de les regions</RegionNames>
+    <RegionsCount>Regions: {0}</RegionsCount>
+    <ShowValues>Mostra els valors</ShowValues>
+    <WithValuesCount>Amb valor: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabets</Alphabets>
@@ -3524,6 +3740,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <SchedulerCantRunItSelf>El planificador no es pot executar a si mateix!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>La teva subscripció fa servir més llocs de desenvolupador dels que inclou. Amplia el teu pla abans del {0} per continuar treballant sense interrupcions.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>La teva subscripció fa servir més llocs de desenvolupador dels que inclou. Amplia el teu pla per continuar. En tancar aquesta finestra també es tanca l'aplicació.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>El servidor no està disponible en aquest moment. Comproveu la connexió i torneu-ho a provar més tard.</ServerIsNotAvailableNow>
     <SessionTimeOut>Temps d'espera de la sessió</SessionTimeOut>
     <SnapshotAlreadyProcessed>La instantània de l'informe ja està processada!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>L'element especificat no és "{0}"!</SpecifiedItemIsNot>
@@ -4891,6 +5108,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <CastToColumnType>Convertir al tipus de columna</CastToColumnType>
     <Categories>Categories</Categories>
     <Category>Categoria</Category>
+    <CategoryAxis>Eix de categories</CategoryAxis>
     <CategoryConnections>Connexions</CategoryConnections>
     <CellAlignment>Alineació de la cel·la</CellAlignment>
     <CellBackColor>Color de fons de la cel·la</CellBackColor>
@@ -4902,6 +5120,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <CellWidth>Amplada de cel·la</CellWidth>
     <Center>Centre</Center>
     <CenterPoint>Punt central</CenterPoint>
+    <ChartArea>Àrea del gràfic</ChartArea>
     <ChartAreaBorderColor>Color de la vora de l'àrea del gràfic</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Gruix de la vora de l'àrea del gràfic</ChartAreaBorderThickness>
     <ChartAreaBrush>Pinzell de l'àrea del gràfic</ChartAreaBrush>
@@ -4941,6 +5160,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Colors>Colors</Colors>
     <ColorScaleCondition>Condició d’escala de color</ColorScaleCondition>
     <ColorScaleType>Tipus d’escala de color</ColorScaleType>
+    <ColorScheme>Esquema de color</ColorScheme>
     <Column>Columna</Column>
     <ColumnCount>Nombre de columnes</ColumnCount>
     <ColumnDirection>Direcció de la columna</ColumnDirection>
@@ -4994,6 +5214,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <DataColumns>Columnes de dades</DataColumns>
     <DataField>Camp de dades</DataField>
     <DataForeground>Primer pla de les dades</DataForeground>
+    <DataRange>Rang de dades</DataRange>
     <DataRelation>Relació de dades</DataRelation>
     <DataRows>Files de dades</DataRows>
     <DataSource>Font de dades</DataSource>
@@ -5024,6 +5245,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Direction>Direcció</Direction>
     <Disabled>Desactivat</Disabled>
     <DisplayNameType>Tipus de nom visible</DisplayNameType>
+    <DisplayUnit>Unitat de visualització</DisplayUnit>
     <DisplayValue>Valor per mostrar</DisplayValue>
     <Distance>Distància</Distance>
     <DistanceBetweenTabs>Espai entre tabulacions</DistanceBetweenTabs>
@@ -5055,6 +5277,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <EmptyBorderBrush>Pinzell de vora buida</EmptyBorderBrush>
     <EmptyBorderWidth>Amplada de vora buida</EmptyBorderWidth>
     <EmptyBrush>Pinzell buit</EmptyBrush>
+    <EmptyCells>Cel·les buides</EmptyCells>
     <EmptyValue>Valor buit</EmptyValue>
     <Enabled>Habilitat</Enabled>
     <EnableLog>Habilita Log</EnableLog>
@@ -5075,6 +5298,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ExcelSheet>Full Excel</ExcelSheet>
     <ExcelValue>Valor Excel</ExcelValue>
     <Expand>Expandir</Expand>
+    <Explosion>Explosió</Explosion>
     <Exponential>Exponencial</Exponential>
     <ExportAsImage>Exporta la imatge com a</ExportAsImage>
     <ExportSettings>Configuració d'exportació</ExportSettings>
@@ -5148,6 +5372,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Function>Funció</Function>
     <Functions>Funcions</Functions>
     <GapAfterLastColumn>Espai després de l'última columna</GapAfterLastColumn>
+    <GapWidth>Amplada de l'espai</GapWidth>
     <GisSettings>Configuració de GIS</GisSettings>
     <GlobalizationStrings>Cadenes de traducció</GlobalizationStrings>
     <GlobalizedName>Nom traduït</GlobalizedName>
@@ -5155,6 +5380,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <GridColor>Color de la quadrícula</GridColor>
     <GridColumns>Columnes de la quadrícula</GridColumns>
     <GridLineColor>Color de la línia de la reixeta</GridLineColor>
+    <GridLines>Línies de la quadrícula</GridLines>
     <GridLinesHor>Línies de reixeta horitzontal</GridLinesHor>
     <GridLinesHorColor>Color horitzontal de les línies de la quadrícula</GridLinesHorColor>
     <GridLinesHorRight>Línies de reixeta Horitzontal dreta</GridLinesHorRight>
@@ -5198,6 +5424,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <High>Alt</High>
     <HighlightCondition>Condició destacar</HighlightCondition>
     <HighValues>Valors alts</HighValues>
+    <HoleSize>Mida del forat</HoleSize>
     <HorAlignment>Alineament horitzontal</HorAlignment>
     <HorSpacing>Alineament horitzontal</HorSpacing>
     <HotBackColor>Color de fons actiu</HotBackColor>
@@ -5263,6 +5490,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <InterlacingVert>Entrellaçat vertical</InterlacingVert>
     <InterlacingVertBrush>Pinzell vertical d'entrellaçat</InterlacingVertBrush>
     <Interpolation>Interpolació</Interpolation>
+    <InvertIfNegative>Inverteix si és negatiu</InvertIfNegative>
     <IsReversed>Està invertit</IsReversed>
     <Italic>Itàlic</Italic>
     <Item>Element</Item>
@@ -5287,11 +5515,18 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <KeyMeters>Mesuradors clau</KeyMeters>
     <Keys>Claus</Keys>
     <Label>Etiqueta</Label>
+    <LabelBackColor>Color de fons de l'etiqueta</LabelBackColor>
+    <LabelBorderColor>Color de la vora de l'etiqueta</LabelBorderColor>
     <LabelColor>Color etiqueta</LabelColor>
+    <LabelFont>Font de l'etiqueta</LabelFont>
     <LabelForeground>Primer pla de l'etiqueta</LabelForeground>
+    <LabelFormat>Format de l'etiqueta</LabelFormat>
+    <LabelInterval>Interval entre etiquetes</LabelInterval>
+    <LabelPosition>Posició de l'etiqueta</LabelPosition>
     <LabelRotationMode>Mode de rotació de l'etiqueta</LabelRotationMode>
     <Labels>Rètols</Labels>
     <LabelsColor>Color etiquetes</LabelsColor>
+    <LabelSeparator>Separador de l'etiqueta</LabelSeparator>
     <LabelShadowForeground>Primer pla de l'ombra de l'etiqueta</LabelShadowForeground>
     <LabelsOffset>Desplaçament d’etiquetes</LabelsOffset>
     <Language>Llenguatge</Language>
@@ -5353,6 +5588,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Low>Baix</Low>
     <LowValues>Valors baixos</LowValues>
     <MajorInterval>Interval principal</MajorInterval>
+    <MajorUnit>Unitat principal</MajorUnit>
     <MapAfrica>Àfrica</MapAfrica>
     <MapAsia>Àsia</MapAsia>
     <MapCustom>Personalitzat</MapCustom>
@@ -5371,6 +5607,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <MarkerAlignment>Alineament marcador</MarkerAlignment>
     <MarkerAngle>Angle del marcador</MarkerAngle>
     <MarkerBorder>Marcador de vora</MarkerBorder>
+    <MarkerBorderColor>Color de la vora del marcador</MarkerBorderColor>
     <MarkerBrush>Pinzell del marcador</MarkerBrush>
     <MarkerColor>Color del marcador</MarkerColor>
     <MarkerSize>Mida del marcador</MarkerSize>
@@ -5403,6 +5640,8 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <MinorInterval>Interval secundari</MinorInterval>
     <MinorLength>Longitud mínima</MinorLength>
     <MinorStyle>Estil mínim</MinorStyle>
+    <MinorTicks>Marques secundàries</MinorTicks>
+    <MinorUnit>Unitat secundària</MinorUnit>
     <MinorVisible>Mínim visible</MinorVisible>
     <MinRowsInColumn>Línies mínimes per columna</MinRowsInColumn>
     <MinSize>Mida mínim</MinSize>
@@ -5469,7 +5708,9 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Outline>Contorn</Outline>
     <OutlineColor>Color del contorn</OutlineColor>
     <OutlineSize>Mida del contorn</OutlineSize>
+    <Overlap>Superposició</Overlap>
     <OverlappedColor>Color superposat</OverlappedColor>
+    <Overlay>Superposa al gràfic</Overlay>
     <Padding>Farciment</Padding>
     <PageHeight>Alçada de pàgina</PageHeight>
     <PageNumbers>Números de pàgina</PageNumbers>
@@ -5496,12 +5737,16 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <PathData>Camí de dades</PathData>
     <PathSchema>Camí d’esquema</PathSchema>
     <Pattern>Patró</Pattern>
+    <PatternColor>Color del patró</PatternColor>
     <PDFPreview>Previsualització PDF</PDFPreview>
     <PixelSnapping>Ajust als píxels</PixelSnapping>
     <Placeholder>Marcador de posició</Placeholder>
     <Placement>Emplaçament</Placement>
     <PlaceOnToolbox>Col·loca en la caixa d’eines</PlaceOnToolbox>
     <Platform>Plataforma</Platform>
+    <PlotArea>Àrea de traçat</PlotArea>
+    <PlotVisibleOnly>Traça només les cel·les visibles</PlotVisibleOnly>
+    <Point>Punt</Point>
     <PointAtCenter>Punt central</PointAtCenter>
     <Position>Posició</Position>
     <Positive>Positiu</Positive>
@@ -5613,6 +5858,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ScriptTimeout>Temps d'espera de script</ScriptTimeout>
     <ScrollTime>Temps de desplaçament</ScrollTime>
     <Second>Segon</Second>
+    <SecondaryAxis>Eix secundari</SecondaryAxis>
     <Seconds>Segons</Seconds>
     <SegmentCount>Recompte de segments</SegmentCount>
     <SegmentIndex>Índex del segment</SegmentIndex>
@@ -5668,6 +5914,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ShowBehind>Mostra al darrere</ShowBehind>
     <ShowBlanks>Mostrar espais en blanc</ShowBlanks>
     <ShowBubble>Mostrar bombolla</ShowBubble>
+    <ShowCategory>Mostra la categoria</ShowCategory>
     <ShowDialog>Mostra diàleg</ShowDialog>
     <ShowEdgeValues>Mostra diàleg</ShowEdgeValues>
     <ShowHyperlink>Mostrar hipervincle</ShowHyperlink>
@@ -5691,6 +5938,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ShowScrollBar>Mosta barra de desplaçament</ShowScrollBar>
     <ShowSelectAll>Mostrar Seleccionar-ho tot</ShowSelectAll>
     <ShowSeriesLabels>Mostra etiquetes de sèries</ShowSeriesLabels>
+    <ShowSeriesName>Mostra el nom de la sèrie</ShowSeriesName>
     <ShowShadow>Mostra ombreig</ShowShadow>
     <ShowTotal>Mostra total</ShowTotal>
     <ShowTotalSummary>Mostrar el resum total</ShowTotalSummary>
@@ -5861,8 +6109,11 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <TransparentColor>Color transparent</TransparentColor>
     <TrendLine>Línia de tendències</TrendLine>
     <TrendLineColor>Color de la línia de tendència</TrendLineColor>
+    <TrendLineName>Nom de la línia de tendència</TrendLineName>
     <TrendLines>Línies de tendència</TrendLines>
     <TrendLineShowShadow>Mostra l'ombra de la línia de tendència</TrendLineShowShadow>
+    <TrendLineStyle>Estil de la línia de tendència</TrendLineStyle>
+    <TrendLineWidth>Amplada de la línia de tendència</TrendLineWidth>
     <TrimExcessData>Retallar dades sobrants</TrimExcessData>
     <Trimming>Retalls</Trimming>
     <Type>Tipus</Type>
@@ -5892,6 +6143,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <UseValuesFromTheSpecifiedRange>Utilitza els valors de l'interval especificat</UseValuesFromTheSpecifiedRange>
     <Validation>Validació</Validation>
     <Value>Valor</Value>
+    <ValueAxis>Eix de valors</ValueAxis>
     <ValueClose>Valor de tancament</ValueClose>
     <ValueDataColumn>Valor columna de dades</ValueDataColumn>
     <ValueDataColumnClose>Valor tancament de columna</ValueDataColumnClose>
@@ -6446,6 +6698,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <CheckQuery>Comprovar la consulta</CheckQuery>
     <CheckWithStimulAI>Comprovar amb Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Feu clic per previsualitzar</ClickToPreview>
+    <Connecting>S'està connectant...</Connecting>
     <ConnectionStringExampleWithAI>Exemple de cadena de connexió amb Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Prova de la cadena de connexió</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Descriviu una tasca o feu una pregunta</DescribeTaskOrAskQuestion>
@@ -6453,12 +6706,18 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <FixWithAI>Corregir amb Stimul AI</FixWithAI>
     <GenerateNewQuery>Generar una nova consulta</GenerateNewQuery>
     <HidePreview>Amaga la vista prèvia</HidePreview>
+    <Listening>S'està escoltant...</Listening>
+    <MicrophoneNotAvailable>El micròfon no està disponible.</MicrophoneNotAvailable>
     <OpenInDesigner>Obre al dissenyador</OpenInDesigner>
     <OptimizeQuery>Optimitzar consulta</OptimizeQuery>
     <QueryWithStimulAI>Consulta amb Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>No s'ha reconegut la veu.</SpeechNotRecognized>
+    <StopVoiceInput>Atura l'entrada de veu</StopVoiceInput>
+    <Transcribing>S'està transcrivint...</Transcribing>
     <Translate>Traduir amb Stimul AI</Translate>
     <Try>Prova-ho amb Stimul AI</Try>
     <TryConvertScriptToBlockly>Prova de convertir l'script {0} anterior en un script {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Entrada de veu</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>El número de columna actual (comença en 1).</Column>
@@ -6632,6 +6891,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <BlankForm>Formulari en blanc</BlankForm>
     <BlankReport>Informe en blanc</BlankReport>
     <BlankScreen>Pantalla en blanc</BlankScreen>
+    <BlankSpreadsheet>Full de càlcul en blanc</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Anterior</ButtonBack>
     <ButtonCancel>Cancel·la</ButtonCancel>
     <ButtonFinish>&amp;Finalitza</ButtonFinish>

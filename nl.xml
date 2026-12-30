@@ -253,6 +253,8 @@
     <Area>Oppervlakte</Area>
     <Axes>Assen</Axes>
     <AxisReverse>Omgekeerd</AxisReverse>
+    <AxisTitle>Astitel</AxisTitle>
+    <AxisTitles>Astitels</AxisTitles>
     <AxisX>X-As</AxisX>
     <AxisY>Y-As</AxisY>
     <Bar>Staaf</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Voorwaarden</ChartConditionsCollectionForm>
     <ChartEditorForm>Grafiekeditor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filters</ChartFiltersCollectionForm>
+    <ChartNoData>Selecteer de cellen met de gegevens voor de grafiek.</ChartNoData>
+    <ChartStockOrder>Als u een aandelengrafiek wilt maken, zet u de gegevens in deze volgorde: hoogste koers, laagste koers, slotkoers. De openingskoers mag ervoor staan. Gebruik datums of aandelennamen als labels.</ChartStockOrder>
+    <ChartTitle>Grafiektitel</ChartTitle>
     <ChartType>Grafiektype</ChartType>
     <CheckBoxAutoRotation>Automatische rotatie</CheckBoxAutoRotation>
     <ClusteredBar>Gegroepeerde Staaf</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Constant Lijn</ConstantLine>
     <ConstantLinesEditorForm>Constante Lijnen Editor</ConstantLinesEditorForm>
     <DataColumns>Gegevens Kolommen</DataColumns>
+    <DataLabels>Gegevenslabels</DataLabels>
+    <Decrease>Afname</Decrease>
     <Doughnut>Ring</Doughnut>
     <Financial>Financieel</Financial>
     <Flow>Stroom</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Gevlochten</GridInterlaced>
     <GridLines>Rasterlijnen</GridLines>
+    <GridLinesMajorHorizontal>Horizontale hoofdlijnen</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Verticale hoofdlijnen</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Horizontale sublijnen</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Verticale sublijnen</GridLinesMinorVertical>
     <Heatmap>Heatmap</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Toename</Increase>
     <LabelAlignment>Uitlijning:</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontaal:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Verticaal:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Minor Aantal:</LabelMinorCount>
     <LabelOpenValueDataColumn>Begin Waarde Datakolom:</LabelOpenValueDataColumn>
     <Labels>Tekstlabels</Labels>
+    <LabelsAbove>Boven</LabelsAbove>
+    <LabelsBelow>Onder</LabelsBelow>
     <LabelsCenter>Midden</LabelsCenter>
     <LabelSeriesName>Reeksnaam:</LabelSeriesName>
     <LabelsInside>Binnenkant</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Netwerk</Network>
     <NoConditions>Geen Voorwaarden</NoConditions>
     <NoFilters>Geen Filters</NoFilters>
+    <PaletteColorful>Kleurrijk palet {0}</PaletteColorful>
+    <PaletteMonochromatic>Monochroom palet {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Beeldend</Pictorial>
     <PictorialStacked>Beeldend gestapeld</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Uit&amp;lijning</Outlining>
     <Paragraph>Alinea</Paragraph>
     <PromptOnReplace>Vraag voor Vervanging</PromptOnReplace>
+    <PromptReplaceQuestion>Dit exemplaar vervangen?</PromptReplaceQuestion>
     <Replace>&amp;Vervangen</Replace>
     <ReplaceAll>Vervang &amp;Alles</ReplaceAll>
     <Replaced>Vervangen: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Kopie maken</CreateCopy>
     <DefaultWidth>Standaardbreedte</DefaultWidth>
     <DeleteCells>Cellen verwijderen</DeleteCells>
+    <DeleteEntireRowQuestion>Hele bladrij verwijderen?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Bladkolommen verwijderen</DeleteSheetColumns>
     <DeleteSheetRows>Bladrijen verwijderen</DeleteSheetRows>
     <HideAndUnhide>Verbergen &amp; zichtbaar maken</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Rijen verbergen</HideRows>
     <HideSheet>Blad verbergen</HideSheet>
     <InsertCells>Cellen invoegen</InsertCells>
+    <InsertRow>Rij invoegen</InsertRow>
     <InsertSheetColumns>Bladkolommen invoegen</InsertSheetColumns>
     <InsertSheetRows>Bladrijen invoegen</InsertSheetRows>
     <LockCell>Cel vergrendelen</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A tot Z</AToZ>
+    <AddSelectionToFilter>Huidige selectie toevoegen aan filter</AddSelectionToFilter>
+    <After>Na</After>
+    <AllDatesInPeriod>Alle datums in de periode</AllDatesInPeriod>
+    <AllLevels>Alle niveaus</AllLevels>
     <AutoFill>Automatisch doorvoeren</AutoFill>
     <AutoSum>AutoSom</AutoSum>
+    <Before>Voor</Before>
+    <BeginsWith>Begint met</BeginsWith>
     <ByColumns>Per kolom</ByColumns>
     <ByRows>Per rij</ByRows>
     <CaseSensitive>Hoofdlettergevoelig</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} cel(len) gevonden</CellsFound>
     <ClearAll>Alles wissen</ClearAll>
     <ClearCommentsAndNotes>Opmerkingen en notities wissen</ClearCommentsAndNotes>
+    <ClearFilter>Filter wissen</ClearFilter>
     <ClearFormats>Opmaak wissen</ClearFormats>
     <ClearHyperlinks>Hyperlinks wissen</ClearHyperlinks>
+    <ColumnDifferences>Kolomverschillen</ColumnDifferences>
+    <ConditionalFormats>Voorwaardelijke opmaak</ConditionalFormats>
     <ConditionalFormattingIcon>Pictogram voor voorwaardelijke opmaak</ConditionalFormattingIcon>
     <Constants>Constanten</Constants>
+    <Contains>Bevat</Contains>
     <ContinueWithCurrentSelection>Doorgaan met de huidige selectie</ContinueWithCurrentSelection>
     <CopyLevel>Niveau kopiëren</CopyLevel>
+    <CurrentArray>Huidige matrix</CurrentArray>
+    <CurrentRegion>Huidig gebied</CurrentRegion>
+    <CustomAutoFilter>Aangepast AutoFilter</CustomAutoFilter>
     <CustomSort>Aangepast sorteren</CustomSort>
     <DataValidation>Gegevensvalidatie</DataValidation>
     <DateUnit>Datumeenheid</DateUnit>
     <DeleteLevel>Niveau verwijderen</DeleteLevel>
+    <Dependents>Doelcellen</Dependents>
+    <DirectOnly>Alleen directe</DirectOnly>
+    <DoesNotBeginWith>Begint niet met</DoesNotBeginWith>
+    <DoesNotContain>Bevat niet</DoesNotContain>
+    <DoesNotEndWith>Eindigt niet op</DoesNotEndWith>
+    <DoesNotEqual>Is niet gelijk aan</DoesNotEqual>
     <Editing>Bewerken</Editing>
+    <EndsWith>Eindigt op</EndsWith>
+    <Equals>Is gelijk aan</Equals>
     <ExpandSelection>De selectie uitbreiden</ExpandSelection>
+    <FilterByColor>Filteren op kleur</FilterByColor>
+    <FilterBySelectedCellColor>Filteren op de kleur van de geselecteerde cel</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filteren op de tekstkleur van de geselecteerde cel</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filteren op het pictogram van de geselecteerde cel</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filteren op de waarde van de geselecteerde cel</FilterBySelectedCellValue>
+    <FilterCannotChange>Hiermee wordt een gefilterd bereik op uw werkblad gewijzigd. Verwijder de AutoFilters om deze taak te voltooien.</FilterCannotChange>
+    <FilterNoData>Dit kan niet worden toegepast op het geselecteerde bereik. Selecteer één cel in een bereik en probeer het opnieuw.</FilterNoData>
     <FindAll>Alles zoeken</FindAll>
     <FindAndReplace>Zoeken en vervangen</FindAndReplace>
     <FindAndSelect>Zoeken &amp; selecteren</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Ga naar</GoTo>
     <GoToLabel>Ga naar:</GoToLabel>
     <GoToSpecial>Selecteren speciaal</GoToSpecial>
+    <GreaterThanOrEqualTo>Groter dan of gelijk aan</GreaterThanOrEqualTo>
     <Growth>Groei</Growth>
     <LargestToSmallest>Van groot naar klein</LargestToSmallest>
+    <LastCell>Laatste cel</LastCell>
+    <LessThanOrEqualTo>Kleiner dan of gelijk aan</LessThanOrEqualTo>
+    <Logicals>Logische waarden</Logicals>
     <LookIn>Zoeken in:</LookIn>
     <MatchCase>Identieke hoofdletters/kleine letters</MatchCase>
     <MatchEntireCell>Identieke celinhoud</MatchEntireCell>
     <MoreFunctions>Meer functies</MoreFunctions>
+    <MultipleSelections>Deze actie werkt niet bij meerdere selecties.</MultipleSelections>
     <MyDataHasHeaders>Mijn gegevens bevatten kopteksten</MyDataHasHeaders>
     <NewestToOldest>Van nieuw naar oud</NewestToOldest>
     <NoCellFill>Geen celopvulling</NoCellFill>
     <NoCellIcon>Geen celpictogram</NoCellIcon>
+    <NoCellsFound>Er zijn geen cellen gevonden.</NoCellsFound>
     <NotFound>We hebben niet gevonden wat u zocht.</NotFound>
     <Notes>Notities</Notes>
+    <Numbers>Getallen</Numbers>
     <OldestToNewest>Van oud naar nieuw</OldestToNewest>
     <OnBottom>Onderaan</OnBottom>
     <OnTop>Bovenaan</OnTop>
+    <PasteAreaSize>U kunt dit hier niet plakken omdat het kopieergebied en het plakgebied niet even groot zijn. Selecteer slechts één cel in het plakgebied of een gebied van dezelfde grootte en probeer opnieuw te plakken.</PasteAreaSize>
+    <Precedents>Broncellen</Precedents>
+    <PutSelectedCellColorOnTop>Geselecteerde celkleur bovenaan plaatsen</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Geselecteerde tekstkleur bovenaan plaatsen</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Geselecteerd opmaakpictogram bovenaan plaatsen</PutSelectedFormattingIconOnTop>
     <Reapply>Opnieuw toepassen</Reapply>
     <Reference>Verwijzing:</Reference>
     <ReferenceNotValid>De verwijzing is ongeldig.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Alles vervangen</ReplaceAll>
     <Replacements>Klaar. Er zijn {0} vervangingen uitgevoerd.</Replacements>
     <Row>Rij</Row>
+    <RowDifferences>Rijverschillen</RowDifferences>
+    <Same>Dezelfde</Same>
     <Search>Zoeken:</Search>
+    <SelectAllSearchResults>(Alle zoekresultaten selecteren)</SelectAllSearchResults>
     <SelectObjects>Objecten selecteren</SelectObjects>
     <SelectionPane>Selectiedeelvenster</SelectionPane>
     <Series>Reeks</Series>
     <SeriesIn>Reeks in</SeriesIn>
     <Sheet>Blad</Sheet>
+    <ShowRowsWhere>Rijen weergeven waarvoor geldt</ShowRowsWhere>
     <SmallestToLargest>Van klein naar groot</SmallestToLargest>
     <SortAndFilter>Sorteren en filteren</SortAndFilter>
+    <SortByColor>Sorteren op kleur</SortByColor>
     <SortLeftToRight>Van links naar rechts sorteren</SortLeftToRight>
     <SortMergedCells>Hiervoor moeten alle samengevoegde cellen dezelfde grootte hebben.</SortMergedCells>
     <SortOn>Sorteren op</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Naast uw selectie staan gegevens. Omdat u deze gegevens niet hebt geselecteerd, worden ze niet gesorteerd.</SortWarningText>
     <StepValue>Stapwaarde:</StepValue>
     <StopValue>Eindwaarde:</StopValue>
+    <TextFilters>Tekstfilters</TextFilters>
+    <Top10>Top 10</Top10>
+    <Top10AutoFilter>Top 10-AutoFilter</Top10AutoFilter>
+    <VisibleCellsOnly>Alleen zichtbare cellen</VisibleCellsOnly>
     <Weekday>Weekdag</Weekday>
     <WhatDoYouWantToDo>Wat wilt u doen?</WhatDoYouWantToDo>
+    <WildcardSeries>Gebruik * voor een willekeurige reeks tekens</WildcardSeries>
+    <WildcardSingle>Gebruik ? voor één willekeurig teken</WildcardSingle>
     <Within>Binnen:</Within>
     <Workbook>Werkmap</Workbook>
     <ZToA>Z tot A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Functie invoegen</title>
     <TooFewArguments>U hebt te weinig argumenten voor deze functie ingevoerd.</TooFewArguments>
     <TooManyArguments>U hebt te veel argumenten voor deze functie ingevoerd.</TooManyArguments>
+    <WrongFormula>Er is een probleem met deze formule.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Alle groepen zijn ingeklapt. De expressie Ingeklapt is {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Nieuwe Items</NewItems>
     <NewReportDescription>Wat er met het gegevenswoordenboek gebeurt wanneer een nieuw rapport wordt gemaakt.</NewReportDescription>
     <NugetPackages>NuGet-pakketten</NugetPackages>
+    <RecentItems>Recente items</RecentItems>
+    <RecentItemsDescription>Laatst gebruikte rapporten, verbindingen, lettertypen, kleuren, koppelingen, bestanden en zoekopdrachten</RecentItemsDescription>
     <ReportCache>Rapportcache</ReportCache>
     <ReportCacheDescription>Gerenderde rapportpagina's die op schijf zijn bewaard.</ReportCacheDescription>
     <RequestChangesDescription>Vraagt wat er is gewijzigd telkens wanneer een rapport in de cloud wordt opgeslagen.</RequestChangesDescription>
     <SamplePage>Voorbeeldpagina. De cel Unit Price van de gegevensstrook is geselecteerd.</SamplePage>
+    <SavedSignatures>Opgeslagen handtekeningen</SavedSignatures>
+    <SavedSignaturesDescription>Handtekeningen die in de handtekeningeditor zijn opgeslagen</SavedSignaturesDescription>
     <SaveReportEvery>Bewaar Rapport Elke</SaveReportEvery>
     <ScaleMode>Schaalmodus</ScaleMode>
     <ScriptSecurityDescription>De veilige modus beperkt waartoe een script in een rapport op deze computer toegang heeft.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Start en Nieuwe Items</StartAndNewItems>
     <StartScreen>Startscherm</StartScreen>
     <Storage>Opslag</Storage>
+    <StorageClearNote>'{0}' werkt meteen. '{1}' maakt dit niet ongedaan.</StorageClearNote>
     <StorageNote>'{0}' verwijdert de bestanden meteen. '{1}' brengt ze niet terug.</StorageNote>
     <StorageTotal>door de designer op deze computer bewaard</StorageTotal>
     <Theme>Thema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Transparantie</Transparency>
     <Width>Breedte:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternatieve tekst</AltText>
+    <BringForward>Naar voren halen</BringForward>
+    <ChangePicture>Afbeelding wijzigen</ChangePicture>
+    <DistributeHorizontally>Horizontaal verdelen</DistributeHorizontally>
+    <DistributeVertically>Verticaal verdelen</DistributeVertically>
+    <DontMoveOrSize>Positie en grootte niet aanpassen aan cellen</DontMoveOrSize>
+    <FromClipboard>Van klembord</FromClipboard>
+    <FromFile>Uit een bestand</FromFile>
+    <InsertPicture>Afbeelding invoegen</InsertPicture>
+    <LockAspectRatio>Hoogte-breedteverhouding vergrendelen</LockAspectRatio>
+    <MoveAndSize>Positie en grootte aanpassen aan cellen</MoveAndSize>
+    <MoveButDontSize>Alleen positie aanpassen aan cellen</MoveButDontSize>
+    <NotValid>Er is een fout opgetreden bij het importeren van dit bestand.</NotValid>
+    <OriginalSize>Oorspronkelijke grootte</OriginalSize>
+    <PicturesHint>Voeg afbeeldingen vanaf uw computer in.</PicturesHint>
+    <PlaceInCell>In cel plaatsen</PlaceInCell>
+    <PlaceOverCells>Over cellen plaatsen</PlaceOverCells>
+    <ResetPictureAndSize>Afbeelding en grootte herstellen</ResetPictureAndSize>
+    <Rotate>Draaien</Rotate>
+    <RotateLeft>90° linksom draaien</RotateLeft>
+    <RotateRight>90° rechtsom draaien</RotateRight>
+    <SaveAsPicture>Opslaan als afbeelding</SaveAsPicture>
+    <ScaleHeight>Hoogte schalen</ScaleHeight>
+    <ScaleWidth>Breedte schalen</ScaleWidth>
+    <SendBackward>Naar achteren sturen</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Alle velden zijn in gebruik</AllFieldsInUse>
     <ColumnGrandTotals>Eindtotalen voor kolommen</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Druk op Ctrl+Tab om de tekst te verlaten.</TabHint>
     <title>Rich-texteditor</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Oplopend (A tot Z)</AscendingAZ>
+    <Caption>Bijschrift</Caption>
+    <DescendingZA>Aflopend (Z tot A)</DescendingZA>
+    <DisplayHeader>Koptekst weergeven</DisplayHeader>
+    <FormulaName>Naam voor gebruik in formules:</FormulaName>
+    <HideNoData>Items zonder gegevens verbergen</HideNoData>
+    <IndicateNoData>Items zonder gegevens visueel aangeven</IndicateNoData>
+    <InsertSlicer>Slicer invoegen</InsertSlicer>
+    <InsertSlicers>Slicers invoegen</InsertSlicers>
+    <InsertSlicersHint>Selecteer de kolommen waarop u de tabel wilt filteren.</InsertSlicersHint>
+    <ItemSorting>Items sorteren en filteren</ItemSorting>
+    <MultiSelect>Meervoudige selectie</MultiSelect>
+    <NameExists>De naam van het filterbesturingselement is al in gebruik. Voer een unieke naam in.</NameExists>
+    <NameNotValid>De naam van het filterbesturingselement is ongeldig.</NameNotValid>
+    <NoDataLast>Items zonder gegevens als laatste weergeven</NoDataLast>
+    <OutOfDate>Verouderd</OutOfDate>
+    <RemoveSlicer>'{0}' verwijderen</RemoveSlicer>
+    <Slicer>Slicer</Slicer>
+    <SlicerCaption>Slicerbijschrift</SlicerCaption>
+    <SlicerSettings>Slicerinstellingen</SlicerSettings>
+    <SlicerStyles>Slicerstijlen</SlicerStyles>
+    <SourceName>Bronnaam:</SourceName>
+    <StyleDark>Slicerstijl, donker {0}</StyleDark>
+    <StyleLight>Slicerstijl, licht {0}</StyleLight>
+    <StyleOther>Slicerstijl, overig {0}</StyleOther>
+    <UseCustomLists>Aangepaste lijsten gebruiken bij het sorteren</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Toevoegen Stijl</Add>
     <AddCollectionName>Verzamelingsnaam toevoegen</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Pagina</SummaryRunningByPage>
     <SummaryRunningByReport>Rapport</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Eerste cel van totaalrij</FirstTotalCell>
+    <WholeTable>Hele tabel</WholeTable>
+    <FirstRowStripe>Eerste rijstreep</FirstRowStripe>
+    <SetAsDefault>Instellen als standaard</SetAsDefault>
+    <ModifyTableStyle>Tabelstijl wijzigen</ModifyTableStyle>
+    <TableElement>Tabelelement</TableElement>
+    <SetAsDefaultStyle>Instellen als standaardtabelstijl voor dit document</SetAsDefaultStyle>
+    <TableStyleNumber>Tabelstijl {0}</TableStyleNumber>
+    <FirstHeaderCell>Eerste cel van veldnamenrij</FirstHeaderCell>
+    <LastTotalCell>Laatste cel van totaalrij</LastTotalCell>
+    <SecondColumnStripe>Tweede kolomstreep</SecondColumnStripe>
+    <StripeSize>Streepgrootte</StripeSize>
+    <FirstColumnStripe>Eerste kolomstreep</FirstColumnStripe>
+    <ElementFormatting>Opmaak van element</ElementFormatting>
+    <LastHeaderCell>Laatste cel van veldnamenrij</LastHeaderCell>
+    <SecondRowStripe>Tweede rijstreep</SecondRowStripe>
+    <NewTableStyle>Nieuwe tabelstijl</NewTableStyle>
+    <WrongReference>Er is een probleem met deze formule. De formule verwijst naar een tabel of kolom die niet bestaat.</WrongReference>
+    <WhereIsData>Waar staan de gegevens voor de tabel?</WhereIsData>
+    <Variance>Var</Variance>
+    <TotalRow>Totaalrij</TotalRow>
+    <TableRowsBelow>Tabelrijen hieronder</TableRowsBelow>
+    <TableRowsAbove>Tabelrijen hierboven</TableRowsAbove>
+    <TableRows>Tabelrijen</TableRows>
+    <TableRow>Tabelrij</TableRow>
+    <TableName>Tabelnaam</TableName>
+    <TableHint>Maak een tabel om gerelateerde gegevens te ordenen en te analyseren. Met tabellen kunt u gegevens op een blad eenvoudig sorteren, filteren en opmaken.</TableHint>
+    <TableDesign>Tabelontwerp</TableDesign>
+    <TableColumnsRight>Tabelkolommen rechts</TableColumnsRight>
+    <TableColumnsLeft>Tabelkolommen links</TableColumnsLeft>
+    <TableColumns>Tabelkolommen</TableColumns>
+    <TableColumnData>Gegevens van tabelkolom</TableColumnData>
+    <StyleOptions>Opties voor tabelstijlen</StyleOptions>
+    <StandardDeviation>Stdev</StandardDeviation>
+    <SelectNewRange>Selecteer het nieuwe gegevensbereik voor de tabel</SelectNewRange>
+    <ResizeTable>Tabelgrootte wijzigen</ResizeTable>
+    <ResizeHint>De kopteksten moeten in dezelfde rij blijven en het nieuwe tabelbereik moet het oorspronkelijke tabelbereik overlappen.</ResizeHint>
+    <RemoveDuplicates>Duplicaten verwijderen</RemoveDuplicates>
+    <NoRoom>Er is niet genoeg ruimte op het blad voor deze tabel.</NoRoom>
+    <NoDuplicates>Er zijn geen dubbele waarden gevonden.</NoDuplicates>
+    <NameNotValid>Deze tabelnaam is ongeldig. Een naam begint met een letter of een onderstrepingsteken, bevat geen spaties, lijkt niet op een celverwijzing en is niet de naam van een andere tabel.</NameNotValid>
+    <MyTableHasHeaders>Mijn tabel bevat kopteksten</MyTableHasHeaders>
+    <LastColumn>Laatste kolom</LastColumn>
+    <InsertTableRowsBelow>Tabelrijen hieronder invoegen</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Tabelrijen hierboven invoegen</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Tabelkolommen rechts invoegen</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Tabelkolommen links invoegen</InsertTableColumnsLeft>
+    <HeaderRow>Veldnamenrij</HeaderRow>
+    <FormatAsTableHint>Converteer een celbereik naar een tabel met een eigen stijl.</FormatAsTableHint>
+    <FormatAsTable>Opmaken als tabel</FormatAsTable>
+    <FirstColumn>Eerste kolom</FirstColumn>
+    <FilterButton>Filterknop</FilterButton>
+    <EntireTableColumn>Hele tabelkolom</EntireTableColumn>
+    <EntireSheetRow>Hele bladrij</EntireSheetRow>
+    <DuplicatesRemoved>{0} dubbele waarden gevonden en verwijderd; {1} unieke waarden blijven over. Houd er rekening mee dat lege cellen, spaties enzovoort kunnen zijn meegeteld.</DuplicatesRemoved>
+    <DuplicatesHint>Als u dubbele waarden wilt verwijderen, selecteert u een of meer kolommen die duplicaten bevatten.</DuplicatesHint>
+    <DeleteTableRows>Tabelrijen verwijderen</DeleteTableRows>
+    <DeleteTableColumns>Tabelkolommen verwijderen</DeleteTableColumns>
+    <CreateTable>Tabel maken</CreateTable>
+    <ConvertToRange>Converteren naar bereik</ConvertToRange>
+    <ConvertQuestion>Wilt u de tabel converteren naar een normaal bereik?</ConvertQuestion>
+    <CannotResize>Dit bereik kan niet worden gebruikt omdat het niet aansluit op de bestaande tabel. De kopteksten van de tabel moeten in dezelfde rij blijven, er moet minstens één rij met gegevens zijn en het nieuwe bereik moet de bestaande tabel overlappen.</CannotResize>
+    <CannotOverlap>Een tabel mag geen andere tabel overlappen.</CannotOverlap>
+    <CannotMoveCells>Dit is niet mogelijk, omdat hierdoor cellen in een tabel op uw werkblad zouden worden verplaatst.</CannotMoveCells>
+    <BandedRows>Gestreepte rijen</BandedRows>
+    <BandedColumns>Gestreepte kolommen</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Grafieken Wizard</ChartWizardForm>
     <CodeEditorForm>Code-editor</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Werkbalken</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Andere kaart kiezen</ChangeMap>
+    <ColorEachRegion>Elke regio apart kleuren</ColorEachRegion>
+    <GroupLegendHint>Groepstotalen</GroupLegendHint>
+    <GroupLegendShadesHint>Groepstotalen. Binnen een groep geeft een donkerdere tint een hogere waarde aan.</GroupLegendShadesHint>
+    <GroupsCount>Groepen: {0}</GroupsCount>
+    <IndividualMapsOnly>Alleen voor individuele kaarten</IndividualMapsOnly>
+    <KeyValuesMatchHint>De sleutelwaarden moeten exact overeenkomen met de sleutels van de kaart, bijvoorbeeld {0}.</KeyValuesMatchHint>
     <LinkDataForm>Gegevens koppelen</LinkDataForm>
     <MapEditorForm>Kaarteditor</MapEditorForm>
+    <MapTypeGroupDescription>Regio's in dezelfde groep hebben één kleur en één totaal.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Regio's krijgen een tint op een schaal van de laagste tot de hoogste waarde.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Regio's worden gegroepeerd en krijgen binnen elke groep een tint op basis van de waarde.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Elke regio is een afzonderlijk object met een eigen waarde.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Elke gegevensrij wordt een punt op de kaart. Coördinaten zijn decimale graden, bijvoorbeeld 55.676 en 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punten: {0}</PointsCount>
+    <RegionNames>Regionamen</RegionNames>
+    <RegionsCount>Regio's: {0}</RegionsCount>
+    <ShowValues>Waarden weergeven</ShowValues>
+    <WithValuesCount>Met waarden: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabetten</Alphabets>
@@ -3524,6 +3740,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <SchedulerCantRunItSelf>De planner kan zichzelf niet uitvoeren!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Uw abonnement gebruikt meer ontwikkelaarsplaatsen dan het omvat. Upgrade uw plan vóór {0} om zonder onderbreking te blijven werken.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Uw abonnement gebruikt meer ontwikkelaarsplaatsen dan het omvat. Upgrade uw plan om door te gaan. Als u dit venster sluit, wordt ook de toepassing gesloten.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>De server is momenteel niet beschikbaar. Controleer uw verbinding en probeer het later opnieuw.</ServerIsNotAvailableNow>
     <SessionTimeOut>Sessietime-out</SessionTimeOut>
     <SnapshotAlreadyProcessed>De rapportmomentopname is al verwerkt!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Het opgegeven item is niet "{0}"!</SpecifiedItemIsNot>
@@ -4891,6 +5108,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <CastToColumnType>Naar kolomtype casten</CastToColumnType>
     <Categories>Categorieën</Categories>
     <Category>Categorie</Category>
+    <CategoryAxis>Categorieas</CategoryAxis>
     <CategoryConnections>Verbindingen</CategoryConnections>
     <CellAlignment>Celuitlijning</CellAlignment>
     <CellBackColor>Achtergrondkleur cel</CellBackColor>
@@ -4902,6 +5120,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <CellWidth>Cel Breedte</CellWidth>
     <Center>Midden</Center>
     <CenterPoint>Middelpunt</CenterPoint>
+    <ChartArea>Grafiekgebied</ChartArea>
     <ChartAreaBorderColor>Randkleur grafiekgebied</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Randdikte grafiekgebied</ChartAreaBorderThickness>
     <ChartAreaBrush>Penseel grafiekgebied</ChartAreaBrush>
@@ -4941,6 +5160,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <Colors>Kleuren</Colors>
     <ColorScaleCondition>Kleurschaal Voorwaarden</ColorScaleCondition>
     <ColorScaleType>Kleurschaal Types</ColorScaleType>
+    <ColorScheme>Kleurschema</ColorScheme>
     <Column>Kolom</Column>
     <ColumnCount>Aantal Kolommen</ColumnCount>
     <ColumnDirection>Kolom Richting</ColumnDirection>
@@ -4994,6 +5214,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <DataColumns>Datakolommen</DataColumns>
     <DataField>Gegevens Veld</DataField>
     <DataForeground>Gegevensvoorgrond</DataForeground>
+    <DataRange>Gegevensbereik</DataRange>
     <DataRelation>Gegevens Relatie</DataRelation>
     <DataRows>Datarijen</DataRows>
     <DataSource>Gegevensbron</DataSource>
@@ -5024,6 +5245,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <Direction>Richting</Direction>
     <Disabled>Uitgeschakeld</Disabled>
     <DisplayNameType>Weergavenaamtype</DisplayNameType>
+    <DisplayUnit>Weergave-eenheid</DisplayUnit>
     <DisplayValue>Getoonde Waarde</DisplayValue>
     <Distance>Afstand</Distance>
     <DistanceBetweenTabs>Afstand Tussen Tabs</DistanceBetweenTabs>
@@ -5055,6 +5277,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <EmptyBorderBrush>Lege randpenseel</EmptyBorderBrush>
     <EmptyBorderWidth>Lege randbreedte</EmptyBorderWidth>
     <EmptyBrush>Leeg penseel</EmptyBrush>
+    <EmptyCells>Lege cellen</EmptyCells>
     <EmptyValue>Lege Waarde</EmptyValue>
     <Enabled>Actief</Enabled>
     <EnableLog>Actief Log</EnableLog>
@@ -5075,6 +5298,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <ExcelSheet>Excel Werkblad</ExcelSheet>
     <ExcelValue>Excel Waarde</ExcelValue>
     <Expand>Uitvouwen</Expand>
+    <Explosion>Uitlichting van segment</Explosion>
     <Exponential>Exponentieel</Exponential>
     <ExportAsImage>Exporteer als Afbeelding</ExportAsImage>
     <ExportSettings>Exportinstellingen</ExportSettings>
@@ -5148,6 +5372,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <Function>Functie</Function>
     <Functions>Functies</Functions>
     <GapAfterLastColumn>Tussenruimte na laatste kolom</GapAfterLastColumn>
+    <GapWidth>Breedte tussenruimte</GapWidth>
     <GisSettings>GIS-instellingen</GisSettings>
     <GlobalizationStrings>Globalisatie Teksten</GlobalizationStrings>
     <GlobalizedName>Geglobaliseerde Naam</GlobalizedName>
@@ -5155,6 +5380,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <GridColor>Rasterkleur</GridColor>
     <GridColumns>Rasterkolommen</GridColumns>
     <GridLineColor>Rasterlijn Kleur</GridLineColor>
+    <GridLines>Rasterlijnen</GridLines>
     <GridLinesHor>Rasterlijnen Horizontaal</GridLinesHor>
     <GridLinesHorColor>Kleur horizontale rasterlijnen</GridLinesHorColor>
     <GridLinesHorRight>Rasterlijnen Horizontaal Rechts</GridLinesHorRight>
@@ -5198,6 +5424,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <High>Hoog</High>
     <HighlightCondition>Aangeduide Voorwaarde</HighlightCondition>
     <HighValues>Hoge waarden</HighValues>
+    <HoleSize>Grootte van het gat</HoleSize>
     <HorAlignment>Horizontale uitlijning</HorAlignment>
     <HorSpacing>Horizontale Spatiëring</HorSpacing>
     <HotBackColor>Actieve achtergrondkleur</HotBackColor>
@@ -5263,6 +5490,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <InterlacingVert>Gevlochten Verticaal</InterlacingVert>
     <InterlacingVertBrush>Verticaal interliniëringspenseel</InterlacingVertBrush>
     <Interpolation>Interpolatie</Interpolation>
+    <InvertIfNegative>Omkeren indien negatief</InvertIfNegative>
     <IsReversed>Is omgekeerd</IsReversed>
     <Italic>Cursief</Italic>
     <Item>Item</Item>
@@ -5287,11 +5515,18 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <KeyMeters>Sleutelmeters</KeyMeters>
     <Keys>Sleutels</Keys>
     <Label>Tekstlabel</Label>
+    <LabelBackColor>Achtergrondkleur label</LabelBackColor>
+    <LabelBorderColor>Randkleur label</LabelBorderColor>
     <LabelColor>Tekstlabel Kleur</LabelColor>
+    <LabelFont>Lettertype label</LabelFont>
     <LabelForeground>Voorgrond label</LabelForeground>
+    <LabelFormat>Notatie label</LabelFormat>
+    <LabelInterval>Labelinterval</LabelInterval>
+    <LabelPosition>Labelpositie</LabelPosition>
     <LabelRotationMode>Rotatiemodus label</LabelRotationMode>
     <Labels>Tekstlabels</Labels>
     <LabelsColor>Tekstlabels Kleur</LabelsColor>
+    <LabelSeparator>Scheidingsteken label</LabelSeparator>
     <LabelShadowForeground>Voorgrond labelschaduw</LabelShadowForeground>
     <LabelsOffset>Tekstlabels Inspringen</LabelsOffset>
     <Language>Taal</Language>
@@ -5353,6 +5588,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <Low>Laag</Low>
     <LowValues>Lage waarden</LowValues>
     <MajorInterval>Hoofdinterval</MajorInterval>
+    <MajorUnit>Hoofdeenheid</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Azië</MapAsia>
     <MapCustom>Aangepast</MapCustom>
@@ -5371,6 +5607,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <MarkerAlignment>Markeerder Uitlijning</MarkerAlignment>
     <MarkerAngle>Markeringshoek</MarkerAngle>
     <MarkerBorder>Grens Markering</MarkerBorder>
+    <MarkerBorderColor>Randkleur markeerder</MarkerBorderColor>
     <MarkerBrush>Markeringspenseel</MarkerBrush>
     <MarkerColor>Markeerder Kleur</MarkerColor>
     <MarkerSize>Markeerder Grootte</MarkerSize>
@@ -5403,6 +5640,8 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <MinorInterval>Subinterval</MinorInterval>
     <MinorLength>Minor Lengte</MinorLength>
     <MinorStyle>Minor Stijl</MinorStyle>
+    <MinorTicks>Submaatstreepjes</MinorTicks>
+    <MinorUnit>Subeenheid</MinorUnit>
     <MinorVisible>Minor Zichtbaar</MinorVisible>
     <MinRowsInColumn>Min Rijen in Kolom</MinRowsInColumn>
     <MinSize>Min Grootte</MinSize>
@@ -5469,7 +5708,9 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <Outline>Omtrek</Outline>
     <OutlineColor>Omtrekkleur</OutlineColor>
     <OutlineSize>Omtrekgrootte</OutlineSize>
+    <Overlap>Overlapping</Overlap>
     <OverlappedColor>Overlappende kleur</OverlappedColor>
+    <Overlay>Over de grafiek plaatsen</Overlay>
     <Padding>Opvulling</Padding>
     <PageHeight>Pagina Hoogte</PageHeight>
     <PageNumbers>Pagina Nummers</PageNumbers>
@@ -5496,12 +5737,16 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <PathData>Pad Data</PathData>
     <PathSchema>Pad Schema</PathSchema>
     <Pattern>Patroon</Pattern>
+    <PatternColor>Patroonkleur</PatternColor>
     <PDFPreview>PDF-voorbeeld</PDFPreview>
     <PixelSnapping>Uitlijnen op Pixels</PixelSnapping>
     <Placeholder>Tijdelijke aanduiding</Placeholder>
     <Placement>Plaatsing</Placement>
     <PlaceOnToolbox>Plaats op Werkset</PlaceOnToolbox>
     <Platform>Platform</Platform>
+    <PlotArea>Tekengebied</PlotArea>
+    <PlotVisibleOnly>Alleen zichtbare cellen tekenen</PlotVisibleOnly>
+    <Point>Punt</Point>
     <PointAtCenter>Wijs naar Midden</PointAtCenter>
     <Position>Positie</Position>
     <Positive>Positief</Positive>
@@ -5613,6 +5858,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <ScriptTimeout>Scripttime-out</ScriptTimeout>
     <ScrollTime>Scrolltijd</ScrollTime>
     <Second>Seconde</Second>
+    <SecondaryAxis>Secundaire as</SecondaryAxis>
     <Seconds>Seconden</Seconds>
     <SegmentCount>Aantal segmenten</SegmentCount>
     <SegmentIndex>Segmentindex</SegmentIndex>
@@ -5668,6 +5914,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <ShowBehind>Toon Achter</ShowBehind>
     <ShowBlanks>Lege weergeven</ShowBlanks>
     <ShowBubble>Bel weergeven</ShowBubble>
+    <ShowCategory>Categorie weergeven</ShowCategory>
     <ShowDialog>Toon Dialoog</ShowDialog>
     <ShowEdgeValues>Toon Rand Waardes</ShowEdgeValues>
     <ShowHyperlink>Hyperlink weergeven</ShowHyperlink>
@@ -5691,6 +5938,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <ShowScrollBar>Tonen Scroll Balken</ShowScrollBar>
     <ShowSelectAll>Alles selecteren weergeven</ShowSelectAll>
     <ShowSeriesLabels>Toon Reeksen Labels</ShowSeriesLabels>
+    <ShowSeriesName>Reeksnaam weergeven</ShowSeriesName>
     <ShowShadow>Toon Schaduw</ShowShadow>
     <ShowTotal>Toon Totaal</ShowTotal>
     <ShowTotalSummary>Totaaloverzicht weergeven</ShowTotalSummary>
@@ -5861,8 +6109,11 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <TransparentColor>Transparente Kleur</TransparentColor>
     <TrendLine>Trendlijn</TrendLine>
     <TrendLineColor>Kleur trendlijn</TrendLineColor>
+    <TrendLineName>Naam trendlijn</TrendLineName>
     <TrendLines>Trendlijnen</TrendLines>
     <TrendLineShowShadow>Schaduw trendlijn weergeven</TrendLineShowShadow>
+    <TrendLineStyle>Stijl trendlijn</TrendLineStyle>
+    <TrendLineWidth>Breedte trendlijn</TrendLineWidth>
     <TrimExcessData>Overtollige gegevens bijsnijden</TrimExcessData>
     <Trimming>Bijsnijden</Trimming>
     <Type>Type</Type>
@@ -5892,6 +6143,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <UseValuesFromTheSpecifiedRange>Waarden uit het opgegeven bereik gebruiken</UseValuesFromTheSpecifiedRange>
     <Validation>Validatie</Validation>
     <Value>Waarde</Value>
+    <ValueAxis>Waardeas</ValueAxis>
     <ValueClose>Sluitwaarde</ValueClose>
     <ValueDataColumn>Waarde Gegevens Kolom</ValueDataColumn>
     <ValueDataColumnClose>Waarde Datakolom Afsluiting</ValueDataColumnClose>
@@ -6446,6 +6698,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <CheckQuery>Query controleren</CheckQuery>
     <CheckWithStimulAI>Controleren met Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Klik voor voorbeeld</ClickToPreview>
+    <Connecting>Verbinden...</Connecting>
     <ConnectionStringExampleWithAI>Voorbeeld verbindingsreeks met Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Verbindingsreeks testen</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Beschrijf een taak of stel een vraag</DescribeTaskOrAskQuestion>
@@ -6453,12 +6706,18 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <FixWithAI>Repareren met Stimul AI</FixWithAI>
     <GenerateNewQuery>Nieuwe query genereren</GenerateNewQuery>
     <HidePreview>Voorbeeld verbergen</HidePreview>
+    <Listening>Luisteren...</Listening>
+    <MicrophoneNotAvailable>De microfoon is niet beschikbaar.</MicrophoneNotAvailable>
     <OpenInDesigner>Openen in de Ontwerper</OpenInDesigner>
     <OptimizeQuery>Query optimaliseren</OptimizeQuery>
     <QueryWithStimulAI>Query met Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>De spraak is niet herkend.</SpeechNotRecognized>
+    <StopVoiceInput>Spraakinvoer stoppen</StopVoiceInput>
+    <Transcribing>Transcriberen...</Transcribing>
     <Translate>Vertalen met Stimul AI</Translate>
     <Try>Proberen met Stimul AI</Try>
     <TryConvertScriptToBlockly>Probeer het vorige {0}-script om te zetten naar een {1}-script.</TryConvertScriptToBlockly>
+    <VoiceInput>Spraakinvoer</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Het huidige nummer van de kolom (start vanaf 1).</Column>
@@ -6632,6 +6891,7 @@ De e-mail is verzonden naar "{0}". Deze bevat een link om uw registratie te beve
     <BlankForm>Leeg formulier</BlankForm>
     <BlankReport>Leeg rapport</BlankReport>
     <BlankScreen>Leeg scherm</BlankScreen>
+    <BlankSpreadsheet>Lege spreadsheet</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Terug</ButtonBack>
     <ButtonCancel>Annuleren</ButtonCancel>
     <ButtonFinish>&amp;Einde</ButtonFinish>

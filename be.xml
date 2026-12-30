@@ -253,6 +253,8 @@
     <Area>Вобласць</Area>
     <Axes>Восі</Axes>
     <AxisReverse>Перавярнуць</AxisReverse>
+    <AxisTitle>Назва восі</AxisTitle>
+    <AxisTitles>Назвы восей</AxisTitles>
     <AxisX>Вось X</AxisX>
     <AxisY>Вось Y</AxisY>
     <Bar>Лінейкавая</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Умовы</ChartConditionsCollectionForm>
     <ChartEditorForm>Рэдактар дыяграм</ChartEditorForm>
     <ChartFiltersCollectionForm>Фільтры</ChartFiltersCollectionForm>
+    <ChartNoData>Вылучыце ячэйкі з дадзенымі для дыяграмы.</ChartNoData>
+    <ChartStockOrder>Каб стварыць біржавую дыяграму, размясціце дадзеныя ў такім парадку: найвышэйшая цана, найніжэйшая цана, цана закрыцця. Перад імі можа ісці цана адкрыцця. Як подпісы выкарыстоўвайце даты або назвы акцый.</ChartStockOrder>
+    <ChartTitle>Назва дыяграмы</ChartTitle>
     <ChartType>Тып дыяграмы</ChartType>
     <CheckBoxAutoRotation>Аўта-паварот</CheckBoxAutoRotation>
     <ClusteredBar>Лінейкавая</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Канстантная лінія</ConstantLine>
     <ConstantLinesEditorForm>Рэдактар канстантных ліній</ConstantLinesEditorForm>
     <DataColumns>Калонкі дадзеных</DataColumns>
+    <DataLabels>Подпісы дадзеных</DataLabels>
+    <Decrease>Памяншэнне</Decrease>
     <Doughnut>Кальцавая</Doughnut>
     <Financial>Фінансавая</Financial>
     <Flow>Паток</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Ганта</Gantt>
     <GridInterlaced>Чаргаванне</GridInterlaced>
     <GridLines>Лініі сеткі</GridLines>
+    <GridLinesMajorHorizontal>Асноўныя гарызантальныя</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Асноўныя вертыкальныя</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Дапаможныя гарызантальныя</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Дапаможныя вертыкальныя</GridLinesMinorVertical>
     <Heatmap>Цеплавая карта</Heatmap>
     <Histogram>Гістаграм</Histogram>
+    <Increase>Павелічэнне</Increase>
     <LabelAlignment>Выраўнаванне:</LabelAlignment>
     <LabelAlignmentHorizontal>Гарызантальнае:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Вертыкальнае:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Колькасць прамежкавых ліній:</LabelMinorCount>
     <LabelOpenValueDataColumn>Калонка адчыняюшчых значэнняў:</LabelOpenValueDataColumn>
     <Labels>Подпісы</Labels>
+    <LabelsAbove>Зверху</LabelsAbove>
+    <LabelsBelow>Знізу</LabelsBelow>
     <LabelsCenter>Па цэнтры</LabelsCenter>
     <LabelSeriesName>Найменне шэрагу:</LabelSeriesName>
     <LabelsInside>Усярэдзіне</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Сетка</Network>
     <NoConditions>Няма ўмоў</NoConditions>
     <NoFilters>Няма фільтраў</NoFilters>
+    <PaletteColorful>Рознакаляровая палітра {0}</PaletteColorful>
+    <PaletteMonochromatic>Манахромная палітра {0}</PaletteMonochromatic>
     <Pareto>Парето</Pareto>
     <Pictorial>Піктаграфічная карта</Pictorial>
     <PictorialStacked>Піктаграфічная карта з назапашаннем</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Згортванне</Outlining>
     <Paragraph>Абзац</Paragraph>
     <PromptOnReplace>Пацверджанне замены</PromptOnReplace>
+    <PromptReplaceQuestion>Замяніць гэта ўваходжанне?</PromptReplaceQuestion>
     <Replace>Замяніць</Replace>
     <ReplaceAll>Замяніць усё</ReplaceAll>
     <Replaced>Заменена: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Стварыць копію</CreateCopy>
     <DefaultWidth>Шырыня па змаўчанні</DefaultWidth>
     <DeleteCells>Выдаліць ячэйкі</DeleteCells>
+    <DeleteEntireRowQuestion>Выдаліць радок аркуша цалкам?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Выдаліць слупкі з аркуша</DeleteSheetColumns>
     <DeleteSheetRows>Выдаліць радкі з аркуша</DeleteSheetRows>
     <HideAndUnhide>Схаваць або паказаць</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Схаваць радкі</HideRows>
     <HideSheet>Схаваць аркуш</HideSheet>
     <InsertCells>Уставіць ячэйкі</InsertCells>
+    <InsertRow>Уставіць радок</InsertRow>
     <InsertSheetColumns>Уставіць слупкі на аркуш</InsertSheetColumns>
     <InsertSheetRows>Уставіць радкі на аркуш</InsertSheetRows>
     <LockCell>Заблакаваць ячэйку</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>Ад А да Я</AToZ>
+    <AddSelectionToFilter>Дадаць вылучанае ў фільтр</AddSelectionToFilter>
+    <After>Пасля</After>
+    <AllDatesInPeriod>Усе даты за перыяд</AllDatesInPeriod>
+    <AllLevels>На ўсіх узроўнях</AllLevels>
     <AutoFill>Аўтазапаўненне</AutoFill>
     <AutoSum>Аўтасума</AutoSum>
+    <Before>Да</Before>
+    <BeginsWith>Пачынаецца з</BeginsWith>
     <ByColumns>Па слупках</ByColumns>
     <ByRows>Па радках</ByRows>
     <CaseSensitive>З улікам рэгістра</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Знойдзена ячэек: {0}</CellsFound>
     <ClearAll>Ачысціць усё</ClearAll>
     <ClearCommentsAndNotes>Ачысціць заўвагі і нататкі</ClearCommentsAndNotes>
+    <ClearFilter>Ачысціць фільтр</ClearFilter>
     <ClearFormats>Ачысціць фарматы</ClearFormats>
     <ClearHyperlinks>Ачысціць гіперспасылкі</ClearHyperlinks>
+    <ColumnDifferences>Адрозненні па слупках</ColumnDifferences>
+    <ConditionalFormats>Умоўныя фарматы</ConditionalFormats>
     <ConditionalFormattingIcon>Значок умоўнага фарматавання</ConditionalFormattingIcon>
     <Constants>Канстанты</Constants>
+    <Contains>Змяшчае</Contains>
     <ContinueWithCurrentSelection>Сартаваць у межах вылучанага дыяпазону</ContinueWithCurrentSelection>
     <CopyLevel>Капіяваць узровень</CopyLevel>
+    <CurrentArray>Бягучы масіў</CurrentArray>
+    <CurrentRegion>Бягучая вобласць</CurrentRegion>
+    <CustomAutoFilter>Карыстальніцкі аўтафільтр</CustomAutoFilter>
     <CustomSort>Наладжвальнае сартаванне</CustomSort>
     <DataValidation>Праверка дадзеных</DataValidation>
     <DateUnit>Адзінкі</DateUnit>
     <DeleteLevel>Выдаліць узровень</DeleteLevel>
+    <Dependents>Залежныя ячэйкі</Dependents>
+    <DirectOnly>Толькі непасрэдна</DirectOnly>
+    <DoesNotBeginWith>Не пачынаецца з</DoesNotBeginWith>
+    <DoesNotContain>Не змяшчае</DoesNotContain>
+    <DoesNotEndWith>Не заканчваецца на</DoesNotEndWith>
+    <DoesNotEqual>Не роўна</DoesNotEqual>
     <Editing>Рэдагаванне</Editing>
+    <EndsWith>Заканчваецца на</EndsWith>
+    <Equals>Роўна</Equals>
     <ExpandSelection>Аўтаматычна пашырыць вылучаны дыяпазон</ExpandSelection>
+    <FilterByColor>Фільтр па колеры</FilterByColor>
+    <FilterBySelectedCellColor>Фільтр па колеры вылучанай ячэйкі</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Фільтр па колеры шрыфту вылучанай ячэйкі</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Фільтр па значку вылучанай ячэйкі</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Фільтр па значэнні вылучанай ячэйкі</FilterBySelectedCellValue>
+    <FilterCannotChange>Гэта дзеянне зменіць адфільтраваны дыяпазон на аркушы. Каб выканаць яго, выдаліце аўтафільтры.</FilterCannotChange>
+    <FilterNoData>Гэта дзеянне нельга ўжыць да вылучанага дыяпазону. Вылучыце адну ячэйку ў дыяпазоне і паўтарыце спробу.</FilterNoData>
     <FindAll>Знайсці ўсё</FindAll>
     <FindAndReplace>Знайсці і замяніць</FindAndReplace>
     <FindAndSelect>Знайсці і вылучыць</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Пераход</GoTo>
     <GoToLabel>Перайсці да:</GoToLabel>
     <GoToSpecial>Вылучэнне групы ячэек</GoToSpecial>
+    <GreaterThanOrEqualTo>Больш або роўна</GreaterThanOrEqualTo>
     <Growth>Геаметрычная</Growth>
     <LargestToSmallest>Па змяншэнні</LargestToSmallest>
+    <LastCell>Апошняя ячэйка</LastCell>
+    <LessThanOrEqualTo>Менш або роўна</LessThanOrEqualTo>
+    <Logicals>Лагічныя</Logicals>
     <LookIn>Вобласць пошуку:</LookIn>
     <MatchCase>Улічваць рэгістр</MatchCase>
     <MatchEntireCell>Ячэйка цалкам</MatchEntireCell>
     <MoreFunctions>Іншыя функцыі</MoreFunctions>
+    <MultipleSelections>Гэта дзеянне нельга выканаць для некалькіх вылучаных дыяпазонаў.</MultipleSelections>
     <MyDataHasHeaders>Мае дадзеныя змяшчаюць загалоўкі</MyDataHasHeaders>
     <NewestToOldest>Ад новых да старых</NewestToOldest>
     <NoCellFill>Няма заліўкі ячэйкі</NoCellFill>
     <NoCellIcon>Няма значка ячэйкі</NoCellIcon>
+    <NoCellsFound>Ячэйкі не знойдзены.</NoCellsFound>
     <NotFound>Не ўдалося знайсці патрэбныя дадзеныя.</NotFound>
     <Notes>Нататкі</Notes>
+    <Numbers>Лікі</Numbers>
     <OldestToNewest>Ад старых да новых</OldestToNewest>
     <OnBottom>Знізу</OnBottom>
     <OnTop>Зверху</OnTop>
+    <PasteAreaSize>Уставіць дадзеныя сюды нельга, бо памеры вобласці капіявання і вобласці ўстаўкі не супадаюць. Вылучыце адну ячэйку ў вобласці ўстаўкі або вобласць такога ж памеру і паўтарыце ўстаўку.</PasteAreaSize>
+    <Precedents>Уплывовыя ячэйкі</Precedents>
+    <PutSelectedCellColorOnTop>Змясціць вылучаны колер ячэек у пачатак спіса</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Змясціць вылучаны колер шрыфту ў пачатак спіса</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Змясціць вылучаны значок фарматавання ў пачатак спіса</PutSelectedFormattingIconOnTop>
     <Reapply>Ужыць паўторна</Reapply>
     <Reference>Спасылка:</Reference>
     <ReferenceNotValid>Недапушчальная спасылка.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Замяніць усё</ReplaceAll>
     <Replacements>Гатова. Выканана замен: {0}.</Replacements>
     <Row>Радок</Row>
+    <RowDifferences>Адрозненні па радках</RowDifferences>
+    <Same>Такія ж</Same>
     <Search>Праглядаць:</Search>
+    <SelectAllSearchResults>(Вылучыць усе вынікі пошуку)</SelectAllSearchResults>
     <SelectObjects>Выбар аб'ектаў</SelectObjects>
     <SelectionPane>Вобласць вылучэння</SelectionPane>
     <Series>Прагрэсія</Series>
     <SeriesIn>Размяшчэнне</SeriesIn>
     <Sheet>Аркуш</Sheet>
+    <ShowRowsWhere>Паказаць радкі, у якіх</ShowRowsWhere>
     <SmallestToLargest>Па павелічэнні</SmallestToLargest>
     <SortAndFilter>Сартаванне і фільтр</SortAndFilter>
+    <SortByColor>Сартаванне па колеры</SortByColor>
     <SortLeftToRight>Сартаваць злева направа</SortLeftToRight>
     <SortMergedCells>Для гэтага ўсе аб'яднаныя ячэйкі павінны мець аднолькавы памер.</SortMergedCells>
     <SortOn>Сартаванне</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Побач з вылучаным дыяпазонам ёсць дадзеныя. Яны не вылучаны, таму не будуць адсартаваны.</SortWarningText>
     <StepValue>Крок:</StepValue>
     <StopValue>Гранічнае значэнне:</StopValue>
+    <TextFilters>Тэкставыя фільтры</TextFilters>
+    <Top10>Першыя 10</Top10>
+    <Top10AutoFilter>Аўтафільтр «Першыя 10»</Top10AutoFilter>
+    <VisibleCellsOnly>Толькі бачныя ячэйкі</VisibleCellsOnly>
     <Weekday>Працоўны дзень</Weekday>
     <WhatDoYouWantToDo>Што вы хочаце зрабіць?</WhatDoYouWantToDo>
+    <WildcardSeries>Знак * абазначае любую паслядоўнасць знакаў</WildcardSeries>
+    <WildcardSingle>Знак ? абазначае адзін любы знак</WildcardSingle>
     <Within>Шукаць:</Within>
     <Workbook>Кніга</Workbook>
     <ZToA>Ад Я да А</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Устаўка функцыі</title>
     <TooFewArguments>Для гэтай функцыі ўведзена занадта мала аргументаў.</TooFewArguments>
     <TooManyArguments>Для гэтай функцыі ўведзена занадта шмат аргументаў.</TooManyArguments>
+    <WrongFormula>У гэтай формуле выяўлена памылка.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Усе групы згорнутыя. Выраз Згорнуты: {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Новыя элементы</NewItems>
     <NewReportDescription>Што адбываецца са слоўнікам дадзеных пры стварэнні новай справаздачы.</NewReportDescription>
     <NugetPackages>Пакеты NuGet</NugetPackages>
+    <RecentItems>Нядаўнія элементы</RecentItems>
+    <RecentItemsDescription>Апошнія выкарыстаныя справаздачы, злучэнні, шрыфты, колеры, спасылкі, файлы і пошукавыя запыты</RecentItemsDescription>
     <ReportCache>Кэш справаздач</ReportCache>
     <ReportCacheDescription>Гатовыя старонкі справаздач, захаваныя на дыск.</ReportCacheDescription>
     <RequestChangesDescription>Пытае, што было зменена, пры кожным захаванні справаздачы ў воблака.</RequestChangesDescription>
     <SamplePage>Узор старонкі. Выбрана ячэйка Unit Price бэнда дадзеных.</SamplePage>
+    <SavedSignatures>Захаваныя подпісы</SavedSignatures>
+    <SavedSignaturesDescription>Подпісы, захаваныя ў рэдактары подпісаў</SavedSignaturesDescription>
     <SaveReportEvery>Захоўваць справаздачу кожныя</SaveReportEvery>
     <ScaleMode>Рэжым маштабавання</ScaleMode>
     <ScriptSecurityDescription>Бяспечны рэжым абмяжоўвае тое, да чаго скрыпт справаздачы мае доступ на гэтым камп'ютары.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Запуск і новыя элементы</StartAndNewItems>
     <StartScreen>Пачатковы экран</StartScreen>
     <Storage>Сховішча</Storage>
+    <StorageClearNote>«{0}» дзейнічае адразу. «{1}» гэтага не адмяняе.</StorageClearNote>
     <StorageNote>«{0}» выдаляе файлы адразу. «{1}» іх не вяртае.</StorageNote>
     <StorageTotal>захоўвае дызайнер на гэтым камп'ютары</StorageTotal>
     <Theme>Тэма</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Празрыстасць</Transparency>
     <Width>Шырыня:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Замяшчальны тэкст</AltText>
+    <BringForward>Перамясціць наперад</BringForward>
+    <ChangePicture>Змяніць малюнак</ChangePicture>
+    <DistributeHorizontally>Размеркаваць па гарызанталі</DistributeHorizontally>
+    <DistributeVertically>Размеркаваць па вертыкалі</DistributeVertically>
+    <DontMoveOrSize>Не перамяшчаць і не змяняць памеры разам з ячэйкамі</DontMoveOrSize>
+    <FromClipboard>З буфера абмену</FromClipboard>
+    <FromFile>З файла</FromFile>
+    <InsertPicture>Устаўка малюнка</InsertPicture>
+    <LockAspectRatio>Захоўваць прапорцыі</LockAspectRatio>
+    <MoveAndSize>Перамяшчаць і змяняць памеры разам з ячэйкамі</MoveAndSize>
+    <MoveButDontSize>Перамяшчаць, але не змяняць памеры разам з ячэйкамі</MoveButDontSize>
+    <NotValid>Падчас імпарту гэтага файла адбылася памылка.</NotValid>
+    <OriginalSize>Зыходны памер</OriginalSize>
+    <PicturesHint>Уставіць малюнкі з камп'ютара.</PicturesHint>
+    <PlaceInCell>Змясціць у ячэйку</PlaceInCell>
+    <PlaceOverCells>Змясціць паверх ячэек</PlaceOverCells>
+    <ResetPictureAndSize>Скінуць малюнак і памер</ResetPictureAndSize>
+    <Rotate>Павярнуць</Rotate>
+    <RotateLeft>Павярнуць улева на 90°</RotateLeft>
+    <RotateRight>Павярнуць управа на 90°</RotateRight>
+    <SaveAsPicture>Захаваць як малюнак</SaveAsPicture>
+    <ScaleHeight>Маштаб па вышыні</ScaleHeight>
+    <ScaleWidth>Маштаб па шырыні</ScaleWidth>
+    <SendBackward>Перамясціць назад</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Усе палі выкарыстоўваюцца</AllFieldsInUse>
     <ColumnGrandTotals>Агульныя вынікі па слупках</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Націсніце Ctrl+Tab, каб выйсці з тэксту.</TabHint>
     <title>Рэдактар фарматаванага тэксту</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Па ўзрастанні (ад А да Я)</AscendingAZ>
+    <Caption>Подпіс</Caption>
+    <DescendingZA>Па змяншэнні (ад Я да А)</DescendingZA>
+    <DisplayHeader>Паказваць загаловак</DisplayHeader>
+    <FormulaName>Імя для выкарыстання ў формулах:</FormulaName>
+    <HideNoData>Хаваць элементы без дадзеных</HideNoData>
+    <IndicateNoData>Візуальна вылучаць элементы без дадзеных</IndicateNoData>
+    <InsertSlicer>Уставіць зрэз</InsertSlicer>
+    <InsertSlicers>Устаўка зрэзаў</InsertSlicers>
+    <InsertSlicersHint>Выберыце слупкі, па якіх трэба фільтраваць табліцу.</InsertSlicersHint>
+    <ItemSorting>Сартаванне і фільтрацыя элементаў</ItemSorting>
+    <MultiSelect>Множны выбар</MultiSelect>
+    <NameExists>Імя элемента кіравання фільтрам ужо выкарыстоўваецца. Увядзіце ўнікальнае імя.</NameExists>
+    <NameNotValid>Недапушчальнае імя элемента кіравання фільтрам.</NameNotValid>
+    <NoDataLast>Паказваць элементы без дадзеных апошнімі</NoDataLast>
+    <OutOfDate>Састарэла</OutOfDate>
+    <RemoveSlicer>Выдаліць «{0}»</RemoveSlicer>
+    <Slicer>Зрэз</Slicer>
+    <SlicerCaption>Подпіс зрэзу</SlicerCaption>
+    <SlicerSettings>Налада зрэзу</SlicerSettings>
+    <SlicerStyles>Стылі зрэзаў</SlicerStyles>
+    <SourceName>Імя крыніцы:</SourceName>
+    <StyleDark>Стыль зрэзу: цёмны {0}</StyleDark>
+    <StyleLight>Стыль зрэзу: светлы {0}</StyleLight>
+    <StyleOther>Стыль зрэзу: іншы {0}</StyleOther>
+    <UseCustomLists>Выкарыстоўваць наладжвальныя спісы пры сартаванні</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Дадаць новы стыль</Add>
     <AddCollectionName>Дадаць назву калекцыі</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Старонка</SummaryRunningByPage>
     <SummaryRunningByReport>Справаздача</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Першая ячэйка радка вынікаў</FirstTotalCell>
+    <WholeTable>Уся табліца</WholeTable>
+    <FirstRowStripe>Першая паласа радкоў</FirstRowStripe>
+    <SetAsDefault>Выкарыстоўваць па змаўчанні</SetAsDefault>
+    <ModifyTableStyle>Змяніць стыль табліцы</ModifyTableStyle>
+    <TableElement>Элемент табліцы</TableElement>
+    <SetAsDefaultStyle>Выкарыстоўваць як стыль табліцы па змаўчанні для гэтага дакумента</SetAsDefaultStyle>
+    <TableStyleNumber>Стыль табліцы {0}</TableStyleNumber>
+    <FirstHeaderCell>Першая ячэйка радка загалоўкаў</FirstHeaderCell>
+    <LastTotalCell>Апошняя ячэйка радка вынікаў</LastTotalCell>
+    <SecondColumnStripe>Другая паласа слупкоў</SecondColumnStripe>
+    <StripeSize>Памер паласы</StripeSize>
+    <FirstColumnStripe>Першая паласа слупкоў</FirstColumnStripe>
+    <ElementFormatting>Фарматаванне элемента</ElementFormatting>
+    <LastHeaderCell>Апошняя ячэйка радка загалоўкаў</LastHeaderCell>
+    <SecondRowStripe>Другая паласа радкоў</SecondRowStripe>
+    <NewTableStyle>Стварыць стыль табліцы</NewTableStyle>
+    <WrongReference>У гэтай формуле выяўлена памылка. Формула спасылаецца на табліцу або слупок, якіх не існуе.</WrongReference>
+    <WhereIsData>Дзе знаходзяцца дадзеныя табліцы?</WhereIsData>
+    <Variance>Дысперсія</Variance>
+    <TotalRow>Радок вынікаў</TotalRow>
+    <TableRowsBelow>Радкі табліцы ніжэй</TableRowsBelow>
+    <TableRowsAbove>Радкі табліцы вышэй</TableRowsAbove>
+    <TableRows>Радкі табліцы</TableRows>
+    <TableRow>Радок табліцы</TableRow>
+    <TableName>Імя табліцы</TableName>
+    <TableHint>Стварыце табліцу, каб упарадкаваць і аналізаваць звязаныя дадзеныя. У табліцах зручна сартаваць, фільтраваць і фарматаваць дадзеныя на аркушы.</TableHint>
+    <TableDesign>Канструктар табліц</TableDesign>
+    <TableColumnsRight>Слупкі табліцы справа</TableColumnsRight>
+    <TableColumnsLeft>Слупкі табліцы злева</TableColumnsLeft>
+    <TableColumns>Слупкі табліцы</TableColumns>
+    <TableColumnData>Дадзеныя слупка табліцы</TableColumnData>
+    <StyleOptions>Параметры стыляў табліц</StyleOptions>
+    <StandardDeviation>Стандартнае адхіленне</StandardDeviation>
+    <SelectNewRange>Выберыце новы дыяпазон дадзеных для табліцы</SelectNewRange>
+    <ResizeTable>Змяніць памер табліцы</ResizeTable>
+    <ResizeHint>Загалоўкі павінны заставацца ў тым жа радку, а новы дыяпазон табліцы павінен перакрывацца з зыходным.</ResizeHint>
+    <RemoveDuplicates>Выдаліць дублікаты</RemoveDuplicates>
+    <NoRoom>На аркушы недастаткова месца для гэтай табліцы.</NoRoom>
+    <NoDuplicates>Паўторныя значэнні не знойдзены.</NoDuplicates>
+    <NameNotValid>Недапушчальнае імя табліцы. Імя павінна пачынацца з літары або знака падкрэслівання, не змяшчаць прабелаў, не быць падобным да спасылкі на ячэйку і не супадаць з імем іншай табліцы.</NameNotValid>
+    <MyTableHasHeaders>Табліца з загалоўкамі</MyTableHasHeaders>
+    <LastColumn>Апошні слупок</LastColumn>
+    <InsertTableRowsBelow>Уставіць радкі табліцы ніжэй</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Уставіць радкі табліцы вышэй</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Уставіць слупкі табліцы справа</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Уставіць слупкі табліцы злева</InsertTableColumnsLeft>
+    <HeaderRow>Радок загалоўкаў</HeaderRow>
+    <FormatAsTableHint>Ператварыць дыяпазон ячэек у табліцу з уласным стылем.</FormatAsTableHint>
+    <FormatAsTable>Фарматаваць як табліцу</FormatAsTable>
+    <FirstColumn>Першы слупок</FirstColumn>
+    <FilterButton>Кнопка фільтра</FilterButton>
+    <EntireTableColumn>Слупок табліцы цалкам</EntireTableColumn>
+    <EntireSheetRow>Радок аркуша цалкам</EntireSheetRow>
+    <DuplicatesRemoved>Знойдзена і выдалена паўторных значэнняў: {0}. Засталося ўнікальных значэнняў: {1}. Пры падліку маглі ўлічвацца пустыя ячэйкі, прабелы і г. д.</DuplicatesRemoved>
+    <DuplicatesHint>Каб выдаліць паўторныя значэнні, выберыце адзін або некалькі слупкоў, у якіх яны ёсць.</DuplicatesHint>
+    <DeleteTableRows>Выдаліць радкі табліцы</DeleteTableRows>
+    <DeleteTableColumns>Выдаліць слупкі табліцы</DeleteTableColumns>
+    <CreateTable>Стварэнне табліцы</CreateTable>
+    <ConvertToRange>Ператварыць у дыяпазон</ConvertToRange>
+    <ConvertQuestion>Ператварыць табліцу ў звычайны дыяпазон?</ConvertQuestion>
+    <CannotResize>Гэты дыяпазон не падыходзіць, бо ён не ўзгадняецца з існай табліцай. Загалоўкі павінны заставацца ў тым жа радку, у табліцы павінен быць хаця б адзін радок дадзеных, а новы дыяпазон павінен перакрывацца з існай табліцай.</CannotResize>
+    <CannotOverlap>Табліца не можа перакрываць іншую табліцу.</CannotOverlap>
+    <CannotMoveCells>Гэта дзеянне выканаць нельга, бо яно ссуне ячэйкі табліцы на аркушы.</CannotMoveCells>
+    <BandedRows>Чаргаванне радкоў</BandedRows>
+    <BandedColumns>Чаргаванне слупкоў</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Майстар дыяграм</ChartWizardForm>
     <CodeEditorForm>Рэдактар кода</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Панэлі &amp;прылад</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Змяніць карту</ChangeMap>
+    <ColorEachRegion>Колер для кожнага рэгіёна</ColorEachRegion>
+    <GroupLegendHint>Вынікі па групах</GroupLegendHint>
+    <GroupLegendShadesHint>Вынікі па групах. Чым цямнейшае адценне ўнутры групы, тым большае значэнне.</GroupLegendShadesHint>
+    <GroupsCount>Групы: {0}</GroupsCount>
+    <IndividualMapsOnly>Толькі для індывідуальных карт</IndividualMapsOnly>
+    <KeyValuesMatchHint>Значэнні ключоў павінны дакладна супадаць з ключамі карты, напрыклад {0}.</KeyValuesMatchHint>
     <LinkDataForm>Дадзеныя</LinkDataForm>
     <MapEditorForm>Рэдактар ​​карт</MapEditorForm>
+    <MapTypeGroupDescription>Рэгіёны адной групы маюць агульны колер і агульны вынік.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Рэгіёны зафарбаваны адценнямі ад найменшага значэння да найбольшага.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Рэгіёны аб'яднаны ў групы, а ўнутры кожнай групы зафарбаваны адценнямі па значэнні.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Кожны рэгіён з'яўляецца асобным аб'ектам са сваім значэннем.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Кожны радок дадзеных становіцца кропкай на карце. Каардынаты задаюцца ў дзесятковых градусах, напрыклад 55.676 і 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Кропкі: {0}</PointsCount>
+    <RegionNames>Назвы рэгіёнаў</RegionNames>
+    <RegionsCount>Рэгіёны: {0}</RegionsCount>
+    <ShowValues>Паказваць значэнні</ShowValues>
+    <WithValuesCount>Са значэннямі: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Алфавіты</Alphabets>
@@ -3524,6 +3740,7 @@
     <SchedulerCantRunItSelf>Планавальнік не можа запусціць сам сябе!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Ваша падпіска выкарыстоўваецца на большай колькасці месцаў распрацоўшчыкаў, чым у яе ўваходзіць. Пашырыце план да {0}, каб працаваць без перапынкаў.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Ваша падпіска выкарыстоўваецца на большай колькасці месцаў распрацоўшчыкаў, чым у яе ўваходзіць. Пашырыце план, каб працягнуць работу. Разам з гэтым акном закрыецца і праграма.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Сервер зараз недаступны. Праверце злучэнне і паўтарыце спробу пазней.</ServerIsNotAvailableNow>
     <SessionTimeOut>Час сесіі скончыўся</SessionTimeOut>
     <SnapshotAlreadyProcessed>Здымак справаздачы ўжо апрацаваны!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Указаны элемент не "{0}"!</SpecifiedItemIsNot>
@@ -4891,6 +5108,7 @@
     <CastToColumnType>Прывесці да тыпу калонкі</CastToColumnType>
     <Categories>Катэгорыі</Categories>
     <Category>Катэгорыя</Category>
+    <CategoryAxis>Вось катэгорый</CategoryAxis>
     <CategoryConnections>Злучэнні</CategoryConnections>
     <CellAlignment>Выраўнанне ячэяк</CellAlignment>
     <CellBackColor>Колер фону ячэйкі</CellBackColor>
@@ -4902,6 +5120,7 @@
     <CellWidth>Шырыня вочка</CellWidth>
     <Center>Цэнтр </Center>
     <CenterPoint>Кропка цэнтра</CenterPoint>
+    <ChartArea>Вобласць дыяграмы</ChartArea>
     <ChartAreaBorderColor>Колер мяжы</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Таўшчыня мяжы вобласці дыяграмы</ChartAreaBorderThickness>
     <ChartAreaBrush>Пэндзаль вобласці</ChartAreaBrush>
@@ -4941,6 +5160,7 @@
     <Colors>Колеры</Colors>
     <ColorScaleCondition>Каляровая шкала</ColorScaleCondition>
     <ColorScaleType>Тып каляровай шкалы</ColorScaleType>
+    <ColorScheme>Каляровая схема</ColorScheme>
     <Column>Калонка</Column>
     <ColumnCount>Колькасць калонак</ColumnCount>
     <ColumnDirection>Кірунак калонак</ColumnDirection>
@@ -4994,6 +5214,7 @@
     <DataColumns>Калонкі дадзеных</DataColumns>
     <DataField>Поле дадзеных</DataField>
     <DataForeground>Колер тэксту дадзеных</DataForeground>
+    <DataRange>Дыяпазон дадзеных</DataRange>
     <DataRelation>Сувязь</DataRelation>
     <DataRows>Радкі дадзеных</DataRows>
     <DataSource>Крыніца дадзеных</DataSource>
@@ -5024,6 +5245,7 @@
     <Direction>Кірунак</Direction>
     <Disabled>Выключаны</Disabled>
     <DisplayNameType>Адлюстроўваць назву тыпу</DisplayNameType>
+    <DisplayUnit>Адзінкі адлюстравання</DisplayUnit>
     <DisplayValue>Якое адлюстроўваецца значэнне</DisplayValue>
     <Distance>Адлегласць</Distance>
     <DistanceBetweenTabs>Дыстанцыя паміж</DistanceBetweenTabs>
@@ -5055,6 +5277,7 @@
     <EmptyBorderBrush>Пэндзаль мяжы незапоўненай вобласці</EmptyBorderBrush>
     <EmptyBorderWidth>Таўшчыня мяжы незапоўненай вобласці</EmptyBorderWidth>
     <EmptyBrush>Пэндзаль незапоўненай вобласці</EmptyBrush>
+    <EmptyCells>Пустыя ячэйкі</EmptyCells>
     <EmptyValue>Пустое значэнне</EmptyValue>
     <Enabled>Даступнасць</Enabled>
     <EnableLog>Уключаны</EnableLog>
@@ -5075,6 +5298,7 @@
     <ExcelSheet>Ліст Excel</ExcelSheet>
     <ExcelValue>Excel значэнне</ExcelValue>
     <Expand>Разгарнуць</Expand>
+    <Explosion>Высоўванне сектараў</Explosion>
     <Exponential>Экспаненцыяльная</Exponential>
     <ExportAsImage>Экспартаваць як малюнак</ExportAsImage>
     <ExportSettings>Параметры экспарту</ExportSettings>
@@ -5148,6 +5372,7 @@
     <Function>Функцыя</Function>
     <Functions>Функцыі</Functions>
     <GapAfterLastColumn>Прамежак пасля апошняй калонкі</GapAfterLastColumn>
+    <GapWidth>Бакавы прамежак</GapWidth>
     <GisSettings>Налады Gis</GisSettings>
     <GlobalizationStrings>Радкі перакладу</GlobalizationStrings>
     <GlobalizedName>Глабалізацыя</GlobalizedName>
@@ -5155,6 +5380,7 @@
     <GridColor>Колер сеткі</GridColor>
     <GridColumns>Калонак у сетцы</GridColumns>
     <GridLineColor>Колер лініі сеткі</GridLineColor>
+    <GridLines>Лініі сеткі</GridLines>
     <GridLinesHor>Гарызантальныя лініі сеткі</GridLinesHor>
     <GridLinesHorColor>Колер гарызантальных ліній сеткі</GridLinesHorColor>
     <GridLinesHorRight>Гарызантальныя лініі сеткі справа</GridLinesHorRight>
@@ -5198,6 +5424,7 @@
     <High>Высокае</High>
     <HighlightCondition>Умоўнае вылучэнне</HighlightCondition>
     <HighValues>Максімальныя значэнні</HighValues>
+    <HoleSize>Дыяметр адтуліны</HoleSize>
     <HorAlignment>Гарызантальнае выраўнаванне</HorAlignment>
     <HorSpacing>Адлегласць па гарызанталі</HorSpacing>
     <HotBackColor>Колер фону пры навядзенні</HotBackColor>
@@ -5263,6 +5490,7 @@
     <InterlacingVert>Вертыкальнае чаргаванне</InterlacingVert>
     <InterlacingVertBrush>Пэндзаль вертыкальнага чаргавання</InterlacingVertBrush>
     <Interpolation>Інтэрпаляцыя</Interpolation>
+    <InvertIfNegative>Інверсія для лікаў, меншых за 0</InvertIfNegative>
     <IsReversed>Зарэзерваваць</IsReversed>
     <Italic>Нахільны</Italic>
     <Item>Элемент</Item>
@@ -5287,11 +5515,18 @@
     <KeyMeters>Ключы</KeyMeters>
     <Keys>Ключы</Keys>
     <Label>Пазнака</Label>
+    <LabelBackColor>Колер фону подпісаў</LabelBackColor>
+    <LabelBorderColor>Колер мяжы подпісаў</LabelBorderColor>
     <LabelColor>Колер загалоўка</LabelColor>
+    <LabelFont>Шрыфт подпісаў</LabelFont>
     <LabelForeground>Колер тэксту надпісу</LabelForeground>
+    <LabelFormat>Фармат подпісаў</LabelFormat>
+    <LabelInterval>Інтэрвал паміж подпісамі</LabelInterval>
+    <LabelPosition>Размяшчэнне подпісаў</LabelPosition>
     <LabelRotationMode>Рэжым павароту подпісаў</LabelRotationMode>
     <Labels>Загалоўкі</Labels>
     <LabelsColor>Колер загалоўкаў</LabelsColor>
+    <LabelSeparator>Падзельнік у подпісах</LabelSeparator>
     <LabelShadowForeground>Колер ценю тэксту надпісу</LabelShadowForeground>
     <LabelsOffset>Зрушэнне загалоўка</LabelsOffset>
     <Language>Мова</Language>
@@ -5353,6 +5588,7 @@
     <Low>Нізкае</Low>
     <LowValues>Мінімальныя значэнні</LowValues>
     <MajorInterval>Асноўны інтэрвал</MajorInterval>
+    <MajorUnit>Цана асноўных дзяленняў</MajorUnit>
     <MapAfrica>Афрыка</MapAfrica>
     <MapAsia>Азія</MapAsia>
     <MapCustom>Карыстацкія</MapCustom>
@@ -5371,6 +5607,7 @@
     <MarkerAlignment>Выраўнаванне маркера</MarkerAlignment>
     <MarkerAngle>Кут маркера</MarkerAngle>
     <MarkerBorder>Мяжа маркера</MarkerBorder>
+    <MarkerBorderColor>Колер мяжы маркера</MarkerBorderColor>
     <MarkerBrush>Пэндзаль маркера</MarkerBrush>
     <MarkerColor>Колер маркера</MarkerColor>
     <MarkerSize>Памер маркера</MarkerSize>
@@ -5403,6 +5640,8 @@
     <MinorInterval>Дапаможны інтэрвал</MinorInterval>
     <MinorLength>Даўжыня прамежкавых ліній</MinorLength>
     <MinorStyle>Стыль прамежкавых ліній</MinorStyle>
+    <MinorTicks>Прамежкавыя пазнакі</MinorTicks>
+    <MinorUnit>Цана прамежкавых дзяленняў</MinorUnit>
     <MinorVisible>Паказваць прамежкавыя лініі</MinorVisible>
     <MinRowsInColumn>Мінімальная колькасць радкоў у калонцы</MinRowsInColumn>
     <MinSize>Мінімальны памер</MinSize>
@@ -5469,7 +5708,9 @@
     <Outline>Контур</Outline>
     <OutlineColor>Колер контуру</OutlineColor>
     <OutlineSize>Памер контуру</OutlineSize>
+    <Overlap>Перакрыццё</Overlap>
     <OverlappedColor>Колер накладання</OverlappedColor>
+    <Overlay>Накладанне</Overlay>
     <Padding>Водступ ўнутры</Padding>
     <PageHeight>Вышыня</PageHeight>
     <PageNumbers>Нумары старонак</PageNumbers>
@@ -5496,12 +5737,16 @@
     <PathData>Шлях да XML дадзеных</PathData>
     <PathSchema>Шлях да XML схеме</PathSchema>
     <Pattern>Шаблон</Pattern>
+    <PatternColor>Колер узору</PatternColor>
     <PDFPreview>Прагляд PDF</PDFPreview>
     <PixelSnapping>Прывязка да пікселяў</PixelSnapping>
     <Placeholder>Шаблон значэння</Placeholder>
     <Placement>Размяшчэнне</Placement>
     <PlaceOnToolbox>Размяшчаць у інструментары</PlaceOnToolbox>
     <Platform>Платформа</Platform>
+    <PlotArea>Вобласць пабудовы</PlotArea>
+    <PlotVisibleOnly>Толькі бачныя ячэйкі</PlotVisibleOnly>
+    <Point>Кропка</Point>
     <PointAtCenter>Кропка ў Цэнтры</PointAtCenter>
     <Position>Пазіцыя</Position>
     <Positive>Пазітыўны</Positive>
@@ -5613,6 +5858,7 @@
     <ScriptTimeout>Час чакання скрыпта</ScriptTimeout>
     <ScrollTime>Час прагорткі</ScrollTime>
     <Second>Другая</Second>
+    <SecondaryAxis>Дапаможная вось</SecondaryAxis>
     <Seconds>Секунды</Seconds>
     <SegmentCount>Колькасць сегментаў</SegmentCount>
     <SegmentIndex>Індэкс сегмента</SegmentIndex>
@@ -5668,6 +5914,7 @@
     <ShowBehind>Паказваць ззаду</ShowBehind>
     <ShowBlanks>Паказваць (Пусты)</ShowBlanks>
     <ShowBubble>Паказваць бурбалкі</ShowBubble>
+    <ShowCategory>Паказваць катэгорыю</ShowCategory>
     <ShowDialog>Паказваць дыялог</ShowDialog>
     <ShowEdgeValues>Паказваць крайнія значэнні</ShowEdgeValues>
     <ShowHyperlink>Паказваць гіперспасылку</ShowHyperlink>
@@ -5691,6 +5938,7 @@
     <ShowScrollBar>Паказваць паласу прагорткі</ShowScrollBar>
     <ShowSelectAll>Паказваць Выбраць усё</ShowSelectAll>
     <ShowSeriesLabels>Паказаць Series Labels</ShowSeriesLabels>
+    <ShowSeriesName>Паказваць назву шэрагу</ShowSeriesName>
     <ShowShadow>Паказваць цені</ShowShadow>
     <ShowTotal>Паказваць падрахункі</ShowTotal>
     <ShowTotalSummary>Паказваць агульны вынік</ShowTotalSummary>
@@ -5861,8 +6109,11 @@
     <TransparentColor>Колер празрыстасці</TransparentColor>
     <TrendLine>Лінія трэнду</TrendLine>
     <TrendLineColor>Колер</TrendLineColor>
+    <TrendLineName>Назва лініі трэнду</TrendLineName>
     <TrendLines>Лініі трэнду</TrendLines>
     <TrendLineShowShadow>Паказаць цень</TrendLineShowShadow>
+    <TrendLineStyle>Стыль лініі трэнду</TrendLineStyle>
+    <TrendLineWidth>Таўшчыня лініі трэнду</TrendLineWidth>
     <TrimExcessData>Адлучаць надмерныя значэнні</TrimExcessData>
     <Trimming>Падганянне</Trimming>
     <Type>Тып</Type>
@@ -5892,6 +6143,7 @@
     <UseValuesFromTheSpecifiedRange>Выкарыстоўваць значэнні з названага дыяпазону</UseValuesFromTheSpecifiedRange>
     <Validation>Праверка</Validation>
     <Value>Значэнне</Value>
+    <ValueAxis>Вось значэнняў</ValueAxis>
     <ValueClose>Значэнне закрыцця</ValueClose>
     <ValueDataColumn>Калонка дадзеных значэнняў</ValueDataColumn>
     <ValueDataColumnClose>Калонка дадзеных значэнняў закрыцця</ValueDataColumnClose>
@@ -6446,6 +6698,7 @@
     <CheckQuery>Праверыць запыт</CheckQuery>
     <CheckWithStimulAI>Праверыць з Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Націсніце для прагляду</ClickToPreview>
+    <Connecting>Падключэнне...</Connecting>
     <ConnectionStringExampleWithAI>Прыклады радка злучэння з Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Праверка радка злучэння</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Апішыце задачу або задайце пытанне</DescribeTaskOrAskQuestion>
@@ -6453,12 +6706,18 @@
     <FixWithAI>Выправіць з Stimul AI</FixWithAI>
     <GenerateNewQuery>Згенераваць новы запыт</GenerateNewQuery>
     <HidePreview>Схаваць прагляд</HidePreview>
+    <Listening>Слухаю...</Listening>
+    <MicrophoneNotAvailable>Мікрафон недаступны.</MicrophoneNotAvailable>
     <OpenInDesigner>Адкрыць у дызайнеры</OpenInDesigner>
     <OptimizeQuery>Аптымізаваць запыт</OptimizeQuery>
     <QueryWithStimulAI>Запыт з Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Маўленне не распазнана.</SpeechNotRecognized>
+    <StopVoiceInput>Спыніць галасавы ўвод</StopVoiceInput>
+    <Transcribing>Распазнаванне маўлення...</Transcribing>
     <Translate>Пераклад з Stimul AI</Translate>
     <Try>Паспрабаваць з Stimul AI</Try>
     <TryConvertScriptToBlockly>Паспрабаваць ператварыць папярэдні сцэнар {0} у сцэнар {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Галасавы ўвод</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Нумар бягучай калонкі (Пачынаецца з 1).</Column>
@@ -6632,6 +6891,7 @@
     <BlankForm>Пустая форма</BlankForm>
     <BlankReport>Пустая справаздача</BlankReport>
     <BlankScreen>Новы экран</BlankScreen>
+    <BlankSpreadsheet>Пустая электронная табліца</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Назад</ButtonBack>
     <ButtonCancel>Адмена</ButtonCancel>
     <ButtonFinish>&amp;Гатова</ButtonFinish>

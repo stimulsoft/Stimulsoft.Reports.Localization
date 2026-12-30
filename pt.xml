@@ -253,6 +253,8 @@
     <Area>Área</Area>
     <Axes>Eixos</Axes>
     <AxisReverse>Reverso</AxisReverse>
+    <AxisTitle>Título do eixo</AxisTitle>
+    <AxisTitles>Títulos dos eixos</AxisTitles>
     <AxisX>Eixo X</AxisX>
     <AxisY>Eixo Y</AxisY>
     <Bar>Barra</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Condições</ChartConditionsCollectionForm>
     <ChartEditorForm>Editor de gráficos</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtros</ChartFiltersCollectionForm>
+    <ChartNoData>Selecione as células com os dados para o gráfico.</ChartNoData>
+    <ChartStockOrder>Para criar um gráfico de cotações, organize os dados por esta ordem: preço máximo, preço mínimo, preço de fecho. O preço de abertura pode vir antes destes. Utilize datas ou nomes de ações como etiquetas.</ChartStockOrder>
+    <ChartTitle>Título do gráfico</ChartTitle>
     <ChartType>Tipo de gráfico</ChartType>
     <CheckBoxAutoRotation>Rotação automática</CheckBoxAutoRotation>
     <ClusteredBar>Barra agrupada</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Linha constante</ConstantLine>
     <ConstantLinesEditorForm>Editor de linha constante</ConstantLinesEditorForm>
     <DataColumns>Colunas de dados</DataColumns>
+    <DataLabels>Etiquetas de dados</DataLabels>
+    <Decrease>Diminuição</Decrease>
     <Doughnut>Anel</Doughnut>
     <Financial>Financeira</Financial>
     <Flow>Fluxo</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Entrelaçado</GridInterlaced>
     <GridLines>Linhas da grelha</GridLines>
+    <GridLinesMajorHorizontal>Principais horizontais</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Principais verticais</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Secundárias horizontais</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Secundárias verticais</GridLinesMinorVertical>
     <Heatmap>Mapa de calor</Heatmap>
     <Histogram>Histograma</Histogram>
+    <Increase>Aumento</Increase>
     <LabelAlignment>Alinhamento:</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontal:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertical:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Contagem menor:</LabelMinorCount>
     <LabelOpenValueDataColumn>Coluna de dados de valor aberto:</LabelOpenValueDataColumn>
     <Labels>Labels</Labels>
+    <LabelsAbove>Acima</LabelsAbove>
+    <LabelsBelow>Abaixo</LabelsBelow>
     <LabelsCenter>Centro</LabelsCenter>
     <LabelSeriesName>Nome da série:</LabelSeriesName>
     <LabelsInside>Interior</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Rede</Network>
     <NoConditions>Nenhuma condição</NoConditions>
     <NoFilters>Nenhum filtro</NoFilters>
+    <PaletteColorful>Paleta colorida {0}</PaletteColorful>
+    <PaletteMonochromatic>Paleta monocromática {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Pictórico</Pictorial>
     <PictorialStacked>Pictórico empilhado</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>De&amp;linear</Outlining>
     <Paragraph>Parágrafo</Paragraph>
     <PromptOnReplace>Perguntar ao substituir</PromptOnReplace>
+    <PromptReplaceQuestion>Substituir esta ocorrência?</PromptReplaceQuestion>
     <Replace>&amp;Substituir</Replace>
     <ReplaceAll>Substituir &amp;tudo</ReplaceAll>
     <Replaced>Substituído: {0}</Replaced>
@@ -1456,6 +1473,7 @@
     <CreateCopy>Criar uma cópia</CreateCopy>
     <DefaultWidth>Largura Predefinida</DefaultWidth>
     <DeleteCells>Eliminar Células</DeleteCells>
+    <DeleteEntireRowQuestion>Eliminar toda a linha da folha?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Eliminar Colunas da Folha</DeleteSheetColumns>
     <DeleteSheetRows>Eliminar Linhas da Folha</DeleteSheetRows>
     <HideAndUnhide>Ocultar e Mostrar</HideAndUnhide>
@@ -1463,6 +1481,7 @@
     <HideRows>Ocultar Linhas</HideRows>
     <HideSheet>Ocultar Folha</HideSheet>
     <InsertCells>Inserir Células</InsertCells>
+    <InsertRow>Inserir linha</InsertRow>
     <InsertSheetColumns>Inserir Colunas na Folha</InsertSheetColumns>
     <InsertSheetRows>Inserir Linhas na Folha</InsertSheetRows>
     <LockCell>Bloquear Célula</LockCell>
@@ -1969,8 +1988,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A a Z</AToZ>
+    <AddSelectionToFilter>Adicionar a seleção atual ao filtro</AddSelectionToFilter>
+    <After>Depois</After>
+    <AllDatesInPeriod>Todas as datas no período</AllDatesInPeriod>
+    <AllLevels>Todos os níveis</AllLevels>
     <AutoFill>Preenchimento Automático</AutoFill>
     <AutoSum>Soma Automática</AutoSum>
+    <Before>Antes</Before>
+    <BeginsWith>Começa por</BeginsWith>
     <ByColumns>Por Colunas</ByColumns>
     <ByRows>Por Linhas</ByRows>
     <CaseSensitive>Sensível a maiúsculas e minúsculas</CaseSensitive>
@@ -1979,18 +2004,40 @@
     <CellsFound>{0} célula(s) encontrada(s)</CellsFound>
     <ClearAll>Limpar Tudo</ClearAll>
     <ClearCommentsAndNotes>Limpar Comentários e Notas</ClearCommentsAndNotes>
+    <ClearFilter>Limpar filtro</ClearFilter>
     <ClearFormats>Limpar Formatos</ClearFormats>
     <ClearHyperlinks>Limpar Hiperligações</ClearHyperlinks>
+    <ColumnDifferences>Diferenças entre colunas</ColumnDifferences>
+    <ConditionalFormats>Formatos condicionais</ConditionalFormats>
     <ConditionalFormattingIcon>Ícone de Formatação Condicional</ConditionalFormattingIcon>
     <Constants>Constantes</Constants>
+    <Contains>Contém</Contains>
     <ContinueWithCurrentSelection>Continuar com a seleção atual</ContinueWithCurrentSelection>
     <CopyLevel>Copiar Nível</CopyLevel>
+    <CurrentArray>Matriz atual</CurrentArray>
+    <CurrentRegion>Região atual</CurrentRegion>
+    <CustomAutoFilter>Filtro automático personalizado</CustomAutoFilter>
     <CustomSort>Ordenação Personalizada</CustomSort>
     <DataValidation>Validação de Dados</DataValidation>
     <DateUnit>Unidade de data</DateUnit>
     <DeleteLevel>Eliminar Nível</DeleteLevel>
+    <Dependents>Dependentes</Dependents>
+    <DirectOnly>Apenas diretos</DirectOnly>
+    <DoesNotBeginWith>Não começa por</DoesNotBeginWith>
+    <DoesNotContain>Não contém</DoesNotContain>
+    <DoesNotEndWith>Não termina em</DoesNotEndWith>
+    <DoesNotEqual>Diferente de</DoesNotEqual>
     <Editing>Edição</Editing>
+    <EndsWith>Termina em</EndsWith>
+    <Equals>Igual a</Equals>
     <ExpandSelection>Expandir a seleção</ExpandSelection>
+    <FilterByColor>Filtrar por cor</FilterByColor>
+    <FilterBySelectedCellColor>Filtrar pela cor da célula selecionada</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrar pela cor da fonte da célula selecionada</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrar pelo ícone da célula selecionada</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrar pelo valor da célula selecionada</FilterBySelectedCellValue>
+    <FilterCannotChange>Esta ação irá alterar um intervalo filtrado na folha de cálculo. Para a concluir, remova os filtros automáticos.</FilterCannotChange>
+    <FilterNoData>Não é possível aplicar esta ação ao intervalo selecionado. Selecione uma única célula num intervalo e tente novamente.</FilterNoData>
     <FindAll>Localizar Tudo</FindAll>
     <FindAndReplace>Localizar e Substituir</FindAndReplace>
     <FindAndSelect>Localizar e Selecionar</FindAndSelect>
@@ -1998,21 +2045,33 @@
     <GoTo>Ir Para</GoTo>
     <GoToLabel>Ir para:</GoToLabel>
     <GoToSpecial>Ir Para Especial</GoToSpecial>
+    <GreaterThanOrEqualTo>Maior ou igual a</GreaterThanOrEqualTo>
     <Growth>Crescimento</Growth>
     <LargestToSmallest>Do Maior para o Menor</LargestToSmallest>
+    <LastCell>Última célula</LastCell>
+    <LessThanOrEqualTo>Menor ou igual a</LessThanOrEqualTo>
+    <Logicals>Valores lógicos</Logicals>
     <LookIn>Procurar em:</LookIn>
     <MatchCase>Maiúsculas/minúsculas</MatchCase>
     <MatchEntireCell>Corresponder ao conteúdo inteiro da célula</MatchEntireCell>
     <MoreFunctions>Mais Funções</MoreFunctions>
+    <MultipleSelections>Não é possível efetuar esta ação em seleções múltiplas.</MultipleSelections>
     <MyDataHasHeaders>Os meus dados têm cabeçalhos</MyDataHasHeaders>
     <NewestToOldest>Do Mais Recente para o Mais Antigo</NewestToOldest>
     <NoCellFill>Sem Preenchimento de Célula</NoCellFill>
     <NoCellIcon>Sem Ícone de Célula</NoCellIcon>
+    <NoCellsFound>Não foram encontradas células.</NoCellsFound>
     <NotFound>Não foi possível encontrar o que procurava.</NotFound>
     <Notes>Notas</Notes>
+    <Numbers>Números</Numbers>
     <OldestToNewest>Do Mais Antigo para o Mais Recente</OldestToNewest>
     <OnBottom>Em Baixo</OnBottom>
     <OnTop>Em Cima</OnTop>
+    <PasteAreaSize>Não é possível colar aqui porque a área de cópia e a área de colagem não têm o mesmo tamanho. Selecione apenas uma célula na área de colagem ou uma área do mesmo tamanho e tente colar novamente.</PasteAreaSize>
+    <Precedents>Precedentes</Precedents>
+    <PutSelectedCellColorOnTop>Colocar a cor da célula selecionada em cima</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Colocar a cor da fonte selecionada em cima</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Colocar o ícone de formatação selecionado em cima</PutSelectedFormattingIconOnTop>
     <Reapply>Voltar a Aplicar</Reapply>
     <Reference>Referência:</Reference>
     <ReferenceNotValid>A referência não é válida.</ReferenceNotValid>
@@ -2020,14 +2079,19 @@
     <ReplaceAll>Substituir Tudo</ReplaceAll>
     <Replacements>Concluído. Foram efetuadas {0} substituições.</Replacements>
     <Row>Linha</Row>
+    <RowDifferences>Diferenças entre linhas</RowDifferences>
+    <Same>Iguais</Same>
     <Search>Pesquisar:</Search>
+    <SelectAllSearchResults>(Selecionar todos os resultados da pesquisa)</SelectAllSearchResults>
     <SelectObjects>Selecionar Objetos</SelectObjects>
     <SelectionPane>Painel de Seleção</SelectionPane>
     <Series>Série</Series>
     <SeriesIn>Série em</SeriesIn>
     <Sheet>Folha</Sheet>
+    <ShowRowsWhere>Mostrar as linhas em que</ShowRowsWhere>
     <SmallestToLargest>Do Menor para o Maior</SmallestToLargest>
     <SortAndFilter>Ordenar e Filtrar</SortAndFilter>
+    <SortByColor>Ordenar por cor</SortByColor>
     <SortLeftToRight>Ordenar da esquerda para a direita</SortLeftToRight>
     <SortMergedCells>Para o fazer, todas as células unidas têm de ter o mesmo tamanho.</SortMergedCells>
     <SortOn>Ordenar Em</SortOn>
@@ -2037,8 +2101,14 @@
     <SortWarningText>Existem dados junto da sua seleção. Uma vez que não selecionou esses dados, os mesmos não serão ordenados.</SortWarningText>
     <StepValue>Valor do incremento:</StepValue>
     <StopValue>Valor limite:</StopValue>
+    <TextFilters>Filtros de texto</TextFilters>
+    <Top10>10 primeiros</Top10>
+    <Top10AutoFilter>Filtro automático dos 10 primeiros</Top10AutoFilter>
+    <VisibleCellsOnly>Apenas células visíveis</VisibleCellsOnly>
     <Weekday>Dia da semana</Weekday>
     <WhatDoYouWantToDo>O que pretende fazer?</WhatDoYouWantToDo>
+    <WildcardSeries>Utilize * para representar qualquer série de caracteres</WildcardSeries>
+    <WildcardSingle>Utilize ? para representar qualquer caráter individual</WildcardSingle>
     <Within>Em:</Within>
     <Workbook>Livro</Workbook>
     <ZToA>Z a A</ZToA>
@@ -2191,6 +2261,7 @@
     <title>Inserir Função</title>
     <TooFewArguments>Introduziu poucos argumentos para esta função.</TooFewArguments>
     <TooManyArguments>Introduziu demasiados argumentos para esta função.</TooManyArguments>
+    <WrongFormula>Existe um problema com esta fórmula.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Todos os grupos estão recolhidos. A expressão Recolhido é {0}.</CollapsedGroupHint>
@@ -2325,10 +2396,14 @@
     <NewItems>Novos elementos</NewItems>
     <NewReportDescription>O que acontece ao dicionário de dados quando é criado um novo relatório.</NewReportDescription>
     <NugetPackages>Pacotes NuGet</NugetPackages>
+    <RecentItems>Itens recentes</RecentItems>
+    <RecentItemsDescription>Relatórios, ligações, fontes, cores, hiperligações, ficheiros e pesquisas utilizados mais recentemente</RecentItemsDescription>
     <ReportCache>Cache de relatórios</ReportCache>
     <ReportCacheDescription>Páginas de relatórios geradas e guardadas no disco.</ReportCacheDescription>
     <RequestChangesDescription>Pergunta o que foi alterado sempre que um relatório é guardado na nuvem.</RequestChangesDescription>
     <SamplePage>Página de exemplo. A célula Unit Price da banda de dados está selecionada.</SamplePage>
+    <SavedSignatures>Assinaturas gravadas</SavedSignatures>
+    <SavedSignaturesDescription>Assinaturas gravadas no editor de assinaturas</SavedSignaturesDescription>
     <SaveReportEvery>Gravar relatório a cada:</SaveReportEvery>
     <ScaleMode>Modo de Escala</ScaleMode>
     <ScriptSecurityDescription>O modo seguro limita aquilo a que um script de um relatório pode aceder neste computador.</ScriptSecurityDescription>
@@ -2350,6 +2425,7 @@
     <StartAndNewItems>Início e novos elementos</StartAndNewItems>
     <StartScreen>Ecrã inicial</StartScreen>
     <Storage>Armazenamento</Storage>
+    <StorageClearNote>«{0}» tem efeito imediato. «{1}» não anula essa ação.</StorageClearNote>
     <StorageNote>«{0}» remove os ficheiros de imediato. «{1}» não os repõe.</StorageNote>
     <StorageTotal>guardados pelo designer neste computador</StorageTotal>
     <Theme>Tema</Theme>
@@ -2418,6 +2494,33 @@
     <Transparency>Transparência</Transparency>
     <Width>Largura:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Texto alternativo</AltText>
+    <BringForward>Avançar um plano</BringForward>
+    <ChangePicture>Alterar imagem</ChangePicture>
+    <DistributeHorizontally>Distribuir na horizontal</DistributeHorizontally>
+    <DistributeVertically>Distribuir na vertical</DistributeVertically>
+    <DontMoveOrSize>Não mover nem dimensionar com as células</DontMoveOrSize>
+    <FromClipboard>Da área de transferência</FromClipboard>
+    <FromFile>De um ficheiro</FromFile>
+    <InsertPicture>Inserir imagem</InsertPicture>
+    <LockAspectRatio>Bloquear relação de aspeto</LockAspectRatio>
+    <MoveAndSize>Mover e dimensionar com as células</MoveAndSize>
+    <MoveButDontSize>Mover mas não dimensionar com as células</MoveButDontSize>
+    <NotValid>Ocorreu um erro ao importar este ficheiro.</NotValid>
+    <OriginalSize>Tamanho original</OriginalSize>
+    <PicturesHint>Insira imagens do seu computador.</PicturesHint>
+    <PlaceInCell>Colocar na célula</PlaceInCell>
+    <PlaceOverCells>Colocar sobre as células</PlaceOverCells>
+    <ResetPictureAndSize>Repor imagem e tamanho</ResetPictureAndSize>
+    <Rotate>Rodar</Rotate>
+    <RotateLeft>Rodar 90° para a esquerda</RotateLeft>
+    <RotateRight>Rodar 90° para a direita</RotateRight>
+    <SaveAsPicture>Gravar como imagem</SaveAsPicture>
+    <ScaleHeight>Escala da altura</ScaleHeight>
+    <ScaleWidth>Escala da largura</ScaleWidth>
+    <SendBackward>Recuar um plano</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Todos os campos estão em utilização</AllFieldsInUse>
     <ColumnGrandTotals>Totais gerais das colunas</ColumnGrandTotals>
@@ -2495,6 +2598,34 @@
     <TabHint>Prima Ctrl+Tab para sair do texto.</TabHint>
     <title>Editor de texto</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Ascendente (A a Z)</AscendingAZ>
+    <Caption>Legenda</Caption>
+    <DescendingZA>Descendente (Z a A)</DescendingZA>
+    <DisplayHeader>Mostrar cabeçalho</DisplayHeader>
+    <FormulaName>Nome a utilizar em fórmulas:</FormulaName>
+    <HideNoData>Ocultar itens sem dados</HideNoData>
+    <IndicateNoData>Indicar visualmente os itens sem dados</IndicateNoData>
+    <InsertSlicer>Inserir segmentação de dados</InsertSlicer>
+    <InsertSlicers>Inserir segmentações de dados</InsertSlicers>
+    <InsertSlicersHint>Selecione as colunas pelas quais pretende filtrar a tabela.</InsertSlicersHint>
+    <ItemSorting>Ordenação e filtragem de itens</ItemSorting>
+    <MultiSelect>Seleção múltipla</MultiSelect>
+    <NameExists>O nome da segmentação de dados já está a ser utilizado. Introduza um nome exclusivo.</NameExists>
+    <NameNotValid>O nome da segmentação de dados não é válido.</NameNotValid>
+    <NoDataLast>Mostrar os itens sem dados no fim</NoDataLast>
+    <OutOfDate>Desatualizada</OutOfDate>
+    <RemoveSlicer>Remover '{0}'</RemoveSlicer>
+    <Slicer>Segmentação de dados</Slicer>
+    <SlicerCaption>Legenda da segmentação de dados</SlicerCaption>
+    <SlicerSettings>Definições da segmentação de dados</SlicerSettings>
+    <SlicerStyles>Estilos de segmentação de dados</SlicerStyles>
+    <SourceName>Nome da origem:</SourceName>
+    <StyleDark>Estilo de segmentação de dados escuro {0}</StyleDark>
+    <StyleLight>Estilo de segmentação de dados claro {0}</StyleLight>
+    <StyleOther>Outro estilo de segmentação de dados {0}</StyleOther>
+    <UseCustomLists>Utilizar listas personalizadas ao ordenar</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Adicionar estilo</Add>
     <AddCollectionName>Adicionar Nome de Coleção</AddCollectionName>
@@ -2540,6 +2671,74 @@
     <SummaryRunningByPage>Página</SummaryRunningByPage>
     <SummaryRunningByReport>Relatório</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Primeira célula de total</FirstTotalCell>
+    <WholeTable>Tabela inteira</WholeTable>
+    <FirstRowStripe>Primeira faixa de linhas</FirstRowStripe>
+    <SetAsDefault>Definir como predefinido</SetAsDefault>
+    <ModifyTableStyle>Modificar estilo de tabela</ModifyTableStyle>
+    <TableElement>Elemento da tabela</TableElement>
+    <SetAsDefaultStyle>Definir como estilo de tabela predefinido para este documento</SetAsDefaultStyle>
+    <TableStyleNumber>Estilo de tabela {0}</TableStyleNumber>
+    <FirstHeaderCell>Primeira célula de cabeçalho</FirstHeaderCell>
+    <LastTotalCell>Última célula de total</LastTotalCell>
+    <SecondColumnStripe>Segunda faixa de colunas</SecondColumnStripe>
+    <StripeSize>Tamanho da faixa</StripeSize>
+    <FirstColumnStripe>Primeira faixa de colunas</FirstColumnStripe>
+    <ElementFormatting>Formatação do elemento</ElementFormatting>
+    <LastHeaderCell>Última célula de cabeçalho</LastHeaderCell>
+    <SecondRowStripe>Segunda faixa de linhas</SecondRowStripe>
+    <NewTableStyle>Novo estilo de tabela</NewTableStyle>
+    <WrongReference>Existe um problema com esta fórmula. A fórmula refere-se a uma tabela ou a uma coluna que não existe.</WrongReference>
+    <WhereIsData>Onde estão os dados para a tabela?</WhereIsData>
+    <Variance>Var</Variance>
+    <TotalRow>Linha de totais</TotalRow>
+    <TableRowsBelow>Linhas da tabela abaixo</TableRowsBelow>
+    <TableRowsAbove>Linhas da tabela acima</TableRowsAbove>
+    <TableRows>Linhas da tabela</TableRows>
+    <TableRow>Linha da tabela</TableRow>
+    <TableName>Nome da tabela</TableName>
+    <TableHint>Crie uma tabela para organizar e analisar dados relacionados. As tabelas facilitam a ordenação, a filtragem e a formatação dos dados numa folha.</TableHint>
+    <TableDesign>Estrutura da tabela</TableDesign>
+    <TableColumnsRight>Colunas da tabela à direita</TableColumnsRight>
+    <TableColumnsLeft>Colunas da tabela à esquerda</TableColumnsLeft>
+    <TableColumns>Colunas da tabela</TableColumns>
+    <TableColumnData>Dados da coluna da tabela</TableColumnData>
+    <StyleOptions>Opções de estilo de tabela</StyleOptions>
+    <StandardDeviation>DesvPad</StandardDeviation>
+    <SelectNewRange>Selecione o novo intervalo de dados para a tabela</SelectNewRange>
+    <ResizeTable>Redimensionar tabela</ResizeTable>
+    <ResizeHint>Os cabeçalhos têm de permanecer na mesma linha e o intervalo resultante tem de se sobrepor ao intervalo original da tabela.</ResizeHint>
+    <RemoveDuplicates>Remover duplicados</RemoveDuplicates>
+    <NoRoom>Não existe espaço suficiente na folha para esta tabela.</NoRoom>
+    <NoDuplicates>Não foram encontrados valores duplicados.</NoDuplicates>
+    <NameNotValid>Este nome de tabela não é válido. O nome tem de começar por uma letra ou um caráter de sublinhado, não pode conter espaços, não pode parecer uma referência de célula nem ser o nome de outra tabela.</NameNotValid>
+    <MyTableHasHeaders>A minha tabela tem cabeçalhos</MyTableHasHeaders>
+    <LastColumn>Última coluna</LastColumn>
+    <InsertTableRowsBelow>Inserir linhas da tabela abaixo</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Inserir linhas da tabela acima</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Inserir colunas da tabela à direita</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Inserir colunas da tabela à esquerda</InsertTableColumnsLeft>
+    <HeaderRow>Linha de cabeçalho</HeaderRow>
+    <FormatAsTableHint>Converta um intervalo de células numa tabela com um estilo próprio.</FormatAsTableHint>
+    <FormatAsTable>Formatar como tabela</FormatAsTable>
+    <FirstColumn>Primeira coluna</FirstColumn>
+    <FilterButton>Botão de filtro</FilterButton>
+    <EntireTableColumn>Toda a coluna da tabela</EntireTableColumn>
+    <EntireSheetRow>Toda a linha da folha</EntireSheetRow>
+    <DuplicatesRemoved>Foram encontrados e removidos {0} valores duplicados; restam {1} valores exclusivos. Tenha em atenção que as contagens podem incluir células vazias, espaços, etc.</DuplicatesRemoved>
+    <DuplicatesHint>Para eliminar valores duplicados, selecione uma ou mais colunas que contenham duplicados.</DuplicatesHint>
+    <DeleteTableRows>Eliminar linhas da tabela</DeleteTableRows>
+    <DeleteTableColumns>Eliminar colunas da tabela</DeleteTableColumns>
+    <CreateTable>Criar tabela</CreateTable>
+    <ConvertToRange>Converter em intervalo</ConvertToRange>
+    <ConvertQuestion>Pretende converter a tabela num intervalo normal?</ConvertQuestion>
+    <CannotResize>Não é possível utilizar este intervalo porque não está alinhado com a tabela existente. Os cabeçalhos têm de permanecer na mesma linha, a tabela tem de incluir pelo menos uma linha de dados e o novo intervalo tem de se sobrepor à tabela existente.</CannotResize>
+    <CannotOverlap>Uma tabela não se pode sobrepor a outra tabela.</CannotOverlap>
+    <CannotMoveCells>Não é possível efetuar esta ação porque iria mover células de uma tabela da folha de cálculo.</CannotMoveCells>
+    <BandedRows>Linhas com faixas</BandedRows>
+    <BandedColumns>Colunas com faixas</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Assistente de gráficos</ChartWizardForm>
     <CodeEditorForm>Editor de Código</CodeEditorForm>
@@ -3318,8 +3517,25 @@
     <menuViewToolbars>Barra de ferramentas</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Alterar mapa</ChangeMap>
+    <ColorEachRegion>Colorir cada região</ColorEachRegion>
+    <GroupLegendHint>Totais dos grupos</GroupLegendHint>
+    <GroupLegendShadesHint>Totais dos grupos. Dentro de um grupo, um tom mais escuro indica um valor mais alto.</GroupLegendShadesHint>
+    <GroupsCount>Grupos: {0}</GroupsCount>
+    <IndividualMapsOnly>Apenas para mapas do tipo Individual</IndividualMapsOnly>
+    <KeyValuesMatchHint>Os valores de chave têm de corresponder exatamente às chaves do mapa, por exemplo, {0}.</KeyValuesMatchHint>
     <LinkDataForm>Link dados</LinkDataForm>
     <MapEditorForm>Editor de mapa</MapEditorForm>
+    <MapTypeGroupDescription>As regiões do mesmo grupo partilham uma cor e um total.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>As regiões são sombreadas do valor mais baixo para o mais alto.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>As regiões são agrupadas e depois sombreadas por valor dentro de cada grupo.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Cada região é um objeto separado com o seu próprio valor.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Cada linha de dados torna-se um ponto no mapa. As coordenadas são indicadas em graus decimais, por exemplo, 55.676 e 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Pontos: {0}</PointsCount>
+    <RegionNames>Nomes das regiões</RegionNames>
+    <RegionsCount>Regiões: {0}</RegionsCount>
+    <ShowValues>Mostrar valores</ShowValues>
+    <WithValuesCount>Com valor: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabetos</Alphabets>
@@ -3528,6 +3744,7 @@
     <SchedulerCantRunItSelf>O agendador não pode executar-se a si próprio!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>A sua subscrição usa mais lugares de programador do que os incluídos. Atualize o seu plano antes de {0} para continuar a trabalhar sem interrupções.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>A sua subscrição usa mais lugares de programador do que os incluídos. Atualize o seu plano para continuar. Fechar esta janela também fecha a aplicação.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>O servidor não está disponível de momento. Verifique a sua ligação e tente novamente mais tarde.</ServerIsNotAvailableNow>
     <SessionTimeOut>Tempo limite da sessão</SessionTimeOut>
     <SnapshotAlreadyProcessed>O instantâneo do relatório já foi processado!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>O item especificado não é "{0}"!</SpecifiedItemIsNot>
@@ -4895,6 +5112,7 @@
     <CastToColumnType>Converter para o tipo da coluna</CastToColumnType>
     <Categories>Categorias</Categories>
     <Category>Categoria</Category>
+    <CategoryAxis>Eixo das categorias</CategoryAxis>
     <CategoryConnections>Conexões</CategoryConnections>
     <CellAlignment>Alinhamento de célula</CellAlignment>
     <CellBackColor>Cor do fundo da célula</CellBackColor>
@@ -4906,6 +5124,7 @@
     <CellWidth>Largura da célula</CellWidth>
     <Center>Centro</Center>
     <CenterPoint>Ponto central</CenterPoint>
+    <ChartArea>Área do gráfico</ChartArea>
     <ChartAreaBorderColor>Cor da margem</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Espessura do limite do gráfico</ChartAreaBorderThickness>
     <ChartAreaBrush>Pincel da área do gráfico</ChartAreaBrush>
@@ -4945,6 +5164,7 @@
     <Colors>Cores</Colors>
     <ColorScaleCondition>Condição da escala de cores</ColorScaleCondition>
     <ColorScaleType>Tipo de escala de cores</ColorScaleType>
+    <ColorScheme>Esquema de cores</ColorScheme>
     <Column>Coluna</Column>
     <ColumnCount>Número de colunas</ColumnCount>
     <ColumnDirection>Direção da coluna</ColumnDirection>
@@ -4998,6 +5218,7 @@
     <DataColumns>Colunas de dados</DataColumns>
     <DataField>Campo de dados</DataField>
     <DataForeground>Primeiro plano dos dados</DataForeground>
+    <DataRange>Intervalo de dados</DataRange>
     <DataRelation>Relação de dados</DataRelation>
     <DataRows>Linhas de dados</DataRows>
     <DataSource>Origem de dados</DataSource>
@@ -5028,6 +5249,7 @@
     <Direction>Direção</Direction>
     <Disabled>Desativado</Disabled>
     <DisplayNameType>Tipo de Nome de Apresentação</DisplayNameType>
+    <DisplayUnit>Unidade de visualização</DisplayUnit>
     <DisplayValue>Valor mostrado</DisplayValue>
     <Distance>Distância</Distance>
     <DistanceBetweenTabs>Distância entre separadores</DistanceBetweenTabs>
@@ -5059,6 +5281,7 @@
     <EmptyBorderBrush>Pincel do limite vazio</EmptyBorderBrush>
     <EmptyBorderWidth>Largura do limite vazio</EmptyBorderWidth>
     <EmptyBrush>Pincel vazio</EmptyBrush>
+    <EmptyCells>Células vazias</EmptyCells>
     <EmptyValue>Valor vazio</EmptyValue>
     <Enabled>Ativado</Enabled>
     <EnableLog>Ativar log</EnableLog>
@@ -5079,6 +5302,7 @@
     <ExcelSheet>Folha excel</ExcelSheet>
     <ExcelValue>Valor excel</ExcelValue>
     <Expand>Expandir</Expand>
+    <Explosion>Explosão</Explosion>
     <Exponential>Exponencial</Exponential>
     <ExportAsImage>Exportar como imagem</ExportAsImage>
     <ExportSettings>Exportar definições</ExportSettings>
@@ -5152,6 +5376,7 @@
     <Function>Função</Function>
     <Functions>Funções</Functions>
     <GapAfterLastColumn>Espaço após a última coluna</GapAfterLastColumn>
+    <GapWidth>Largura do espaçamento</GapWidth>
     <GisSettings>Definições Gis</GisSettings>
     <GlobalizationStrings>String da globalização</GlobalizationStrings>
     <GlobalizedName>Nome na globalização</GlobalizedName>
@@ -5159,6 +5384,7 @@
     <GridColor>Cor da Grelha</GridColor>
     <GridColumns>Colunas da Grelha</GridColumns>
     <GridLineColor>Cor das linhas da grelha</GridLineColor>
+    <GridLines>Linhas da grelha</GridLines>
     <GridLinesHor>Linhas horizontais da grelha</GridLinesHor>
     <GridLinesHorColor>Cor das linhas horizontais da grelha</GridLinesHorColor>
     <GridLinesHorRight>Linhas horizontais da grelha do lado direito</GridLinesHorRight>
@@ -5202,6 +5428,7 @@
     <High>Alto</High>
     <HighlightCondition>Destacar condição</HighlightCondition>
     <HighValues>Valores Altos</HighValues>
+    <HoleSize>Tamanho do orifício</HoleSize>
     <HorAlignment>Alinhamento horizontal</HorAlignment>
     <HorSpacing>Espaçamento horizontal</HorSpacing>
     <HotBackColor>Cor quente do fundo</HotBackColor>
@@ -5267,6 +5494,7 @@
     <InterlacingVert>Entrelaçamento vertical</InterlacingVert>
     <InterlacingVertBrush>Entrelaçamento vertical do pincel</InterlacingVertBrush>
     <Interpolation>Interpolação</Interpolation>
+    <InvertIfNegative>Inverter se negativo</InvertIfNegative>
     <IsReversed>É espelhada</IsReversed>
     <Italic>Itálico</Italic>
     <Item>Item</Item>
@@ -5291,11 +5519,18 @@
     <KeyMeters>Keys</KeyMeters>
     <Keys>Chaves</Keys>
     <Label>Etiqueta</Label>
+    <LabelBackColor>Cor de fundo da etiqueta</LabelBackColor>
+    <LabelBorderColor>Cor do limite da etiqueta</LabelBorderColor>
     <LabelColor>Cor da Label</LabelColor>
+    <LabelFont>Fonte da etiqueta</LabelFont>
     <LabelForeground>Primeiro plano da Label</LabelForeground>
+    <LabelFormat>Formato da etiqueta</LabelFormat>
+    <LabelInterval>Intervalo entre etiquetas</LabelInterval>
+    <LabelPosition>Posição da etiqueta</LabelPosition>
     <LabelRotationMode>Modo de rotação da Label</LabelRotationMode>
     <Labels>Labels</Labels>
     <LabelsColor>Cores das labels</LabelsColor>
+    <LabelSeparator>Separador da etiqueta</LabelSeparator>
     <LabelShadowForeground>Sombra do Primeiro plano da Label</LabelShadowForeground>
     <LabelsOffset>Deslocamento das Etiquetas</LabelsOffset>
     <Language>Linguagem</Language>
@@ -5357,6 +5592,7 @@
     <Low>Baixo</Low>
     <LowValues>Valores Baixos</LowValues>
     <MajorInterval>Intervalo principal</MajorInterval>
+    <MajorUnit>Unidade principal</MajorUnit>
     <MapAfrica>África</MapAfrica>
     <MapAsia>Ásia</MapAsia>
     <MapCustom>Personalizado</MapCustom>
@@ -5375,6 +5611,7 @@
     <MarkerAlignment>Alinhamento do marcador</MarkerAlignment>
     <MarkerAngle>Ângulo do marcador</MarkerAngle>
     <MarkerBorder>Contorno do marcador</MarkerBorder>
+    <MarkerBorderColor>Cor do limite do marcador</MarkerBorderColor>
     <MarkerBrush>Pincel do Marcador</MarkerBrush>
     <MarkerColor>Cor do marcador</MarkerColor>
     <MarkerSize>Tamanho do marcador</MarkerSize>
@@ -5407,6 +5644,8 @@
     <MinorInterval>Intervalo secundário</MinorInterval>
     <MinorLength>Comprimento secundário</MinorLength>
     <MinorStyle>Estilo secundário</MinorStyle>
+    <MinorTicks>Marcas secundárias</MinorTicks>
+    <MinorUnit>Unidade secundária</MinorUnit>
     <MinorVisible>Secundário Visível</MinorVisible>
     <MinRowsInColumn>Mínimo de linhas na coluna</MinRowsInColumn>
     <MinSize>Tamanho mínimo</MinSize>
@@ -5473,7 +5712,9 @@
     <Outline>Contorno</Outline>
     <OutlineColor>Cor do contorno</OutlineColor>
     <OutlineSize>Tamanho do contorno</OutlineSize>
+    <Overlap>Sobreposição</Overlap>
     <OverlappedColor>Cor sobreposta</OverlappedColor>
+    <Overlay>Sobrepor ao gráfico</Overlay>
     <Padding>Espaçamento Interno</Padding>
     <PageHeight>Altura da página</PageHeight>
     <PageNumbers>Números das páginas</PageNumbers>
@@ -5500,12 +5741,16 @@
     <PathData>Caminho dos dados</PathData>
     <PathSchema>Caminho do Schema</PathSchema>
     <Pattern>Padrão</Pattern>
+    <PatternColor>Cor do padrão</PatternColor>
     <PDFPreview>Pré-visualização PDF</PDFPreview>
     <PixelSnapping>Ajuste aos píxeis</PixelSnapping>
     <Placeholder>Espaço reservado</Placeholder>
     <Placement>Colocação</Placement>
     <PlaceOnToolbox>Colocar na caixa de ferramentas</PlaceOnToolbox>
     <Platform>Plataforma</Platform>
+    <PlotArea>Área de desenho</PlotArea>
+    <PlotVisibleOnly>Desenhar apenas as células visíveis</PlotVisibleOnly>
+    <Point>Ponto</Point>
     <PointAtCenter>Apontar ao centro</PointAtCenter>
     <Position>Posição</Position>
     <Positive>Positivo</Positive>
@@ -5617,6 +5862,7 @@
     <ScriptTimeout>Timeout da Script</ScriptTimeout>
     <ScrollTime>Tempo do Scroll</ScrollTime>
     <Second>Segundo</Second>
+    <SecondaryAxis>Eixo secundário</SecondaryAxis>
     <Seconds>Segundos</Seconds>
     <SegmentCount>Contagem do segmento</SegmentCount>
     <SegmentIndex>Indice do segmento</SegmentIndex>
@@ -5672,6 +5918,7 @@
     <ShowBehind>Mostrar atrás</ShowBehind>
     <ShowBlanks>Mostrar vazios</ShowBlanks>
     <ShowBubble>Mostrar bolha</ShowBubble>
+    <ShowCategory>Mostrar categoria</ShowCategory>
     <ShowDialog>Mostrar diálogo da visualização</ShowDialog>
     <ShowEdgeValues>Mostrar valores das extremidades</ShowEdgeValues>
     <ShowHyperlink>Mostrar Hyperlink</ShowHyperlink>
@@ -5695,6 +5942,7 @@
     <ShowScrollBar>Mostrar Scroll Bar</ShowScrollBar>
     <ShowSelectAll>Mostrar Selecionar Tudo</ShowSelectAll>
     <ShowSeriesLabels>Mostrar labels das Séries</ShowSeriesLabels>
+    <ShowSeriesName>Mostrar nome da série</ShowSeriesName>
     <ShowShadow>Mostrar sombra</ShowShadow>
     <ShowTotal>Mostrar total</ShowTotal>
     <ShowTotalSummary>Mostrar Totais</ShowTotalSummary>
@@ -5865,8 +6113,11 @@
     <TransparentColor>Cor transparente</TransparentColor>
     <TrendLine>Linha de tendência</TrendLine>
     <TrendLineColor>Cor</TrendLineColor>
+    <TrendLineName>Nome da linha de tendência</TrendLineName>
     <TrendLines>Linhas tendenciais</TrendLines>
     <TrendLineShowShadow>Mostrar sombra</TrendLineShowShadow>
+    <TrendLineStyle>Estilo da linha de tendência</TrendLineStyle>
+    <TrendLineWidth>Largura da linha de tendência</TrendLineWidth>
     <TrimExcessData>Recortar Dados Excedentes</TrimExcessData>
     <Trimming>Recorte</Trimming>
     <Type>Tipo</Type>
@@ -5896,6 +6147,7 @@
     <UseValuesFromTheSpecifiedRange>Usar valores do intervalo especificado</UseValuesFromTheSpecifiedRange>
     <Validation>Validação</Validation>
     <Value>Valor</Value>
+    <ValueAxis>Eixo dos valores</ValueAxis>
     <ValueClose>Valor de fecho</ValueClose>
     <ValueDataColumn>Valor da coluna de dados</ValueDataColumn>
     <ValueDataColumnClose>Coluna de dados e valor próximo</ValueDataColumnClose>
@@ -6453,6 +6705,7 @@ contexto do painel de propriedades.</qnConfiguration>
     <CheckQuery>Verificar Query</CheckQuery>
     <CheckWithStimulAI>Verificar com o Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Clicar para pré-visualizar</ClickToPreview>
+    <Connecting>A ligar...</Connecting>
     <ConnectionStringExampleWithAI>String de conexão da amostra com Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Teste da String de conexão</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Descreva uma tarefa ou faça uma pergunta</DescribeTaskOrAskQuestion>
@@ -6460,12 +6713,18 @@ contexto do painel de propriedades.</qnConfiguration>
     <FixWithAI>Corrigir com o Stimul AI</FixWithAI>
     <GenerateNewQuery>Gerar Nova Query</GenerateNewQuery>
     <HidePreview>Ocultar pré-visualização</HidePreview>
+    <Listening>A ouvir...</Listening>
+    <MicrophoneNotAvailable>O microfone não está disponível.</MicrophoneNotAvailable>
     <OpenInDesigner>Abrir no designer</OpenInDesigner>
     <OptimizeQuery>Otimizar Query</OptimizeQuery>
     <QueryWithStimulAI>Query com Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>A voz não foi reconhecida.</SpeechNotRecognized>
+    <StopVoiceInput>Parar entrada de voz</StopVoiceInput>
+    <Transcribing>A transcrever...</Transcribing>
     <Translate>Traduzir utilizando o Stimul AI</Translate>
     <Try>Experimente com o Stimul AI</Try>
     <TryConvertScriptToBlockly>Tente converter a script anterior {0} numa script {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Entrada de voz</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Retorna o número da coluna atual (começa a partir de 1).</Column>
@@ -6639,6 +6898,7 @@ contexto do painel de propriedades.</qnConfiguration>
     <BlankForm>Formulário em branco</BlankForm>
     <BlankReport>Relatório em branco</BlankReport>
     <BlankScreen>Ecrã vazio</BlankScreen>
+    <BlankSpreadsheet>Folha de cálculo em branco</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Anterior</ButtonBack>
     <ButtonCancel>Cancelar</ButtonCancel>
     <ButtonFinish>&amp;Fim</ButtonFinish>

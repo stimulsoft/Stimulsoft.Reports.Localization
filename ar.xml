@@ -253,6 +253,8 @@
     <Area>نطاق</Area>
     <Axes>محاور</Axes>
     <AxisReverse>عكس</AxisReverse>
+    <AxisTitle>عنوان المحور</AxisTitle>
+    <AxisTitles>عناوين المحاور</AxisTitles>
     <AxisX>محور X</AxisX>
     <AxisY>محور Y</AxisY>
     <Bar>شريط</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>شروط</ChartConditionsCollectionForm>
     <ChartEditorForm>محرر الرسوم البيانية</ChartEditorForm>
     <ChartFiltersCollectionForm>تصفية</ChartFiltersCollectionForm>
+    <ChartNoData>حدد الخلايا التي تحتوي على بيانات الرسم البياني.</ChartNoData>
+    <ChartStockOrder>لإنشاء رسم بياني للأسهم، رتّب البيانات بهذا الترتيب: أعلى سعر، أدنى سعر، سعر الإغلاق. يمكن أن يسبقها سعر الافتتاح. استخدم التواريخ أو أسماء الأسهم كتسميات.</ChartStockOrder>
+    <ChartTitle>عنوان الرسم البياني</ChartTitle>
     <ChartType>نوع الرسم البياني</ChartType>
     <CheckBoxAutoRotation>تدوير تلقائي</CheckBoxAutoRotation>
     <ClusteredBar>شريط مجمع</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>خط ثابت</ConstantLine>
     <ConstantLinesEditorForm>محرر الخطوط الثابتة</ConstantLinesEditorForm>
     <DataColumns>أعمدة بيانات</DataColumns>
+    <DataLabels>تسميات البيانات</DataLabels>
+    <Decrease>نقصان</Decrease>
     <Doughnut>دونات</Doughnut>
     <Financial>مالي</Financial>
     <Flow>تدفق</Flow>
@@ -285,8 +292,13 @@
     <Gantt>جانت</Gantt>
     <GridInterlaced>مشابك</GridInterlaced>
     <GridLines>خطوط الشبكة</GridLines>
+    <GridLinesMajorHorizontal>أفقية رئيسية</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>عمودية رئيسية</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>أفقية ثانوية</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>عمودية ثانوية</GridLinesMinorVertical>
     <Heatmap>خريطة حرارية</Heatmap>
     <Histogram>مدرج تكراري</Histogram>
+    <Increase>زيادة</Increase>
     <LabelAlignment>محاذاة:</LabelAlignment>
     <LabelAlignmentHorizontal>أفقية:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>عمودية:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>عداد الثانوي:</LabelMinorCount>
     <LabelOpenValueDataColumn>عمود بيانات القيمة الافتتاحية:</LabelOpenValueDataColumn>
     <Labels>ملصقات</Labels>
+    <LabelsAbove>أعلى</LabelsAbove>
+    <LabelsBelow>أسفل</LabelsBelow>
     <LabelsCenter>وسط</LabelsCenter>
     <LabelSeriesName>اسم المجموعة:</LabelSeriesName>
     <LabelsInside>داخل</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>شبكة</Network>
     <NoConditions>بدون شروط</NoConditions>
     <NoFilters>بدون تصفية</NoFilters>
+    <PaletteColorful>لوحة متعددة الألوان {0}</PaletteColorful>
+    <PaletteMonochromatic>لوحة أحادية اللون {0}</PaletteMonochromatic>
     <Pareto>باريتو</Pareto>
     <Pictorial>مصور</Pictorial>
     <PictorialStacked>مصور مكدس</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>تحديد</Outlining>
     <Paragraph>فقرة</Paragraph>
     <PromptOnReplace>الإشعار بالاستبدال</PromptOnReplace>
+    <PromptReplaceQuestion>هل تريد استبدال هذا التكرار؟</PromptReplaceQuestion>
     <Replace>&amp;استبدال</Replace>
     <ReplaceAll>استبدال الكل</ReplaceAll>
     <Replaced>تم الاستبدال: {0}</Replaced>
@@ -1456,6 +1473,7 @@
     <CreateCopy>إنشاء نسخة</CreateCopy>
     <DefaultWidth>العرض الافتراضي</DefaultWidth>
     <DeleteCells>حذف خلايا</DeleteCells>
+    <DeleteEntireRowQuestion>هل تريد حذف صف الورقة بأكمله؟</DeleteEntireRowQuestion>
     <DeleteSheetColumns>حذف أعمدة الورقة</DeleteSheetColumns>
     <DeleteSheetRows>حذف صفوف الورقة</DeleteSheetRows>
     <HideAndUnhide>إخفاء وإظهار</HideAndUnhide>
@@ -1463,6 +1481,7 @@
     <HideRows>إخفاء الصفوف</HideRows>
     <HideSheet>إخفاء الورقة</HideSheet>
     <InsertCells>إدراج خلايا</InsertCells>
+    <InsertRow>إدراج صف</InsertRow>
     <InsertSheetColumns>إدراج أعمدة في الورقة</InsertSheetColumns>
     <InsertSheetRows>إدراج صفوف في الورقة</InsertSheetRows>
     <LockCell>تأمين الخلية</LockCell>
@@ -1969,8 +1988,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>من أ إلى ي</AToZ>
+    <AddSelectionToFilter>إضافة التحديد الحالي إلى عامل التصفية</AddSelectionToFilter>
+    <After>بعد</After>
+    <AllDatesInPeriod>كل التواريخ في الفترة</AllDatesInPeriod>
+    <AllLevels>كل المستويات</AllLevels>
     <AutoFill>تعبئة تلقائية</AutoFill>
     <AutoSum>جمع تلقائي</AutoSum>
+    <Before>قبل</Before>
+    <BeginsWith>يبدأ بـ</BeginsWith>
     <ByColumns>حسب الأعمدة</ByColumns>
     <ByRows>حسب الصفوف</ByRows>
     <CaseSensitive>حساس لحالة الأحرف</CaseSensitive>
@@ -1979,18 +2004,40 @@
     <CellsFound>تم العثور على {0} خلية (خلايا)</CellsFound>
     <ClearAll>مسح الكل</ClearAll>
     <ClearCommentsAndNotes>مسح التعليقات والملاحظات</ClearCommentsAndNotes>
+    <ClearFilter>مسح عامل التصفية</ClearFilter>
     <ClearFormats>مسح التنسيقات</ClearFormats>
     <ClearHyperlinks>مسح الارتباطات التشعبية</ClearHyperlinks>
+    <ColumnDifferences>فروق الأعمدة</ColumnDifferences>
+    <ConditionalFormats>التنسيقات الشرطية</ConditionalFormats>
     <ConditionalFormattingIcon>أيقونة التنسيق الشرطي</ConditionalFormattingIcon>
     <Constants>ثوابت</Constants>
+    <Contains>يحتوي على</Contains>
     <ContinueWithCurrentSelection>المتابعة مع التحديد الحالي</ContinueWithCurrentSelection>
     <CopyLevel>نسخ المستوى</CopyLevel>
+    <CurrentArray>الصفيف الحالي</CurrentArray>
+    <CurrentRegion>المنطقة الحالية</CurrentRegion>
+    <CustomAutoFilter>تصفية تلقائية مخصصة</CustomAutoFilter>
     <CustomSort>فرز مخصص</CustomSort>
     <DataValidation>التحقق من صحة البيانات</DataValidation>
     <DateUnit>وحدة التاريخ</DateUnit>
     <DeleteLevel>حذف المستوى</DeleteLevel>
+    <Dependents>التوابع</Dependents>
+    <DirectOnly>المباشرة فقط</DirectOnly>
+    <DoesNotBeginWith>لا يبدأ بـ</DoesNotBeginWith>
+    <DoesNotContain>لا يحتوي على</DoesNotContain>
+    <DoesNotEndWith>لا ينتهي بـ</DoesNotEndWith>
+    <DoesNotEqual>لا يساوي</DoesNotEqual>
     <Editing>تحرير</Editing>
+    <EndsWith>ينتهي بـ</EndsWith>
+    <Equals>يساوي</Equals>
     <ExpandSelection>توسيع التحديد</ExpandSelection>
+    <FilterByColor>تصفية حسب اللون</FilterByColor>
+    <FilterBySelectedCellColor>تصفية حسب لون الخلية المحددة</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>تصفية حسب لون خط الخلية المحددة</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>تصفية حسب أيقونة الخلية المحددة</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>تصفية حسب قيمة الخلية المحددة</FilterBySelectedCellValue>
+    <FilterCannotChange>سيؤدي هذا إلى تغيير نطاق تمت تصفيته في ورقة العمل. لإكمال هذه المهمة، أزل التصفية التلقائية.</FilterCannotChange>
+    <FilterNoData>لا يمكن تطبيق ذلك على النطاق المحدد. حدد خلية واحدة في نطاق وحاول مرة أخرى.</FilterNoData>
     <FindAll>بحث عن الكل</FindAll>
     <FindAndReplace>بحث واستبدال</FindAndReplace>
     <FindAndSelect>بحث وتحديد</FindAndSelect>
@@ -1998,21 +2045,33 @@
     <GoTo>انتقال إلى</GoTo>
     <GoToLabel>انتقال إلى:</GoToLabel>
     <GoToSpecial>انتقال إلى خاص</GoToSpecial>
+    <GreaterThanOrEqualTo>أكبر من أو يساوي</GreaterThanOrEqualTo>
     <Growth>نمو</Growth>
     <LargestToSmallest>من الأكبر إلى الأصغر</LargestToSmallest>
+    <LastCell>الخلية الأخيرة</LastCell>
+    <LessThanOrEqualTo>أقل من أو يساوي</LessThanOrEqualTo>
+    <Logicals>القيم المنطقية</Logicals>
     <LookIn>البحث في:</LookIn>
     <MatchCase>مطابقة حالة الأحرف</MatchCase>
     <MatchEntireCell>مطابقة محتويات الخلية بأكملها</MatchEntireCell>
     <MoreFunctions>مزيد من الدالات</MoreFunctions>
+    <MultipleSelections>لا يعمل هذا الإجراء على تحديدات متعددة.</MultipleSelections>
     <MyDataHasHeaders>تحتوي بياناتي على رؤوس</MyDataHasHeaders>
     <NewestToOldest>من الأحدث إلى الأقدم</NewestToOldest>
     <NoCellFill>بلا تعبئة للخلية</NoCellFill>
     <NoCellIcon>بلا أيقونة للخلية</NoCellIcon>
+    <NoCellsFound>لم يتم العثور على أي خلايا.</NoCellsFound>
     <NotFound>تعذر العثور على ما تبحث عنه.</NotFound>
     <Notes>ملاحظات</Notes>
+    <Numbers>الأرقام</Numbers>
     <OldestToNewest>من الأقدم إلى الأحدث</OldestToNewest>
     <OnBottom>في الأسفل</OnBottom>
     <OnTop>في الأعلى</OnTop>
+    <PasteAreaSize>لا يمكنك اللصق هنا لأن منطقة النسخ ومنطقة اللصق ليستا بالحجم نفسه. حدد خلية واحدة فقط في منطقة اللصق أو منطقة بالحجم نفسه، ثم حاول اللصق مرة أخرى.</PasteAreaSize>
+    <Precedents>السابقات</Precedents>
+    <PutSelectedCellColorOnTop>وضع لون الخلية المحددة في الأعلى</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>وضع لون الخط المحدد في الأعلى</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>وضع أيقونة التنسيق المحددة في الأعلى</PutSelectedFormattingIconOnTop>
     <Reapply>إعادة تطبيق</Reapply>
     <Reference>المرجع:</Reference>
     <ReferenceNotValid>المرجع غير صالح.</ReferenceNotValid>
@@ -2020,14 +2079,19 @@
     <ReplaceAll>استبدال الكل</ReplaceAll>
     <Replacements>تم الانتهاء. أجرينا {0} عملية استبدال.</Replacements>
     <Row>صف</Row>
+    <RowDifferences>فروق الصفوف</RowDifferences>
+    <Same>المماثلة</Same>
     <Search>بحث:</Search>
+    <SelectAllSearchResults>(تحديد كل نتائج البحث)</SelectAllSearchResults>
     <SelectObjects>تحديد الكائنات</SelectObjects>
     <SelectionPane>جزء التحديد</SelectionPane>
     <Series>سلسلة</Series>
     <SeriesIn>سلسلة في</SeriesIn>
     <Sheet>ورقة</Sheet>
+    <ShowRowsWhere>إظهار الصفوف حيث</ShowRowsWhere>
     <SmallestToLargest>من الأصغر إلى الأكبر</SmallestToLargest>
     <SortAndFilter>فرز وتصفية</SortAndFilter>
+    <SortByColor>فرز حسب اللون</SortByColor>
     <SortLeftToRight>فرز من اليسار إلى اليمين</SortLeftToRight>
     <SortMergedCells>للقيام بذلك، يجب أن تكون كل الخلايا المدمجة بنفس الحجم.</SortMergedCells>
     <SortOn>فرز حسب</SortOn>
@@ -2037,8 +2101,14 @@
     <SortWarningText>توجد بيانات بجوار التحديد. نظراً لأنك لم تحدد هذه البيانات، فلن يتم فرزها.</SortWarningText>
     <StepValue>قيمة الخطوة:</StepValue>
     <StopValue>قيمة الإيقاف:</StopValue>
+    <TextFilters>عوامل تصفية النص</TextFilters>
+    <Top10>أعلى 10</Top10>
+    <Top10AutoFilter>التصفية التلقائية لأعلى 10</Top10AutoFilter>
+    <VisibleCellsOnly>الخلايا المرئية فقط</VisibleCellsOnly>
     <Weekday>يوم من أيام الأسبوع</Weekday>
     <WhatDoYouWantToDo>ماذا تريد أن تفعل؟</WhatDoYouWantToDo>
+    <WildcardSeries>استخدم * لتمثيل أي سلسلة من الأحرف</WildcardSeries>
+    <WildcardSingle>استخدم ? لتمثيل أي حرف واحد</WildcardSingle>
     <Within>ضمن:</Within>
     <Workbook>مصنف</Workbook>
     <ZToA>من ي إلى أ</ZToA>
@@ -2191,6 +2261,7 @@
     <title>إدراج دالة</title>
     <TooFewArguments>لقد أدخلت عدداً قليلاً جداً من الوسيطات لهذه الدالة.</TooFewArguments>
     <TooManyArguments>لقد أدخلت عدداً كبيراً جداً من الوسيطات لهذه الدالة.</TooManyArguments>
+    <WrongFormula>توجد مشكلة في هذه الصيغة.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>كل المجموعات مطوية. تعبير «انهار» هو {0}.</CollapsedGroupHint>
@@ -2325,10 +2396,14 @@
     <NewItems>عناصر جديدة</NewItems>
     <NewReportDescription>ما يحدث لقاموس البيانات عند إنشاء تقرير جديد.</NewReportDescription>
     <NugetPackages>حزم NuGet</NugetPackages>
+    <RecentItems>العناصر الأخيرة</RecentItems>
+    <RecentItemsDescription>التقارير والاتصالات والخطوط والألوان والروابط والملفات وعمليات البحث المستخدمة مؤخرًا</RecentItemsDescription>
     <ReportCache>ذاكرة التقارير المؤقتة</ReportCache>
     <ReportCacheDescription>صفحات التقارير الجاهزة المحفوظة على القرص.</ReportCacheDescription>
     <RequestChangesDescription>يسأل عما تم تغييره في كل مرة يحفظ فيها تقرير في السحابة.</RequestChangesDescription>
     <SamplePage>صفحة نموذجية. خلية Unit Price في شريط البيانات محددة.</SamplePage>
+    <SavedSignatures>التوقيعات المحفوظة</SavedSignatures>
+    <SavedSignaturesDescription>التوقيعات المحفوظة في محرر التوقيعات</SavedSignaturesDescription>
     <SaveReportEvery>حفظ التقرير كل :</SaveReportEvery>
     <ScaleMode>وضع التحجيم</ScaleMode>
     <ScriptSecurityDescription>الوضع الآمن يحد مما يمكن أن يصل إليه برنامج نصي في تقرير على هذا الكمبيوتر.</ScriptSecurityDescription>
@@ -2350,6 +2425,7 @@
     <StartAndNewItems>البداية والعناصر الجديدة</StartAndNewItems>
     <StartScreen>شاشة البدء</StartScreen>
     <Storage>التخزين</Storage>
+    <StorageClearNote>يسري مفعول "{0}" فورًا. ولا يمكن التراجع عنه باستخدام "{1}".</StorageClearNote>
     <StorageNote>"{0}" يزيل الملفات فورًا. "{1}" لا يعيدها.</StorageNote>
     <StorageTotal>يحتفظ بها المصمم على هذا الكمبيوتر</StorageTotal>
     <Theme>السمة</Theme>
@@ -2418,6 +2494,33 @@
     <Transparency>الشفافية</Transparency>
     <Width>عرض:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>النص البديل</AltText>
+    <BringForward>إحضار للأمام</BringForward>
+    <ChangePicture>تغيير الصورة</ChangePicture>
+    <DistributeHorizontally>توزيع أفقي</DistributeHorizontally>
+    <DistributeVertically>توزيع عمودي</DistributeVertically>
+    <DontMoveOrSize>عدم النقل أو تغيير الحجم مع الخلايا</DontMoveOrSize>
+    <FromClipboard>من الحافظة</FromClipboard>
+    <FromFile>من ملف</FromFile>
+    <InsertPicture>إدراج صورة</InsertPicture>
+    <LockAspectRatio>تأمين نسبة العرض إلى الارتفاع</LockAspectRatio>
+    <MoveAndSize>النقل وتغيير الحجم مع الخلايا</MoveAndSize>
+    <MoveButDontSize>النقل دون تغيير الحجم مع الخلايا</MoveButDontSize>
+    <NotValid>حدث خطأ أثناء استيراد هذا الملف.</NotValid>
+    <OriginalSize>الحجم الأصلي</OriginalSize>
+    <PicturesHint>أدرج صورًا من الكمبيوتر.</PicturesHint>
+    <PlaceInCell>وضع في الخلية</PlaceInCell>
+    <PlaceOverCells>وضع فوق الخلايا</PlaceOverCells>
+    <ResetPictureAndSize>إعادة تعيين الصورة والحجم</ResetPictureAndSize>
+    <Rotate>تدوير</Rotate>
+    <RotateLeft>تدوير لليسار 90°</RotateLeft>
+    <RotateRight>تدوير لليمين 90°</RotateRight>
+    <SaveAsPicture>حفظ كصورة</SaveAsPicture>
+    <ScaleHeight>مقياس الارتفاع</ScaleHeight>
+    <ScaleWidth>مقياس العرض</ScaleWidth>
+    <SendBackward>إرسال للخلف</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>كل الحقول قيد الاستخدام</AllFieldsInUse>
     <ColumnGrandTotals>الإجماليات الكلية للأعمدة</ColumnGrandTotals>
@@ -2495,6 +2598,34 @@
     <TabHint>اضغط Ctrl+Tab لمغادرة النص.</TabHint>
     <title>محرر نص منسق</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>تصاعدي (من أ إلى ي)</AscendingAZ>
+    <Caption>التسمية التوضيحية</Caption>
+    <DescendingZA>تنازلي (من ي إلى أ)</DescendingZA>
+    <DisplayHeader>إظهار الرأس</DisplayHeader>
+    <FormulaName>الاسم المستخدم في الصيغ:</FormulaName>
+    <HideNoData>إخفاء العناصر التي لا تحتوي على بيانات</HideNoData>
+    <IndicateNoData>تمييز العناصر التي لا تحتوي على بيانات بشكل مرئي</IndicateNoData>
+    <InsertSlicer>إدراج مقسم طريقة العرض</InsertSlicer>
+    <InsertSlicers>إدراج مقسمات طريقة العرض</InsertSlicers>
+    <InsertSlicersHint>حدد الأعمدة التي تريد تصفية الجدول حسبها.</InsertSlicersHint>
+    <ItemSorting>فرز العناصر وتصفيتها</ItemSorting>
+    <MultiSelect>تحديد متعدد</MultiSelect>
+    <NameExists>اسم عنصر تحكم التصفية مستخدم بالفعل. أدخل اسمًا فريدًا.</NameExists>
+    <NameNotValid>اسم عنصر تحكم التصفية غير صالح.</NameNotValid>
+    <NoDataLast>إظهار العناصر التي لا تحتوي على بيانات في النهاية</NoDataLast>
+    <OutOfDate>غير محدّث</OutOfDate>
+    <RemoveSlicer>إزالة '{0}'</RemoveSlicer>
+    <Slicer>مقسم طريقة العرض</Slicer>
+    <SlicerCaption>التسمية التوضيحية لمقسم طريقة العرض</SlicerCaption>
+    <SlicerSettings>إعدادات مقسم طريقة العرض</SlicerSettings>
+    <SlicerStyles>أنماط مقسم طريقة العرض</SlicerStyles>
+    <SourceName>اسم المصدر:</SourceName>
+    <StyleDark>نمط مقسم طريقة العرض داكن {0}</StyleDark>
+    <StyleLight>نمط مقسم طريقة العرض فاتح {0}</StyleLight>
+    <StyleOther>نمط مقسم طريقة العرض آخر {0}</StyleOther>
+    <UseCustomLists>استخدام القوائم المخصصة عند الفرز</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>إضافة نمط</Add>
     <AddCollectionName>إضافة اسم المجموعة</AddCollectionName>
@@ -2541,6 +2672,74 @@
     <SummaryRunningByPage>صفحة</SummaryRunningByPage>
     <SummaryRunningByReport>تقرير</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>خلية الإجمالي الأولى</FirstTotalCell>
+    <WholeTable>الجدول بأكمله</WholeTable>
+    <FirstRowStripe>شريط الصفوف الأول</FirstRowStripe>
+    <SetAsDefault>تعيين كافتراضي</SetAsDefault>
+    <ModifyTableStyle>تعديل نمط الجدول</ModifyTableStyle>
+    <TableElement>عنصر الجدول</TableElement>
+    <SetAsDefaultStyle>تعيين كنمط الجدول الافتراضي لهذا المستند</SetAsDefaultStyle>
+    <TableStyleNumber>نمط الجدول {0}</TableStyleNumber>
+    <FirstHeaderCell>خلية الرأس الأولى</FirstHeaderCell>
+    <LastTotalCell>خلية الإجمالي الأخيرة</LastTotalCell>
+    <SecondColumnStripe>شريط الأعمدة الثاني</SecondColumnStripe>
+    <StripeSize>حجم الشريط</StripeSize>
+    <FirstColumnStripe>شريط الأعمدة الأول</FirstColumnStripe>
+    <ElementFormatting>تنسيق العنصر</ElementFormatting>
+    <LastHeaderCell>خلية الرأس الأخيرة</LastHeaderCell>
+    <SecondRowStripe>شريط الصفوف الثاني</SecondRowStripe>
+    <NewTableStyle>نمط جدول جديد</NewTableStyle>
+    <WrongReference>توجد مشكلة في هذه الصيغة. فهي تشير إلى جدول أو عمود غير موجود.</WrongReference>
+    <WhereIsData>أين توجد بيانات الجدول؟</WhereIsData>
+    <Variance>التباين</Variance>
+    <TotalRow>صف الإجمالي</TotalRow>
+    <TableRowsBelow>صفوف الجدول لأسفل</TableRowsBelow>
+    <TableRowsAbove>صفوف الجدول لأعلى</TableRowsAbove>
+    <TableRows>صفوف الجدول</TableRows>
+    <TableRow>صف الجدول</TableRow>
+    <TableName>اسم الجدول</TableName>
+    <TableHint>أنشئ جدولًا لتنظيم البيانات المرتبطة وتحليلها. تسهّل الجداول فرز البيانات وتصفيتها وتنسيقها داخل الورقة.</TableHint>
+    <TableDesign>تصميم الجدول</TableDesign>
+    <TableColumnsRight>أعمدة الجدول إلى اليمين</TableColumnsRight>
+    <TableColumnsLeft>أعمدة الجدول إلى اليسار</TableColumnsLeft>
+    <TableColumns>أعمدة الجدول</TableColumns>
+    <TableColumnData>بيانات عمود الجدول</TableColumnData>
+    <StyleOptions>خيارات نمط الجدول</StyleOptions>
+    <StandardDeviation>الانحراف المعياري</StandardDeviation>
+    <SelectNewRange>حدد نطاق البيانات الجديد للجدول</SelectNewRange>
+    <ResizeTable>تغيير حجم الجدول</ResizeTable>
+    <ResizeHint>يجب أن تبقى الرؤوس في الصف نفسه، ويجب أن يتداخل نطاق الجدول الناتج مع نطاق الجدول الأصلي.</ResizeHint>
+    <RemoveDuplicates>إزالة التكرارات</RemoveDuplicates>
+    <NoRoom>لا توجد مساحة كافية في الورقة لهذا الجدول.</NoRoom>
+    <NoDuplicates>لم يتم العثور على أي قيم مكررة.</NoDuplicates>
+    <NameNotValid>اسم الجدول هذا غير صالح. يجب أن يبدأ الاسم بحرف أو بشرطة سفلية، وألا يحتوي على مسافات، وألا يشبه مرجع خلية، وألا يكون اسمًا لجدول آخر.</NameNotValid>
+    <MyTableHasHeaders>يحتوي جدولي على رؤوس</MyTableHasHeaders>
+    <LastColumn>العمود الأخير</LastColumn>
+    <InsertTableRowsBelow>إدراج صفوف الجدول لأسفل</InsertTableRowsBelow>
+    <InsertTableRowsAbove>إدراج صفوف الجدول لأعلى</InsertTableRowsAbove>
+    <InsertTableColumnsRight>إدراج أعمدة الجدول إلى اليمين</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>إدراج أعمدة الجدول إلى اليسار</InsertTableColumnsLeft>
+    <HeaderRow>صف الرأس</HeaderRow>
+    <FormatAsTableHint>حوّل نطاقًا من الخلايا إلى جدول له نمطه الخاص.</FormatAsTableHint>
+    <FormatAsTable>تنسيق كجدول</FormatAsTable>
+    <FirstColumn>العمود الأول</FirstColumn>
+    <FilterButton>زر التصفية</FilterButton>
+    <EntireTableColumn>عمود الجدول بأكمله</EntireTableColumn>
+    <EntireSheetRow>صف الورقة بأكمله</EntireSheetRow>
+    <DuplicatesRemoved>عدد القيم المكررة التي تم العثور عليها وإزالتها: {0}، وعدد القيم الفريدة المتبقية: {1}. لاحظ أن الأعداد قد تشمل الخلايا الفارغة والمسافات وما إلى ذلك.</DuplicatesRemoved>
+    <DuplicatesHint>لحذف القيم المكررة، حدد عمودًا واحدًا أو أكثر يحتوي على تكرارات.</DuplicatesHint>
+    <DeleteTableRows>حذف صفوف الجدول</DeleteTableRows>
+    <DeleteTableColumns>حذف أعمدة الجدول</DeleteTableColumns>
+    <CreateTable>إنشاء جدول</CreateTable>
+    <ConvertToRange>تحويل إلى نطاق</ConvertToRange>
+    <ConvertQuestion>هل تريد تحويل الجدول إلى نطاق عادي؟</ConvertQuestion>
+    <CannotResize>لا يصلح هذا النطاق لأنه لا يتوافق مع الجدول الموجود. يجب أن تبقى رؤوس الجدول في الصف نفسه وأن يتضمن الجدول صف بيانات واحدًا على الأقل، ويجب أن يتداخل النطاق الجديد مع الجدول الموجود.</CannotResize>
+    <CannotOverlap>لا يمكن أن يتداخل جدول مع جدول آخر.</CannotOverlap>
+    <CannotMoveCells>لا يمكن تنفيذ ذلك لأنه سينقل خلايا في جدول بورقة العمل.</CannotMoveCells>
+    <BandedRows>صفوف مخططة</BandedRows>
+    <BandedColumns>أعمدة مخططة</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>معالج الرسوم البيانية</ChartWizardForm>
     <CodeEditorForm>محرر الكود</CodeEditorForm>
@@ -3319,6 +3518,13 @@
     <menuViewToolbars>أشرطة الأدوات</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>تغيير الخريطة</ChangeMap>
+    <ColorEachRegion>تلوين كل منطقة</ColorEachRegion>
+    <GroupLegendHint>إجماليات المجموعات</GroupLegendHint>
+    <GroupLegendShadesHint>إجماليات المجموعات. داخل المجموعة، تعني الدرجة الأغمق قيمة أعلى.</GroupLegendShadesHint>
+    <GroupsCount>المجموعات: {0}</GroupsCount>
+    <IndividualMapsOnly>للخرائط الفردية فقط</IndividualMapsOnly>
+    <KeyValuesMatchHint>يجب أن تطابق قيم المفتاح مفاتيح الخريطة تمامًا، على سبيل المثال {0}.</KeyValuesMatchHint>
     <GroupAsia>آسيا</GroupAsia>
     <GroupEurope>أوروبا</GroupEurope>
     <GroupNorthAmerica>أمريكا الشمالية</GroupNorthAmerica>
@@ -3327,6 +3533,16 @@
     <GroupWorld>العالم</GroupWorld>
     <LinkDataForm>ربط البيانات</LinkDataForm>
     <MapEditorForm>محرر الخرائط</MapEditorForm>
+    <MapTypeGroupDescription>تشترك مناطق المجموعة نفسها في لون واحد وإجمالي واحد.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>تُظلَّل المناطق من أدنى قيمة إلى أعلى قيمة.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>تُجمَّع المناطق، ثم تُظلَّل حسب القيمة داخل كل مجموعة.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>كل منطقة كائن مستقل له قيمته الخاصة.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>يصبح كل صف بيانات نقطة على الخريطة. الإحداثيات بالدرجات العشرية، على سبيل المثال 55.676 و12.568.</OnlineCoordinatesHint>
+    <PointsCount>النقاط: {0}</PointsCount>
+    <RegionNames>أسماء المناطق</RegionNames>
+    <RegionsCount>المناطق: {0}</RegionsCount>
+    <ShowValues>إظهار القيم</ShowValues>
+    <WithValuesCount>ذات قيم: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>الأبجديات</Alphabets>
@@ -3533,6 +3749,7 @@
     <SchedulerCantRunItSelf>لا يمكن للمجدول تشغيل نفسه!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>يستخدم اشتراكك مقاعد مطورين أكثر مما يتضمن. قم بترقية خطتك قبل {0} لمواصلة العمل دون انقطاع.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>يستخدم اشتراكك مقاعد مطورين أكثر مما يتضمن. قم بترقية خطتك للمتابعة. إغلاق هذه النافذة يغلق التطبيق أيضًا.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>الخادم غير متوفر الآن. تحقق من الاتصال وحاول مرة أخرى لاحقًا.</ServerIsNotAvailableNow>
     <SessionTimeOut>انتهى وقت الجلسة</SessionTimeOut>
     <SnapshotAlreadyProcessed>لقطة التقرير تم تنفيذها!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>العنصر المحدد ليس "{0}"!</SpecifiedItemIsNot>
@@ -4918,6 +5135,7 @@
     <CastToColumnType>التحويل إلى نوع العمود</CastToColumnType>
     <Categories>الفئات</Categories>
     <Category>الفئة</Category>
+    <CategoryAxis>محور الفئات</CategoryAxis>
     <CategoryConnections>وصلات</CategoryConnections>
     <CellAlignment>محاذاة الخلية</CellAlignment>
     <CellBackColor>لون خلفية الخلية</CellBackColor>
@@ -4929,6 +5147,7 @@
     <CellWidth>خلية العرض</CellWidth>
     <Center>توسيط</Center>
     <CenterPoint>نقطة الوسط</CenterPoint>
+    <ChartArea>منطقة الرسم البياني</ChartArea>
     <ChartAreaBorderColor>لون الحدود</ChartAreaBorderColor>
     <ChartAreaBorderThickness>سمك حدود منطقة الرسم البياني</ChartAreaBorderThickness>
     <ChartAreaBrush>فرشة المساحة</ChartAreaBrush>
@@ -4968,6 +5187,7 @@
     <Colors>الألوان</Colors>
     <ColorScaleCondition>شرط النطاق الملون</ColorScaleCondition>
     <ColorScaleType>نوع النطاق الملون</ColorScaleType>
+    <ColorScheme>نظام الألوان</ColorScheme>
     <Column>العمود</Column>
     <ColumnCount>العمود الكونت</ColumnCount>
     <ColumnDirection>عمود التوجيه</ColumnDirection>
@@ -5021,6 +5241,7 @@
     <DataColumns>أعمدة بيانات</DataColumns>
     <DataField>البيانات الميدانية</DataField>
     <DataForeground>لون واجهة البيانات</DataForeground>
+    <DataRange>نطاق البيانات</DataRange>
     <DataRelation>بيانات العلاقة</DataRelation>
     <DataRows>صفوف بيانات</DataRows>
     <DataSource>مصدر البيانات</DataSource>
@@ -5051,6 +5272,7 @@
     <Direction>الاتجاه</Direction>
     <Disabled>معطل</Disabled>
     <DisplayNameType>نوع اسم العرض</DisplayNameType>
+    <DisplayUnit>وحدة العرض</DisplayUnit>
     <DisplayValue>عرض القيمة</DisplayValue>
     <Distance>المسافة</Distance>
     <DistanceBetweenTabs>المسافة بين علامات التبويب</DistanceBetweenTabs>
@@ -5082,6 +5304,7 @@
     <EmptyBorderBrush>فرشة حدود فارغة</EmptyBorderBrush>
     <EmptyBorderWidth>عرض حدود فارغ</EmptyBorderWidth>
     <EmptyBrush>فرشة فارغة</EmptyBrush>
+    <EmptyCells>الخلايا الفارغة</EmptyCells>
     <EmptyValue>القيمة فارغة</EmptyValue>
     <Enabled>مكن</Enabled>
     <EnableLog>تمكين تسجيل الدخول</EnableLog>
@@ -5102,6 +5325,7 @@
     <ExcelSheet>صحيفة تتفوق</ExcelSheet>
     <ExcelValue>تتفوق القيمة</ExcelValue>
     <Expand>توسيع</Expand>
+    <Explosion>انفصال الشرائح</Explosion>
     <Exponential>الأسس</Exponential>
     <ExportAsImage>تصدير صورة</ExportAsImage>
     <ExportSettings>إعدادات التصدير</ExportSettings>
@@ -5175,6 +5399,7 @@
     <Function>وظيفة</Function>
     <Functions>وظائف</Functions>
     <GapAfterLastColumn>فجوة بعد العمود الأخير</GapAfterLastColumn>
+    <GapWidth>عرض الفجوة</GapWidth>
     <GisSettings>إعدادات GIS</GisSettings>
     <GlobalizationStrings>العولمة الخيوط</GlobalizationStrings>
     <GlobalizedName>الاسم المعولم</GlobalizedName>
@@ -5182,6 +5407,7 @@
     <GridColor>لون الشبكة</GridColor>
     <GridColumns>أعمدة الشبكة</GridColumns>
     <GridLineColor>شبكة لون الخط</GridLineColor>
+    <GridLines>خطوط الشبكة</GridLines>
     <GridLinesHor>شبكة الخطوط الأفقية</GridLinesHor>
     <GridLinesHorColor>لون خطوط الشبكة الأفقية</GridLinesHorColor>
     <GridLinesHorRight>شبكة الخطوط الأفقية الحق</GridLinesHorRight>
@@ -5225,6 +5451,7 @@
     <High>عال</High>
     <HighlightCondition>تسليط الضوء على حالة</HighlightCondition>
     <HighValues>القيم المرتفعة</HighValues>
+    <HoleSize>حجم الفتحة</HoleSize>
     <HorAlignment>أفقيا محاذاة</HorAlignment>
     <HorSpacing>مباعدة الأفقي</HorSpacing>
     <HotBackColor>لون الخلفية عند التمرير</HotBackColor>
@@ -5291,6 +5518,7 @@
     <InterlacingVert>المشابكة الراسي</InterlacingVert>
     <InterlacingVertBrush>فرشة التقاطع العمودية</InterlacingVertBrush>
     <Interpolation>التوليد</Interpolation>
+    <InvertIfNegative>عكس إذا كانت القيمة سالبة</InvertIfNegative>
     <IsReversed>هل محجوز</IsReversed>
     <Italic>مائل</Italic>
     <Item>عنصر</Item>
@@ -5315,11 +5543,18 @@
     <KeyMeters>مقاييس المفاتيح</KeyMeters>
     <Keys>مفاتيح</Keys>
     <Label>التسمية</Label>
+    <LabelBackColor>لون خلفية التسمية</LabelBackColor>
+    <LabelBorderColor>لون حدود التسمية</LabelBorderColor>
     <LabelColor>لون الملصق</LabelColor>
+    <LabelFont>خط التسمية</LabelFont>
     <LabelForeground>لون واجهة التسمية</LabelForeground>
+    <LabelFormat>تنسيق التسمية</LabelFormat>
+    <LabelInterval>المسافة بين التسميات</LabelInterval>
+    <LabelPosition>موضع التسمية</LabelPosition>
     <LabelRotationMode>نمط استدارة المسميات</LabelRotationMode>
     <Labels>العلامات</Labels>
     <LabelsColor>لون علامات</LabelsColor>
+    <LabelSeparator>فاصل التسمية</LabelSeparator>
     <LabelShadowForeground>لون واجهة ظل التسمية</LabelShadowForeground>
     <LabelsOffset>علامات الأوفست</LabelsOffset>
     <Language>لغة</Language>
@@ -5381,6 +5616,7 @@
     <Low>منخفض</Low>
     <LowValues>القيم المنخفضة</LowValues>
     <MajorInterval>مسافة مهمة</MajorInterval>
+    <MajorUnit>الوحدة الرئيسية</MajorUnit>
     <MapAfrica>أفريقيا</MapAfrica>
     <MapAsia>آسيا</MapAsia>
     <MapCustom>مخصص</MapCustom>
@@ -5399,6 +5635,7 @@
     <MarkerAlignment>العلامة محاذاة</MarkerAlignment>
     <MarkerAngle>زاوية العلامة</MarkerAngle>
     <MarkerBorder>العلامة الحدودية</MarkerBorder>
+    <MarkerBorderColor>لون حدود العلامة</MarkerBorderColor>
     <MarkerBrush>فرشاة العلامة</MarkerBrush>
     <MarkerColor>لون تعليم</MarkerColor>
     <MarkerSize>مؤشر الحجم</MarkerSize>
@@ -5431,6 +5668,8 @@
     <MinorInterval>مسافة هامشية</MinorInterval>
     <MinorLength>ثانوية الطول</MinorLength>
     <MinorStyle>الأناقة البسيطة</MinorStyle>
+    <MinorTicks>علامات التدريج الثانوية</MinorTicks>
+    <MinorUnit>الوحدة الثانوية</MinorUnit>
     <MinorVisible>ثانوية مرئي</MinorVisible>
     <MinRowsInColumn>مين الصفوف في العمود</MinRowsInColumn>
     <MinSize>دقيقة الحجم</MinSize>
@@ -5497,7 +5736,9 @@
     <Outline>المخطط الخارجي</Outline>
     <OutlineColor>لون المخطط الخارجي</OutlineColor>
     <OutlineSize>حجم المخطط الخارجي</OutlineSize>
+    <Overlap>التداخل</Overlap>
     <OverlappedColor>لون التداخل</OverlappedColor>
+    <Overlay>تراكب</Overlay>
     <Padding>المساحة الداخلية</Padding>
     <PageHeight>الصفحة الطول</PageHeight>
     <PageNumbers>أرقام الصفحات</PageNumbers>
@@ -5524,12 +5765,16 @@
     <PathData>مسار بيانات</PathData>
     <PathSchema>مخطط مسار</PathSchema>
     <Pattern>النمط</Pattern>
+    <PatternColor>لون النقش</PatternColor>
     <PDFPreview>معاينة PDF</PDFPreview>
     <PixelSnapping>المحاذاة إلى وحدات البكسل</PixelSnapping>
     <Placeholder>نص العنصر النائب</Placeholder>
     <Placement>التنسيب</Placement>
     <PlaceOnToolbox>على أدوات</PlaceOnToolbox>
     <Platform>النظام الأساسي</Platform>
+    <PlotArea>منطقة رسم البيانات</PlotArea>
+    <PlotVisibleOnly>رسم الخلايا المرئية فقط</PlotVisibleOnly>
+    <Point>نقطة</Point>
     <PointAtCenter>نقطة في المركز</PointAtCenter>
     <Position>الموضع</Position>
     <Positive>موجب</Positive>
@@ -5641,6 +5886,7 @@
     <ScriptTimeout>مهلة البرنامج النصي</ScriptTimeout>
     <ScrollTime>وقت التمرير</ScrollTime>
     <Second>الثاني</Second>
+    <SecondaryAxis>المحور الثانوي</SecondaryAxis>
     <Seconds>ثوانٍ</Seconds>
     <SegmentCount>عدد المقاطع</SegmentCount>
     <SegmentIndex>فهرس المقطع</SegmentIndex>
@@ -5696,6 +5942,7 @@
     <ShowBehind>إظهار في الخلف</ShowBehind>
     <ShowBlanks>إظهار الفراغات</ShowBlanks>
     <ShowBubble>إظهار الفقاعة</ShowBubble>
+    <ShowCategory>إظهار الفئة</ShowCategory>
     <ShowDialog>يظهر مربع الحوار</ShowDialog>
     <ShowEdgeValues>إظهار قيم الحواف</ShowEdgeValues>
     <ShowHyperlink>إظهار الارتباط التشعبي</ShowHyperlink>
@@ -5720,6 +5967,7 @@
     <ShowScrollBar>إظهار شريط التمرير</ShowScrollBar>
     <ShowSelectAll>إظهار تحديد الكل</ShowSelectAll>
     <ShowSeriesLabels>إظهار تسميات السلسلة</ShowSeriesLabels>
+    <ShowSeriesName>إظهار اسم السلسلة</ShowSeriesName>
     <ShowShadow>إظهار الظل</ShowShadow>
     <ShowTotal>إظهار الإجمالي</ShowTotal>
     <ShowTotalSummary>إظهار الملخص الإجمالي</ShowTotalSummary>
@@ -5890,8 +6138,11 @@
     <TransparentColor>لون شفاف</TransparentColor>
     <TrendLine>خط متجه</TrendLine>
     <TrendLineColor>اللون</TrendLineColor>
+    <TrendLineName>اسم خط الاتجاه</TrendLineName>
     <TrendLines>خطوط الاتجاه</TrendLines>
     <TrendLineShowShadow>إظهار الظل</TrendLineShowShadow>
+    <TrendLineStyle>نمط خط الاتجاه</TrendLineStyle>
+    <TrendLineWidth>عرض خط الاتجاه</TrendLineWidth>
     <TrimExcessData>اقتطاع البيانات الزائدة</TrimExcessData>
     <Trimming>التشذيب</Trimming>
     <Type>نوع</Type>
@@ -5921,6 +6172,7 @@
     <UseValuesFromTheSpecifiedRange>استخدام قيمة من نطاق محدد</UseValuesFromTheSpecifiedRange>
     <Validation>التحقق من الصحة</Validation>
     <Value>القيمة</Value>
+    <ValueAxis>محور القيم</ValueAxis>
     <ValueClose>إغلاق القيمة</ValueClose>
     <ValueDataColumn>بيانات قيمة العمود</ValueDataColumn>
     <ValueDataColumnClose>إغلاق عمود بيانات القيمة</ValueDataColumnClose>
@@ -6478,6 +6730,7 @@
     <CheckQuery>التحقق من الاستعلام</CheckQuery>
     <CheckWithStimulAI>التحقق باستخدام Stimul AI</CheckWithStimulAI>
     <ClickToPreview>انقر للمعاينة</ClickToPreview>
+    <Connecting>جارٍ الاتصال...</Connecting>
     <ConnectionStringExampleWithAI>نموذج سلسلة الاتصال باستخدام Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>اختبار سلسلة الاتصال</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>صف مهمة أو اطرح سؤالاً</DescribeTaskOrAskQuestion>
@@ -6485,12 +6738,18 @@
     <FixWithAI>الإصلاح باستخدام Stimul AI</FixWithAI>
     <GenerateNewQuery>إنشاء استعلام جديد</GenerateNewQuery>
     <HidePreview>إخفاء المعاينة</HidePreview>
+    <Listening>جارٍ الاستماع...</Listening>
+    <MicrophoneNotAvailable>الميكروفون غير متوفر.</MicrophoneNotAvailable>
     <OpenInDesigner>فتح في المصمم</OpenInDesigner>
     <OptimizeQuery>تحسين الاستعلام</OptimizeQuery>
     <QueryWithStimulAI>الاستعلام باستخدام Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>لم يتم التعرف على الكلام.</SpeechNotRecognized>
+    <StopVoiceInput>إيقاف الإدخال الصوتي</StopVoiceInput>
+    <Transcribing>جارٍ تحويل الكلام إلى نص...</Transcribing>
     <Translate>الترجمة باستخدام Stimul AI</Translate>
     <Try>التجربة باستخدام Stimul AI</Try>
     <TryConvertScriptToBlockly>حاول تحويل البرنامج النصي {0} السابق إلى برنامج نصي {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>الإدخال الصوتي</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>رقم العمود الحالي (يبدأ من 1).</Column>
@@ -6664,6 +6923,7 @@
     <BlankForm>نموذج فارغ</BlankForm>
     <BlankReport>تقرير فارغة</BlankReport>
     <BlankScreen>شاشة فارغة</BlankScreen>
+    <BlankSpreadsheet>جدول بيانات فارغ</BlankSpreadsheet>
     <ButtonBack>&lt;عودة</ButtonBack>
     <ButtonCancel>الغاء</ButtonCancel>
     <ButtonFinish>الانتهاء</ButtonFinish>

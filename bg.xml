@@ -253,6 +253,8 @@
     <Area>Област</Area>
     <Axes>Оси</Axes>
     <AxisReverse>Обърни</AxisReverse>
+    <AxisTitle>Заглавие на оста</AxisTitle>
+    <AxisTitles>Заглавия на осите</AxisTitles>
     <AxisX>Ос X</AxisX>
     <AxisY>Ос Y</AxisY>
     <Bar>Ивица</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Условия</ChartConditionsCollectionForm>
     <ChartEditorForm>Редактор Диаграми</ChartEditorForm>
     <ChartFiltersCollectionForm>Филтри</ChartFiltersCollectionForm>
+    <ChartNoData>Изберете клетките с данните за диаграмата.</ChartNoData>
+    <ChartStockOrder>За да създадете борсова диаграма, подредете данните в този ред: най-висока цена, най-ниска цена, цена при затваряне. Преди тях може да стои цената при отваряне. За етикети използвайте дати или имена на акции.</ChartStockOrder>
+    <ChartTitle>Заглавие на диаграмата</ChartTitle>
     <ChartType>Вид диаграма</ChartType>
     <CheckBoxAutoRotation>Автоматично завъртане</CheckBoxAutoRotation>
     <ClusteredBar>Ивица</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Константна линия</ConstantLine>
     <ConstantLinesEditorForm>Редактор константна линия</ConstantLinesEditorForm>
     <DataColumns>Колони данни</DataColumns>
+    <DataLabels>Етикети на данните</DataLabels>
+    <Decrease>Намаление</Decrease>
     <Doughnut>Пръстен</Doughnut>
     <Financial>Финанси</Financial>
     <Flow>Поток</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Гант</Gantt>
     <GridInterlaced>Преплетени</GridInterlaced>
     <GridLines>Растерни линии</GridLines>
+    <GridLinesMajorHorizontal>Основни хоризонтални</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Основни вертикални</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Спомагателни хоризонтални</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Спомагателни вертикални</GridLinesMinorVertical>
     <Heatmap>Топлинна карта</Heatmap>
     <Histogram>Хистограма</Histogram>
+    <Increase>Увеличение</Increase>
     <LabelAlignment>Подравняване:</LabelAlignment>
     <LabelAlignmentHorizontal>Хоризонтално:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Верикално:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Брой помощни линии:</LabelMinorCount>
     <LabelOpenValueDataColumn>Текуща стойност за колона данни:</LabelOpenValueDataColumn>
     <Labels>Етикети</Labels>
+    <LabelsAbove>Отгоре</LabelsAbove>
+    <LabelsBelow>Отдолу</LabelsBelow>
     <LabelsCenter>Центриран</LabelsCenter>
     <LabelSeriesName>Име на серия:</LabelSeriesName>
     <LabelsInside>Вътрешен</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Мрежа</Network>
     <NoConditions>Няма условия</NoConditions>
     <NoFilters>Няма филтри</NoFilters>
+    <PaletteColorful>Многоцветна палитра {0}</PaletteColorful>
+    <PaletteMonochromatic>Едноцветна палитра {0}</PaletteMonochromatic>
     <Pareto>Парето</Pareto>
     <Pictorial>Пиктограмна</Pictorial>
     <PictorialStacked>Картинно подреден</PictorialStacked>
@@ -1080,6 +1096,7 @@
     <Outlining>Очер&amp;таване</Outlining>
     <Paragraph>Абзац</Paragraph>
     <PromptOnReplace>Питай при заменяне</PromptOnReplace>
+    <PromptReplaceQuestion>Да се замени ли това срещане?</PromptReplaceQuestion>
     <Replace>&amp;Замени</Replace>
     <ReplaceAll>Замени &amp;всичко</ReplaceAll>
     <Replaced>Подменени: {0}</Replaced>
@@ -1458,6 +1475,7 @@
     <CreateCopy>Създай копие</CreateCopy>
     <DefaultWidth>Ширина по подразбиране</DefaultWidth>
     <DeleteCells>Изтриване на клетки</DeleteCells>
+    <DeleteEntireRowQuestion>Да се изтрие ли целият ред на листа?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Изтриване на колони от листа</DeleteSheetColumns>
     <DeleteSheetRows>Изтриване на редове от листа</DeleteSheetRows>
     <HideAndUnhide>Скриване и показване</HideAndUnhide>
@@ -1465,6 +1483,7 @@
     <HideRows>Скриване на редове</HideRows>
     <HideSheet>Скриване на лист</HideSheet>
     <InsertCells>Вмъкване на клетки</InsertCells>
+    <InsertRow>Вмъкване на ред</InsertRow>
     <InsertSheetColumns>Вмъкване на колони в листа</InsertSheetColumns>
     <InsertSheetRows>Вмъкване на редове в листа</InsertSheetRows>
     <LockCell>Заключване на клетка</LockCell>
@@ -1971,8 +1990,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>От А до Я</AToZ>
+    <AddSelectionToFilter>Добавяне на текущата селекция към филтъра</AddSelectionToFilter>
+    <After>След</After>
+    <AllDatesInPeriod>Всички дати в периода</AllDatesInPeriod>
+    <AllLevels>Всички нива</AllLevels>
     <AutoFill>Автоматично попълване</AutoFill>
     <AutoSum>Автосумиране</AutoSum>
+    <Before>Преди</Before>
+    <BeginsWith>Започва с</BeginsWith>
     <ByColumns>По колони</ByColumns>
     <ByRows>По редове</ByRows>
     <CaseSensitive>Чувствителност към регистъра</CaseSensitive>
@@ -1981,18 +2006,40 @@
     <CellsFound>Намерени клетки: {0}</CellsFound>
     <ClearAll>Изчистване на всичко</ClearAll>
     <ClearCommentsAndNotes>Изчистване на коментарите и бележките</ClearCommentsAndNotes>
+    <ClearFilter>Изчистване на филтъра</ClearFilter>
     <ClearFormats>Изчистване на форматите</ClearFormats>
     <ClearHyperlinks>Изчистване на хипервръзките</ClearHyperlinks>
+    <ColumnDifferences>Разлики по колони</ColumnDifferences>
+    <ConditionalFormats>Условни формати</ConditionalFormats>
     <ConditionalFormattingIcon>Икона на условното форматиране</ConditionalFormattingIcon>
     <Constants>Константи</Constants>
+    <Contains>Съдържа</Contains>
     <ContinueWithCurrentSelection>Продължаване с текущата селекция</ContinueWithCurrentSelection>
     <CopyLevel>Копиране на ниво</CopyLevel>
+    <CurrentArray>Текущ масив</CurrentArray>
+    <CurrentRegion>Текуща област</CurrentRegion>
+    <CustomAutoFilter>Автофилтър по избор</CustomAutoFilter>
     <CustomSort>Сортиране по избор</CustomSort>
     <DataValidation>Валидиране на данни</DataValidation>
     <DateUnit>Единица за дата</DateUnit>
     <DeleteLevel>Изтриване на ниво</DeleteLevel>
+    <Dependents>Зависими клетки</Dependents>
+    <DirectOnly>Само преките</DirectOnly>
+    <DoesNotBeginWith>Не започва с</DoesNotBeginWith>
+    <DoesNotContain>Не съдържа</DoesNotContain>
+    <DoesNotEndWith>Не завършва с</DoesNotEndWith>
+    <DoesNotEqual>Не е равно на</DoesNotEqual>
     <Editing>Редактиране</Editing>
+    <EndsWith>Завършва с</EndsWith>
+    <Equals>Равно на</Equals>
     <ExpandSelection>Разширяване на селекцията</ExpandSelection>
+    <FilterByColor>Филтриране по цвят</FilterByColor>
+    <FilterBySelectedCellColor>Филтриране по цвета на избраната клетка</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Филтриране по цвета на шрифта на избраната клетка</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Филтриране по иконата на избраната клетка</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Филтриране по стойността на избраната клетка</FilterBySelectedCellValue>
+    <FilterCannotChange>Това ще промени филтриран диапазон в работния лист. За да изпълните действието, премахнете автофилтрите.</FilterCannotChange>
+    <FilterNoData>Това не може да се приложи към избрания диапазон. Изберете една клетка в диапазона и опитайте отново.</FilterNoData>
     <FindAll>Намери всички</FindAll>
     <FindAndReplace>Търсене и заместване</FindAndReplace>
     <FindAndSelect>Търсене и избор</FindAndSelect>
@@ -2000,21 +2047,33 @@
     <GoTo>Отиди на</GoTo>
     <GoToLabel>Отиди на:</GoToLabel>
     <GoToSpecial>Отиди на специални</GoToSpecial>
+    <GreaterThanOrEqualTo>По-голямо или равно на</GreaterThanOrEqualTo>
     <Growth>Растеж</Growth>
     <LargestToSmallest>От най-голямото към най-малкото</LargestToSmallest>
+    <LastCell>Последна клетка</LastCell>
+    <LessThanOrEqualTo>По-малко или равно на</LessThanOrEqualTo>
+    <Logicals>Логически</Logicals>
     <LookIn>Търси в:</LookIn>
     <MatchCase>Съвпадение на регистъра</MatchCase>
     <MatchEntireCell>Съвпадение на цялото съдържание на клетката</MatchEntireCell>
     <MoreFunctions>Още функции</MoreFunctions>
+    <MultipleSelections>Това действие не може да се изпълни за няколко избрани диапазона.</MultipleSelections>
     <MyDataHasHeaders>Данните ми имат заглавки</MyDataHasHeaders>
     <NewestToOldest>От най-новото към най-старото</NewestToOldest>
     <NoCellFill>Без запълване на клетката</NoCellFill>
     <NoCellIcon>Без икона на клетката</NoCellIcon>
+    <NoCellsFound>Не са намерени клетки.</NoCellsFound>
     <NotFound>Не можахме да намерим това, което търсите.</NotFound>
     <Notes>Бележки</Notes>
+    <Numbers>Числа</Numbers>
     <OldestToNewest>От най-старото към най-новото</OldestToNewest>
     <OnBottom>Отдолу</OnBottom>
     <OnTop>Отгоре</OnTop>
+    <PasteAreaSize>Не можете да поставите данните тук, защото областта за копиране и областта за поставяне са с различен размер. Изберете само една клетка в областта за поставяне или област със същия размер и опитайте отново.</PasteAreaSize>
+    <Precedents>Влияещи клетки</Precedents>
+    <PutSelectedCellColorOnTop>Поставяне на избрания цвят на клетката най-отгоре</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Поставяне на избрания цвят на шрифта най-отгоре</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Поставяне на избраната икона за форматиране най-отгоре</PutSelectedFormattingIconOnTop>
     <Reapply>Повторно прилагане</Reapply>
     <Reference>Препратка:</Reference>
     <ReferenceNotValid>Препратката не е валидна.</ReferenceNotValid>
@@ -2022,14 +2081,19 @@
     <ReplaceAll>Замести всички</ReplaceAll>
     <Replacements>Готово. Направихме {0} замествания.</Replacements>
     <Row>Ред</Row>
+    <RowDifferences>Разлики по редове</RowDifferences>
+    <Same>Същите</Same>
     <Search>Търсене:</Search>
+    <SelectAllSearchResults>(Избор на всички резултати от търсенето)</SelectAllSearchResults>
     <SelectObjects>Избор на обекти</SelectObjects>
     <SelectionPane>Екран за избор</SelectionPane>
     <Series>Серии</Series>
     <SeriesIn>Серии в</SeriesIn>
     <Sheet>Лист</Sheet>
+    <ShowRowsWhere>Показване на редовете, в които</ShowRowsWhere>
     <SmallestToLargest>От най-малкото към най-голямото</SmallestToLargest>
     <SortAndFilter>Сортиране и филтриране</SortAndFilter>
+    <SortByColor>Сортиране по цвят</SortByColor>
     <SortLeftToRight>Сортиране отляво надясно</SortLeftToRight>
     <SortMergedCells>За да направите това, всички обединени клетки трябва да са с еднакъв размер.</SortMergedCells>
     <SortOn>Сортиране по</SortOn>
@@ -2039,8 +2103,14 @@
     <SortWarningText>До селекцията има данни. Тъй като не сте избрали тези данни, те няма да бъдат сортирани.</SortWarningText>
     <StepValue>Стойност на стъпката:</StepValue>
     <StopValue>Крайна стойност:</StopValue>
+    <TextFilters>Текстови филтри</TextFilters>
+    <Top10>Първите 10</Top10>
+    <Top10AutoFilter>Автофилтър „Първите 10“</Top10AutoFilter>
+    <VisibleCellsOnly>Само видимите клетки</VisibleCellsOnly>
     <Weekday>Работен ден</Weekday>
     <WhatDoYouWantToDo>Какво искате да направите?</WhatDoYouWantToDo>
+    <WildcardSeries>Използвайте * за произволна поредица от знаци</WildcardSeries>
+    <WildcardSingle>Използвайте ? за един произволен знак</WildcardSingle>
     <Within>В рамките на:</Within>
     <Workbook>Работна книга</Workbook>
     <ZToA>От Я до А</ZToA>
@@ -2193,6 +2263,7 @@
     <title>Вмъкване на функция</title>
     <TooFewArguments>Въведохте твърде малко аргументи за тази функция.</TooFewArguments>
     <TooManyArguments>Въведохте твърде много аргументи за тази функция.</TooManyArguments>
+    <WrongFormula>Има проблем с тази формула.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Всички групи са свити. Изразът за Свит е {0}.</CollapsedGroupHint>
@@ -2327,10 +2398,14 @@
     <NewItems>Нови елементи</NewItems>
     <NewReportDescription>Какво се случва с речника на данните при създаване на нов отчет.</NewReportDescription>
     <NugetPackages>Пакети NuGet</NugetPackages>
+    <RecentItems>Последни елементи</RecentItems>
+    <RecentItemsDescription>Последно използваните отчети, връзки към данни, шрифтове, цветове, хипервръзки, файлове и търсения</RecentItemsDescription>
     <ReportCache>Кеш на отчетите</ReportCache>
     <ReportCacheDescription>Готови страници на отчети, запазени на диска.</ReportCacheDescription>
     <RequestChangesDescription>Пита какво е променено при всяко записване на отчет в облака.</RequestChangesDescription>
     <SamplePage>Примерна страница. Избрана е клетката Unit Price на лентата с данни.</SamplePage>
+    <SavedSignatures>Запазени подписи</SavedSignatures>
+    <SavedSignaturesDescription>Подписи, запазени в редактора на подписи</SavedSignaturesDescription>
     <SaveReportEvery>Съхранявай отчета на всеки:</SaveReportEvery>
     <ScaleMode>Режим на мащаб</ScaleMode>
     <ScriptSecurityDescription>Безопасният режим ограничава до какво има достъп скрипт в отчета на този компютър.</ScriptSecurityDescription>
@@ -2352,6 +2427,7 @@
     <StartAndNewItems>Стартиране и нови елементи</StartAndNewItems>
     <StartScreen>Начален екран</StartScreen>
     <Storage>Хранилище</Storage>
+    <StorageClearNote>„{0}“ действа веднага. „{1}“ не отменя това.</StorageClearNote>
     <StorageNote>„{0}“ изтрива файловете веднага. „{1}“ не ги връща.</StorageNote>
     <StorageTotal>съхранява дизайнерът на този компютър</StorageTotal>
     <Theme>Тема</Theme>
@@ -2420,6 +2496,33 @@
     <Transparency>Прозрачност</Transparency>
     <Width>Ширина:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Алтернативен текст</AltText>
+    <BringForward>Преместване напред</BringForward>
+    <ChangePicture>Промяна на картината</ChangePicture>
+    <DistributeHorizontally>Хоризонтално разпределяне</DistributeHorizontally>
+    <DistributeVertically>Вертикално разпределяне</DistributeVertically>
+    <DontMoveOrSize>Без преместване и преоразмеряване с клетките</DontMoveOrSize>
+    <FromClipboard>От клипборда</FromClipboard>
+    <FromFile>От файл</FromFile>
+    <InsertPicture>Вмъкване на картина</InsertPicture>
+    <LockAspectRatio>Запазване на пропорциите</LockAspectRatio>
+    <MoveAndSize>Преместване и преоразмеряване с клетките</MoveAndSize>
+    <MoveButDontSize>Преместване с клетките, но без преоразмеряване</MoveButDontSize>
+    <NotValid>Възникна грешка при импортирането на този файл.</NotValid>
+    <OriginalSize>Оригинален размер</OriginalSize>
+    <PicturesHint>Вмъкване на картини от компютъра.</PicturesHint>
+    <PlaceInCell>Поставяне в клетка</PlaceInCell>
+    <PlaceOverCells>Поставяне върху клетките</PlaceOverCells>
+    <ResetPictureAndSize>Нулиране на картината и размера</ResetPictureAndSize>
+    <Rotate>Завъртане</Rotate>
+    <RotateLeft>Завъртане наляво на 90°</RotateLeft>
+    <RotateRight>Завъртане надясно на 90°</RotateRight>
+    <SaveAsPicture>Записване като картина</SaveAsPicture>
+    <ScaleHeight>Мащаб по височина</ScaleHeight>
+    <ScaleWidth>Мащаб по ширина</ScaleWidth>
+    <SendBackward>Преместване назад</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Всички полета се използват</AllFieldsInUse>
     <ColumnGrandTotals>Общи суми за колоните</ColumnGrandTotals>
@@ -2497,6 +2600,34 @@
     <TabHint>Натиснете Ctrl+Tab, за да излезете от текста.</TabHint>
     <title>Rich Text Редактор</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Възходящо (от А до Я)</AscendingAZ>
+    <Caption>Надпис</Caption>
+    <DescendingZA>Низходящо (от Я до А)</DescendingZA>
+    <DisplayHeader>Показване на заглавката</DisplayHeader>
+    <FormulaName>Име за използване във формули:</FormulaName>
+    <HideNoData>Скриване на елементите без данни</HideNoData>
+    <IndicateNoData>Визуално обозначаване на елементите без данни</IndicateNoData>
+    <InsertSlicer>Вмъкване на сегментатор</InsertSlicer>
+    <InsertSlicers>Вмъкване на сегментатори</InsertSlicers>
+    <InsertSlicersHint>Изберете колоните, по които да се филтрира таблицата.</InsertSlicersHint>
+    <ItemSorting>Сортиране и филтриране на елементите</ItemSorting>
+    <MultiSelect>Многократен избор</MultiSelect>
+    <NameExists>Името на контролата за филтриране вече се използва. Въведете уникално име.</NameExists>
+    <NameNotValid>Името на контролата за филтриране не е валидно.</NameNotValid>
+    <NoDataLast>Показване на елементите без данни последни</NoDataLast>
+    <OutOfDate>Остаряло</OutOfDate>
+    <RemoveSlicer>Премахване на „{0}“</RemoveSlicer>
+    <Slicer>Сегментатор</Slicer>
+    <SlicerCaption>Надпис на сегментатора</SlicerCaption>
+    <SlicerSettings>Настройки на сегментатора</SlicerSettings>
+    <SlicerStyles>Стилове на сегментатори</SlicerStyles>
+    <SourceName>Име на източника:</SourceName>
+    <StyleDark>Стил на сегментатор: тъмен {0}</StyleDark>
+    <StyleLight>Стил на сегментатор: светъл {0}</StyleLight>
+    <StyleOther>Стил на сегментатор: друг {0}</StyleOther>
+    <UseCustomLists>Използване на потребителски списъци при сортиране</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Добави стил</Add>
     <AddCollectionName>Добавяне име на колекция</AddCollectionName>
@@ -2543,6 +2674,74 @@
     <SummaryRunningByPage>Страница</SummaryRunningByPage>
     <SummaryRunningByReport>Отчет</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Първа клетка на общия ред</FirstTotalCell>
+    <WholeTable>Цялата таблица</WholeTable>
+    <FirstRowStripe>Първа ивица редове</FirstRowStripe>
+    <SetAsDefault>Задаване по подразбиране</SetAsDefault>
+    <ModifyTableStyle>Промяна на стил на таблица</ModifyTableStyle>
+    <TableElement>Елемент на таблицата</TableElement>
+    <SetAsDefaultStyle>Задаване като стил на таблица по подразбиране за този документ</SetAsDefaultStyle>
+    <TableStyleNumber>Стил на таблица {0}</TableStyleNumber>
+    <FirstHeaderCell>Първа клетка на заглавния ред</FirstHeaderCell>
+    <LastTotalCell>Последна клетка на общия ред</LastTotalCell>
+    <SecondColumnStripe>Втора ивица колони</SecondColumnStripe>
+    <StripeSize>Размер на ивицата</StripeSize>
+    <FirstColumnStripe>Първа ивица колони</FirstColumnStripe>
+    <ElementFormatting>Форматиране на елемента</ElementFormatting>
+    <LastHeaderCell>Последна клетка на заглавния ред</LastHeaderCell>
+    <SecondRowStripe>Втора ивица редове</SecondRowStripe>
+    <NewTableStyle>Нов стил на таблица</NewTableStyle>
+    <WrongReference>Има проблем с тази формула. Формулата препраща към таблица или колона, която не съществува.</WrongReference>
+    <WhereIsData>Къде са данните за таблицата?</WhereIsData>
+    <Variance>Дисперсия</Variance>
+    <TotalRow>Общ ред</TotalRow>
+    <TableRowsBelow>Редове на таблицата отдолу</TableRowsBelow>
+    <TableRowsAbove>Редове на таблицата отгоре</TableRowsAbove>
+    <TableRows>Редове на таблицата</TableRows>
+    <TableRow>Ред на таблицата</TableRow>
+    <TableName>Име на таблицата</TableName>
+    <TableHint>Създайте таблица, за да организирате и анализирате свързани данни. Таблиците улесняват сортирането, филтрирането и форматирането на данните в листа.</TableHint>
+    <TableDesign>Проектиране на таблица</TableDesign>
+    <TableColumnsRight>Колони на таблицата отдясно</TableColumnsRight>
+    <TableColumnsLeft>Колони на таблицата отляво</TableColumnsLeft>
+    <TableColumns>Колони на таблицата</TableColumns>
+    <TableColumnData>Данни от колоната на таблицата</TableColumnData>
+    <StyleOptions>Опции за стил на таблица</StyleOptions>
+    <StandardDeviation>Стандартно отклонение</StandardDeviation>
+    <SelectNewRange>Изберете новия диапазон от данни за таблицата</SelectNewRange>
+    <ResizeTable>Преоразмеряване на таблицата</ResizeTable>
+    <ResizeHint>Заглавките трябва да останат в същия ред, а новият диапазон на таблицата трябва да се припокрива с първоначалния.</ResizeHint>
+    <RemoveDuplicates>Премахване на дубликатите</RemoveDuplicates>
+    <NoRoom>В листа няма достатъчно място за тази таблица.</NoRoom>
+    <NoDuplicates>Не са намерени дублиращи се стойности.</NoDuplicates>
+    <NameNotValid>Това име на таблица не е валидно. Името трябва да започва с буква или долна черта, да не съдържа интервали, да не прилича на препратка към клетка и да не е име на друга таблица.</NameNotValid>
+    <MyTableHasHeaders>Таблицата ми има заглавки</MyTableHasHeaders>
+    <LastColumn>Последна колона</LastColumn>
+    <InsertTableRowsBelow>Вмъкване на редове в таблицата отдолу</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Вмъкване на редове в таблицата отгоре</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Вмъкване на колони в таблицата отдясно</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Вмъкване на колони в таблицата отляво</InsertTableColumnsLeft>
+    <HeaderRow>Заглавен ред</HeaderRow>
+    <FormatAsTableHint>Преобразуване на диапазон от клетки в таблица със собствен стил.</FormatAsTableHint>
+    <FormatAsTable>Форматиране като таблица</FormatAsTable>
+    <FirstColumn>Първа колона</FirstColumn>
+    <FilterButton>Бутон за филтриране</FilterButton>
+    <EntireTableColumn>Цялата колона на таблицата</EntireTableColumn>
+    <EntireSheetRow>Целия ред на листа</EntireSheetRow>
+    <DuplicatesRemoved>Намерени и премахнати дублиращи се стойности: {0}. Останали уникални стойности: {1}. В броя може да са включени празни клетки, интервали и др.</DuplicatesRemoved>
+    <DuplicatesHint>За да изтриете дублиращите се стойности, изберете една или повече колони, които ги съдържат.</DuplicatesHint>
+    <DeleteTableRows>Изтриване на редове от таблицата</DeleteTableRows>
+    <DeleteTableColumns>Изтриване на колони от таблицата</DeleteTableColumns>
+    <CreateTable>Създаване на таблица</CreateTable>
+    <ConvertToRange>Преобразуване в диапазон</ConvertToRange>
+    <ConvertQuestion>Искате ли да преобразувате таблицата в нормален диапазон?</ConvertQuestion>
+    <CannotResize>Този диапазон не е подходящ, защото не съответства на съществуващата таблица. Заглавките трябва да останат в същия ред, таблицата трябва да съдържа поне един ред с данни, а новият диапазон трябва да се припокрива със съществуващата таблица.</CannotResize>
+    <CannotOverlap>Таблица не може да се припокрива с друга таблица.</CannotOverlap>
+    <CannotMoveCells>Това не може да се изпълни, защото би преместило клетки в таблица на работния лист.</CannotMoveCells>
+    <BandedRows>Редове на ивици</BandedRows>
+    <BandedColumns>Колони на ивици</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Съветник диаграми</ChartWizardForm>
     <CodeEditorForm>Редактор на кода</CodeEditorForm>
@@ -3321,6 +3520,13 @@
     <menuViewToolbars>Инструментариум</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Смяна на картата</ChangeMap>
+    <ColorEachRegion>Цвят за всеки регион</ColorEachRegion>
+    <GroupLegendHint>Общи суми по групи</GroupLegendHint>
+    <GroupLegendShadesHint>Общи суми по групи. В рамките на групата по-тъмният нюанс означава по-висока стойност.</GroupLegendShadesHint>
+    <GroupsCount>Групи: {0}</GroupsCount>
+    <IndividualMapsOnly>Само за индивидуални карти</IndividualMapsOnly>
+    <KeyValuesMatchHint>Стойностите на ключовете трябва да съвпадат точно с ключовете на картата, например {0}.</KeyValuesMatchHint>
     <GroupAsia>Азия</GroupAsia>
     <GroupEurope>Европа</GroupEurope>
     <GroupNorthAmerica>Северна Америка</GroupNorthAmerica>
@@ -3329,6 +3535,16 @@
     <GroupWorld>Свят</GroupWorld>
     <LinkDataForm>Свързване на Данни</LinkDataForm>
     <MapEditorForm>Редактор на Карта</MapEditorForm>
+    <MapTypeGroupDescription>Регионите от една и съща група имат общ цвят и обща сума.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Регионите се оцветяват с нюанси от най-ниската до най-високата стойност.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Регионите се групират, след което във всяка група се оцветяват с нюанси според стойността.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Всеки регион е отделен обект със собствена стойност.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Всеки ред с данни става точка на картата. Координатите са в десетични градуси, например 55.676 и 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Точки: {0}</PointsCount>
+    <RegionNames>Имена на регионите</RegionNames>
+    <RegionsCount>Региони: {0}</RegionsCount>
+    <ShowValues>Показване на стойностите</ShowValues>
+    <WithValuesCount>Със стойности: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Азбуки</Alphabets>
@@ -3535,6 +3751,7 @@
     <SchedulerCantRunItSelf>Заданието не може да стартира себе си!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Абонаментът ви използва повече места за разработчици, отколкото включва. Надградете плана си преди {0}, за да продължите работа без прекъсване.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Абонаментът ви използва повече места за разработчици, отколкото включва. Надградете плана си, за да продължите. Затварянето на този прозорец затваря и приложението.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Сървърът не е достъпен в момента. Проверете връзката си и опитайте отново по-късно.</ServerIsNotAvailableNow>
     <SessionTimeOut>Изтекла сесия</SessionTimeOut>
     <SnapshotAlreadyProcessed>Моментната снимка на отчета е вече обработена!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Определения елемент не е "{0}"!</SpecifiedItemIsNot>
@@ -4919,6 +5136,7 @@
     <CastToColumnType>Преобразуване към тип колона</CastToColumnType>
     <Categories>Категории</Categories>
     <Category>Категория</Category>
+    <CategoryAxis>Ос на категориите</CategoryAxis>
     <CategoryConnections>Връзки</CategoryConnections>
     <CellAlignment>Подравняване на клетките</CellAlignment>
     <CellBackColor>Цвят на задната част на клетката</CellBackColor>
@@ -4930,6 +5148,7 @@
     <CellWidth>Ширина клетка</CellWidth>
     <Center>Център</Center>
     <CenterPoint>Централна Точка</CenterPoint>
+    <ChartArea>Област на диаграмата</ChartArea>
     <ChartAreaBorderColor>Цвят на граница</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Дебелина на границата на диаграмата</ChartAreaBorderThickness>
     <ChartAreaBrush>Площ на Четка</ChartAreaBrush>
@@ -4969,6 +5188,7 @@
     <Colors>Цветове</Colors>
     <ColorScaleCondition>Условие цветова скала</ColorScaleCondition>
     <ColorScaleType>Тип цветова скала</ColorScaleType>
+    <ColorScheme>Цветова схема</ColorScheme>
     <Column>Колона</Column>
     <ColumnCount>Брой колони</ColumnCount>
     <ColumnDirection>Направление колона</ColumnDirection>
@@ -5022,6 +5242,7 @@
     <DataColumns>Колони Данни</DataColumns>
     <DataField>Поле данни</DataField>
     <DataForeground>Преден план на данните</DataForeground>
+    <DataRange>Диапазон от данни</DataRange>
     <DataRelation>Релация данни</DataRelation>
     <DataRows>Редове Данни</DataRows>
     <DataSource>Източник данни</DataSource>
@@ -5052,6 +5273,7 @@
     <Direction>Направление</Direction>
     <Disabled>Забранен</Disabled>
     <DisplayNameType>Тип показвано име</DisplayNameType>
+    <DisplayUnit>Единици за показване</DisplayUnit>
     <DisplayValue>Изображеаме стойност</DisplayValue>
     <Distance>Дистанция</Distance>
     <DistanceBetweenTabs>Дистанция между Tabs</DistanceBetweenTabs>
@@ -5083,6 +5305,7 @@
     <EmptyBorderBrush>Празна грананична четка</EmptyBorderBrush>
     <EmptyBorderWidth>Празна гранична ширина</EmptyBorderWidth>
     <EmptyBrush>Празна Четка</EmptyBrush>
+    <EmptyCells>Празни клетки</EmptyCells>
     <EmptyValue>Празна стойност</EmptyValue>
     <Enabled>Достъпност</Enabled>
     <EnableLog>Включен Log</EnableLog>
@@ -5103,6 +5326,7 @@
     <ExcelSheet>Лист на Excel</ExcelSheet>
     <ExcelValue>Excel стойност</ExcelValue>
     <Expand>Разшири</Expand>
+    <Explosion>Изместване на секторите</Explosion>
     <Exponential>Експоненциално</Exponential>
     <ExportAsImage>Експорт като картинка</ExportAsImage>
     <ExportSettings>Настройки експорт</ExportSettings>
@@ -5176,6 +5400,7 @@
     <Function>Функция</Function>
     <Functions>Функции</Functions>
     <GapAfterLastColumn>Отстояние след последната колона</GapAfterLastColumn>
+    <GapWidth>Ширина на междината</GapWidth>
     <GisSettings>Настройки Гис</GisSettings>
     <GlobalizationStrings>Редове превод</GlobalizationStrings>
     <GlobalizedName>Глобализация</GlobalizedName>
@@ -5183,6 +5408,7 @@
     <GridColor>Цвят на решетката</GridColor>
     <GridColumns>Решетъчни колони</GridColumns>
     <GridLineColor>Цвят линии мрежа</GridLineColor>
+    <GridLines>Линии на мрежата</GridLines>
     <GridLinesHor>Хоризонтални линии мрежа</GridLinesHor>
     <GridLinesHorColor>Хоризонтални цветове на линиите на мрежата</GridLinesHorColor>
     <GridLinesHorRight>Хоризонтални линии мрежа дясно</GridLinesHorRight>
@@ -5226,6 +5452,7 @@
     <High>Високи</High>
     <HighlightCondition>Условно отделяне</HighlightCondition>
     <HighValues>Високи стойности</HighValues>
+    <HoleSize>Размер на отвора</HoleSize>
     <HorAlignment>Хоризонтално подравняване</HorAlignment>
     <HorSpacing>Разстояние между хоризонтали</HorSpacing>
     <HotBackColor>Цвят на горещия гръб Hot Back Color</HotBackColor>
@@ -5292,6 +5519,7 @@
     <InterlacingVert>Вертикално преплитане</InterlacingVert>
     <InterlacingVertBrush>Презредова Развивка на вертикалната Четка</InterlacingVertBrush>
     <Interpolation>Интерполация</Interpolation>
+    <InvertIfNegative>Инвертиране при отрицателни стойности</InvertIfNegative>
     <IsReversed>Резервирано е</IsReversed>
     <Italic>Курсив</Italic>
     <Item>Елемент</Item>
@@ -5316,11 +5544,18 @@
     <KeyMeters>Ключове</KeyMeters>
     <Keys>Индекси</Keys>
     <Label>Етикет</Label>
+    <LabelBackColor>Цвят на фона на етикетите</LabelBackColor>
+    <LabelBorderColor>Цвят на границата на етикетите</LabelBorderColor>
     <LabelColor>Цвят етикет</LabelColor>
+    <LabelFont>Шрифт на етикетите</LabelFont>
     <LabelForeground>Етикет на преден план</LabelForeground>
+    <LabelFormat>Формат на етикетите</LabelFormat>
+    <LabelInterval>Интервал между етикетите</LabelInterval>
+    <LabelPosition>Позиция на етикетите</LabelPosition>
     <LabelRotationMode>Етикет на режим на Ротация</LabelRotationMode>
     <Labels>Етикети</Labels>
     <LabelsColor>Цвят етикети</LabelsColor>
+    <LabelSeparator>Разделител в етикетите</LabelSeparator>
     <LabelShadowForeground>Етикет на преден план за сянка</LabelShadowForeground>
     <LabelsOffset>Отместване етикети</LabelsOffset>
     <Language>Език</Language>
@@ -5382,6 +5617,7 @@
     <Low>Ниско</Low>
     <LowValues>Ниски стойности</LowValues>
     <MajorInterval>Водещ интервал</MajorInterval>
+    <MajorUnit>Основна единица</MajorUnit>
     <MapAfrica>Африка</MapAfrica>
     <MapAsia>Азия</MapAsia>
     <MapCustom>Персонализиран</MapCustom>
@@ -5400,6 +5636,7 @@
     <MarkerAlignment>Подравняване маркер</MarkerAlignment>
     <MarkerAngle>Ъгъл на маркера</MarkerAngle>
     <MarkerBorder>Очертание на маркера</MarkerBorder>
+    <MarkerBorderColor>Цвят на границата на маркера</MarkerBorderColor>
     <MarkerBrush>Четка за маркиране</MarkerBrush>
     <MarkerColor>Цвят маркер</MarkerColor>
     <MarkerSize>Размер маркер</MarkerSize>
@@ -5432,6 +5669,8 @@
     <MinorInterval>Второстепенен интервал</MinorInterval>
     <MinorLength>Второстепенна дължина</MinorLength>
     <MinorStyle>Второстепенен стил</MinorStyle>
+    <MinorTicks>Спомагателни отметки</MinorTicks>
+    <MinorUnit>Спомагателна единица</MinorUnit>
     <MinorVisible>Второстепенно видимо</MinorVisible>
     <MinRowsInColumn>Минимален брой редове в колона</MinRowsInColumn>
     <MinSize>Минимален размер</MinSize>
@@ -5498,7 +5737,9 @@
     <Outline>Контур</Outline>
     <OutlineColor>Цвят на контура</OutlineColor>
     <OutlineSize>Размер на контура</OutlineSize>
+    <Overlap>Припокриване</Overlap>
     <OverlappedColor>Припокриващ се цвят</OverlappedColor>
+    <Overlay>Наслагване</Overlay>
     <Padding>Подложка</Padding>
     <PageHeight>Височина</PageHeight>
     <PageNumbers>Номера страница</PageNumbers>
@@ -5525,12 +5766,16 @@
     <PathData>Пътека Данни</PathData>
     <PathSchema>Пътека Схема</PathSchema>
     <Pattern>Модел</Pattern>
+    <PatternColor>Цвят на шарката</PatternColor>
     <PDFPreview>PDF Преглед</PDFPreview>
     <PixelSnapping>Прилепване към пиксели</PixelSnapping>
     <Placeholder>Заместител</Placeholder>
     <Placement>Разположение</Placement>
     <PlaceOnToolbox>Место в инструментариум</PlaceOnToolbox>
     <Platform>Платформа</Platform>
+    <PlotArea>Област на чертане</PlotArea>
+    <PlotVisibleOnly>Само видимите клетки</PlotVisibleOnly>
+    <Point>Точка</Point>
     <PointAtCenter>Точка в център</PointAtCenter>
     <Position>Позиция</Position>
     <Positive>Положителни</Positive>
@@ -5642,6 +5887,7 @@
     <ScriptTimeout>Време за изчакване на скрипта</ScriptTimeout>
     <ScrollTime>Време за превъртане</ScrollTime>
     <Second>Втора</Second>
+    <SecondaryAxis>Вторична ос</SecondaryAxis>
     <Seconds>Секунди</Seconds>
     <SegmentCount>Брой сегмент(и)</SegmentCount>
     <SegmentIndex>Индекс сегмент</SegmentIndex>
@@ -5697,6 +5943,7 @@
     <ShowBehind>Показване отзад</ShowBehind>
     <ShowBlanks>Показване на празни места</ShowBlanks>
     <ShowBubble>Покажи балон</ShowBubble>
+    <ShowCategory>Показване на категорията</ShowCategory>
     <ShowDialog>Показване на диалог</ShowDialog>
     <ShowEdgeValues>Показване на крайни стойности</ShowEdgeValues>
     <ShowHyperlink>Покажи хипервръзка</ShowHyperlink>
@@ -5721,6 +5968,7 @@
     <ShowScrollBar>Покажи скролораща ивица</ShowScrollBar>
     <ShowSelectAll>Показване на Избери Всички</ShowSelectAll>
     <ShowSeriesLabels>Показване етикети на серии</ShowSeriesLabels>
+    <ShowSeriesName>Показване на името на серията</ShowSeriesName>
     <ShowShadow>Показване на сянка</ShowShadow>
     <ShowTotal>Показване на общо</ShowTotal>
     <ShowTotalSummary>Показване на общо </ShowTotalSummary>
@@ -5891,8 +6139,11 @@
     <TransparentColor>Прозрачен цвят</TransparentColor>
     <TrendLine>Насочваща линия</TrendLine>
     <TrendLineColor>Цвят</TrendLineColor>
+    <TrendLineName>Име на линията на тренда</TrendLineName>
     <TrendLines>Линиии на тренда</TrendLines>
     <TrendLineShowShadow>Покажи сянка</TrendLineShowShadow>
+    <TrendLineStyle>Стил на линията на тренда</TrendLineStyle>
+    <TrendLineWidth>Ширина на линията на тренда</TrendLineWidth>
     <TrimExcessData>Премахване на излишните данни</TrimExcessData>
     <Trimming>Изчистване</Trimming>
     <Type>Тип</Type>
@@ -5922,6 +6173,7 @@
     <UseValuesFromTheSpecifiedRange>Изполвай стойности от зададения интервал</UseValuesFromTheSpecifiedRange>
     <Validation>Проверка</Validation>
     <Value>Стойност</Value>
+    <ValueAxis>Ос на стойностите</ValueAxis>
     <ValueClose>Последна стойност</ValueClose>
     <ValueDataColumn>Стойност колона данни</ValueDataColumn>
     <ValueDataColumnClose>Последна стойност колона данни</ValueDataColumnClose>
@@ -6483,6 +6735,7 @@
     <CheckQuery>Проверете заявката</CheckQuery>
     <CheckWithStimulAI>Проверете със Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Щракнете за преглед</ClickToPreview>
+    <Connecting>Свързване...</Connecting>
     <ConnectionStringExampleWithAI>Примерен низ за връзка със Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Тестване на низа за връзка</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Опишете задача или задайте въпрос</DescribeTaskOrAskQuestion>
@@ -6490,12 +6743,18 @@
     <FixWithAI>Поправете със Stimul AI</FixWithAI>
     <GenerateNewQuery>Генериране на нова заявка</GenerateNewQuery>
     <HidePreview>Скрий прегледа</HidePreview>
+    <Listening>Слушам...</Listening>
+    <MicrophoneNotAvailable>Микрофонът не е достъпен.</MicrophoneNotAvailable>
     <OpenInDesigner>Отвори в дизайнера</OpenInDesigner>
     <OptimizeQuery>Оптимизация на заявка</OptimizeQuery>
     <QueryWithStimulAI>Заявка със Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Речта не беше разпозната.</SpeechNotRecognized>
+    <StopVoiceInput>Спиране на гласовото въвеждане</StopVoiceInput>
+    <Transcribing>Разпознаване на речта...</Transcribing>
     <Translate>Превод с помощта на Stimul AI</Translate>
     <Try>Опитай със Stimul AI</Try>
     <TryConvertScriptToBlockly>Опитайте да конвертирате предишния скрипт {0} в скрипт {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Гласово въвеждане</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Текущия номер на колона (започва от 1).</Column>
@@ -6669,6 +6928,7 @@
     <BlankForm>Празен формуляр</BlankForm>
     <BlankReport>Празен отчет</BlankReport>
     <BlankScreen>Празен екран</BlankScreen>
+    <BlankSpreadsheet>Празна електронна таблица</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Обратно</ButtonBack>
     <ButtonCancel>Отказ</ButtonCancel>
     <ButtonFinish>&amp;Край</ButtonFinish>

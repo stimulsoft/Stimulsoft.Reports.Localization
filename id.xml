@@ -253,6 +253,8 @@
     <Area>Area</Area>
     <Axes>Sumbu</Axes>
     <AxisReverse>Membalikkan</AxisReverse>
+    <AxisTitle>Judul sumbu</AxisTitle>
+    <AxisTitles>Judul sumbu</AxisTitles>
     <AxisX>Sumbu X</AxisX>
     <AxisY>Sumbu Y</AxisY>
     <Bar>Batang</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Kriteria</ChartConditionsCollectionForm>
     <ChartEditorForm>Bagan Editor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filter</ChartFiltersCollectionForm>
+    <ChartNoData>Pilih sel yang berisi data untuk grafik.</ChartNoData>
+    <ChartStockOrder>Untuk membuat grafik saham, susun data dengan urutan ini: harga tertinggi, harga terendah, harga penutupan. Harga pembukaan boleh diletakkan sebelumnya. Gunakan tanggal atau nama saham sebagai label.</ChartStockOrder>
+    <ChartTitle>Judul grafik</ChartTitle>
     <ChartType>Tipe Grafik</ChartType>
     <CheckBoxAutoRotation>Putar Otomatis</CheckBoxAutoRotation>
     <ClusteredBar>Batang Berkelompok </ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Garis Lurus</ConstantLine>
     <ConstantLinesEditorForm>Editor Garis Lurus</ConstantLinesEditorForm>
     <DataColumns>Kolom Data</DataColumns>
+    <DataLabels>Label data</DataLabels>
+    <Decrease>Penurunan</Decrease>
     <Doughnut>Donat</Doughnut>
     <Financial>Keuangan</Financial>
     <Flow>Aliran</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Berselang-seling</GridInterlaced>
     <GridLines>Garis Grid</GridLines>
+    <GridLinesMajorHorizontal>Horizontal mayor</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Vertikal mayor</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Horizontal minor</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Vertikal minor</GridLinesMinorVertical>
     <Heatmap>Peta Panas</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Kenaikan</Increase>
     <LabelAlignment>Perataan:</LabelAlignment>
     <LabelAlignmentHorizontal>Horisontal:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertikal:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Nilai Minimal:</LabelMinorCount>
     <LabelOpenValueDataColumn>Nilai Terbuka Kolom Data:</LabelOpenValueDataColumn>
     <Labels>Label</Labels>
+    <LabelsAbove>Di atas</LabelsAbove>
+    <LabelsBelow>Di bawah</LabelsBelow>
     <LabelsCenter>Tengah</LabelsCenter>
     <LabelSeriesName>Nama Rangkaian:</LabelSeriesName>
     <LabelsInside>Di Dalam</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Jaringan</Network>
     <NoConditions>Tanpa Kriteria</NoConditions>
     <NoFilters>Tanpa Filter</NoFilters>
+    <PaletteColorful>Palet warna-warni {0}</PaletteColorful>
+    <PaletteMonochromatic>Palet monokromatik {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Bergambar</Pictorial>
     <PictorialStacked>Bergambar Bertumpuk</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Ke&amp;rangka</Outlining>
     <Paragraph>Paragraf</Paragraph>
     <PromptOnReplace>Tanyakan ketika mengganti</PromptOnReplace>
+    <PromptReplaceQuestion>Ganti kemunculan ini?</PromptReplaceQuestion>
     <Replace>&amp;Menganti</Replace>
     <ReplaceAll>Menganti &amp;Semua</ReplaceAll>
     <Replaced>Diganti: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Buat salinan</CreateCopy>
     <DefaultWidth>Lebar Bawaan</DefaultWidth>
     <DeleteCells>Hapus Sel</DeleteCells>
+    <DeleteEntireRowQuestion>Hapus seluruh baris lembar?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Hapus Kolom Lembar</DeleteSheetColumns>
     <DeleteSheetRows>Hapus Baris Lembar</DeleteSheetRows>
     <HideAndUnhide>Sembunyikan &amp; Perlihatkan</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Sembunyikan Baris</HideRows>
     <HideSheet>Sembunyikan Lembar</HideSheet>
     <InsertCells>Sisipkan Sel</InsertCells>
+    <InsertRow>Sisipkan baris</InsertRow>
     <InsertSheetColumns>Sisipkan Kolom Lembar</InsertSheetColumns>
     <InsertSheetRows>Sisipkan Baris Lembar</InsertSheetRows>
     <LockCell>Kunci Sel</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A ke Z</AToZ>
+    <AddSelectionToFilter>Tambahkan pilihan saat ini ke filter</AddSelectionToFilter>
+    <After>Setelah</After>
+    <AllDatesInPeriod>Semua tanggal dalam periode</AllDatesInPeriod>
+    <AllLevels>Semua tingkat</AllLevels>
     <AutoFill>IsiOtomatis</AutoFill>
     <AutoSum>JumlahOtomatis</AutoSum>
+    <Before>Sebelum</Before>
+    <BeginsWith>Diawali dengan</BeginsWith>
     <ByColumns>Menurut Kolom</ByColumns>
     <ByRows>Menurut Baris</ByRows>
     <CaseSensitive>Peka huruf besar/kecil</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} sel ditemukan</CellsFound>
     <ClearAll>Bersihkan Semua</ClearAll>
     <ClearCommentsAndNotes>Bersihkan Komentar dan Catatan</ClearCommentsAndNotes>
+    <ClearFilter>Bersihkan filter</ClearFilter>
     <ClearFormats>Bersihkan Format</ClearFormats>
     <ClearHyperlinks>Bersihkan Hyperlink</ClearHyperlinks>
+    <ColumnDifferences>Perbedaan kolom</ColumnDifferences>
+    <ConditionalFormats>Format bersyarat</ConditionalFormats>
     <ConditionalFormattingIcon>Ikon Pemformatan Bersyarat</ConditionalFormattingIcon>
     <Constants>Konstanta</Constants>
+    <Contains>Berisi</Contains>
     <ContinueWithCurrentSelection>Lanjutkan dengan pilihan saat ini</ContinueWithCurrentSelection>
     <CopyLevel>Salin Level</CopyLevel>
+    <CurrentArray>Larik saat ini</CurrentArray>
+    <CurrentRegion>Wilayah saat ini</CurrentRegion>
+    <CustomAutoFilter>FilterOtomatis kustom</CustomAutoFilter>
     <CustomSort>Pengurutan Pilihan Sendiri</CustomSort>
     <DataValidation>Validasi Data</DataValidation>
     <DateUnit>Satuan tanggal</DateUnit>
     <DeleteLevel>Hapus Level</DeleteLevel>
+    <Dependents>Dependen</Dependents>
+    <DirectOnly>Hanya langsung</DirectOnly>
+    <DoesNotBeginWith>Tidak diawali dengan</DoesNotBeginWith>
+    <DoesNotContain>Tidak berisi</DoesNotContain>
+    <DoesNotEndWith>Tidak diakhiri dengan</DoesNotEndWith>
+    <DoesNotEqual>Tidak sama dengan</DoesNotEqual>
     <Editing>Pengeditan</Editing>
+    <EndsWith>Diakhiri dengan</EndsWith>
+    <Equals>Sama dengan</Equals>
     <ExpandSelection>Perluas pilihan</ExpandSelection>
+    <FilterByColor>Filter menurut warna</FilterByColor>
+    <FilterBySelectedCellColor>Filter menurut warna sel yang dipilih</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filter menurut warna huruf sel yang dipilih</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filter menurut ikon sel yang dipilih</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filter menurut nilai sel yang dipilih</FilterBySelectedCellValue>
+    <FilterCannotChange>Tindakan ini akan mengubah rentang yang difilter di lembar kerja Anda. Untuk menyelesaikannya, hilangkan FilterOtomatis.</FilterCannotChange>
+    <FilterNoData>Tindakan ini tidak dapat diterapkan ke rentang yang dipilih. Pilih satu sel dalam rentang dan coba lagi.</FilterNoData>
     <FindAll>Cari Semua</FindAll>
     <FindAndReplace>Cari dan Ganti</FindAndReplace>
     <FindAndSelect>Cari &amp; Pilih</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Pergi Ke</GoTo>
     <GoToLabel>Pergi ke:</GoToLabel>
     <GoToSpecial>Pergi Ke Spesial</GoToSpecial>
+    <GreaterThanOrEqualTo>Lebih besar dari atau sama dengan</GreaterThanOrEqualTo>
     <Growth>Pertumbuhan</Growth>
     <LargestToSmallest>Terbesar ke Terkecil</LargestToSmallest>
+    <LastCell>Sel terakhir</LastCell>
+    <LessThanOrEqualTo>Kurang dari atau sama dengan</LessThanOrEqualTo>
+    <Logicals>Nilai logika</Logicals>
     <LookIn>Cari di:</LookIn>
     <MatchCase>Cocokkan huruf besar/kecil</MatchCase>
     <MatchEntireCell>Cocokkan seluruh isi sel</MatchEntireCell>
     <MoreFunctions>Fungsi Lainnya</MoreFunctions>
+    <MultipleSelections>Tindakan ini tidak dapat dilakukan pada beberapa pilihan sekaligus.</MultipleSelections>
     <MyDataHasHeaders>Data saya memiliki header</MyDataHasHeaders>
     <NewestToOldest>Terbaru ke Terlama</NewestToOldest>
     <NoCellFill>Tanpa Isian Sel</NoCellFill>
     <NoCellIcon>Tanpa Ikon Sel</NoCellIcon>
+    <NoCellsFound>Tidak ada sel yang ditemukan.</NoCellsFound>
     <NotFound>Kami tidak dapat menemukan yang Anda cari.</NotFound>
     <Notes>Catatan</Notes>
+    <Numbers>Angka</Numbers>
     <OldestToNewest>Terlama ke Terbaru</OldestToNewest>
     <OnBottom>Di Bawah</OnBottom>
     <OnTop>Di Atas</OnTop>
+    <PasteAreaSize>Anda tidak dapat menempel di sini karena area salin dan area tempel tidak berukuran sama. Pilih satu sel saja di area tempel atau area yang berukuran sama, lalu coba tempel lagi.</PasteAreaSize>
+    <Precedents>Preseden</Precedents>
+    <PutSelectedCellColorOnTop>Letakkan warna sel yang dipilih di atas</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Letakkan warna huruf yang dipilih di atas</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Letakkan ikon pemformatan yang dipilih di atas</PutSelectedFormattingIconOnTop>
     <Reapply>Terapkan Ulang</Reapply>
     <Reference>Referensi:</Reference>
     <ReferenceNotValid>Referensi tidak valid.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Ganti Semua</ReplaceAll>
     <Replacements>Selesai. Kami membuat {0} penggantian.</Replacements>
     <Row>Baris</Row>
+    <RowDifferences>Perbedaan baris</RowDifferences>
+    <Same>Yang sama</Same>
     <Search>Cari:</Search>
+    <SelectAllSearchResults>(Pilih semua hasil pencarian)</SelectAllSearchResults>
     <SelectObjects>Pilih Objek</SelectObjects>
     <SelectionPane>Panel Pilihan</SelectionPane>
     <Series>Seri</Series>
     <SeriesIn>Seri dalam</SeriesIn>
     <Sheet>Lembar</Sheet>
+    <ShowRowsWhere>Tampilkan baris dengan</ShowRowsWhere>
     <SmallestToLargest>Terkecil ke Terbesar</SmallestToLargest>
     <SortAndFilter>Urutkan &amp; Filter</SortAndFilter>
+    <SortByColor>Urutkan menurut warna</SortByColor>
     <SortLeftToRight>Urutkan dari kiri ke kanan</SortLeftToRight>
     <SortMergedCells>Untuk melakukan ini, semua sel yang digabungkan harus berukuran sama.</SortMergedCells>
     <SortOn>Urutkan Berdasarkan</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Ada data di sebelah pilihan Anda. Karena Anda tidak memilih data ini, data tersebut tidak akan diurutkan.</SortWarningText>
     <StepValue>Nilai langkah:</StepValue>
     <StopValue>Nilai akhir:</StopValue>
+    <TextFilters>Filter teks</TextFilters>
+    <Top10>10 teratas</Top10>
+    <Top10AutoFilter>FilterOtomatis 10 teratas</Top10AutoFilter>
+    <VisibleCellsOnly>Hanya sel yang terlihat</VisibleCellsOnly>
     <Weekday>Hari kerja</Weekday>
     <WhatDoYouWantToDo>Apa yang ingin Anda lakukan?</WhatDoYouWantToDo>
+    <WildcardSeries>Gunakan * untuk mewakili rangkaian karakter apa pun</WildcardSeries>
+    <WildcardSingle>Gunakan ? untuk mewakili satu karakter apa pun</WildcardSingle>
     <Within>Di dalam:</Within>
     <Workbook>Buku Kerja</Workbook>
     <ZToA>Z ke A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Sisipkan Fungsi</title>
     <TooFewArguments>Anda memasukkan terlalu sedikit argumen untuk fungsi ini.</TooFewArguments>
     <TooManyArguments>Anda memasukkan terlalu banyak argumen untuk fungsi ini.</TooManyArguments>
+    <WrongFormula>Ada masalah dengan rumus ini.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Semua grup diciutkan. Ekspresi Telah Mengempis adalah {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Item Baru</NewItems>
     <NewReportDescription>Apa yang terjadi pada kamus data saat laporan baru dibuat.</NewReportDescription>
     <NugetPackages>Paket NuGet</NugetPackages>
+    <RecentItems>Item terbaru</RecentItems>
+    <RecentItemsDescription>Laporan, koneksi, huruf, warna, tautan, file, dan pencarian yang terakhir digunakan</RecentItemsDescription>
     <ReportCache>Cache Laporan</ReportCache>
     <ReportCacheDescription>Halaman laporan yang sudah dirender dan disimpan di disk.</ReportCacheDescription>
     <RequestChangesDescription>Menanyakan apa yang diubah setiap kali laporan disimpan ke cloud.</RequestChangesDescription>
     <SamplePage>Halaman contoh. Sel Unit Price pada pita data dipilih.</SamplePage>
+    <SavedSignatures>Tanda tangan tersimpan</SavedSignatures>
+    <SavedSignaturesDescription>Tanda tangan yang disimpan di editor tanda tangan</SavedSignaturesDescription>
     <SaveReportEvery>Simpan Laporan setiap:</SaveReportEvery>
     <ScaleMode>Modus Skala</ScaleMode>
     <ScriptSecurityDescription>Mode aman membatasi apa yang dapat dijangkau skrip dalam laporan di komputer ini.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Mulai dan Item Baru</StartAndNewItems>
     <StartScreen>Layar Mulai</StartScreen>
     <Storage>Penyimpanan</Storage>
+    <StorageClearNote>"{0}" langsung berlaku. "{1}" tidak mengurungkannya.</StorageClearNote>
     <StorageNote>"{0}" langsung menghapus file. "{1}" tidak mengembalikannya.</StorageNote>
     <StorageTotal>disimpan desainer di komputer ini</StorageTotal>
     <Theme>Tema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Transparansi</Transparency>
     <Width>Lebar:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Teks alternatif</AltText>
+    <BringForward>Bawa maju</BringForward>
+    <ChangePicture>Ubah gambar</ChangePicture>
+    <DistributeHorizontally>Distribusikan secara horizontal</DistributeHorizontally>
+    <DistributeVertically>Distribusikan secara vertikal</DistributeVertically>
+    <DontMoveOrSize>Jangan pindahkan atau ubah ukuran bersama sel</DontMoveOrSize>
+    <FromClipboard>Dari papan klip</FromClipboard>
+    <FromFile>Dari file</FromFile>
+    <InsertPicture>Sisipkan gambar</InsertPicture>
+    <LockAspectRatio>Kunci rasio aspek</LockAspectRatio>
+    <MoveAndSize>Pindahkan dan ubah ukuran bersama sel</MoveAndSize>
+    <MoveButDontSize>Pindahkan tetapi jangan ubah ukuran bersama sel</MoveButDontSize>
+    <NotValid>Terjadi kesalahan saat mengimpor file ini.</NotValid>
+    <OriginalSize>Ukuran asli</OriginalSize>
+    <PicturesHint>Sisipkan gambar dari komputer Anda.</PicturesHint>
+    <PlaceInCell>Tempatkan di dalam sel</PlaceInCell>
+    <PlaceOverCells>Tempatkan di atas sel</PlaceOverCells>
+    <ResetPictureAndSize>Atur ulang gambar &amp; ukuran</ResetPictureAndSize>
+    <Rotate>Putar</Rotate>
+    <RotateLeft>Putar ke kiri 90°</RotateLeft>
+    <RotateRight>Putar ke kanan 90°</RotateRight>
+    <SaveAsPicture>Simpan sebagai gambar</SaveAsPicture>
+    <ScaleHeight>Skala tinggi</ScaleHeight>
+    <ScaleWidth>Skala lebar</ScaleWidth>
+    <SendBackward>Kirim mundur</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Semua bidang sedang digunakan</AllFieldsInUse>
     <ColumnGrandTotals>Total keseluruhan kolom</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Tekan Ctrl+Tab untuk keluar dari teks.</TabHint>
     <title>Perubah Teks Kaya Format</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Naik (A ke Z)</AscendingAZ>
+    <Caption>Keterangan</Caption>
+    <DescendingZA>Turun (Z ke A)</DescendingZA>
+    <DisplayHeader>Tampilkan header</DisplayHeader>
+    <FormulaName>Nama untuk digunakan dalam rumus:</FormulaName>
+    <HideNoData>Sembunyikan item tanpa data</HideNoData>
+    <IndicateNoData>Tandai item tanpa data secara visual</IndicateNoData>
+    <InsertSlicer>Sisipkan pemotong</InsertSlicer>
+    <InsertSlicers>Sisipkan beberapa pemotong</InsertSlicers>
+    <InsertSlicersHint>Pilih kolom yang digunakan untuk memfilter tabel.</InsertSlicersHint>
+    <ItemSorting>Pengurutan dan pemfilteran item</ItemSorting>
+    <MultiSelect>Pilihan ganda</MultiSelect>
+    <NameExists>Nama kontrol filter sudah digunakan. Masukkan nama yang unik.</NameExists>
+    <NameNotValid>Nama kontrol filter tidak valid.</NameNotValid>
+    <NoDataLast>Tampilkan item tanpa data di akhir</NoDataLast>
+    <OutOfDate>Belum diperbarui</OutOfDate>
+    <RemoveSlicer>Hilangkan '{0}'</RemoveSlicer>
+    <Slicer>Pemotong</Slicer>
+    <SlicerCaption>Keterangan pemotong</SlicerCaption>
+    <SlicerSettings>Pengaturan pemotong</SlicerSettings>
+    <SlicerStyles>Gaya pemotong</SlicerStyles>
+    <SourceName>Nama sumber:</SourceName>
+    <StyleDark>Gaya pemotong gelap {0}</StyleDark>
+    <StyleLight>Gaya pemotong terang {0}</StyleLight>
+    <StyleOther>Gaya pemotong lainnya {0}</StyleOther>
+    <UseCustomLists>Gunakan daftar kustom saat mengurutkan</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Tambahkan COrak</Add>
     <AddCollectionName>Tambahkan Nama Koleksi</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Halaman</SummaryRunningByPage>
     <SummaryRunningByReport>Laporan</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Sel total pertama</FirstTotalCell>
+    <WholeTable>Seluruh tabel</WholeTable>
+    <FirstRowStripe>Garis baris pertama</FirstRowStripe>
+    <SetAsDefault>Atur sebagai bawaan</SetAsDefault>
+    <ModifyTableStyle>Ubah gaya tabel</ModifyTableStyle>
+    <TableElement>Elemen tabel</TableElement>
+    <SetAsDefaultStyle>Atur sebagai gaya tabel bawaan untuk dokumen ini</SetAsDefaultStyle>
+    <TableStyleNumber>Gaya tabel {0}</TableStyleNumber>
+    <FirstHeaderCell>Sel header pertama</FirstHeaderCell>
+    <LastTotalCell>Sel total terakhir</LastTotalCell>
+    <SecondColumnStripe>Garis kolom kedua</SecondColumnStripe>
+    <StripeSize>Ukuran garis</StripeSize>
+    <FirstColumnStripe>Garis kolom pertama</FirstColumnStripe>
+    <ElementFormatting>Pemformatan elemen</ElementFormatting>
+    <LastHeaderCell>Sel header terakhir</LastHeaderCell>
+    <SecondRowStripe>Garis baris kedua</SecondRowStripe>
+    <NewTableStyle>Gaya tabel baru</NewTableStyle>
+    <WrongReference>Ada masalah dengan rumus ini. Rumus merujuk ke tabel atau kolom yang tidak ada.</WrongReference>
+    <WhereIsData>Di mana data untuk tabel Anda?</WhereIsData>
+    <Variance>Varians</Variance>
+    <TotalRow>Baris total</TotalRow>
+    <TableRowsBelow>Baris tabel di bawah</TableRowsBelow>
+    <TableRowsAbove>Baris tabel di atas</TableRowsAbove>
+    <TableRows>Baris tabel</TableRows>
+    <TableRow>Baris tabel</TableRow>
+    <TableName>Nama tabel</TableName>
+    <TableHint>Buat tabel untuk menata dan menganalisis data yang berkaitan. Tabel memudahkan pengurutan, pemfilteran, dan pemformatan data di dalam lembar.</TableHint>
+    <TableDesign>Desain tabel</TableDesign>
+    <TableColumnsRight>Kolom tabel di sebelah kanan</TableColumnsRight>
+    <TableColumnsLeft>Kolom tabel di sebelah kiri</TableColumnsLeft>
+    <TableColumns>Kolom tabel</TableColumns>
+    <TableColumnData>Data kolom tabel</TableColumnData>
+    <StyleOptions>Opsi gaya tabel</StyleOptions>
+    <StandardDeviation>Simpangan baku</StandardDeviation>
+    <SelectNewRange>Pilih rentang data baru untuk tabel Anda</SelectNewRange>
+    <ResizeTable>Ubah ukuran tabel</ResizeTable>
+    <ResizeHint>Header harus tetap berada di baris yang sama, dan rentang tabel yang dihasilkan harus tumpang tindih dengan rentang tabel asli.</ResizeHint>
+    <RemoveDuplicates>Hilangkan duplikat</RemoveDuplicates>
+    <NoRoom>Ruang di lembar tidak cukup untuk tabel ini.</NoRoom>
+    <NoDuplicates>Tidak ada nilai duplikat yang ditemukan.</NoDuplicates>
+    <NameNotValid>Nama tabel ini tidak valid. Nama harus diawali dengan huruf atau garis bawah, tidak mengandung spasi, tidak menyerupai referensi sel, dan bukan nama tabel lain.</NameNotValid>
+    <MyTableHasHeaders>Tabel saya memiliki header</MyTableHasHeaders>
+    <LastColumn>Kolom terakhir</LastColumn>
+    <InsertTableRowsBelow>Sisipkan baris tabel di bawah</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Sisipkan baris tabel di atas</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Sisipkan kolom tabel di sebelah kanan</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Sisipkan kolom tabel di sebelah kiri</InsertTableColumnsLeft>
+    <HeaderRow>Baris header</HeaderRow>
+    <FormatAsTableHint>Konversi rentang sel menjadi tabel dengan gayanya sendiri.</FormatAsTableHint>
+    <FormatAsTable>Format sebagai tabel</FormatAsTable>
+    <FirstColumn>Kolom pertama</FirstColumn>
+    <FilterButton>Tombol filter</FilterButton>
+    <EntireTableColumn>Seluruh kolom tabel</EntireTableColumn>
+    <EntireSheetRow>Seluruh baris lembar</EntireSheetRow>
+    <DuplicatesRemoved>{0} nilai duplikat ditemukan dan dihilangkan; {1} nilai unik tersisa. Perhatikan bahwa jumlah ini mungkin mencakup sel kosong, spasi, dll.</DuplicatesRemoved>
+    <DuplicatesHint>Untuk menghapus nilai duplikat, pilih satu atau beberapa kolom yang berisi duplikat.</DuplicatesHint>
+    <DeleteTableRows>Hapus baris tabel</DeleteTableRows>
+    <DeleteTableColumns>Hapus kolom tabel</DeleteTableColumns>
+    <CreateTable>Buat tabel</CreateTable>
+    <ConvertToRange>Konversi ke rentang</ConvertToRange>
+    <ConvertQuestion>Apakah Anda ingin mengonversi tabel menjadi rentang biasa?</ConvertQuestion>
+    <CannotResize>Rentang ini tidak dapat digunakan karena tidak selaras dengan tabel yang ada. Header tabel harus tetap berada di baris yang sama, tabel harus mencakup setidaknya satu baris data, dan rentang baru harus tumpang tindih dengan tabel yang ada.</CannotResize>
+    <CannotOverlap>Tabel tidak boleh tumpang tindih dengan tabel lain.</CannotOverlap>
+    <CannotMoveCells>Tindakan ini tidak dapat dilakukan karena akan memindahkan sel dalam tabel di lembar kerja Anda.</CannotMoveCells>
+    <BandedRows>Baris bergaris</BandedRows>
+    <BandedColumns>Kolom bergaris</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Wizard Grafik</ChartWizardForm>
     <CodeEditorForm>Editor Kode</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Bilah Alat</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Ubah peta</ChangeMap>
+    <ColorEachRegion>Warnai setiap wilayah</ColorEachRegion>
+    <GroupLegendHint>Total grup</GroupLegendHint>
+    <GroupLegendShadesHint>Total grup. Di dalam grup, warna yang lebih gelap berarti nilai yang lebih tinggi.</GroupLegendShadesHint>
+    <GroupsCount>{0} grup</GroupsCount>
+    <IndividualMapsOnly>Hanya untuk peta individual</IndividualMapsOnly>
+    <KeyValuesMatchHint>Nilai kunci harus sama persis dengan kunci peta, misalnya {0}.</KeyValuesMatchHint>
     <LinkDataForm>Tautan Data</LinkDataForm>
     <MapEditorForm>Editor Peta</MapEditorForm>
+    <MapTypeGroupDescription>Wilayah dalam grup yang sama memiliki satu warna dan satu total.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Wilayah diarsir dari nilai terendah hingga tertinggi.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Wilayah dikelompokkan, lalu diarsir menurut nilai di dalam setiap grup.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Setiap wilayah adalah objek terpisah dengan nilainya sendiri.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Setiap baris data menjadi satu titik di peta. Koordinat menggunakan derajat desimal, misalnya 55.676 dan 12.568.</OnlineCoordinatesHint>
+    <PointsCount>{0} titik</PointsCount>
+    <RegionNames>Nama wilayah</RegionNames>
+    <RegionsCount>{0} wilayah</RegionsCount>
+    <ShowValues>Tampilkan nilai</ShowValues>
+    <WithValuesCount>{0} dengan nilai</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Rumus MatematikaAlphabets</Alphabets>
@@ -3526,6 +3742,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <SchedulerCantRunItSelf>scheduler tidak bisa berjalan sendiri!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Langganan Anda menggunakan lebih banyak kursi pengembang daripada yang termasuk di dalamnya. Tingkatkan paket Anda sebelum {0} agar dapat terus bekerja tanpa gangguan.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Langganan Anda menggunakan lebih banyak kursi pengembang daripada yang termasuk di dalamnya. Tingkatkan paket Anda untuk melanjutkan. Menutup jendela ini juga akan menutup aplikasi.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Server sedang tidak tersedia. Periksa koneksi Anda dan coba lagi nanti.</ServerIsNotAvailableNow>
     <SessionTimeOut>Waktu tunggu sesi</SessionTimeOut>
     <SnapshotAlreadyProcessed>Laporan snapshot sudah diproses!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Item yang ditentukan tidak "{0}"!</SpecifiedItemIsNot>
@@ -4893,6 +5110,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <CastToColumnType>Konversi ke Tipe Kolom</CastToColumnType>
     <Categories>Kategori</Categories>
     <Category>Kategori</Category>
+    <CategoryAxis>Sumbu kategori</CategoryAxis>
     <CategoryConnections>Koneksi</CategoryConnections>
     <CellAlignment>Perataan Sel</CellAlignment>
     <CellBackColor>Warna Belakang Sel</CellBackColor>
@@ -4904,6 +5122,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <CellWidth>Lebar Cell</CellWidth>
     <Center>Pusat</Center>
     <CenterPoint>Titik Pusat</CenterPoint>
+    <ChartArea>Area grafik</ChartArea>
     <ChartAreaBorderColor>Warna Garis</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Ketebalan Batas Area Bagan</ChartAreaBorderThickness>
     <ChartAreaBrush>Lokasi Sikat</ChartAreaBrush>
@@ -4943,6 +5162,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Colors>Warna</Colors>
     <ColorScaleCondition>Kondisi Warna Skala</ColorScaleCondition>
     <ColorScaleType>Warna Tipe Skala</ColorScaleType>
+    <ColorScheme>Skema warna</ColorScheme>
     <Column>Kolom</Column>
     <ColumnCount>Jumlah Kolom</ColumnCount>
     <ColumnDirection>Arah Kolom</ColumnDirection>
@@ -4996,6 +5216,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <DataColumns>Kolom Data</DataColumns>
     <DataField>Field Data</DataField>
     <DataForeground>Latar Depan Data</DataForeground>
+    <DataRange>Rentang data</DataRange>
     <DataRelation>Hubungan Data</DataRelation>
     <DataRows>Baris Data</DataRows>
     <DataSource>Sumber Data</DataSource>
@@ -5026,6 +5247,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Direction>Arahan</Direction>
     <Disabled>Telah dinonaktifkan</Disabled>
     <DisplayNameType>Tipe Nama Tampilan</DisplayNameType>
+    <DisplayUnit>Satuan tampilan</DisplayUnit>
     <DisplayValue>Perlihatkan Nilai</DisplayValue>
     <Distance>Jarak</Distance>
     <DistanceBetweenTabs>Jarak Diantara Tab</DistanceBetweenTabs>
@@ -5057,6 +5279,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <EmptyBorderBrush>Kuas Pinggiran Kosong</EmptyBorderBrush>
     <EmptyBorderWidth>Lebar Pinggiran Kosong</EmptyBorderWidth>
     <EmptyBrush>Kuas Kosong</EmptyBrush>
+    <EmptyCells>Sel kosong</EmptyCells>
     <EmptyValue>Nilai Kosong</EmptyValue>
     <Enabled>Perbolehkan</Enabled>
     <EnableLog>Perbolehkan Log</EnableLog>
@@ -5077,6 +5300,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ExcelSheet>Sheet Excel</ExcelSheet>
     <ExcelValue>Nilai Excel</ExcelValue>
     <Expand>Mengembangkan</Expand>
+    <Explosion>Pemisahan irisan</Explosion>
     <Exponential>Exponensial</Exponential>
     <ExportAsImage>Eksport Sebagai Gambar</ExportAsImage>
     <ExportSettings>Pengaturan Ekspor</ExportSettings>
@@ -5150,6 +5374,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Function>Fungsi</Function>
     <Functions>Fungsi</Functions>
     <GapAfterLastColumn>Jarak Setelah Kolom Terakhir</GapAfterLastColumn>
+    <GapWidth>Lebar celah</GapWidth>
     <GisSettings>Pengaturan GIS</GisSettings>
     <GlobalizationStrings>String Global</GlobalizationStrings>
     <GlobalizedName>Nama Global</GlobalizedName>
@@ -5157,6 +5382,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <GridColor>Warna Kotak</GridColor>
     <GridColumns>Kolom Kisi</GridColumns>
     <GridLineColor>Warna Garis Grid</GridLineColor>
+    <GridLines>Garis grid</GridLines>
     <GridLinesHor>Garis Grid Horisontal</GridLinesHor>
     <GridLinesHorColor>Warna Garis Grid Horizontal</GridLinesHorColor>
     <GridLinesHorRight>Garis Grid Kanan Horisontal</GridLinesHorRight>
@@ -5200,6 +5426,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <High>Tinggi</High>
     <HighlightCondition>Soroti Kondisi</HighlightCondition>
     <HighValues>Nilai Tinggi</HighValues>
+    <HoleSize>Ukuran lubang</HoleSize>
     <HorAlignment>Perataan Horisontal</HorAlignment>
     <HorSpacing>Jarak Horisontal</HorSpacing>
     <HotBackColor>Warna Belakang Panas</HotBackColor>
@@ -5265,6 +5492,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <InterlacingVert>Penggantian Vertikal</InterlacingVert>
     <InterlacingVertBrush>Interlacing Vertikal Brush</InterlacingVertBrush>
     <Interpolation>Interpolasi</Interpolation>
+    <InvertIfNegative>Balikkan jika negatif</InvertIfNegative>
     <IsReversed>Apakah Terbalik</IsReversed>
     <Italic>Miring</Italic>
     <Item>Item</Item>
@@ -5289,11 +5517,18 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <KeyMeters>Kumpulan Meteran Kunci</KeyMeters>
     <Keys>Kunci</Keys>
     <Label>Label</Label>
+    <LabelBackColor>Warna belakang label</LabelBackColor>
+    <LabelBorderColor>Warna pinggiran label</LabelBorderColor>
     <LabelColor>Warna Label</LabelColor>
+    <LabelFont>Huruf label</LabelFont>
     <LabelForeground>Latar Depan Label</LabelForeground>
+    <LabelFormat>Format label</LabelFormat>
+    <LabelInterval>Interval label</LabelInterval>
+    <LabelPosition>Posisi label</LabelPosition>
     <LabelRotationMode>Modus Label Rotasi</LabelRotationMode>
     <Labels>Label</Labels>
     <LabelsColor>Warna Label</LabelsColor>
+    <LabelSeparator>Pemisah label</LabelSeparator>
     <LabelShadowForeground>Label Bayangan Latar Depan</LabelShadowForeground>
     <LabelsOffset>Label Offset</LabelsOffset>
     <Language>Bahasa</Language>
@@ -5355,6 +5590,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Low>Rendah</Low>
     <LowValues>Nilai Rendah</LowValues>
     <MajorInterval>Interval Major</MajorInterval>
+    <MajorUnit>Satuan mayor</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Asia</MapAsia>
     <MapCustom>Kustom</MapCustom>
@@ -5373,6 +5609,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <MarkerAlignment>Luruskan Tanda</MarkerAlignment>
     <MarkerAngle>Sudut Penanda</MarkerAngle>
     <MarkerBorder>Garis Tanda</MarkerBorder>
+    <MarkerBorderColor>Warna pinggiran penanda</MarkerBorderColor>
     <MarkerBrush>MKuas Penanda</MarkerBrush>
     <MarkerColor>Warna Tanda</MarkerColor>
     <MarkerSize>Ukuran Tanda</MarkerSize>
@@ -5405,6 +5642,8 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <MinorInterval>Interval minor</MinorInterval>
     <MinorLength>Panjang Minimal</MinorLength>
     <MinorStyle>Minimal Ragam</MinorStyle>
+    <MinorTicks>Tanda skala minor</MinorTicks>
+    <MinorUnit>Satuan minor</MinorUnit>
     <MinorVisible>Minimal yang terlihat</MinorVisible>
     <MinRowsInColumn>Minimal Baris dala Kolom</MinRowsInColumn>
     <MinSize>Ukuran Minimal</MinSize>
@@ -5471,7 +5710,9 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Outline>Garis Luar</Outline>
     <OutlineColor>Warna Garis Luar</OutlineColor>
     <OutlineSize>Ukuran Garis Luar</OutlineSize>
+    <Overlap>Tumpang tindih</Overlap>
     <OverlappedColor>Warna Tumpang Tindih</OverlappedColor>
+    <Overlay>Hamparan</Overlay>
     <Padding>Padding</Padding>
     <PageHeight>Tinggi Halaman</PageHeight>
     <PageNumbers>Nomer Halaman</PageNumbers>
@@ -5498,12 +5739,16 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <PathData>Data Path</PathData>
     <PathSchema>Skema Path</PathSchema>
     <Pattern>Pola</Pattern>
+    <PatternColor>Warna pola</PatternColor>
     <PDFPreview>Pratinjau PDF</PDFPreview>
     <PixelSnapping>Jepret ke Piksel</PixelSnapping>
     <Placeholder>Teks Petunjuk</Placeholder>
     <Placement>Penempatan</Placement>
     <PlaceOnToolbox>Taruh pada Toolbox</PlaceOnToolbox>
     <Platform>Platform</Platform>
+    <PlotArea>Area plot</PlotArea>
+    <PlotVisibleOnly>Plot sel yang terlihat saja</PlotVisibleOnly>
+    <Point>Titik</Point>
     <PointAtCenter>Taruh di Tengah</PointAtCenter>
     <Position>Posisi</Position>
     <Positive>Positif</Positive>
@@ -5615,6 +5860,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ScriptTimeout>Batas Waktu Skrip</ScriptTimeout>
     <ScrollTime>Waktu Gulir</ScrollTime>
     <Second>Detik</Second>
+    <SecondaryAxis>Sumbu sekunder</SecondaryAxis>
     <Seconds>Detik</Seconds>
     <SegmentCount>Jumlah Segmen</SegmentCount>
     <SegmentIndex>Indeks Segmen</SegmentIndex>
@@ -5670,6 +5916,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ShowBehind>Perlihatkan Di Belakang</ShowBehind>
     <ShowBlanks>Tampilkan Kosong</ShowBlanks>
     <ShowBubble>Tampilkan Gelembung</ShowBubble>
+    <ShowCategory>Tampilkan kategori</ShowCategory>
     <ShowDialog>Perlihatkan Dialog</ShowDialog>
     <ShowEdgeValues>Perlihatkan Nilai Tepi</ShowEdgeValues>
     <ShowHyperlink>Tampilkan Hyperlink</ShowHyperlink>
@@ -5693,6 +5940,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ShowScrollBar>Perlihatkan Scroll Bar</ShowScrollBar>
     <ShowSelectAll>Tampilkan Pilih Semua</ShowSelectAll>
     <ShowSeriesLabels>Perlihatkan Seri Label</ShowSeriesLabels>
+    <ShowSeriesName>Tampilkan nama seri</ShowSeriesName>
     <ShowShadow>Perlihatkan Bayangan</ShowShadow>
     <ShowTotal>Perlihatkan Total</ShowTotal>
     <ShowTotalSummary>Tampilkan Ringkasan Total</ShowTotalSummary>
@@ -5863,8 +6111,11 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <TransparentColor>Warna TRansparan</TransparentColor>
     <TrendLine>Garis Tren</TrendLine>
     <TrendLineColor>Color</TrendLineColor>
+    <TrendLineName>Nama garis tren</TrendLineName>
     <TrendLines>Garis Tren</TrendLines>
     <TrendLineShowShadow>Tampilkan Bayangan</TrendLineShowShadow>
+    <TrendLineStyle>Gaya garis tren</TrendLineStyle>
+    <TrendLineWidth>Lebar garis tren</TrendLineWidth>
     <TrimExcessData>Pangkas Kelebihan Data</TrimExcessData>
     <Trimming>Hiasan</Trimming>
     <Type>Tipe</Type>
@@ -5894,6 +6145,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <UseValuesFromTheSpecifiedRange>Gunakan Nilai Dari Range Tertentu</UseValuesFromTheSpecifiedRange>
     <Validation>Validasi</Validation>
     <Value>Nilai</Value>
+    <ValueAxis>Sumbu nilai</ValueAxis>
     <ValueClose>Nilai Tertutup</ValueClose>
     <ValueDataColumn>Nilai Data Kolom</ValueDataColumn>
     <ValueDataColumnClose>Nilai Data Kolom Tertutup</ValueDataColumnClose>
@@ -6448,6 +6700,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <CheckQuery>Periksa Kueri</CheckQuery>
     <CheckWithStimulAI>Periksa dengan Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Klik untuk Pratinjau</ClickToPreview>
+    <Connecting>Menyambungkan...</Connecting>
     <ConnectionStringExampleWithAI>Contoh string koneksi dengan Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Pengujian string koneksi</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Jelaskan tugas atau ajukan pertanyaan</DescribeTaskOrAskQuestion>
@@ -6455,12 +6708,18 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <FixWithAI>Perbaiki dengan Stimul AI</FixWithAI>
     <GenerateNewQuery>Hasilkan Kueri Baru</GenerateNewQuery>
     <HidePreview>Sembunyikan Pratinjau</HidePreview>
+    <Listening>Mendengarkan...</Listening>
+    <MicrophoneNotAvailable>Mikrofon tidak tersedia.</MicrophoneNotAvailable>
     <OpenInDesigner>Buka di Desainer</OpenInDesigner>
     <OptimizeQuery>Optimalkan Kueri</OptimizeQuery>
     <QueryWithStimulAI>Kueri dengan Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Ucapan tidak dikenali.</SpeechNotRecognized>
+    <StopVoiceInput>Hentikan input suara</StopVoiceInput>
+    <Transcribing>Mentranskripsikan...</Transcribing>
     <Translate>Terjemahkan menggunakan Stimul AI</Translate>
     <Try>Coba dengan Stimul AI</Try>
     <TryConvertScriptToBlockly>Coba konversi skrip {0} sebelumnya menjadi skrip {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Input suara</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Pada Nomor Kolom ini (Mulai Dari 1).</Column>
@@ -6634,6 +6893,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <BlankForm>Formulir Kosong</BlankForm>
     <BlankReport>Laporan Kosong</BlankReport>
     <BlankScreen>Layar Kosong</BlankScreen>
+    <BlankSpreadsheet>Lembar kerja kosong</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Kembali</ButtonBack>
     <ButtonCancel>Batal</ButtonCancel>
     <ButtonFinish>&amp;Selesai</ButtonFinish>

@@ -253,6 +253,8 @@
     <Area>Område</Area>
     <Axes>Akser</Axes>
     <AxisReverse>Reverser</AxisReverse>
+    <AxisTitle>Aksetittel</AxisTitle>
+    <AxisTitles>Aksetitler</AxisTitles>
     <AxisX>Akse X</AxisX>
     <AxisY>Akse Y</AxisY>
     <Bar>Stolpe</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Betingelser</ChartConditionsCollectionForm>
     <ChartEditorForm>Diagram editor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filter</ChartFiltersCollectionForm>
+    <ChartNoData>Merk cellene med dataene for diagrammet.</ChartNoData>
+    <ChartStockOrder>Hvis du vil lage et aksjediagram, ordner du dataene i denne rekkefølgen: høyeste kurs, laveste kurs, sluttkurs. Åpningskursen kan stå foran dem. Bruk datoer eller aksjenavn som etiketter.</ChartStockOrder>
+    <ChartTitle>Diagramtittel</ChartTitle>
     <ChartType>Digramtype</ChartType>
     <CheckBoxAutoRotation>Automatisk rotasjon</CheckBoxAutoRotation>
     <ClusteredBar>Samlet linje</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Konstant linje</ConstantLine>
     <ConstantLinesEditorForm>Redigere konstante linjer</ConstantLinesEditorForm>
     <DataColumns>Datakolonner</DataColumns>
+    <DataLabels>Dataetiketter</DataLabels>
+    <Decrease>Reduksjon</Decrease>
     <Doughnut>Smultring</Doughnut>
     <Financial>Finans</Financial>
     <Flow>Flyt</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Sammenflettet</GridInterlaced>
     <GridLines>Rutelinjer</GridLines>
+    <GridLinesMajorHorizontal>Horisontale hovedlinjer</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Vertikale hovedlinjer</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Mindre horisontale linjer</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Mindre vertikale linjer</GridLinesMinorVertical>
     <Heatmap>Varmekart</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Økning</Increase>
     <LabelAlignment>Oppstilling:</LabelAlignment>
     <LabelAlignmentHorizontal>Horisontal:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertikal:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Minste telling:</LabelMinorCount>
     <LabelOpenValueDataColumn>Datakolonne for åpningsverdi:</LabelOpenValueDataColumn>
     <Labels>Etikett</Labels>
+    <LabelsAbove>Over</LabelsAbove>
+    <LabelsBelow>Under</LabelsBelow>
     <LabelsCenter>Senter</LabelsCenter>
     <LabelSeriesName>Serienavn:</LabelSeriesName>
     <LabelsInside>Innsiden</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Nettverk</Network>
     <NoConditions>Ingen betingelser</NoConditions>
     <NoFilters>Ingen filtre</NoFilters>
+    <PaletteColorful>Fargerik palett {0}</PaletteColorful>
+    <PaletteMonochromatic>Monokrom palett {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Billedlig</Pictorial>
     <PictorialStacked>Bilde stablet</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>&amp;Disposisjon</Outlining>
     <Paragraph>Avsnitt</Paragraph>
     <PromptOnReplace>Spør ved erstatning</PromptOnReplace>
+    <PromptReplaceQuestion>Erstatte denne forekomsten?</PromptReplaceQuestion>
     <Replace>&amp;Erstatt</Replace>
     <ReplaceAll>Erstatt &amp;alle</ReplaceAll>
     <Replaced>Erstattet: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Lag en kopi</CreateCopy>
     <DefaultWidth>Standardbredde</DefaultWidth>
     <DeleteCells>Slett celler</DeleteCells>
+    <DeleteEntireRowQuestion>Vil du slette hele arkraden?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Slett arkkolonner</DeleteSheetColumns>
     <DeleteSheetRows>Slett arkrader</DeleteSheetRows>
     <HideAndUnhide>Skjul og vis</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Skjul rader</HideRows>
     <HideSheet>Skjul ark</HideSheet>
     <InsertCells>Sett inn celler</InsertCells>
+    <InsertRow>Sett inn rad</InsertRow>
     <InsertSheetColumns>Sett inn arkkolonner</InsertSheetColumns>
     <InsertSheetRows>Sett inn arkrader</InsertSheetRows>
     <LockCell>Lås celle</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A til Å</AToZ>
+    <AddSelectionToFilter>Legg til gjeldende utvalg i filteret</AddSelectionToFilter>
+    <After>Etter</After>
+    <AllDatesInPeriod>Alle datoer i perioden</AllDatesInPeriod>
+    <AllLevels>Alle nivåer</AllLevels>
     <AutoFill>Autofyll</AutoFill>
     <AutoSum>Autosummer</AutoSum>
+    <Before>Før</Before>
+    <BeginsWith>Begynner med</BeginsWith>
     <ByColumns>Etter kolonner</ByColumns>
     <ByRows>Etter rader</ByRows>
     <CaseSensitive>Skill mellom store og små bokstaver</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} celle(r) funnet</CellsFound>
     <ClearAll>Fjern alt</ClearAll>
     <ClearCommentsAndNotes>Fjern kommentarer og notater</ClearCommentsAndNotes>
+    <ClearFilter>Fjern filter</ClearFilter>
     <ClearFormats>Fjern formater</ClearFormats>
     <ClearHyperlinks>Fjern hyperkoblinger</ClearHyperlinks>
+    <ColumnDifferences>Kolonneforskjeller</ColumnDifferences>
+    <ConditionalFormats>Betingede formater</ConditionalFormats>
     <ConditionalFormattingIcon>Ikon for betinget formatering</ConditionalFormattingIcon>
     <Constants>Konstanter</Constants>
+    <Contains>Inneholder</Contains>
     <ContinueWithCurrentSelection>Fortsett med gjeldende utvalg</ContinueWithCurrentSelection>
     <CopyLevel>Kopier nivå</CopyLevel>
+    <CurrentArray>Gjeldende matrise</CurrentArray>
+    <CurrentRegion>Gjeldende område</CurrentRegion>
+    <CustomAutoFilter>Egendefinert autofilter</CustomAutoFilter>
     <CustomSort>Egendefinert sortering</CustomSort>
     <DataValidation>Datavalidering</DataValidation>
     <DateUnit>Datoenhet</DateUnit>
     <DeleteLevel>Slett nivå</DeleteLevel>
+    <Dependents>Underordnede</Dependents>
+    <DirectOnly>Bare direkte</DirectOnly>
+    <DoesNotBeginWith>Begynner ikke med</DoesNotBeginWith>
+    <DoesNotContain>Inneholder ikke</DoesNotContain>
+    <DoesNotEndWith>Slutter ikke med</DoesNotEndWith>
+    <DoesNotEqual>Er ikke lik</DoesNotEqual>
     <Editing>Redigering</Editing>
+    <EndsWith>Slutter med</EndsWith>
+    <Equals>Er lik</Equals>
     <ExpandSelection>Utvid utvalget</ExpandSelection>
+    <FilterByColor>Filtrer etter farge</FilterByColor>
+    <FilterBySelectedCellColor>Filtrer etter fargen i den merkede cellen</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrer etter skriftfargen i den merkede cellen</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrer etter ikonet i den merkede cellen</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrer etter verdien i den merkede cellen</FilterBySelectedCellValue>
+    <FilterCannotChange>Dette endrer et filtrert område i regnearket. Fjern autofiltre for å fullføre oppgaven.</FilterCannotChange>
+    <FilterNoData>Dette kan ikke brukes på det merkede området. Merk én enkelt celle i et område, og prøv på nytt.</FilterNoData>
     <FindAll>Finn alle</FindAll>
     <FindAndReplace>Søk og erstatt</FindAndReplace>
     <FindAndSelect>Søk etter og merk</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Gå til</GoTo>
     <GoToLabel>Gå til:</GoToLabel>
     <GoToSpecial>Gå til utvalg</GoToSpecial>
+    <GreaterThanOrEqualTo>Større enn eller lik</GreaterThanOrEqualTo>
     <Growth>Vekst</Growth>
     <LargestToSmallest>Største til minste</LargestToSmallest>
+    <LastCell>Siste celle</LastCell>
+    <LessThanOrEqualTo>Mindre enn eller lik</LessThanOrEqualTo>
+    <Logicals>Logiske verdier</Logicals>
     <LookIn>Søk i:</LookIn>
     <MatchCase>Samsvar store/små bokstaver</MatchCase>
     <MatchEntireCell>Samsvar med hele celleinnholdet</MatchEntireCell>
     <MoreFunctions>Flere funksjoner</MoreFunctions>
+    <MultipleSelections>Denne handlingen fungerer ikke på flere merkede områder.</MultipleSelections>
     <MyDataHasHeaders>Dataene har overskrifter</MyDataHasHeaders>
     <NewestToOldest>Nyeste til eldste</NewestToOldest>
     <NoCellFill>Ingen cellefyll</NoCellFill>
     <NoCellIcon>Ingen celleikon</NoCellIcon>
+    <NoCellsFound>Ingen celler ble funnet.</NoCellsFound>
     <NotFound>Vi fant ikke det du lette etter.</NotFound>
     <Notes>Notater</Notes>
+    <Numbers>Tall</Numbers>
     <OldestToNewest>Eldste til nyeste</OldestToNewest>
     <OnBottom>Nederst</OnBottom>
     <OnTop>Øverst</OnTop>
+    <PasteAreaSize>Du kan ikke lime inn dette her fordi kopieringsområdet og innlimingsområdet ikke har samme størrelse. Merk bare én celle i innlimingsområdet eller et område med samme størrelse, og prøv å lime inn på nytt.</PasteAreaSize>
+    <Precedents>Overordnede</Precedents>
+    <PutSelectedCellColorOnTop>Plasser merket cellefarge øverst</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Plasser merket skriftfarge øverst</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Plasser merket formateringsikon øverst</PutSelectedFormattingIconOnTop>
     <Reapply>Bruk på nytt</Reapply>
     <Reference>Referanse:</Reference>
     <ReferenceNotValid>Referansen er ikke gyldig.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Erstatt alle</ReplaceAll>
     <Replacements>Ferdig. Vi gjorde {0} erstatninger.</Replacements>
     <Row>Rad</Row>
+    <RowDifferences>Radforskjeller</RowDifferences>
+    <Same>Samme</Same>
     <Search>Søk:</Search>
+    <SelectAllSearchResults>(Merk alle søkeresultater)</SelectAllSearchResults>
     <SelectObjects>Merk objekter</SelectObjects>
     <SelectionPane>Utvalgsrute</SelectionPane>
     <Series>Serie</Series>
     <SeriesIn>Serie i</SeriesIn>
     <Sheet>Ark</Sheet>
+    <ShowRowsWhere>Vis rader der</ShowRowsWhere>
     <SmallestToLargest>Minste til største</SmallestToLargest>
     <SortAndFilter>Sorter og filtrer</SortAndFilter>
+    <SortByColor>Sorter etter farge</SortByColor>
     <SortLeftToRight>Sorter fra venstre mot høyre</SortLeftToRight>
     <SortMergedCells>For å gjøre dette må alle de sammenslåtte cellene ha samme størrelse.</SortMergedCells>
     <SortOn>Sorter etter</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Det finnes data ved siden av utvalget. Siden du ikke har merket disse dataene, blir de ikke sortert.</SortWarningText>
     <StepValue>Trinnverdi:</StepValue>
     <StopValue>Stoppverdi:</StopValue>
+    <TextFilters>Tekstfiltre</TextFilters>
+    <Top10>Topp 10</Top10>
+    <Top10AutoFilter>Topp 10-autofilter</Top10AutoFilter>
+    <VisibleCellsOnly>Bare synlige celler</VisibleCellsOnly>
     <Weekday>Ukedag</Weekday>
     <WhatDoYouWantToDo>Hva vil du gjøre?</WhatDoYouWantToDo>
+    <WildcardSeries>Bruk * for å representere en vilkårlig tegnserie</WildcardSeries>
+    <WildcardSingle>Bruk ? for å representere et vilkårlig enkelttegn</WildcardSingle>
     <Within>Innenfor:</Within>
     <Workbook>Arbeidsbok</Workbook>
     <ZToA>Å til A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Sett inn funksjon</title>
     <TooFewArguments>Du har angitt for få argumenter for denne funksjonen.</TooFewArguments>
     <TooManyArguments>Du har angitt for mange argumenter for denne funksjonen.</TooManyArguments>
+    <WrongFormula>Det er et problem med denne formelen.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Alle grupper er sammenslått. Uttrykket Sammenslått er {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Nye elementer</NewItems>
     <NewReportDescription>Hva som skjer med dataordboken når en ny rapport opprettes.</NewReportDescription>
     <NugetPackages>NuGet-pakker</NugetPackages>
+    <RecentItems>Nylige elementer</RecentItems>
+    <RecentItemsDescription>Sist brukte rapporter, tilkoblinger, skrifttyper, farger, koblinger, filer og søk</RecentItemsDescription>
     <ReportCache>Rapportbuffer</ReportCache>
     <ReportCacheDescription>Gjengitte rapportsider som er lagret på disk.</ReportCacheDescription>
     <RequestChangesDescription>Spør hva som er endret hver gang en rapport lagres i skyen.</RequestChangesDescription>
     <SamplePage>Eksempelside. Cellen Unit Price i databåndet er valgt.</SamplePage>
+    <SavedSignatures>Lagrede signaturer</SavedSignatures>
+    <SavedSignaturesDescription>Signaturer lagret i signatureditoren</SavedSignaturesDescription>
     <SaveReportEvery>Lagre rapport hvert:</SaveReportEvery>
     <ScaleMode>Skaleringsmodus</ScaleMode>
     <ScriptSecurityDescription>Sikker modus begrenser hva et skript i en rapport kan nå på denne datamaskinen.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Start og nye elementer</StartAndNewItems>
     <StartScreen>Startskjerm</StartScreen>
     <Storage>Lagring</Storage>
+    <StorageClearNote>«{0}» trer i kraft med en gang. «{1}» angrer det ikke.</StorageClearNote>
     <StorageNote>«{0}» fjerner filene med en gang. «{1}» henter dem ikke tilbake.</StorageNote>
     <StorageTotal>lagret av designeren på denne datamaskinen</StorageTotal>
     <Theme>Tema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Gjennomsiktighet</Transparency>
     <Width>Bredde:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternativ tekst</AltText>
+    <BringForward>Flytt fremover</BringForward>
+    <ChangePicture>Endre bilde</ChangePicture>
+    <DistributeHorizontally>Fordel horisontalt</DistributeHorizontally>
+    <DistributeVertically>Fordel vertikalt</DistributeVertically>
+    <DontMoveOrSize>Ikke flytt eller endre størrelse med celler</DontMoveOrSize>
+    <FromClipboard>Fra utklippstavlen</FromClipboard>
+    <FromFile>Fra en fil</FromFile>
+    <InsertPicture>Sett inn bilde</InsertPicture>
+    <LockAspectRatio>Lås sideforhold</LockAspectRatio>
+    <MoveAndSize>Flytt og endre størrelse med celler</MoveAndSize>
+    <MoveButDontSize>Flytt, men ikke endre størrelse med celler</MoveButDontSize>
+    <NotValid>Det oppstod en feil under import av denne filen.</NotValid>
+    <OriginalSize>Opprinnelig størrelse</OriginalSize>
+    <PicturesHint>Sett inn bilder fra datamaskinen.</PicturesHint>
+    <PlaceInCell>Plasser i celle</PlaceInCell>
+    <PlaceOverCells>Plasser over celler</PlaceOverCells>
+    <ResetPictureAndSize>Tilbakestill bilde og størrelse</ResetPictureAndSize>
+    <Rotate>Roter</Rotate>
+    <RotateLeft>Roter 90° mot venstre</RotateLeft>
+    <RotateRight>Roter 90° mot høyre</RotateRight>
+    <SaveAsPicture>Lagre som bilde</SaveAsPicture>
+    <ScaleHeight>Skaler høyde</ScaleHeight>
+    <ScaleWidth>Skaler bredde</ScaleWidth>
+    <SendBackward>Flytt bakover</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Alle feltene er i bruk</AllFieldsInUse>
     <ColumnGrandTotals>Totalsummer for kolonner</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Trykk Ctrl+Tab for å forlate teksten.</TabHint>
     <title>Rik tekstredigering</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Stigende (A til Å)</AscendingAZ>
+    <Caption>Tittel</Caption>
+    <DescendingZA>Synkende (Å til A)</DescendingZA>
+    <DisplayHeader>Vis overskrift</DisplayHeader>
+    <FormulaName>Navn som skal brukes i formler:</FormulaName>
+    <HideNoData>Skjul elementer uten data</HideNoData>
+    <IndicateNoData>Marker elementer uten data visuelt</IndicateNoData>
+    <InsertSlicer>Sett inn slicer</InsertSlicer>
+    <InsertSlicers>Sett inn slicere</InsertSlicers>
+    <InsertSlicersHint>Velg kolonnene som tabellen skal filtreres etter.</InsertSlicersHint>
+    <ItemSorting>Sortering og filtrering av elementer</ItemSorting>
+    <MultiSelect>Flervalg</MultiSelect>
+    <NameExists>Navnet på filterkontrollen er allerede i bruk. Angi et unikt navn.</NameExists>
+    <NameNotValid>Navnet på filterkontrollen er ikke gyldig.</NameNotValid>
+    <NoDataLast>Vis elementer uten data sist</NoDataLast>
+    <OutOfDate>Utdatert</OutOfDate>
+    <RemoveSlicer>Fjern '{0}'</RemoveSlicer>
+    <Slicer>Slicer</Slicer>
+    <SlicerCaption>Slicertittel</SlicerCaption>
+    <SlicerSettings>Slicerinnstillinger</SlicerSettings>
+    <SlicerStyles>Slicerstiler</SlicerStyles>
+    <SourceName>Kildenavn:</SourceName>
+    <StyleDark>Slicerstil, mørk {0}</StyleDark>
+    <StyleLight>Slicerstil, lys {0}</StyleLight>
+    <StyleOther>Slicerstil, annen {0}</StyleOther>
+    <UseCustomLists>Bruk egendefinerte lister ved sortering</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Legg til stil</Add>
     <AddCollectionName>Legg til kolleksjonsnavn</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Side</SummaryRunningByPage>
     <SummaryRunningByReport>Rapport</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Første totalcelle</FirstTotalCell>
+    <WholeTable>Hele tabellen</WholeTable>
+    <FirstRowStripe>Første radstripe</FirstRowStripe>
+    <SetAsDefault>Angi som standard</SetAsDefault>
+    <ModifyTableStyle>Endre tabellstil</ModifyTableStyle>
+    <TableElement>Tabellelement</TableElement>
+    <SetAsDefaultStyle>Angi som standard tabellstil for dette dokumentet</SetAsDefaultStyle>
+    <TableStyleNumber>Tabellstil {0}</TableStyleNumber>
+    <FirstHeaderCell>Første overskriftscelle</FirstHeaderCell>
+    <LastTotalCell>Siste totalcelle</LastTotalCell>
+    <SecondColumnStripe>Andre kolonnestripe</SecondColumnStripe>
+    <StripeSize>Stripestørrelse</StripeSize>
+    <FirstColumnStripe>Første kolonnestripe</FirstColumnStripe>
+    <ElementFormatting>Elementformatering</ElementFormatting>
+    <LastHeaderCell>Siste overskriftscelle</LastHeaderCell>
+    <SecondRowStripe>Andre radstripe</SecondRowStripe>
+    <NewTableStyle>Ny tabellstil</NewTableStyle>
+    <WrongReference>Det er et problem med denne formelen. Den refererer til en tabell eller kolonne som ikke finnes.</WrongReference>
+    <WhereIsData>Hvor er dataene for tabellen?</WhereIsData>
+    <Variance>Varians</Variance>
+    <TotalRow>Totalrad</TotalRow>
+    <TableRowsBelow>Tabellrader under</TableRowsBelow>
+    <TableRowsAbove>Tabellrader over</TableRowsAbove>
+    <TableRows>Tabellrader</TableRows>
+    <TableRow>Tabellrad</TableRow>
+    <TableName>Tabellnavn</TableName>
+    <TableHint>Opprett en tabell for å organisere og analysere relaterte data. Tabeller gjør det enkelt å sortere, filtrere og formatere data i et ark.</TableHint>
+    <TableDesign>Tabellutforming</TableDesign>
+    <TableColumnsRight>Tabellkolonner til høyre</TableColumnsRight>
+    <TableColumnsLeft>Tabellkolonner til venstre</TableColumnsLeft>
+    <TableColumns>Tabellkolonner</TableColumns>
+    <TableColumnData>Data i tabellkolonne</TableColumnData>
+    <StyleOptions>Alternativer for tabellstil</StyleOptions>
+    <StandardDeviation>StdAvvik</StandardDeviation>
+    <SelectNewRange>Velg det nye dataområdet for tabellen</SelectNewRange>
+    <ResizeTable>Endre tabellstørrelse</ResizeTable>
+    <ResizeHint>Overskriftene må bli værende i samme rad, og det nye tabellområdet må overlappe det opprinnelige tabellområdet.</ResizeHint>
+    <RemoveDuplicates>Fjern duplikater</RemoveDuplicates>
+    <NoRoom>Det er ikke nok plass på arket til denne tabellen.</NoRoom>
+    <NoDuplicates>Ingen dupliserte verdier ble funnet.</NoDuplicates>
+    <NameNotValid>Dette tabellnavnet er ikke gyldig. Et navn begynner med en bokstav eller et understrekingstegn, har ingen mellomrom, ligner ikke på en cellereferanse og er ikke navnet på en annen tabell.</NameNotValid>
+    <MyTableHasHeaders>Tabellen har overskrifter</MyTableHasHeaders>
+    <LastColumn>Siste kolonne</LastColumn>
+    <InsertTableRowsBelow>Sett inn tabellrader under</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Sett inn tabellrader over</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Sett inn tabellkolonner til høyre</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Sett inn tabellkolonner til venstre</InsertTableColumnsLeft>
+    <HeaderRow>Overskriftsrad</HeaderRow>
+    <FormatAsTableHint>Konverter et celleområde til en tabell med sin egen stil.</FormatAsTableHint>
+    <FormatAsTable>Formater som tabell</FormatAsTable>
+    <FirstColumn>Første kolonne</FirstColumn>
+    <FilterButton>Filterknapp</FilterButton>
+    <EntireTableColumn>Hele tabellkolonnen</EntireTableColumn>
+    <EntireSheetRow>Hele arkraden</EntireSheetRow>
+    <DuplicatesRemoved>{0} dupliserte verdier ble funnet og fjernet; {1} unike verdier gjenstår. Vær oppmerksom på at antallet kan omfatte tomme celler, mellomrom osv.</DuplicatesRemoved>
+    <DuplicatesHint>Hvis du vil slette dupliserte verdier, velger du én eller flere kolonner som inneholder duplikater.</DuplicatesHint>
+    <DeleteTableRows>Slett tabellrader</DeleteTableRows>
+    <DeleteTableColumns>Slett tabellkolonner</DeleteTableColumns>
+    <CreateTable>Opprett tabell</CreateTable>
+    <ConvertToRange>Konverter til område</ConvertToRange>
+    <ConvertQuestion>Vil du konvertere tabellen til et vanlig område?</ConvertQuestion>
+    <CannotResize>Dette området kan ikke brukes fordi det ikke samsvarer med den eksisterende tabellen. Overskriftene i tabellen må bli værende i samme rad, det må være minst én rad med data, og det nye området må overlappe den eksisterende tabellen.</CannotResize>
+    <CannotOverlap>En tabell kan ikke overlappe en annen tabell.</CannotOverlap>
+    <CannotMoveCells>Dette er ikke mulig fordi det ville flytte celler i en tabell i regnearket.</CannotMoveCells>
+    <BandedRows>Stripete rader</BandedRows>
+    <BandedColumns>Stripete kolonner</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Grafveiviser</ChartWizardForm>
     <CodeEditorForm>Kodeeditor</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Verktøylinjer</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Bytt kart</ChangeMap>
+    <ColorEachRegion>Farg hvert område</ColorEachRegion>
+    <GroupLegendHint>Gruppesummer</GroupLegendHint>
+    <GroupLegendShadesHint>Gruppesummer. Innenfor en gruppe betyr en mørkere nyanse en høyere verdi.</GroupLegendShadesHint>
+    <GroupsCount>Grupper: {0}</GroupsCount>
+    <IndividualMapsOnly>Bare for individuelle kart</IndividualMapsOnly>
+    <KeyValuesMatchHint>Nøkkelverdiene må samsvare nøyaktig med nøklene i kartet, for eksempel {0}.</KeyValuesMatchHint>
     <LinkDataForm>Koble data</LinkDataForm>
     <MapEditorForm>Kartredigering</MapEditorForm>
+    <MapTypeGroupDescription>Områder i samme gruppe har felles farge og sum.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Områdene fargelegges i nyanser fra den laveste til den høyeste verdien.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Områdene grupperes og fargelegges deretter i nyanser etter verdi innenfor hver gruppe.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Hvert område er et eget objekt med sin egen verdi.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Hver datarad blir et punkt på kartet. Koordinater angis i desimalgrader, for eksempel 55.676 og 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punkter: {0}</PointsCount>
+    <RegionNames>Områdenavn</RegionNames>
+    <RegionsCount>Områder: {0}</RegionsCount>
+    <ShowValues>Vis verdier</ShowValues>
+    <WithValuesCount>Med verdier: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabet</Alphabets>
@@ -3524,6 +3740,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <SchedulerCantRunItSelf>Planleggeren kan ikke kjøre seg selv!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Abonnementet ditt bruker flere utviklerplasser enn det omfatter. Oppgrader planen før {0} for å fortsette å jobbe uten avbrudd.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Abonnementet ditt bruker flere utviklerplasser enn det omfatter. Oppgrader planen for å fortsette. Når du lukker dette vinduet, lukkes også programmet.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Serveren er ikke tilgjengelig akkurat nå. Kontroller tilkoblingen, og prøv på nytt senere.</ServerIsNotAvailableNow>
     <SessionTimeOut>Sesjonen ble tidsavbrutt</SessionTimeOut>
     <SnapshotAlreadyProcessed>Rapport-øyeblikksbildet har allerede blitt behandlet!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Det angitte elementet er ikke "{0}"!</SpecifiedItemIsNot>
@@ -4891,6 +5108,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <CastToColumnType>Konverter til kolonnetype</CastToColumnType>
     <Categories>Kategorier</Categories>
     <Category>Kategori</Category>
+    <CategoryAxis>Kategoriakse</CategoryAxis>
     <CategoryConnections>Tilkoblinger</CategoryConnections>
     <CellAlignment>Cellejustering</CellAlignment>
     <CellBackColor>Celle bakgrunnsfarge</CellBackColor>
@@ -4902,6 +5120,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <CellWidth>Cellebredde</CellWidth>
     <Center>Sentrert</Center>
     <CenterPoint>Sentrum</CenterPoint>
+    <ChartArea>Diagramområde</ChartArea>
     <ChartAreaBorderColor>Kantfarge</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Diagramområde kanttykkelse</ChartAreaBorderThickness>
     <ChartAreaBrush>Områdepensel</ChartAreaBrush>
@@ -4941,6 +5160,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Colors>Farger</Colors>
     <ColorScaleCondition>Vilkår for fargeskala</ColorScaleCondition>
     <ColorScaleType>Type fargeskala</ColorScaleType>
+    <ColorScheme>Fargeskjema</ColorScheme>
     <Column>Kolonne</Column>
     <ColumnCount>Antall kolonner</ColumnCount>
     <ColumnDirection>Kolonneretning</ColumnDirection>
@@ -4994,6 +5214,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <DataColumns>Datakolonner</DataColumns>
     <DataField>Datafelt</DataField>
     <DataForeground>Data forgrunn</DataForeground>
+    <DataRange>Dataområde</DataRange>
     <DataRelation>Datarelasjon</DataRelation>
     <DataRows>Datarader</DataRows>
     <DataSource>Datakilde</DataSource>
@@ -5024,6 +5245,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Direction>Retning</Direction>
     <Disabled>Deaktivert</Disabled>
     <DisplayNameType>Type visningsnavn</DisplayNameType>
+    <DisplayUnit>Visningsenhet</DisplayUnit>
     <DisplayValue>Vis verdi</DisplayValue>
     <Distance>Avstand</Distance>
     <DistanceBetweenTabs>Avstand mellom kategorier</DistanceBetweenTabs>
@@ -5055,6 +5277,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <EmptyBorderBrush>Tøm kantpensel</EmptyBorderBrush>
     <EmptyBorderWidth>Tøm kantbredde</EmptyBorderWidth>
     <EmptyBrush>Tøm pensel</EmptyBrush>
+    <EmptyCells>Tomme celler</EmptyCells>
     <EmptyValue>Tom verdi</EmptyValue>
     <Enabled>Aktivert</Enabled>
     <EnableLog>Aktivert logg</EnableLog>
@@ -5075,6 +5298,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ExcelSheet>Excel-ark</ExcelSheet>
     <ExcelValue>Excel-verdi</ExcelValue>
     <Expand>Utvid</Expand>
+    <Explosion>Sektoreksplosjon</Explosion>
     <Exponential>Eksponentiell</Exponential>
     <ExportAsImage>Eksporter som bilde</ExportAsImage>
     <ExportSettings>Eksportinnstillinger</ExportSettings>
@@ -5148,6 +5372,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Function>Funksjon</Function>
     <Functions>Funksjoner</Functions>
     <GapAfterLastColumn>Avstand etter siste kolonne</GapAfterLastColumn>
+    <GapWidth>Mellomromsbredde</GapWidth>
     <GisSettings>GIS-innstillinger</GisSettings>
     <GlobalizationStrings>Globaliseringsstrenger</GlobalizationStrings>
     <GlobalizedName>Globalisert navn</GlobalizedName>
@@ -5155,6 +5380,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <GridColor>Rutenettfarge</GridColor>
     <GridColumns>Rutenettkolonner</GridColumns>
     <GridLineColor>Farge på rutenett</GridLineColor>
+    <GridLines>Rutelinjer</GridLines>
     <GridLinesHor>Horisontale rutelinjer</GridLinesHor>
     <GridLinesHorColor>Ruteark-linjer vannrett farge</GridLinesHorColor>
     <GridLinesHorRight>Rutenett horisontalt til høyre</GridLinesHorRight>
@@ -5198,6 +5424,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <High>Høy</High>
     <HighlightCondition>Uthev vilkår</HighlightCondition>
     <HighValues>Høye verdier</HighValues>
+    <HoleSize>Hullstørrelse</HoleSize>
     <HorAlignment>Horisontal justering</HorAlignment>
     <HorSpacing>Horisontal avstand</HorSpacing>
     <HotBackColor>Het bakgrunnsfarge</HotBackColor>
@@ -5263,6 +5490,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <InterlacingVert>Vertikal sammenfletting</InterlacingVert>
     <InterlacingVertBrush>Sammenflette loddrett pensel</InterlacingVertBrush>
     <Interpolation>Interpolering</Interpolation>
+    <InvertIfNegative>Inverter hvis negativ</InvertIfNegative>
     <IsReversed>Er reversert</IsReversed>
     <Italic>Kursiv</Italic>
     <Item>Objekt</Item>
@@ -5287,11 +5515,18 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <KeyMeters>Nøkler</KeyMeters>
     <Keys>Nøkler</Keys>
     <Label>Etikett</Label>
+    <LabelBackColor>Bakgrunnsfarge for etikett</LabelBackColor>
+    <LabelBorderColor>Kantfarge for etikett</LabelBorderColor>
     <LabelColor>Farge på etikett</LabelColor>
+    <LabelFont>Skrifttype for etikett</LabelFont>
     <LabelForeground>Etikett forgrunn</LabelForeground>
+    <LabelFormat>Format for etikett</LabelFormat>
+    <LabelInterval>Etikettintervall</LabelInterval>
+    <LabelPosition>Etikettplassering</LabelPosition>
     <LabelRotationMode>Etikett rotasjons-modus</LabelRotationMode>
     <Labels>Etiketter</Labels>
     <LabelsColor>Farge på etiketter</LabelsColor>
+    <LabelSeparator>Separator for etikett</LabelSeparator>
     <LabelShadowForeground>Etikett skygge-forgrunn</LabelShadowForeground>
     <LabelsOffset>Etikettoppveining</LabelsOffset>
     <Language>Språk</Language>
@@ -5353,6 +5588,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Low>Lav</Low>
     <LowValues>Lave verdier</LowValues>
     <MajorInterval>Hovedintervall</MajorInterval>
+    <MajorUnit>Hovedenhet</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Asia</MapAsia>
     <MapCustom>Egendefinert</MapCustom>
@@ -5371,6 +5607,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <MarkerAlignment>Markørjustering</MarkerAlignment>
     <MarkerAngle>Markørvinkel</MarkerAngle>
     <MarkerBorder>Markørramme</MarkerBorder>
+    <MarkerBorderColor>Kantfarge for markør</MarkerBorderColor>
     <MarkerBrush>Markør børste</MarkerBrush>
     <MarkerColor>Markørfarge</MarkerColor>
     <MarkerSize>Markørstørrelse</MarkerSize>
@@ -5403,6 +5640,8 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <MinorInterval>Mindre intervall</MinorInterval>
     <MinorLength>Sekundærlengde</MinorLength>
     <MinorStyle>Sekundærstil</MinorStyle>
+    <MinorTicks>Mindre aksemerker</MinorTicks>
+    <MinorUnit>Mindre enhet</MinorUnit>
     <MinorVisible>Sekundær synlig</MinorVisible>
     <MinRowsInColumn>Minimum rader i kolonne</MinRowsInColumn>
     <MinSize>Minimumstørrelse</MinSize>
@@ -5469,7 +5708,9 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Outline>Omriss</Outline>
     <OutlineColor>Omrissfarge</OutlineColor>
     <OutlineSize>Omrisstørrelse</OutlineSize>
+    <Overlap>Overlapping</Overlap>
     <OverlappedColor>Overlappende farge</OverlappedColor>
+    <Overlay>Plasser oppå diagrammet</Overlay>
     <Padding>Utfylling</Padding>
     <PageHeight>Sidehøyde</PageHeight>
     <PageNumbers>Sidenummer</PageNumbers>
@@ -5496,12 +5737,16 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <PathData>Stidata</PathData>
     <PathSchema>Stiskjema</PathSchema>
     <Pattern>Mønster</Pattern>
+    <PatternColor>Mønsterfarge</PatternColor>
     <PDFPreview>PDF-forhåndsvisning</PDFPreview>
     <PixelSnapping>Fest til piksler</PixelSnapping>
     <Placeholder>Plassholder</Placeholder>
     <Placement>Plassering</Placement>
     <PlaceOnToolbox>Plasser på verktøyboks</PlaceOnToolbox>
     <Platform>Plattform</Platform>
+    <PlotArea>Tegneområde</PlotArea>
+    <PlotVisibleOnly>Tegn bare synlige celler</PlotVisibleOnly>
+    <Point>Punkt</Point>
     <PointAtCenter>Pek på sentrum</PointAtCenter>
     <Position>Posisjon</Position>
     <Positive>Positiv</Positive>
@@ -5613,6 +5858,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ScriptTimeout>Skript tidsavbrudd</ScriptTimeout>
     <ScrollTime>Rulletid</ScrollTime>
     <Second>Sekund</Second>
+    <SecondaryAxis>Sekundærakse</SecondaryAxis>
     <Seconds>Sekunder</Seconds>
     <SegmentCount>Segmentantall</SegmentCount>
     <SegmentIndex>Segmentindeks</SegmentIndex>
@@ -5668,6 +5914,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ShowBehind>Vis bak</ShowBehind>
     <ShowBlanks>Vis tomme</ShowBlanks>
     <ShowBubble>Vis boble</ShowBubble>
+    <ShowCategory>Vis kategori</ShowCategory>
     <ShowDialog>Vis dialog</ShowDialog>
     <ShowEdgeValues>Vis kantverdier</ShowEdgeValues>
     <ShowHyperlink>Vis hyperlenke</ShowHyperlink>
@@ -5691,6 +5938,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ShowScrollBar>Vis scrollbar</ShowScrollBar>
     <ShowSelectAll>Vis Velg alle</ShowSelectAll>
     <ShowSeriesLabels>Vis serieetiketter</ShowSeriesLabels>
+    <ShowSeriesName>Vis serienavn</ShowSeriesName>
     <ShowShadow>Vis skygge</ShowShadow>
     <ShowTotal>Vis total</ShowTotal>
     <ShowTotalSummary>Vis totaloppsummering</ShowTotalSummary>
@@ -5861,8 +6109,11 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <TransparentColor>Gjennomsiktig farge</TransparentColor>
     <TrendLine>Trendlinje</TrendLine>
     <TrendLineColor>Farge</TrendLineColor>
+    <TrendLineName>Navn på trendlinje</TrendLineName>
     <TrendLines>Trendlinjer</TrendLines>
     <TrendLineShowShadow>Vis skygge</TrendLineShowShadow>
+    <TrendLineStyle>Stil for trendlinje</TrendLineStyle>
+    <TrendLineWidth>Bredde på trendlinje</TrendLineWidth>
     <TrimExcessData>Fjern overskuddsdata</TrimExcessData>
     <Trimming>Beskjæring</Trimming>
     <Type>Type</Type>
@@ -5892,6 +6143,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <UseValuesFromTheSpecifiedRange>Bruk verdier fra det spesifiserte utvalget</UseValuesFromTheSpecifiedRange>
     <Validation>Validering</Validation>
     <Value>Verdi</Value>
+    <ValueAxis>Verdiakse</ValueAxis>
     <ValueClose>Verdi lukking</ValueClose>
     <ValueDataColumn>Verdi datakolonne</ValueDataColumn>
     <ValueDataColumnClose>Verdi for datakolonnen Lukking</ValueDataColumnClose>
@@ -6446,6 +6698,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <CheckQuery>Sjekk spørring</CheckQuery>
     <CheckWithStimulAI>Sjekk med Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Klikk for forhåndsvisning</ClickToPreview>
+    <Connecting>Kobler til...</Connecting>
     <ConnectionStringExampleWithAI>Eksempel på tilkoblingsstreng med Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Tilkoblingsstrengtest</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Beskriv en oppgave eller still et spørsmål</DescribeTaskOrAskQuestion>
@@ -6453,12 +6706,18 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <FixWithAI>Fiks med Stimul AI</FixWithAI>
     <GenerateNewQuery>Generer ny spørring</GenerateNewQuery>
     <HidePreview>Skjul forhåndsvisning</HidePreview>
+    <Listening>Lytter...</Listening>
+    <MicrophoneNotAvailable>Mikrofonen er ikke tilgjengelig.</MicrophoneNotAvailable>
     <OpenInDesigner>Åpne i designeren</OpenInDesigner>
     <OptimizeQuery>Optimaliser spørring</OptimizeQuery>
     <QueryWithStimulAI>Spørr med Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Talen ble ikke gjenkjent.</SpeechNotRecognized>
+    <StopVoiceInput>Stopp taleinndata</StopVoiceInput>
+    <Transcribing>Transkriberer...</Transcribing>
     <Translate>Oversett med Stimul AI</Translate>
     <Try>Prøv med Stimul AI</Try>
     <TryConvertScriptToBlockly>Prøv å konvertere forrige {0}-skript til et {1}-skript.</TryConvertScriptToBlockly>
+    <VoiceInput>Taleinndata</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Nåværende kolonnenummer (starts med 1).</Column>
@@ -6632,6 +6891,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <BlankForm>Tomt skjema</BlankForm>
     <BlankReport>Tom rapport</BlankReport>
     <BlankScreen>Tom skjerm</BlankScreen>
+    <BlankSpreadsheet>Tomt regneark</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Tilbake</ButtonBack>
     <ButtonCancel>Avbryt</ButtonCancel>
     <ButtonFinish>&amp;Avslutt</ButtonFinish>

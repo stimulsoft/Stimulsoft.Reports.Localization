@@ -253,6 +253,8 @@
     <Area>Azalera</Area>
     <Axes>Ardatzak</Axes>
     <AxisReverse>Irauli</AxisReverse>
+    <AxisTitle>Ardatzaren izenburua</AxisTitle>
+    <AxisTitles>Ardatzen izenburuak</AxisTitles>
     <AxisX>X Ardatza</AxisX>
     <AxisY>Y Ardatza</AxisY>
     <Bar>Barra</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Baldintzak</ChartConditionsCollectionForm>
     <ChartEditorForm>Grafiko Editorea</ChartEditorForm>
     <ChartFiltersCollectionForm>Iragazkiak</ChartFiltersCollectionForm>
+    <ChartNoData>Hautatu grafikorako datuak dituzten gelaxkak.</ChartNoData>
+    <ChartStockOrder>Akzio-grafiko bat sortzeko, antolatu datuak ordena honetan: prezio altuena, prezio baxuena, itxierako prezioa. Horien aurretik irekierako prezioa jar daiteke. Erabili datak edo akzioen izenak etiketa gisa.</ChartStockOrder>
+    <ChartTitle>Grafikoaren izenburua</ChartTitle>
     <ChartType>Grafiko mota</ChartType>
     <CheckBoxAutoRotation>Biraketa Automatikoa</CheckBoxAutoRotation>
     <ClusteredBar>Barra Konposatua</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Lerro Finkoa</ConstantLine>
     <ConstantLinesEditorForm>Lerro Finkoen Editorea</ConstantLinesEditorForm>
     <DataColumns>Datuen Zutabea</DataColumns>
+    <DataLabels>Datu-etiketak</DataLabels>
+    <Decrease>Jaitsiera</Decrease>
     <Doughnut>Donuta</Doughnut>
     <Financial>Finantzarioa</Financial>
     <Flow>Fluxua</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Gurutzelarkatua</GridInterlaced>
     <GridLines>Sareta Lerroak</GridLines>
+    <GridLinesMajorHorizontal>Horizontal nagusiak</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Bertikal nagusiak</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Horizontal txikiak</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Bertikal txikiak</GridLinesMinorVertical>
     <Heatmap>Bero Mapa</Heatmap>
     <Histogram>Histograma</Histogram>
+    <Increase>Igoera</Increase>
     <LabelAlignment>Lerrokatzea:</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontala:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Bertikala:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Kontaketa Txikiena:</LabelMinorCount>
     <LabelOpenValueDataColumn>Datuen Zutabeko Irekiera Balioa:</LabelOpenValueDataColumn>
     <Labels>Etiketak</Labels>
+    <LabelsAbove>Gainean</LabelsAbove>
+    <LabelsBelow>Azpian</LabelsBelow>
     <LabelsCenter>Zentratua</LabelsCenter>
     <LabelSeriesName>Segiden Izenak:</LabelSeriesName>
     <LabelsInside>Barnekoa</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Sarea</Network>
     <NoConditions>Baldintzarik gabe</NoConditions>
     <NoFilters>Iragazkirik gabe</NoFilters>
+    <PaletteColorful>Paleta koloretsua {0}</PaletteColorful>
+    <PaletteMonochromatic>Paleta monokromatikoa {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Piktografikoa</Pictorial>
     <PictorialStacked>Pilatutako Piktografikoa</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>De&amp;lineatu</Outlining>
     <Paragraph>Paragrafoa</Paragraph>
     <PromptOnReplace>Ordeztu Aurretik galdetu</PromptOnReplace>
+    <PromptReplaceQuestion>Agerraldi hau ordeztu?</PromptReplaceQuestion>
     <Replace>&amp;Ordeztu</Replace>
     <ReplaceAll>&amp;Guztia ordeztu</ReplaceAll>
     <Replaced>Ordeztuak: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Kopia sortu</CreateCopy>
     <DefaultWidth>Zabalera lehenetsia</DefaultWidth>
     <DeleteCells>Gelaxkak ezabatu</DeleteCells>
+    <DeleteEntireRowQuestion>Orriko ilara osoa ezabatu nahi duzu?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Orriko zutabeak ezabatu</DeleteSheetColumns>
     <DeleteSheetRows>Orriko ilarak ezabatu</DeleteSheetRows>
     <HideAndUnhide>Ezkutatu eta erakutsi</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Ilarak ezkutatu</HideRows>
     <HideSheet>Orria ezkutatu</HideSheet>
     <InsertCells>Gelaxkak txertatu</InsertCells>
+    <InsertRow>Ilara txertatu</InsertRow>
     <InsertSheetColumns>Orriko zutabeak txertatu</InsertSheetColumns>
     <InsertSheetRows>Orriko ilarak txertatu</InsertSheetRows>
     <LockCell>Gelaxka blokeatu</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A-tik Z-ra</AToZ>
+    <AddSelectionToFilter>Uneko hautapena iragazkira gehitu</AddSelectionToFilter>
+    <After>Ondoren</After>
+    <AllDatesInPeriod>Aldiko data guztiak</AllDatesInPeriod>
+    <AllLevels>Maila guztiak</AllLevels>
     <AutoFill>Bete automatikoki</AutoFill>
     <AutoSum>Batuketa automatikoa</AutoSum>
+    <Before>Aurretik</Before>
+    <BeginsWith>Honela hasten da</BeginsWith>
     <ByColumns>Zutabeka</ByColumns>
     <ByRows>Ilaraka</ByRows>
     <CaseSensitive>Maiuskulak eta minuskulak bereizi</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} gelaxka aurkitu dira</CellsFound>
     <ClearAll>Guztia garbitu</ClearAll>
     <ClearCommentsAndNotes>Iruzkinak eta oharrak garbitu</ClearCommentsAndNotes>
+    <ClearFilter>Iragazkia garbitu</ClearFilter>
     <ClearFormats>Formatuak garbitu</ClearFormats>
     <ClearHyperlinks>Hiperestekak garbitu</ClearHyperlinks>
+    <ColumnDifferences>Zutabeen arteko aldeak</ColumnDifferences>
+    <ConditionalFormats>Formatu baldintzatuak</ConditionalFormats>
     <ConditionalFormattingIcon>Formatu baldintzatuaren ikonoa</ConditionalFormattingIcon>
     <Constants>Konstanteak</Constants>
+    <Contains>Hau dauka</Contains>
     <ContinueWithCurrentSelection>Jarraitu uneko hautapenarekin</ContinueWithCurrentSelection>
     <CopyLevel>Maila kopiatu</CopyLevel>
+    <CurrentArray>Uneko matrizea</CurrentArray>
+    <CurrentRegion>Uneko eremua</CurrentRegion>
+    <CustomAutoFilter>Iragazki automatiko pertsonalizatua</CustomAutoFilter>
     <CustomSort>Ordenatze pertsonalizatua</CustomSort>
     <DataValidation>Datuen balidazioa</DataValidation>
     <DateUnit>Data-unitatea</DateUnit>
     <DeleteLevel>Maila ezabatu</DeleteLevel>
+    <Dependents>Mendekoak</Dependents>
+    <DirectOnly>Zuzenekoak soilik</DirectOnly>
+    <DoesNotBeginWith>Ez da honela hasten</DoesNotBeginWith>
+    <DoesNotContain>Ez dauka hau</DoesNotContain>
+    <DoesNotEndWith>Ez da honela bukatzen</DoesNotEndWith>
+    <DoesNotEqual>Ez da honen berdina</DoesNotEqual>
     <Editing>Edizioa</Editing>
+    <EndsWith>Honela bukatzen da</EndsWith>
+    <Equals>Honen berdina da</Equals>
     <ExpandSelection>Zabaldu hautapena</ExpandSelection>
+    <FilterByColor>Kolorearen arabera iragazi</FilterByColor>
+    <FilterBySelectedCellColor>Hautatutako gelaxkaren kolorearen arabera iragazi</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Hautatutako gelaxkaren letra-kolorearen arabera iragazi</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Hautatutako gelaxkaren ikonoaren arabera iragazi</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Hautatutako gelaxkaren balioaren arabera iragazi</FilterBySelectedCellValue>
+    <FilterCannotChange>Ekintza honek orriko tarte iragazi bat aldatuko du. Osatzeko, kendu iragazki automatikoak.</FilterCannotChange>
+    <FilterNoData>Ezin da hau hautatutako tarteari aplikatu. Hautatu tarte bateko gelaxka bakar bat eta saiatu berriro.</FilterNoData>
     <FindAll>Guztiak bilatu</FindAll>
     <FindAndReplace>Bilatu eta ordeztu</FindAndReplace>
     <FindAndSelect>Bilatu eta hautatu</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Joan hona</GoTo>
     <GoToLabel>Joan hona:</GoToLabel>
     <GoToSpecial>Joan berezia</GoToSpecial>
+    <GreaterThanOrEqualTo>Hau baino handiagoa edo berdina</GreaterThanOrEqualTo>
     <Growth>Hazkundea</Growth>
     <LargestToSmallest>Handienetik txikienera</LargestToSmallest>
+    <LastCell>Azken gelaxka</LastCell>
+    <LessThanOrEqualTo>Hau baino txikiagoa edo berdina</LessThanOrEqualTo>
+    <Logicals>Balio logikoak</Logicals>
     <LookIn>Bilatu hemen:</LookIn>
     <MatchCase>Maiuskulak eta minuskulak bat etorri</MatchCase>
     <MatchEntireCell>Gelaxkaren eduki osoa bat etorri</MatchEntireCell>
     <MoreFunctions>Funtzio gehiago</MoreFunctions>
+    <MultipleSelections>Ekintza honek ez du hautapen anitzekin funtzionatzen.</MultipleSelections>
     <MyDataHasHeaders>Nire datuek goiburuak dituzte</MyDataHasHeaders>
     <NewestToOldest>Berrienetik zaharrenera</NewestToOldest>
     <NoCellFill>Gelaxka-betegarririk ez</NoCellFill>
     <NoCellIcon>Gelaxka-ikonorik ez</NoCellIcon>
+    <NoCellsFound>Ez da gelaxkarik aurkitu.</NoCellsFound>
     <NotFound>Ezin izan dugu aurkitu bilatzen ari zinena.</NotFound>
     <Notes>Oharrak</Notes>
+    <Numbers>Zenbakiak</Numbers>
     <OldestToNewest>Zaharrenetik berrienera</OldestToNewest>
     <OnBottom>Behean</OnBottom>
     <OnTop>Goian</OnTop>
+    <PasteAreaSize>Ezin duzu hau hemen itsatsi, kopiatzeko eremua eta itsasteko eremua ez direlako tamaina berekoak. Hautatu gelaxka bakar bat itsasteko eremuan, edo tamaina bereko eremu bat, eta saiatu berriro itsasten.</PasteAreaSize>
+    <Precedents>Aurrekariak</Precedents>
+    <PutSelectedCellColorOnTop>Hautatutako gelaxkaren kolorea goian jarri</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Hautatutako letra-kolorea goian jarri</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Hautatutako formatu-ikonoa goian jarri</PutSelectedFormattingIconOnTop>
     <Reapply>Berriro aplikatu</Reapply>
     <Reference>Erreferentzia:</Reference>
     <ReferenceNotValid>Erreferentzia ez da baliozkoa.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Guztia ordeztu</ReplaceAll>
     <Replacements>Eginda. {0} ordezkapen egin ditugu.</Replacements>
     <Row>Ilara</Row>
+    <RowDifferences>Ilaren arteko aldeak</RowDifferences>
+    <Same>Berdinak</Same>
     <Search>Bilatu:</Search>
+    <SelectAllSearchResults>(Bilaketaren emaitza guztiak hautatu)</SelectAllSearchResults>
     <SelectObjects>Objektuak hautatu</SelectObjects>
     <SelectionPane>Hautapen-panela</SelectionPane>
     <Series>Segida</Series>
     <SeriesIn>Segida hemen</SeriesIn>
     <Sheet>Orria</Sheet>
+    <ShowRowsWhere>Erakutsi baldintza hau betetzen duten ilarak</ShowRowsWhere>
     <SmallestToLargest>Txikienetik handienera</SmallestToLargest>
     <SortAndFilter>Ordenatu eta iragazi</SortAndFilter>
+    <SortByColor>Kolorearen arabera ordenatu</SortByColor>
     <SortLeftToRight>Ordenatu ezkerretik eskuinera</SortLeftToRight>
     <SortMergedCells>Hori egiteko, fusionatutako gelaxka guztiek tamaina berekoak izan behar dute.</SortMergedCells>
     <SortOn>Ordenatu honen arabera</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Hautapenaren ondoan datuak daude. Datu horiek hautatu ez dituzunez, ez dira ordenatuko.</SortWarningText>
     <StepValue>Urrats-balioa:</StepValue>
     <StopValue>Amaiera-balioa:</StopValue>
+    <TextFilters>Testu iragazkiak</TextFilters>
+    <Top10>Lehen 10ak</Top10>
+    <Top10AutoFilter>Lehen 10en iragazki automatikoa</Top10AutoFilter>
+    <VisibleCellsOnly>Ikusgai dauden gelaxkak soilik</VisibleCellsOnly>
     <Weekday>Laneguna</Weekday>
     <WhatDoYouWantToDo>Zer egin nahi duzu?</WhatDoYouWantToDo>
+    <WildcardSeries>Erabili * edozein karaktere-segida adierazteko</WildcardSeries>
+    <WildcardSingle>Erabili ? edozein karaktere bakar adierazteko</WildcardSingle>
     <Within>Barruan:</Within>
     <Workbook>Liburua</Workbook>
     <ZToA>Z-tik A-ra</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Funtzioa txertatu</title>
     <TooFewArguments>Funtzio honetarako argumentu gutxiegi idatzi dituzu.</TooFewArguments>
     <TooManyArguments>Funtzio honetarako argumentu gehiegi idatzi dituzu.</TooManyArguments>
+    <WrongFormula>Arazo bat dago formula honekin.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Talde guztiak uzkurtuta daude. Uzkurtua adierazpena {0} da.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Elementu berriak</NewItems>
     <NewReportDescription>Zer gertatzen den datu-hiztegiarekin txosten berri bat sortzean.</NewReportDescription>
     <NugetPackages>NuGet paketeak</NugetPackages>
+    <RecentItems>Azken elementuak</RecentItems>
+    <RecentItemsDescription>Azken aldian erabilitako txostenak, konexioak, letra-tipoak, koloreak, estekak, fitxategiak eta bilaketak</RecentItemsDescription>
     <ReportCache>Txostenen cachea</ReportCache>
     <ReportCacheDescription>Diskoan gordetako txosten-orri errendatuak.</ReportCacheDescription>
     <RequestChangesDescription>Zer aldatu den galdetzen du txosten bat hodeian gordetzen den bakoitzean.</RequestChangesDescription>
     <SamplePage>Lagin-orria. Datu-bandako Unit Price gelaxka hautatuta dago.</SamplePage>
+    <SavedSignatures>Gordetako sinadurak</SavedSignatures>
+    <SavedSignaturesDescription>Sinadura-editorean gordetako sinadurak</SavedSignaturesDescription>
     <SaveReportEvery>Txostena gordetzeko maiztasuna</SaveReportEvery>
     <ScaleMode>Eskalatze Modua</ScaleMode>
     <ScriptSecurityDescription>Modu seguruak mugatu egiten du txosteneko script batek ordenagailu honetan atzi dezakeena.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Hasiera eta elementu berriak</StartAndNewItems>
     <StartScreen>Hasierako Pantaila</StartScreen>
     <Storage>Biltegiratzea</Storage>
+    <StorageClearNote>«{0}» botoiak berehala du eragina. «{1}» botoiak ez du desegiten.</StorageClearNote>
     <StorageNote>«{0}» botoiak fitxategiak berehala kentzen ditu. «{1}» botoiak ez ditu itzultzen.</StorageNote>
     <StorageTotal>diseinatzaileak ordenagailu honetan gordeta</StorageTotal>
     <Theme>Gaia</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Gardentasuna</Transparency>
     <Width>Zabalera:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Ordezko testua</AltText>
+    <BringForward>Aurrera mugitu</BringForward>
+    <ChangePicture>Irudia aldatu</ChangePicture>
+    <DistributeHorizontally>Horizontalki banatu</DistributeHorizontally>
+    <DistributeVertically>Bertikalki banatu</DistributeVertically>
+    <DontMoveOrSize>Ez mugitu eta ez aldatu tamaina gelaxkekin batera</DontMoveOrSize>
+    <FromClipboard>Arbeletik</FromClipboard>
+    <FromFile>Fitxategi batetik</FromFile>
+    <InsertPicture>Irudia txertatu</InsertPicture>
+    <LockAspectRatio>Aspektu-erlazioa blokeatu</LockAspectRatio>
+    <MoveAndSize>Mugitu eta aldatu tamaina gelaxkekin batera</MoveAndSize>
+    <MoveButDontSize>Mugitu gelaxkekin batera, baina ez aldatu tamaina</MoveButDontSize>
+    <NotValid>Errore bat gertatu da fitxategi hau inportatzean.</NotValid>
+    <OriginalSize>Jatorrizko tamaina</OriginalSize>
+    <PicturesHint>Ordenagailuko irudiak txertatu.</PicturesHint>
+    <PlaceInCell>Gelaxkan kokatu</PlaceInCell>
+    <PlaceOverCells>Gelaxken gainean kokatu</PlaceOverCells>
+    <ResetPictureAndSize>Irudia eta tamaina berrezarri</ResetPictureAndSize>
+    <Rotate>Biratu</Rotate>
+    <RotateLeft>90° ezkerrera biratu</RotateLeft>
+    <RotateRight>90° eskuinera biratu</RotateRight>
+    <SaveAsPicture>Irudi gisa gorde</SaveAsPicture>
+    <ScaleHeight>Altueraren eskala</ScaleHeight>
+    <ScaleWidth>Zabaleraren eskala</ScaleWidth>
+    <SendBackward>Atzera mugitu</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Eremu guztiak erabiltzen ari dira</AllFieldsInUse>
     <ColumnGrandTotals>Zutabeen guztizko orokorrak</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Sakatu Ctrl+Tab testutik irteteko.</TabHint>
     <title>Testu-editorea</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Goranzkoa (A-tik Z-ra)</AscendingAZ>
+    <Caption>Izenburua</Caption>
+    <DescendingZA>Beheranzkoa (Z-tik A-ra)</DescendingZA>
+    <DisplayHeader>Goiburua erakutsi</DisplayHeader>
+    <FormulaName>Formuletan erabiltzeko izena:</FormulaName>
+    <HideNoData>Daturik gabeko elementuak ezkutatu</HideNoData>
+    <IndicateNoData>Daturik gabeko elementuak bisualki adierazi</IndicateNoData>
+    <InsertSlicer>Datu-zatitzailea txertatu</InsertSlicer>
+    <InsertSlicers>Datu-zatitzaileak txertatu</InsertSlicers>
+    <InsertSlicersHint>Hautatu taula iragazteko erabiliko diren zutabeak.</InsertSlicersHint>
+    <ItemSorting>Elementuen ordenazioa eta iragazketa</ItemSorting>
+    <MultiSelect>Hautapen anitza</MultiSelect>
+    <NameExists>Iragazki-kontrolaren izena erabiltzen ari da jada. Idatzi izen esklusibo bat.</NameExists>
+    <NameNotValid>Iragazki-kontrolaren izena ez da baliozkoa.</NameNotValid>
+    <NoDataLast>Daturik gabeko elementuak amaieran erakutsi</NoDataLast>
+    <OutOfDate>Eguneratu gabe</OutOfDate>
+    <RemoveSlicer>'{0}' kendu</RemoveSlicer>
+    <Slicer>Datu-zatitzailea</Slicer>
+    <SlicerCaption>Datu-zatitzailearen izenburua</SlicerCaption>
+    <SlicerSettings>Datu-zatitzailearen ezarpenak</SlicerSettings>
+    <SlicerStyles>Datu-zatitzailearen estiloak</SlicerStyles>
+    <SourceName>Iturriaren izena:</SourceName>
+    <StyleDark>Datu-zatitzailearen estilo iluna {0}</StyleDark>
+    <StyleLight>Datu-zatitzailearen estilo argia {0}</StyleLight>
+    <StyleOther>Datu-zatitzailearen bestelako estiloa {0}</StyleOther>
+    <UseCustomLists>Ordenatzean zerrenda pertsonalizatuak erabili</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Estiloa sartu</Add>
     <AddCollectionName>Bildumaren Izena gehitu</AddCollectionName>
@@ -2540,6 +2671,74 @@
     <SummaryRunningByPage>Orrialdea</SummaryRunningByPage>
     <SummaryRunningByReport>Txostena</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Guztizkoen lehen gelaxka</FirstTotalCell>
+    <WholeTable>Taula osoa</WholeTable>
+    <FirstRowStripe>Lehen ilara-banda</FirstRowStripe>
+    <SetAsDefault>Lehenetsi gisa ezarri</SetAsDefault>
+    <ModifyTableStyle>Taula-estiloa aldatu</ModifyTableStyle>
+    <TableElement>Taularen elementua</TableElement>
+    <SetAsDefaultStyle>Dokumentu honetako taula-estilo lehenetsi gisa ezarri</SetAsDefaultStyle>
+    <TableStyleNumber>Taula-estiloa {0}</TableStyleNumber>
+    <FirstHeaderCell>Goiburuen lehen gelaxka</FirstHeaderCell>
+    <LastTotalCell>Guztizkoen azken gelaxka</LastTotalCell>
+    <SecondColumnStripe>Bigarren zutabe-banda</SecondColumnStripe>
+    <StripeSize>Bandaren tamaina</StripeSize>
+    <FirstColumnStripe>Lehen zutabe-banda</FirstColumnStripe>
+    <ElementFormatting>Elementuaren formatua</ElementFormatting>
+    <LastHeaderCell>Goiburuen azken gelaxka</LastHeaderCell>
+    <SecondRowStripe>Bigarren ilara-banda</SecondRowStripe>
+    <NewTableStyle>Taula-estilo berria</NewTableStyle>
+    <WrongReference>Arazo bat dago formula honekin. Existitzen ez den taula edo zutabe bati egiten dio erreferentzia.</WrongReference>
+    <WhereIsData>Non daude taularako datuak?</WhereIsData>
+    <Variance>Bariantza</Variance>
+    <TotalRow>Guztizkoen ilara</TotalRow>
+    <TableRowsBelow>Taulako ilarak azpian</TableRowsBelow>
+    <TableRowsAbove>Taulako ilarak gainean</TableRowsAbove>
+    <TableRows>Taulako ilarak</TableRows>
+    <TableRow>Taulako ilara</TableRow>
+    <TableName>Taularen izena</TableName>
+    <TableHint>Sortu taula bat erlazionatutako datuak antolatzeko eta aztertzeko. Taulek erraztu egiten dute orri bateko datuak ordenatzea, iragaztea eta formateatzea.</TableHint>
+    <TableDesign>Taularen diseinua</TableDesign>
+    <TableColumnsRight>Taulako zutabeak eskuinean</TableColumnsRight>
+    <TableColumnsLeft>Taulako zutabeak ezkerrean</TableColumnsLeft>
+    <TableColumns>Taulako zutabeak</TableColumns>
+    <TableColumnData>Taulako zutabearen datuak</TableColumnData>
+    <StyleOptions>Taula-estiloaren aukerak</StyleOptions>
+    <StandardDeviation>Desbideratze estandarra</StandardDeviation>
+    <SelectNewRange>Hautatu taularako datu-tarte berria</SelectNewRange>
+    <ResizeTable>Taularen tamaina aldatu</ResizeTable>
+    <ResizeHint>Goiburuek ilara berean egon behar dute, eta taularen tarte berriak jatorrizko tartearekin gainjarri behar du.</ResizeHint>
+    <RemoveDuplicates>Bikoiztuak kendu</RemoveDuplicates>
+    <NoRoom>Ez dago behar adina toki orrian taula honetarako.</NoRoom>
+    <NoDuplicates>Ez da balio bikoizturik aurkitu.</NoDuplicates>
+    <NameNotValid>Taularen izen hau ez da baliozkoa. Izena letra batekin edo azpimarra batekin hasten da, ez du zuriunerik, ez du gelaxka-erreferentzia baten itxurarik eta ez da beste taula baten izena.</NameNotValid>
+    <MyTableHasHeaders>Nire taulak goiburuak ditu</MyTableHasHeaders>
+    <LastColumn>Azken zutabea</LastColumn>
+    <InsertTableRowsBelow>Taulako ilarak azpian txertatu</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Taulako ilarak gainean txertatu</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Taulako zutabeak eskuinean txertatu</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Taulako zutabeak ezkerrean txertatu</InsertTableColumnsLeft>
+    <HeaderRow>Goiburuen ilara</HeaderRow>
+    <FormatAsTableHint>Gelaxka-tarte bat bere estiloa duen taula bihurtu.</FormatAsTableHint>
+    <FormatAsTable>Taula gisa formateatu</FormatAsTable>
+    <FirstColumn>Lehen zutabea</FirstColumn>
+    <FilterButton>Iragazki-botoia</FilterButton>
+    <EntireTableColumn>Taulako zutabe osoa</EntireTableColumn>
+    <EntireSheetRow>Orriko ilara osoa</EntireSheetRow>
+    <DuplicatesRemoved>Aurkitu eta kendutako balio bikoiztuak: {0}. Geratzen diren balio esklusiboak: {1}. Kontuan izan kopuru horiek gelaxka hutsak, zuriuneak eta abar har ditzaketela barne.</DuplicatesRemoved>
+    <DuplicatesHint>Balio bikoiztuak ezabatzeko, hautatu bikoiztuak dituzten zutabe bat edo gehiago.</DuplicatesHint>
+    <DeleteTableRows>Taulako ilarak ezabatu</DeleteTableRows>
+    <DeleteTableColumns>Taulako zutabeak ezabatu</DeleteTableColumns>
+    <CreateTable>Taula sortu</CreateTable>
+    <ConvertToRange>Tarte bihurtu</ConvertToRange>
+    <ConvertQuestion>Taula tarte arrunt bihurtu nahi duzu?</ConvertQuestion>
+    <CannotResize>Tarte honek ez du balio, ez dagoelako lehendik dagoen taularekin lerrokatuta. Taularen goiburuek ilara berean egon behar dute, tarteak gutxienez datu-ilara bat izan behar du, eta lehendik dagoen taularekin gainjarri behar du.</CannotResize>
+    <CannotOverlap>Taula bat ezin da beste taula batekin gainjarri.</CannotOverlap>
+    <CannotMoveCells>Ezin da hau egin, orriko taula bateko gelaxkak mugituko lituzkeelako.</CannotMoveCells>
+    <BandedRows>Ilara bandadunak</BandedRows>
+    <BandedColumns>Zutabe bandadunak</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Grafikoen Morroia</ChartWizardForm>
     <CodeEditorForm>Kode Editorea</CodeEditorForm>
@@ -3318,8 +3517,25 @@
     <menuViewToolbars>Tresna Barra</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Mapa aldatu</ChangeMap>
+    <ColorEachRegion>Eskualde bakoitza koloreztatu</ColorEachRegion>
+    <GroupLegendHint>Taldeen guztizkoak</GroupLegendHint>
+    <GroupLegendShadesHint>Taldeen guztizkoak. Talde baten barruan, tonu ilunagoak balio handiagoa adierazten du.</GroupLegendShadesHint>
+    <GroupsCount>Taldeak: {0}</GroupsCount>
+    <IndividualMapsOnly>Banakako mapetarako soilik</IndividualMapsOnly>
+    <KeyValuesMatchHint>Gakoen balioek zehatz-mehatz bat etorri behar dute maparen gakoekin, adibidez {0}.</KeyValuesMatchHint>
     <LinkDataForm>Datuak lotu</LinkDataForm>
     <MapEditorForm>Mapa Editorea</MapEditorForm>
+    <MapTypeGroupDescription>Talde bereko eskualdeek kolore bera eta guztizko bera dituzte.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Eskualdeak balio txikienetik handienera doazen tonuekin koloreztatzen dira.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Eskualdeak taldekatu egiten dira, eta gero talde bakoitzaren barruan balioaren araberako tonuekin koloreztatzen dira.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Eskualde bakoitza objektu bereizi bat da, bere balioarekin.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Datu-ilara bakoitza mapako puntu bihurtzen da. Koordenatuak gradu hamartarretan adierazten dira, adibidez 55.676 eta 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Puntuak: {0}</PointsCount>
+    <RegionNames>Eskualdeen izenak</RegionNames>
+    <RegionsCount>Eskualdeak: {0}</RegionsCount>
+    <ShowValues>Balioak erakutsi</ShowValues>
+    <WithValuesCount>Balioekin: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabetoak</Alphabets>
@@ -3525,6 +3741,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <SchedulerCantRunItSelf>Planifikatzaileak ezin du bere burua exekutatu!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Zure harpidetzak barne hartzen dituenak baino garatzaile-postu gehiago erabiltzen ditu. Hobetu zure plana {0} baino lehen etenik gabe lanean jarraitzeko.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Zure harpidetzak barne hartzen dituenak baino garatzaile-postu gehiago erabiltzen ditu. Hobetu zure plana jarraitzeko. Leiho hau ixteak aplikazioa ere ixten du.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Zerbitzaria ez dago erabilgarri une honetan. Egiaztatu konexioa eta saiatu berriro geroago.</ServerIsNotAvailableNow>
     <SessionTimeOut>Saioaren denbora-muga</SessionTimeOut>
     <SnapshotAlreadyProcessed>Txostenaren argazkia prozesatuta dago jada!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Zehaztutako elementua ez da "{0}"!</SpecifiedItemIsNot>
@@ -4892,6 +5109,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <CastToColumnType>Zutabe Motara Bihurtu</CastToColumnType>
     <Categories>Kategoriak</Categories>
     <Category>Kategoria</Category>
+    <CategoryAxis>Kategorien ardatza</CategoryAxis>
     <CategoryConnections>Konexioak</CategoryConnections>
     <CellAlignment>Gelaxkaren Lerrokatzea</CellAlignment>
     <CellBackColor>Gelaxkaren Atzeko Planoaren Kolorea</CellBackColor>
@@ -4903,6 +5121,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <CellWidth>Gelaxkaren Zabalera</CellWidth>
     <Center>Erdigunea</Center>
     <CenterPoint>Erdiko Puntua</CenterPoint>
+    <ChartArea>Grafikoaren eremua</ChartArea>
     <ChartAreaBorderColor>Grafiko Eremuaren Marjinaren Kolorea</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Grafiko Eremuaren Marjinaren Lodiera</ChartAreaBorderThickness>
     <ChartAreaBrush>Grafiko Eremuaren Brotxa</ChartAreaBrush>
@@ -4942,6 +5161,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <Colors>Koloreak</Colors>
     <ColorScaleCondition>Kolore Eskalaren Baldintza</ColorScaleCondition>
     <ColorScaleType>Kolore Eskala mota</ColorScaleType>
+    <ColorScheme>Kolore-eskema</ColorScheme>
     <Column>Zutabea</Column>
     <ColumnCount>Zutabe kopurua</ColumnCount>
     <ColumnDirection>Zutabearen noranzkoa</ColumnDirection>
@@ -4995,6 +5215,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <DataColumns>Datuen Zutabea</DataColumns>
     <DataField>Datuen Eremua</DataField>
     <DataForeground>Datuen Lehen Planoa</DataForeground>
+    <DataRange>Datu-tartea</DataRange>
     <DataRelation>Datuen Zerrenda</DataRelation>
     <DataRows>Datuen Ilarak</DataRows>
     <DataSource>Datu Iturria</DataSource>
@@ -5025,6 +5246,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <Direction>Noranzkoa</Direction>
     <Disabled>Desgaitua</Disabled>
     <DisplayNameType>Bistaratze Izenaren Mota</DisplayNameType>
+    <DisplayUnit>Bistaratze-unitatea</DisplayUnit>
     <DisplayValue>Agertu beharreko Balioa</DisplayValue>
     <Distance>Distantzia</Distance>
     <DistanceBetweenTabs>Tabulazioen Arteko Tartea</DistanceBetweenTabs>
@@ -5056,6 +5278,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <EmptyBorderBrush>Marjina Hutsaren Brotxa</EmptyBorderBrush>
     <EmptyBorderWidth>Marjina Hutsaren Zabalera</EmptyBorderWidth>
     <EmptyBrush>Brotxa Hutsa</EmptyBrush>
+    <EmptyCells>Gelaxka hutsak</EmptyCells>
     <EmptyValue>Balio Hutsa</EmptyValue>
     <Enabled>Gaitua</Enabled>
     <EnableLog>Log-a gaitu</EnableLog>
@@ -5076,6 +5299,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <ExcelSheet>Excel Orria</ExcelSheet>
     <ExcelValue>Excel Balioa</ExcelValue>
     <Expand>Zabaldu</Expand>
+    <Explosion>Sektorearen bereizketa</Explosion>
     <Exponential>Esponentziala</Exponential>
     <ExportAsImage>Irudia honela esportatu:</ExportAsImage>
     <ExportSettings>Esportazio Ezarpenak</ExportSettings>
@@ -5149,6 +5373,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <Function>Funtzioa</Function>
     <Functions>Funtzioak</Functions>
     <GapAfterLastColumn>Tartea Azken Zutabearen Ondoren</GapAfterLastColumn>
+    <GapWidth>Tartearen zabalera</GapWidth>
     <GisSettings>GIS Ezarpenak</GisSettings>
     <GlobalizationStrings>Itzulpen Kateak</GlobalizationStrings>
     <GlobalizedName>Itzulitako Izena</GlobalizedName>
@@ -5156,6 +5381,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <GridColor>Saretaren Kolorea</GridColor>
     <GridColumns>Saretaren Zutabeak</GridColumns>
     <GridLineColor>Sareta Lerroaren Kolorea</GridLineColor>
+    <GridLines>Sareta-lerroak</GridLines>
     <GridLinesHor>Sareta Horizontaleko Lerroak</GridLinesHor>
     <GridLinesHorColor>Sareta Horizontaleko Lerroen Kolorea</GridLinesHorColor>
     <GridLinesHorRight>Eskuineko Sareta Horizontalaren Lerroak</GridLinesHorRight>
@@ -5199,6 +5425,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <High>Altua</High>
     <HighlightCondition>Nabarmentzeko Baldintza</HighlightCondition>
     <HighValues>Balio Altuak</HighValues>
+    <HoleSize>Zuloaren tamaina</HoleSize>
     <HorAlignment>Lerrokatze Horizontala</HorAlignment>
     <HorSpacing>Lerrokatze Horizontala</HorSpacing>
     <HotBackColor>Gaineko Atzeko Planoaren Kolorea</HotBackColor>
@@ -5264,6 +5491,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <InterlacingVert>Gurutzelarkatu Bertikala</InterlacingVert>
     <InterlacingVertBrush>Gurutzelarkatu Bertikalaren Brotxa</InterlacingVertBrush>
     <Interpolation>Interpolazioa</Interpolation>
+    <InvertIfNegative>Alderantzikatu negatiboa bada</InvertIfNegative>
     <IsReversed>Alderantzizkoa da</IsReversed>
     <Italic>Etzana</Italic>
     <Item>Elementua</Item>
@@ -5288,11 +5516,18 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <KeyMeters>Neurgailu Nagusiak</KeyMeters>
     <Keys>Giltzak</Keys>
     <Label>Etiketa</Label>
+    <LabelBackColor>Etiketaren atzeko planoaren kolorea</LabelBackColor>
+    <LabelBorderColor>Etiketaren ertzaren kolorea</LabelBorderColor>
     <LabelColor>Etiketaren Kolorea</LabelColor>
+    <LabelFont>Etiketaren letra-tipoa</LabelFont>
     <LabelForeground>Etiketaren Lehen Planoa</LabelForeground>
+    <LabelFormat>Etiketaren formatua</LabelFormat>
+    <LabelInterval>Etiketen arteko tartea</LabelInterval>
+    <LabelPosition>Etiketaren posizioa</LabelPosition>
     <LabelRotationMode>Etiketaren Biraketa Modua</LabelRotationMode>
     <Labels>Errotuluak</Labels>
     <LabelsColor>Etiketen Kolorea</LabelsColor>
+    <LabelSeparator>Etiketaren bereizlea</LabelSeparator>
     <LabelShadowForeground>Etiketaren Itzalaren Lehen Planoa</LabelShadowForeground>
     <LabelsOffset>Etiketen Desplazamendua</LabelsOffset>
     <Language>Hizkuntza</Language>
@@ -5354,6 +5589,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <Low>Baxua</Low>
     <LowValues>Balio Baxuak</LowValues>
     <MajorInterval>Tarte Nagusia</MajorInterval>
+    <MajorUnit>Unitate nagusia</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Asia</MapAsia>
     <MapCustom>Pertsonalizatua</MapCustom>
@@ -5372,6 +5608,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <MarkerAlignment>Markagailuaren Lerrokatzea</MarkerAlignment>
     <MarkerAngle>Markagailuaren Angelua</MarkerAngle>
     <MarkerBorder>Ertz Markagailua</MarkerBorder>
+    <MarkerBorderColor>Markagailuaren ertzaren kolorea</MarkerBorderColor>
     <MarkerBrush>Markagailuaren Brotxa</MarkerBrush>
     <MarkerColor>Markagailuaren Kolorea</MarkerColor>
     <MarkerSize>Markagailuaren Tamaina</MarkerSize>
@@ -5404,6 +5641,8 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <MinorInterval>Tarte Txikia</MinorInterval>
     <MinorLength>Gutxieneko Luzera</MinorLength>
     <MinorStyle>Gutxieneko Estiloa</MinorStyle>
+    <MinorTicks>Marka txikiak</MinorTicks>
+    <MinorUnit>Unitate txikia</MinorUnit>
     <MinorVisible>Ageriko Gutxienekoa</MinorVisible>
     <MinRowsInColumn>Zutabeko gutxieneko lerroak</MinRowsInColumn>
     <MinSize>Gutxieneko Tamaina</MinSize>
@@ -5470,7 +5709,9 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <Outline>Ingerada</Outline>
     <OutlineColor>Ingeradaren Kolorea</OutlineColor>
     <OutlineSize>Ingeradaren Tamaina</OutlineSize>
+    <Overlap>Gainjartzea</Overlap>
     <OverlappedColor>Gainjarritakoaren Kolorea</OverlappedColor>
+    <Overlay>Grafikoari gainjarri</Overlay>
     <Padding>Barne-tartea</Padding>
     <PageHeight>Orrialdearen Altuera</PageHeight>
     <PageNumbers>Orrialde Zenbakiak</PageNumbers>
@@ -5497,12 +5738,16 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <PathData>Datuen Bidea</PathData>
     <PathSchema>Eskemaren Bidea</PathSchema>
     <Pattern>Eredua</Pattern>
+    <PatternColor>Ereduaren kolorea</PatternColor>
     <PDFPreview>PDF Aurrebista</PDFPreview>
     <PixelSnapping>Pixeletara doitzea</PixelSnapping>
     <Placeholder>Leku-marka</Placeholder>
     <Placement>Kokagunea</Placement>
     <PlaceOnToolbox>Tresna-kutxan jarri</PlaceOnToolbox>
     <Platform>Plataforma</Platform>
+    <PlotArea>Trazatze-eremua</PlotArea>
+    <PlotVisibleOnly>Ikusgai dauden gelaxkak soilik trazatu</PlotVisibleOnly>
+    <Point>Puntua</Point>
     <PointAtCenter>Erdiko Puntua</PointAtCenter>
     <Position>Posizioa</Position>
     <Positive>Positiboa</Positive>
@@ -5614,6 +5859,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <ScriptTimeout>Script-aren Denbora-muga</ScriptTimeout>
     <ScrollTime>Korritze Denbora</ScrollTime>
     <Second>Bigarrena</Second>
+    <SecondaryAxis>Bigarren mailako ardatza</SecondaryAxis>
     <Seconds>Segundoak</Seconds>
     <SegmentCount>Segmentu Kopurua</SegmentCount>
     <SegmentIndex>Segmentuaren Indizea</SegmentIndex>
@@ -5669,6 +5915,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <ShowBehind>Atzean erakutsi</ShowBehind>
     <ShowBlanks>Hutsak Erakutsi</ShowBlanks>
     <ShowBubble>Burbuila Erakutsi</ShowBubble>
+    <ShowCategory>Kategoria erakutsi</ShowCategory>
     <ShowDialog>Elkarrizketa erakutsi</ShowDialog>
     <ShowEdgeValues>Elkarrizketa erakutsi</ShowEdgeValues>
     <ShowHyperlink>Hiperesteka Erakutsi</ShowHyperlink>
@@ -5693,6 +5940,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <ShowScrollBar>Desplazamendu Barra erakutsi</ShowScrollBar>
     <ShowSelectAll>Guztiak Hautatu Erakutsi</ShowSelectAll>
     <ShowSeriesLabels>Segiden Etiketak erakutsi</ShowSeriesLabels>
+    <ShowSeriesName>Segidaren izena erakutsi</ShowSeriesName>
     <ShowShadow>Itzaldura erakutsi</ShowShadow>
     <ShowTotal>Guztizkoa erakutsi</ShowTotal>
     <ShowTotalSummary>Laburpen Osoa Erakutsi</ShowTotalSummary>
@@ -5863,8 +6111,11 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <TransparentColor>Kolore Gardena</TransparentColor>
     <TrendLine>Joeren Lerroa</TrendLine>
     <TrendLineColor>Joera Lerroaren Kolorea</TrendLineColor>
+    <TrendLineName>Joera-lerroaren izena</TrendLineName>
     <TrendLines>Joera Lerroak</TrendLines>
     <TrendLineShowShadow>Joera Lerroaren Itzala Erakutsi</TrendLineShowShadow>
+    <TrendLineStyle>Joera-lerroaren estiloa</TrendLineStyle>
+    <TrendLineWidth>Joera-lerroaren zabalera</TrendLineWidth>
     <TrimExcessData>Soberako Datuak Moztu</TrimExcessData>
     <Trimming>Mozketak</Trimming>
     <Type>Letra tipoa</Type>
@@ -5894,6 +6145,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <UseValuesFromTheSpecifiedRange>Zehaztutako Tarteko Balioak Erabili</UseValuesFromTheSpecifiedRange>
     <Validation>Balidazioa</Validation>
     <Value>Balioa</Value>
+    <ValueAxis>Balioen ardatza</ValueAxis>
     <ValueClose>Itxierako Balioa</ValueClose>
     <ValueDataColumn>Datu Zutabearen Balioa</ValueDataColumn>
     <ValueDataColumnClose>Zutabearen Itxierako Balioa</ValueDataColumnClose>
@@ -6448,6 +6700,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <CheckQuery>Kontsulta egiaztatu</CheckQuery>
     <CheckWithStimulAI>Stimul AI-rekin egiaztatu</CheckWithStimulAI>
     <ClickToPreview>Egin klik aurrebista ikusteko</ClickToPreview>
+    <Connecting>Konektatzen...</Connecting>
     <ConnectionStringExampleWithAI>Konexio kate adibidea Stimul AI-rekin</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Konexio katearen proba</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Deskribatu zeregin bat edo egin galdera bat</DescribeTaskOrAskQuestion>
@@ -6455,12 +6708,18 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <FixWithAI>Stimul AI-rekin konpondu</FixWithAI>
     <GenerateNewQuery>Kontsulta berria sortu</GenerateNewQuery>
     <HidePreview>Ezkutatu aurrebista</HidePreview>
+    <Listening>Entzuten...</Listening>
+    <MicrophoneNotAvailable>Mikrofonoa ez dago erabilgarri.</MicrophoneNotAvailable>
     <OpenInDesigner>Diseinatzailean ireki</OpenInDesigner>
     <OptimizeQuery>Kontsulta optimizatu</OptimizeQuery>
     <QueryWithStimulAI>Kontsulta Stimul AI-rekin</QueryWithStimulAI>
+    <SpeechNotRecognized>Ez da hizketa ezagutu.</SpeechNotRecognized>
+    <StopVoiceInput>Ahots bidezko sarrera gelditu</StopVoiceInput>
+    <Transcribing>Transkribatzen...</Transcribing>
     <Translate>Stimul AI erabiliz itzuli</Translate>
     <Try>Stimul AI-rekin probatu</Try>
     <TryConvertScriptToBlockly>Saiatu aurreko {0} scripta {1} script bihurtzen.</TryConvertScriptToBlockly>
+    <VoiceInput>Ahots bidezko sarrera</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Uneko zutabearen zenbakia (1ean hasten da).</Column>
@@ -6634,6 +6893,7 @@ Mezu elektronikoa "{0}" helbidera bidali da. Zure erregistroa berresteko esteka 
     <BlankForm>Inprimakia Zurian</BlankForm>
     <BlankReport>Txostena Zurian</BlankReport>
     <BlankScreen>Pantaila Zurian</BlankScreen>
+    <BlankSpreadsheet>Kalkulu-orri hutsa</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Aurrekoa</ButtonBack>
     <ButtonCancel>Ezeztatu</ButtonCancel>
     <ButtonFinish>&amp;Bukatu</ButtonFinish>

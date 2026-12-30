@@ -253,6 +253,8 @@
     <Area>영역</Area>
     <Axes>축</Axes>
     <AxisReverse>역</AxisReverse>
+    <AxisTitle>축 제목</AxisTitle>
+    <AxisTitles>축 제목</AxisTitles>
     <AxisX>축 X</AxisX>
     <AxisY>축 Y</AxisY>
     <Bar>막대</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>조건</ChartConditionsCollectionForm>
     <ChartEditorForm>차트 편집기</ChartEditorForm>
     <ChartFiltersCollectionForm>필터</ChartFiltersCollectionForm>
+    <ChartNoData>차트에 사용할 데이터가 있는 셀을 선택하십시오.</ChartNoData>
+    <ChartStockOrder>주가 차트를 만들려면 데이터를 고가, 저가, 종가 순서로 배치하십시오. 그 앞에 시가를 둘 수 있습니다. 라벨로는 날짜나 종목 이름을 사용하십시오.</ChartStockOrder>
+    <ChartTitle>차트 제목</ChartTitle>
     <ChartType>차트 종류</ChartType>
     <CheckBoxAutoRotation>자동 회전</CheckBoxAutoRotation>
     <ClusteredBar>클러스터 된 막대</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>상수 선</ConstantLine>
     <ConstantLinesEditorForm>상수 선 편집기</ConstantLinesEditorForm>
     <DataColumns>데이터 열</DataColumns>
+    <DataLabels>데이터 라벨</DataLabels>
+    <Decrease>감소</Decrease>
     <Doughnut>도넛</Doughnut>
     <Financial>금융</Financial>
     <Flow>흐름</Flow>
@@ -285,8 +292,13 @@
     <Gantt>간트</Gantt>
     <GridInterlaced>인터레이스</GridInterlaced>
     <GridLines>눈금 선</GridLines>
+    <GridLinesMajorHorizontal>주 가로 눈금선</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>주 세로 눈금선</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>보조 가로 눈금선</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>보조 세로 눈금선</GridLinesMinorVertical>
     <Heatmap>히트맵</Heatmap>
     <Histogram>히스토그램</Histogram>
+    <Increase>증가</Increase>
     <LabelAlignment>정렬 :</LabelAlignment>
     <LabelAlignmentHorizontal>가로 :</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>수직 :</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>마이너 카운트 :</LabelMinorCount>
     <LabelOpenValueDataColumn>오픈 밸류 데이터 열 :</LabelOpenValueDataColumn>
     <Labels>라벨</Labels>
+    <LabelsAbove>위쪽</LabelsAbove>
+    <LabelsBelow>아래쪽</LabelsBelow>
     <LabelsCenter>센터</LabelsCenter>
     <LabelSeriesName>시리즈 :</LabelSeriesName>
     <LabelsInside>내부</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>네트워크</Network>
     <NoConditions>조건없음</NoConditions>
     <NoFilters>필터 없음</NoFilters>
+    <PaletteColorful>다양한 색상표 {0}</PaletteColorful>
+    <PaletteMonochromatic>단색 색상표 {0}</PaletteMonochromatic>
     <Pareto>파레토</Pareto>
     <Pictorial>그림 맵</Pictorial>
     <PictorialStacked>그림으로 쌓기</PictorialStacked>
@@ -1079,6 +1095,7 @@
     <Outlining>개요(&amp;l)</Outlining>
     <Paragraph>단락</Paragraph>
     <PromptOnReplace>대체 프롬프트</PromptOnReplace>
+    <PromptReplaceQuestion>이 항목을 바꾸시겠습니까?</PromptReplaceQuestion>
     <Replace>대체(&amp;R)</Replace>
     <ReplaceAll>모두 바꾸기</ReplaceAll>
     <Replaced>바뀜: {0}</Replaced>
@@ -1456,6 +1473,7 @@
     <CreateCopy>복사본 만들기</CreateCopy>
     <DefaultWidth>기본 너비</DefaultWidth>
     <DeleteCells>셀 삭제</DeleteCells>
+    <DeleteEntireRowQuestion>시트 행 전체를 삭제하시겠습니까?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>시트 열 삭제</DeleteSheetColumns>
     <DeleteSheetRows>시트 행 삭제</DeleteSheetRows>
     <HideAndUnhide>숨기기 및 숨기기 취소</HideAndUnhide>
@@ -1463,6 +1481,7 @@
     <HideRows>행 숨기기</HideRows>
     <HideSheet>시트 숨기기</HideSheet>
     <InsertCells>셀 삽입</InsertCells>
+    <InsertRow>행 삽입</InsertRow>
     <InsertSheetColumns>시트 열 삽입</InsertSheetColumns>
     <InsertSheetRows>시트 행 삽입</InsertSheetRows>
     <LockCell>셀 잠금</LockCell>
@@ -1969,8 +1988,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A에서 Z</AToZ>
+    <AddSelectionToFilter>필터에 현재 선택 내용 추가</AddSelectionToFilter>
+    <After>이후</After>
+    <AllDatesInPeriod>해당 기간의 모든 날짜</AllDatesInPeriod>
+    <AllLevels>모든 수준</AllLevels>
     <AutoFill>자동 채우기</AutoFill>
     <AutoSum>자동 합계</AutoSum>
+    <Before>이전</Before>
+    <BeginsWith>시작 문자</BeginsWith>
     <ByColumns>열 방향</ByColumns>
     <ByRows>행 방향</ByRows>
     <CaseSensitive>대/소문자 구분</CaseSensitive>
@@ -1979,18 +2004,40 @@
     <CellsFound>{0}개 셀을 찾았습니다</CellsFound>
     <ClearAll>모두 지우기</ClearAll>
     <ClearCommentsAndNotes>메모 및 노트 지우기</ClearCommentsAndNotes>
+    <ClearFilter>필터 지우기</ClearFilter>
     <ClearFormats>서식 지우기</ClearFormats>
     <ClearHyperlinks>하이퍼링크 지우기</ClearHyperlinks>
+    <ColumnDifferences>동일 열에서 값이 다른 셀</ColumnDifferences>
+    <ConditionalFormats>조건부 서식</ConditionalFormats>
     <ConditionalFormattingIcon>조건부 서식 아이콘</ConditionalFormattingIcon>
     <Constants>상수</Constants>
+    <Contains>포함</Contains>
     <ContinueWithCurrentSelection>현재 선택 영역으로 정렬</ContinueWithCurrentSelection>
     <CopyLevel>기준 복사</CopyLevel>
+    <CurrentArray>현재 배열</CurrentArray>
+    <CurrentRegion>현재 셀이 있는 영역</CurrentRegion>
+    <CustomAutoFilter>사용자 지정 자동 필터</CustomAutoFilter>
     <CustomSort>사용자 지정 정렬</CustomSort>
     <DataValidation>데이터 유효성 검사</DataValidation>
     <DateUnit>날짜 단위</DateUnit>
     <DeleteLevel>기준 삭제</DeleteLevel>
+    <Dependents>참조하는 셀</Dependents>
+    <DirectOnly>직접 참조만</DirectOnly>
+    <DoesNotBeginWith>제외할 시작 문자</DoesNotBeginWith>
+    <DoesNotContain>포함하지 않음</DoesNotContain>
+    <DoesNotEndWith>제외할 끝 문자</DoesNotEndWith>
+    <DoesNotEqual>같지 않음</DoesNotEqual>
     <Editing>편집</Editing>
+    <EndsWith>끝 문자</EndsWith>
+    <Equals>같음</Equals>
     <ExpandSelection>선택 영역 확장</ExpandSelection>
+    <FilterByColor>색 기준 필터</FilterByColor>
+    <FilterBySelectedCellColor>선택한 셀 색으로 필터링</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>선택한 셀 글꼴 색으로 필터링</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>선택한 셀 아이콘으로 필터링</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>선택한 셀 값으로 필터링</FilterBySelectedCellValue>
+    <FilterCannotChange>이 작업을 수행하면 워크시트의 필터링된 범위가 변경됩니다. 작업을 완료하려면 자동 필터를 제거하십시오.</FilterCannotChange>
+    <FilterNoData>선택한 범위에 이 작업을 적용할 수 없습니다. 범위 안에서 셀 하나를 선택한 후 다시 시도하십시오.</FilterNoData>
     <FindAll>모두 찾기</FindAll>
     <FindAndReplace>찾기 및 바꾸기</FindAndReplace>
     <FindAndSelect>찾기 및 선택</FindAndSelect>
@@ -1998,21 +2045,33 @@
     <GoTo>이동</GoTo>
     <GoToLabel>이동:</GoToLabel>
     <GoToSpecial>이동 옵션</GoToSpecial>
+    <GreaterThanOrEqualTo>크거나 같음</GreaterThanOrEqualTo>
     <Growth>급수</Growth>
     <LargestToSmallest>큰 값에서 작은 값 순</LargestToSmallest>
+    <LastCell>마지막 셀</LastCell>
+    <LessThanOrEqualTo>작거나 같음</LessThanOrEqualTo>
+    <Logicals>논리값</Logicals>
     <LookIn>찾는 위치:</LookIn>
     <MatchCase>대/소문자 구분</MatchCase>
     <MatchEntireCell>전체 셀 내용 일치</MatchEntireCell>
     <MoreFunctions>함수 추가</MoreFunctions>
+    <MultipleSelections>여러 선택 영역에는 이 작업을 수행할 수 없습니다.</MultipleSelections>
     <MyDataHasHeaders>내 데이터에 머리글 표시</MyDataHasHeaders>
     <NewestToOldest>날짜/시간 내림차순</NewestToOldest>
     <NoCellFill>셀 채우기 없음</NoCellFill>
     <NoCellIcon>셀 아이콘 없음</NoCellIcon>
+    <NoCellsFound>해당하는 셀이 없습니다.</NoCellsFound>
     <NotFound>찾는 항목이 없습니다.</NotFound>
     <Notes>노트</Notes>
+    <Numbers>숫자</Numbers>
     <OldestToNewest>날짜/시간 오름차순</OldestToNewest>
     <OnBottom>아래쪽</OnBottom>
     <OnTop>위쪽</OnTop>
+    <PasteAreaSize>복사 영역과 붙여넣기 영역의 크기가 달라 여기에 붙여넣을 수 없습니다. 붙여넣기 영역에서 셀을 하나만 선택하거나 크기가 같은 영역을 선택한 후 다시 붙여넣으십시오.</PasteAreaSize>
+    <Precedents>참조되는 셀</Precedents>
+    <PutSelectedCellColorOnTop>선택한 셀 색을 맨 위에 넣기</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>선택한 글꼴 색을 맨 위에 넣기</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>선택한 서식 아이콘을 맨 위에 넣기</PutSelectedFormattingIconOnTop>
     <Reapply>다시 적용</Reapply>
     <Reference>참조:</Reference>
     <ReferenceNotValid>참조가 잘못되었습니다.</ReferenceNotValid>
@@ -2020,14 +2079,19 @@
     <ReplaceAll>모두 바꾸기</ReplaceAll>
     <Replacements>모두 완료되었습니다. {0}개 항목을 바꾸었습니다.</Replacements>
     <Row>행</Row>
+    <RowDifferences>동일 행에서 값이 다른 셀</RowDifferences>
+    <Same>동일한 항목</Same>
     <Search>검색:</Search>
+    <SelectAllSearchResults>(모든 검색 결과 선택)</SelectAllSearchResults>
     <SelectObjects>개체 선택</SelectObjects>
     <SelectionPane>선택 창</SelectionPane>
     <Series>연속 데이터</Series>
     <SeriesIn>방향</SeriesIn>
     <Sheet>시트</Sheet>
+    <ShowRowsWhere>표시할 행의 조건</ShowRowsWhere>
     <SmallestToLargest>작은 값에서 큰 값 순</SmallestToLargest>
     <SortAndFilter>정렬 및 필터</SortAndFilter>
+    <SortByColor>색 기준 정렬</SortByColor>
     <SortLeftToRight>왼쪽에서 오른쪽</SortLeftToRight>
     <SortMergedCells>이 작업을 수행하려면 병합된 셀의 크기가 모두 같아야 합니다.</SortMergedCells>
     <SortOn>정렬 기준</SortOn>
@@ -2037,8 +2101,14 @@
     <SortWarningText>선택 영역 옆에 데이터가 있습니다. 이 데이터는 선택하지 않았으므로 정렬되지 않습니다.</SortWarningText>
     <StepValue>단계 값:</StepValue>
     <StopValue>종료 값:</StopValue>
+    <TextFilters>텍스트 필터</TextFilters>
+    <Top10>상위 10</Top10>
+    <Top10AutoFilter>상위 10 자동 필터</Top10AutoFilter>
+    <VisibleCellsOnly>화면에 보이는 셀만</VisibleCellsOnly>
     <Weekday>평일</Weekday>
     <WhatDoYouWantToDo>어떤 작업을 하시겠습니까?</WhatDoYouWantToDo>
+    <WildcardSeries>* 기호로 여러 문자를 나타낼 수 있습니다</WildcardSeries>
+    <WildcardSingle>? 기호로 한 문자를 나타낼 수 있습니다</WildcardSingle>
     <Within>범위:</Within>
     <Workbook>통합 문서</Workbook>
     <ZToA>Z에서 A</ZToA>
@@ -2191,6 +2261,7 @@
     <title>함수 삽입</title>
     <TooFewArguments>이 함수에 대해 너무 적은 인수를 입력했습니다.</TooFewArguments>
     <TooManyArguments>이 함수에 대해 너무 많은 인수를 입력했습니다.</TooManyArguments>
+    <WrongFormula>이 수식에 문제가 있습니다.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>모든 그룹이 접혀 있습니다. '접힌' 식은 {0}입니다.</CollapsedGroupHint>
@@ -2325,10 +2396,14 @@
     <NewItems>새 항목</NewItems>
     <NewReportDescription>새 보고서를 만들 때 데이터 사전이 처리되는 방식입니다.</NewReportDescription>
     <NugetPackages>NuGet 패키지</NugetPackages>
+    <RecentItems>최근 항목</RecentItems>
+    <RecentItemsDescription>최근에 사용한 보고서, 연결, 글꼴, 색, 링크, 파일 및 검색</RecentItemsDescription>
     <ReportCache>보고서 캐시</ReportCache>
     <ReportCacheDescription>디스크에 저장된 렌더링된 보고서 페이지.</ReportCacheDescription>
     <RequestChangesDescription>보고서를 클라우드에 저장할 때마다 변경 내용을 묻습니다.</RequestChangesDescription>
     <SamplePage>샘플 페이지입니다. 데이터 밴드의 Unit Price 셀이 선택되어 있습니다.</SamplePage>
+    <SavedSignatures>저장된 서명</SavedSignatures>
+    <SavedSignaturesDescription>서명 편집기에서 저장한 서명</SavedSignaturesDescription>
     <SaveReportEvery>보고서를 매번 저장 :</SaveReportEvery>
     <ScaleMode>스케일 모드</ScaleMode>
     <ScriptSecurityDescription>안전 모드는 보고서의 스크립트가 이 컴퓨터에서 접근할 수 있는 범위를 제한합니다.</ScriptSecurityDescription>
@@ -2350,6 +2425,7 @@
     <StartAndNewItems>시작 및 새 항목</StartAndNewItems>
     <StartScreen>시작 화면</StartScreen>
     <Storage>저장소</Storage>
+    <StorageClearNote>"{0}"은(는) 즉시 적용됩니다. "{1}"(으)로는 되돌릴 수 없습니다.</StorageClearNote>
     <StorageNote>"{0}"은(는) 파일을 즉시 제거합니다. "{1}"은(는) 파일을 되돌리지 않습니다.</StorageNote>
     <StorageTotal>디자이너가 이 컴퓨터에 보관</StorageTotal>
     <Theme>테마</Theme>
@@ -2418,6 +2494,33 @@
     <Transparency>투명도</Transparency>
     <Width>폭 :</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>대체 텍스트</AltText>
+    <BringForward>앞으로 가져오기</BringForward>
+    <ChangePicture>그림 바꾸기</ChangePicture>
+    <DistributeHorizontally>가로 간격을 동일하게</DistributeHorizontally>
+    <DistributeVertically>세로 간격을 동일하게</DistributeVertically>
+    <DontMoveOrSize>셀에 따라 위치와 크기가 변하지 않음</DontMoveOrSize>
+    <FromClipboard>클립보드에서</FromClipboard>
+    <FromFile>파일에서</FromFile>
+    <InsertPicture>그림 삽입</InsertPicture>
+    <LockAspectRatio>가로 세로 비율 고정</LockAspectRatio>
+    <MoveAndSize>셀에 따라 위치와 크기가 변함</MoveAndSize>
+    <MoveButDontSize>셀에 따라 위치만 변하고 크기는 변하지 않음</MoveButDontSize>
+    <NotValid>이 파일을 가져오는 동안 오류가 발생했습니다.</NotValid>
+    <OriginalSize>원래 크기</OriginalSize>
+    <PicturesHint>컴퓨터에 있는 그림을 삽입합니다.</PicturesHint>
+    <PlaceInCell>셀에 배치</PlaceInCell>
+    <PlaceOverCells>셀 위에 배치</PlaceOverCells>
+    <ResetPictureAndSize>그림 및 크기 재설정</ResetPictureAndSize>
+    <Rotate>회전</Rotate>
+    <RotateLeft>왼쪽으로 90° 회전</RotateLeft>
+    <RotateRight>오른쪽으로 90° 회전</RotateRight>
+    <SaveAsPicture>그림으로 저장</SaveAsPicture>
+    <ScaleHeight>높이 배율</ScaleHeight>
+    <ScaleWidth>너비 배율</ScaleWidth>
+    <SendBackward>뒤로 보내기</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>모든 필드를 사용 중입니다</AllFieldsInUse>
     <ColumnGrandTotals>열 총합계</ColumnGrandTotals>
@@ -2495,6 +2598,34 @@
     <TabHint>텍스트에서 나가려면 Ctrl+Tab을 누르세요.</TabHint>
     <title>서식있는 텍스트 편집기</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>오름차순(A에서 Z)</AscendingAZ>
+    <Caption>캡션</Caption>
+    <DescendingZA>내림차순(Z에서 A)</DescendingZA>
+    <DisplayHeader>머리글 표시</DisplayHeader>
+    <FormulaName>수식에 사용할 이름:</FormulaName>
+    <HideNoData>데이터가 없는 항목 숨기기</HideNoData>
+    <IndicateNoData>데이터가 없는 항목을 시각적으로 표시</IndicateNoData>
+    <InsertSlicer>슬라이서 삽입</InsertSlicer>
+    <InsertSlicers>슬라이서 삽입</InsertSlicers>
+    <InsertSlicersHint>표를 필터링할 기준 열을 선택하십시오.</InsertSlicersHint>
+    <ItemSorting>항목 정렬 및 필터링</ItemSorting>
+    <MultiSelect>다중 선택</MultiSelect>
+    <NameExists>이미 사용 중인 필터 컨트롤 이름입니다. 고유한 이름을 입력하십시오.</NameExists>
+    <NameNotValid>필터 컨트롤 이름이 잘못되었습니다.</NameNotValid>
+    <NoDataLast>데이터가 없는 항목을 마지막에 표시</NoDataLast>
+    <OutOfDate>최신 상태가 아님</OutOfDate>
+    <RemoveSlicer>"{0}" 제거</RemoveSlicer>
+    <Slicer>슬라이서</Slicer>
+    <SlicerCaption>슬라이서 캡션</SlicerCaption>
+    <SlicerSettings>슬라이서 설정</SlicerSettings>
+    <SlicerStyles>슬라이서 스타일</SlicerStyles>
+    <SourceName>원본 이름:</SourceName>
+    <StyleDark>슬라이서 스타일 어둡게 {0}</StyleDark>
+    <StyleLight>슬라이서 스타일 밝게 {0}</StyleLight>
+    <StyleOther>슬라이서 스타일 기타 {0}</StyleOther>
+    <UseCustomLists>정렬할 때 사용자 지정 목록 사용</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>스타일을 추가</Add>
     <AddCollectionName>컬렉션 이름을 추가</AddCollectionName>
@@ -2540,6 +2671,74 @@
     <SummaryRunningByPage>페이지</SummaryRunningByPage>
     <SummaryRunningByReport>보고</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>첫 번째 요약 셀</FirstTotalCell>
+    <WholeTable>전체 표</WholeTable>
+    <FirstRowStripe>첫 번째 행 줄무늬</FirstRowStripe>
+    <SetAsDefault>기본값으로 설정</SetAsDefault>
+    <ModifyTableStyle>표 스타일 수정</ModifyTableStyle>
+    <TableElement>표 요소</TableElement>
+    <SetAsDefaultStyle>이 문서의 기본 표 스타일로 설정</SetAsDefaultStyle>
+    <TableStyleNumber>표 스타일 {0}</TableStyleNumber>
+    <FirstHeaderCell>첫 번째 머리글 셀</FirstHeaderCell>
+    <LastTotalCell>마지막 요약 셀</LastTotalCell>
+    <SecondColumnStripe>두 번째 열 줄무늬</SecondColumnStripe>
+    <StripeSize>줄무늬 크기</StripeSize>
+    <FirstColumnStripe>첫 번째 열 줄무늬</FirstColumnStripe>
+    <ElementFormatting>요소 서식</ElementFormatting>
+    <LastHeaderCell>마지막 머리글 셀</LastHeaderCell>
+    <SecondRowStripe>두 번째 행 줄무늬</SecondRowStripe>
+    <NewTableStyle>새 표 스타일</NewTableStyle>
+    <WrongReference>이 수식에 문제가 있습니다. 존재하지 않는 표나 열을 참조하고 있습니다.</WrongReference>
+    <WhereIsData>표에 사용할 데이터를 지정하십시오</WhereIsData>
+    <Variance>표본 분산</Variance>
+    <TotalRow>요약 행</TotalRow>
+    <TableRowsBelow>아래쪽 표 행</TableRowsBelow>
+    <TableRowsAbove>위쪽 표 행</TableRowsAbove>
+    <TableRows>표 행</TableRows>
+    <TableRow>표 행</TableRow>
+    <TableName>표 이름</TableName>
+    <TableHint>관련 데이터를 구성하고 분석할 수 있는 표를 만듭니다. 표를 사용하면 시트에서 데이터를 쉽게 정렬하고 필터링하며 서식을 지정할 수 있습니다.</TableHint>
+    <TableDesign>표 디자인</TableDesign>
+    <TableColumnsRight>오른쪽 표 열</TableColumnsRight>
+    <TableColumnsLeft>왼쪽 표 열</TableColumnsLeft>
+    <TableColumns>표 열</TableColumns>
+    <TableColumnData>표 열 데이터</TableColumnData>
+    <StyleOptions>표 스타일 옵션</StyleOptions>
+    <StandardDeviation>표본 표준 편차</StandardDeviation>
+    <SelectNewRange>표의 새 데이터 범위를 선택하십시오</SelectNewRange>
+    <ResizeTable>표 크기 조정</ResizeTable>
+    <ResizeHint>머리글은 같은 행에 있어야 하며, 조정된 표 범위는 원래 표 범위와 겹쳐야 합니다.</ResizeHint>
+    <RemoveDuplicates>중복된 항목 제거</RemoveDuplicates>
+    <NoRoom>시트에 이 표를 넣을 공간이 부족합니다.</NoRoom>
+    <NoDuplicates>중복된 값이 없습니다.</NoDuplicates>
+    <NameNotValid>이 표 이름은 사용할 수 없습니다. 이름은 문자나 밑줄로 시작해야 하고, 공백을 포함하거나 셀 참조와 비슷하거나 다른 표의 이름과 같으면 안 됩니다.</NameNotValid>
+    <MyTableHasHeaders>표에 머리글 포함</MyTableHasHeaders>
+    <LastColumn>마지막 열</LastColumn>
+    <InsertTableRowsBelow>아래쪽에 표 행 삽입</InsertTableRowsBelow>
+    <InsertTableRowsAbove>위쪽에 표 행 삽입</InsertTableRowsAbove>
+    <InsertTableColumnsRight>오른쪽에 표 열 삽입</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>왼쪽에 표 열 삽입</InsertTableColumnsLeft>
+    <HeaderRow>머리글 행</HeaderRow>
+    <FormatAsTableHint>셀 범위를 고유한 스타일이 있는 표로 변환합니다.</FormatAsTableHint>
+    <FormatAsTable>표 서식</FormatAsTable>
+    <FirstColumn>첫 번째 열</FirstColumn>
+    <FilterButton>필터 단추</FilterButton>
+    <EntireTableColumn>전체 표 열</EntireTableColumn>
+    <EntireSheetRow>전체 시트 행</EntireSheetRow>
+    <DuplicatesRemoved>중복된 값 {0}개를 찾아 제거했습니다. 고유한 값은 {1}개가 남아 있습니다. 이 개수에는 빈 셀, 공백 등이 포함될 수 있습니다.</DuplicatesRemoved>
+    <DuplicatesHint>중복된 값을 삭제하려면 중복된 값이 있는 열을 하나 이상 선택하십시오.</DuplicatesHint>
+    <DeleteTableRows>표 행 삭제</DeleteTableRows>
+    <DeleteTableColumns>표 열 삭제</DeleteTableColumns>
+    <CreateTable>표 만들기</CreateTable>
+    <ConvertToRange>범위로 변환</ConvertToRange>
+    <ConvertQuestion>표를 일반 범위로 변환하시겠습니까?</ConvertQuestion>
+    <CannotResize>이 범위는 기존 표와 맞지 않으므로 사용할 수 없습니다. 표의 머리글은 같은 행에 있어야 하고 데이터가 한 행 이상 있어야 하며, 새 범위는 기존 표와 겹쳐야 합니다.</CannotResize>
+    <CannotOverlap>표는 다른 표와 겹칠 수 없습니다.</CannotOverlap>
+    <CannotMoveCells>워크시트의 표에 있는 셀이 이동되므로 이 작업을 수행할 수 없습니다.</CannotMoveCells>
+    <BandedRows>줄무늬 행</BandedRows>
+    <BandedColumns>줄무늬 열</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>차트 마법사</ChartWizardForm>
     <CodeEditorForm>코드 편집기</CodeEditorForm>
@@ -3318,8 +3517,25 @@
     <menuViewToolbars>툴바</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>지도 변경</ChangeMap>
+    <ColorEachRegion>지역마다 다른 색 사용</ColorEachRegion>
+    <GroupLegendHint>그룹 합계</GroupLegendHint>
+    <GroupLegendShadesHint>그룹 합계입니다. 그룹 안에서 색이 진할수록 값이 큽니다.</GroupLegendShadesHint>
+    <GroupsCount>그룹 {0}개</GroupsCount>
+    <IndividualMapsOnly>"개인" 유형의 지도에만 사용 가능</IndividualMapsOnly>
+    <KeyValuesMatchHint>키 값은 지도의 키와 정확히 일치해야 합니다(예: {0}).</KeyValuesMatchHint>
     <LinkDataForm>링크 데이터</LinkDataForm>
     <MapEditorForm>맵 에디터</MapEditorForm>
+    <MapTypeGroupDescription>같은 그룹의 지역은 하나의 색과 합계를 공유합니다.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>가장 낮은 값부터 가장 높은 값까지 지역을 색의 농도로 구분합니다.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>지역을 그룹으로 나눈 다음 각 그룹 안에서 값에 따라 색의 농도로 구분합니다.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>각 지역은 고유한 값을 가진 별도의 개체입니다.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>각 데이터 행은 지도의 포인트 하나가 됩니다. 좌표는 십진수 도 단위입니다(예: 55.676, 12.568).</OnlineCoordinatesHint>
+    <PointsCount>포인트 {0}개</PointsCount>
+    <RegionNames>지역 이름</RegionNames>
+    <RegionsCount>지역 {0}개</RegionsCount>
+    <ShowValues>값 표시</ShowValues>
+    <WithValuesCount>값 있는 지역 {0}개</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>알파벳</Alphabets>
@@ -3528,6 +3744,7 @@
     <SchedulerCantRunItSelf>스케줄러는 실행할 수 없습니다!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>구독에 포함된 것보다 많은 개발자 시트가 사용되고 있습니다. 중단 없이 계속 작업하려면 {0} 전에 플랜을 업그레이드하세요.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>구독에 포함된 것보다 많은 개발자 시트가 사용되고 있습니다. 계속하려면 플랜을 업그레이드하세요. 이 창을 닫으면 애플리케이션도 종료됩니다.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>현재 서버를 사용할 수 없습니다. 연결을 확인한 후 나중에 다시 시도하십시오.</ServerIsNotAvailableNow>
     <SessionTimeOut>세션 타임 아웃</SessionTimeOut>
     <SnapshotAlreadyProcessed>보고서 스냅 샷은 이미 처리되어 있습니다!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>지정된 항목은 "{0}"은 없습니다!</SpecifiedItemIsNot>
@@ -4896,6 +5113,7 @@
     <CastToColumnType>열 유형으로 변환</CastToColumnType>
     <Categories>카테고리</Categories>
     <Category>카테고리</Category>
+    <CategoryAxis>카테고리 축</CategoryAxis>
     <CategoryConnections>연결</CategoryConnections>
     <CellAlignment>셀 정렬</CellAlignment>
     <CellBackColor>셀 배경 색상</CellBackColor>
@@ -4907,6 +5125,7 @@
     <CellWidth>셀 폭</CellWidth>
     <Center>센터</Center>
     <CenterPoint>중심점</CenterPoint>
+    <ChartArea>차트 영역</ChartArea>
     <ChartAreaBorderColor>보더 색상</ChartAreaBorderColor>
     <ChartAreaBorderThickness>차트영역 테두리두께</ChartAreaBorderThickness>
     <ChartAreaBrush>영역 브러쉬</ChartAreaBrush>
@@ -4946,6 +5165,7 @@
     <Colors>색상</Colors>
     <ColorScaleCondition>컬러 스케일 조건</ColorScaleCondition>
     <ColorScaleType>컬러 스케일 유형</ColorScaleType>
+    <ColorScheme>색 구성표</ColorScheme>
     <Column>열</Column>
     <ColumnCount>열수</ColumnCount>
     <ColumnDirection>열 방향</ColumnDirection>
@@ -4999,6 +5219,7 @@
     <DataColumns>데이터 열</DataColumns>
     <DataField>데이터 필드</DataField>
     <DataForeground>데이터 전경</DataForeground>
+    <DataRange>데이터 범위</DataRange>
     <DataRelation>데이터 관계</DataRelation>
     <DataRows>데이터 행</DataRows>
     <DataSource>데이터 소스</DataSource>
@@ -5029,6 +5250,7 @@
     <Direction>방향</Direction>
     <Disabled>무효</Disabled>
     <DisplayNameType>표시 이름 유형</DisplayNameType>
+    <DisplayUnit>표시 단위</DisplayUnit>
     <DisplayValue>표시 값</DisplayValue>
     <Distance>거리</Distance>
     <DistanceBetweenTabs>탭 사이의 거리</DistanceBetweenTabs>
@@ -5060,6 +5282,7 @@
     <EmptyBorderBrush>엠프 티 테두리 브러쉬</EmptyBorderBrush>
     <EmptyBorderWidth>빈 테두리의 폭</EmptyBorderWidth>
     <EmptyBrush>빈 브러쉬</EmptyBrush>
+    <EmptyCells>빈 셀</EmptyCells>
     <EmptyValue>빈 값</EmptyValue>
     <Enabled>사용</Enabled>
     <EnableLog>유효한 로그</EnableLog>
@@ -5080,6 +5303,7 @@
     <ExcelSheet>Excel 시트</ExcelSheet>
     <ExcelValue>Excel 값</ExcelValue>
     <Expand>확장</Expand>
+    <Explosion>조각 분리 정도</Explosion>
     <Exponential>기하 급수적</Exponential>
     <ExportAsImage>이미지로 내보내기</ExportAsImage>
     <ExportSettings>내보내기 설정</ExportSettings>
@@ -5153,6 +5377,7 @@
     <Function>함수</Function>
     <Functions>기능</Functions>
     <GapAfterLastColumn>마지막 열 이후의 간격</GapAfterLastColumn>
+    <GapWidth>간격 너비</GapWidth>
     <GisSettings>Gis 설정</GisSettings>
     <GlobalizationStrings>국제화 문자열</GlobalizationStrings>
     <GlobalizedName>국제화 된 이름</GlobalizedName>
@@ -5160,6 +5385,7 @@
     <GridColor>그리드 색상</GridColor>
     <GridColumns>그리드 컬럼</GridColumns>
     <GridLineColor>그리드 선 색상</GridLineColor>
+    <GridLines>눈금선</GridLines>
     <GridLinesHor>그리드 선 가로</GridLinesHor>
     <GridLinesHorColor>그리드 선 가로 색상</GridLinesHorColor>
     <GridLinesHorRight>그리드 선 수평 오른쪽</GridLinesHorRight>
@@ -5203,6 +5429,7 @@
     <High>높은</High>
     <HighlightCondition>하이라이트 조건</HighlightCondition>
     <HighValues>높은 가치</HighValues>
+    <HoleSize>구멍 크기</HoleSize>
     <HorAlignment>수평 정렬</HorAlignment>
     <HorSpacing>수평 간격</HorSpacing>
     <HotBackColor>Hot 배경 색상</HotBackColor>
@@ -5268,6 +5495,7 @@
     <InterlacingVert>수직 인터레이스</InterlacingVert>
     <InterlacingVertBrush>인터레이스 수직 브러쉬</InterlacingVertBrush>
     <Interpolation>보간</Interpolation>
+    <InvertIfNegative>음수면 반전</InvertIfNegative>
     <IsReversed>역전하고있다</IsReversed>
     <Italic>이탤릭</Italic>
     <Item>항목</Item>
@@ -5292,11 +5520,18 @@
     <KeyMeters>키</KeyMeters>
     <Keys>키</Keys>
     <Label>라벨</Label>
+    <LabelBackColor>라벨 배경색</LabelBackColor>
+    <LabelBorderColor>라벨 테두리 색상</LabelBorderColor>
     <LabelColor>라벨 색상</LabelColor>
+    <LabelFont>라벨 글꼴</LabelFont>
     <LabelForeground>라벨 전경</LabelForeground>
+    <LabelFormat>라벨 형식</LabelFormat>
+    <LabelInterval>라벨 간격</LabelInterval>
+    <LabelPosition>라벨 위치</LabelPosition>
     <LabelRotationMode>라벨 회전 모드</LabelRotationMode>
     <Labels>라벨</Labels>
     <LabelsColor>라벨 색상</LabelsColor>
+    <LabelSeparator>라벨 구분 기호</LabelSeparator>
     <LabelShadowForeground>라벨 그림자 전경</LabelShadowForeground>
     <LabelsOffset>라벨 오프셋</LabelsOffset>
     <Language>언어</Language>
@@ -5358,6 +5593,7 @@
     <Low>낮은</Low>
     <LowValues>낮은 값</LowValues>
     <MajorInterval>메이저 간격</MajorInterval>
+    <MajorUnit>주 눈금 단위</MajorUnit>
     <MapAfrica>아프리카</MapAfrica>
     <MapAsia>아시아</MapAsia>
     <MapCustom>사용자지정</MapCustom>
@@ -5376,6 +5612,7 @@
     <MarkerAlignment>마커 정렬</MarkerAlignment>
     <MarkerAngle>마커 각도</MarkerAngle>
     <MarkerBorder>마커 테두리</MarkerBorder>
+    <MarkerBorderColor>마커 테두리 색상</MarkerBorderColor>
     <MarkerBrush>마커 브러시</MarkerBrush>
     <MarkerColor>마커의 색상</MarkerColor>
     <MarkerSize>마커 크기</MarkerSize>
@@ -5408,6 +5645,8 @@
     <MinorInterval>마이너 간격</MinorInterval>
     <MinorLength>작은 길이</MinorLength>
     <MinorStyle>마이너 스타일</MinorStyle>
+    <MinorTicks>보조 눈금</MinorTicks>
+    <MinorUnit>보조 눈금 단위</MinorUnit>
     <MinorVisible>마이너 비져블</MinorVisible>
     <MinRowsInColumn>열의 최소 행</MinRowsInColumn>
     <MinSize>최소 크기</MinSize>
@@ -5474,7 +5713,9 @@
     <Outline>윤곽선</Outline>
     <OutlineColor>윤곽선 색상</OutlineColor>
     <OutlineSize>윤곽선 크기</OutlineSize>
+    <Overlap>겹치기</Overlap>
     <OverlappedColor>Color 오버랩</OverlappedColor>
+    <Overlay>차트에 겹쳐서 표시</Overlay>
     <Padding>패딩</Padding>
     <PageHeight>페이지의 높이</PageHeight>
     <PageNumbers>페이지 번호</PageNumbers>
@@ -5501,12 +5742,16 @@
     <PathData>경로 데이터</PathData>
     <PathSchema>경로 스키마</PathSchema>
     <Pattern>패턴</Pattern>
+    <PatternColor>패턴 색상</PatternColor>
     <PDFPreview>PDF 미리보기</PDFPreview>
     <PixelSnapping>픽셀 맞춤</PixelSnapping>
     <Placeholder>플레이스 홀더</Placeholder>
     <Placement>위치</Placement>
     <PlaceOnToolbox>도구 상자에서 위치</PlaceOnToolbox>
     <Platform>플랫폼</Platform>
+    <PlotArea>그림 영역</PlotArea>
+    <PlotVisibleOnly>보이는 셀만 그리기</PlotVisibleOnly>
+    <Point>데이터 요소</Point>
     <PointAtCenter>센터를 가리키는</PointAtCenter>
     <Position>위치</Position>
     <Positive>양수</Positive>
@@ -5618,6 +5863,7 @@
     <ScriptTimeout>스크립트 시간 초과</ScriptTimeout>
     <ScrollTime>스크롤 시간</ScrollTime>
     <Second>두번째</Second>
+    <SecondaryAxis>보조 축</SecondaryAxis>
     <Seconds>초</Seconds>
     <SegmentCount>세그먼트 개수</SegmentCount>
     <SegmentIndex>세그먼트 인덱스</SegmentIndex>
@@ -5673,6 +5919,7 @@
     <ShowBehind>쇼 뒤에</ShowBehind>
     <ShowBlanks>빈칸 표시</ShowBlanks>
     <ShowBubble>버블 표시</ShowBubble>
+    <ShowCategory>카테고리 표시</ShowCategory>
     <ShowDialog>대화 상자를 표시</ShowDialog>
     <ShowEdgeValues>에지 값을 표시한다</ShowEdgeValues>
     <ShowHyperlink>하이퍼링크 표시</ShowHyperlink>
@@ -5696,6 +5943,7 @@
     <ShowScrollBar>스크롤 막대를 표시</ShowScrollBar>
     <ShowSelectAll>모두 선택을 표시</ShowSelectAll>
     <ShowSeriesLabels>시리즈 라벨을 표시</ShowSeriesLabels>
+    <ShowSeriesName>시리즈 이름 표시</ShowSeriesName>
     <ShowShadow>섀도우보기</ShowShadow>
     <ShowTotal>전체보기</ShowTotal>
     <ShowTotalSummary>총요약 보이기</ShowTotalSummary>
@@ -5866,8 +6114,11 @@
     <TransparentColor>투명한 색</TransparentColor>
     <TrendLine>추세선</TrendLine>
     <TrendLineColor>추세선 색상</TrendLineColor>
+    <TrendLineName>추세선 이름</TrendLineName>
     <TrendLines>추세선</TrendLines>
     <TrendLineShowShadow>추세선 섀도우보기</TrendLineShowShadow>
+    <TrendLineStyle>추세선 스타일</TrendLineStyle>
+    <TrendLineWidth>추세선 너비</TrendLineWidth>
     <TrimExcessData>불필요한 데이터를 삭제</TrimExcessData>
     <Trimming>자르기</Trimming>
     <Type>유형</Type>
@@ -5897,6 +6148,7 @@
     <UseValuesFromTheSpecifiedRange>지정된 범위에서 값의 사용</UseValuesFromTheSpecifiedRange>
     <Validation>유효성 검사</Validation>
     <Value>값</Value>
+    <ValueAxis>값 축</ValueAxis>
     <ValueClose>닫기 값</ValueClose>
     <ValueDataColumn>값의 데이터 열</ValueDataColumn>
     <ValueDataColumnClose>값의 데이터 닫기 열</ValueDataColumnClose>
@@ -6453,6 +6705,7 @@
     <CheckQuery>쿼리 확인</CheckQuery>
     <CheckWithStimulAI>Stimul AI로 확인</CheckWithStimulAI>
     <ClickToPreview>미리보려면 클릭하세요</ClickToPreview>
+    <Connecting>연결 중...</Connecting>
     <ConnectionStringExampleWithAI>Stimul AI와 함께하는 연결 문자열 샘플</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>연결 문자열 테스트</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>작업을 설명하거나 질문하세요</DescribeTaskOrAskQuestion>
@@ -6460,12 +6713,18 @@
     <FixWithAI>Stimul AI로 수정</FixWithAI>
     <GenerateNewQuery>새 쿼리 생성</GenerateNewQuery>
     <HidePreview>미리보기 숨기기</HidePreview>
+    <Listening>듣는 중...</Listening>
+    <MicrophoneNotAvailable>마이크를 사용할 수 없습니다.</MicrophoneNotAvailable>
     <OpenInDesigner>디자이너에서 열기</OpenInDesigner>
     <OptimizeQuery>쿼리 최적화</OptimizeQuery>
     <QueryWithStimulAI>Stimul AI로 쿼리 실행</QueryWithStimulAI>
+    <SpeechNotRecognized>음성을 인식하지 못했습니다.</SpeechNotRecognized>
+    <StopVoiceInput>음성 입력 중지</StopVoiceInput>
+    <Transcribing>텍스트로 변환 중...</Transcribing>
     <Translate>Stimul AI를 사용하여 번역</Translate>
     <Try>Stimul AI로 시도</Try>
     <TryConvertScriptToBlockly>이전 {0} 스크립트를 {1} 스크립트로 변환해 보십시오.</TryConvertScriptToBlockly>
+    <VoiceInput>음성 입력</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>현재 열 번호를 반환합니다 (1부터 시작).</Column>
@@ -6639,6 +6898,7 @@
     <BlankForm>비어있는 폼</BlankForm>
     <BlankReport>빈 보고서</BlankReport>
     <BlankScreen>빈 화면</BlankScreen>
+    <BlankSpreadsheet>빈 스프레드시트</BlankSpreadsheet>
     <ButtonBack>&lt; &amp; Back</ButtonBack>
     <ButtonCancel>취소</ButtonCancel>
     <ButtonFinish>마무리(&amp;F)</ButtonFinish>

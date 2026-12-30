@@ -253,6 +253,8 @@
     <Area>Alan</Area>
     <Axes>Eksenler</Axes>
     <AxisReverse>Ters</AxisReverse>
+    <AxisTitle>Eksen başlığı</AxisTitle>
+    <AxisTitles>Eksen başlıkları</AxisTitles>
     <AxisX>X Ekseni</AxisX>
     <AxisY>Y Ekseni</AxisY>
     <Bar>Çubuk</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Koşullar</ChartConditionsCollectionForm>
     <ChartEditorForm>Grafik Düzenleyici</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtreler</ChartFiltersCollectionForm>
+    <ChartNoData>Grafik verilerini içeren hücreleri seçin.</ChartNoData>
+    <ChartStockOrder>Hisse senedi grafiği oluşturmak için verileri şu sırayla düzenleyin: en yüksek fiyat, en düşük fiyat, kapanış fiyatı. Açılış fiyatı bunlardan önce gelebilir. Etiket olarak tarihleri veya hisse senedi adlarını kullanın.</ChartStockOrder>
+    <ChartTitle>Grafik başlığı</ChartTitle>
     <ChartType>Grafik Türü</ChartType>
     <CheckBoxAutoRotation>Otomatik Döndürme</CheckBoxAutoRotation>
     <ClusteredBar>Kümelenmiş Çubuk</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Sabit Çizgi</ConstantLine>
     <ConstantLinesEditorForm>Sabit Çizgi Düzenleyicisi</ConstantLinesEditorForm>
     <DataColumns>Veri Sütunları</DataColumns>
+    <DataLabels>Veri etiketleri</DataLabels>
+    <Decrease>Azalış</Decrease>
     <Doughnut>Donut</Doughnut>
     <Financial>Finansal</Financial>
     <Flow>Akış</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Titreşimli</GridInterlaced>
     <GridLines>Kılavuz Çizgileri</GridLines>
+    <GridLinesMajorHorizontal>Birincil yatay kılavuz çizgileri</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Birincil dikey kılavuz çizgileri</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>İkincil yatay kılavuz çizgileri</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>İkincil dikey kılavuz çizgileri</GridLinesMinorVertical>
     <Heatmap>Isı Haritası</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Artış</Increase>
     <LabelAlignment>Hizalama:</LabelAlignment>
     <LabelAlignmentHorizontal>Yatay:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Dikey:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Küçük Sayı:</LabelMinorCount>
     <LabelOpenValueDataColumn>Açık Değer Veri Sütunu:</LabelOpenValueDataColumn>
     <Labels>Etiketler</Labels>
+    <LabelsAbove>Üstte</LabelsAbove>
+    <LabelsBelow>Altta</LabelsBelow>
     <LabelsCenter>Merkez</LabelsCenter>
     <LabelSeriesName>Dizi Adı:</LabelSeriesName>
     <LabelsInside>İç</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Ağ</Network>
     <NoConditions>Koşul Yok</NoConditions>
     <NoFilters>Filtre Yok</NoFilters>
+    <PaletteColorful>Renkli palet {0}</PaletteColorful>
+    <PaletteMonochromatic>Tek renkli palet {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Resimli</Pictorial>
     <PictorialStacked>Resimli Dizilmiş</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Ana&amp;hat</Outlining>
     <Paragraph>Paragraf</Paragraph>
     <PromptOnReplace>Sor ve Değiştir</PromptOnReplace>
+    <PromptReplaceQuestion>Bu eşleşme değiştirilsin mi?</PromptReplaceQuestion>
     <Replace>&amp;Değiştir</Replace>
     <ReplaceAll>Tümünü Değiştir &amp;</ReplaceAll>
     <Replaced>Değiştirildi: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Kopya oluştur</CreateCopy>
     <DefaultWidth>Varsayılan Genişlik</DefaultWidth>
     <DeleteCells>Hücreleri Sil</DeleteCells>
+    <DeleteEntireRowQuestion>Tüm sayfa satırı silinsin mi?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Sayfa Sütunlarını Sil</DeleteSheetColumns>
     <DeleteSheetRows>Sayfa Satırlarını Sil</DeleteSheetRows>
     <HideAndUnhide>Gizle &amp; Göster</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Satırları Gizle</HideRows>
     <HideSheet>Sayfayı Gizle</HideSheet>
     <InsertCells>Hücre Ekle</InsertCells>
+    <InsertRow>Satır ekle</InsertRow>
     <InsertSheetColumns>Sayfa Sütunları Ekle</InsertSheetColumns>
     <InsertSheetRows>Sayfa Satırları Ekle</InsertSheetRows>
     <LockCell>Hücreyi Kilitle</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A'dan Z'ye</AToZ>
+    <AddSelectionToFilter>Geçerli seçimi filtreye ekle</AddSelectionToFilter>
+    <After>Sonra</After>
+    <AllDatesInPeriod>Dönemdeki tüm tarihler</AllDatesInPeriod>
+    <AllLevels>Tüm düzeyler</AllLevels>
     <AutoFill>Otomatik Doldur</AutoFill>
     <AutoSum>Otomatik Toplam</AutoSum>
+    <Before>Önce</Before>
+    <BeginsWith>Şununla başlar</BeginsWith>
     <ByColumns>Sütunlara Göre</ByColumns>
     <ByRows>Satırlara Göre</ByRows>
     <CaseSensitive>Büyük/küçük harf duyarlı</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} hücre bulundu</CellsFound>
     <ClearAll>Tümünü Temizle</ClearAll>
     <ClearCommentsAndNotes>Açıklamaları ve Notları Temizle</ClearCommentsAndNotes>
+    <ClearFilter>Filtreyi temizle</ClearFilter>
     <ClearFormats>Biçimleri Temizle</ClearFormats>
     <ClearHyperlinks>Köprüleri Temizle</ClearHyperlinks>
+    <ColumnDifferences>Sütun farkları</ColumnDifferences>
+    <ConditionalFormats>Koşullu biçimler</ConditionalFormats>
     <ConditionalFormattingIcon>Koşullu Biçimlendirme Simgesi</ConditionalFormattingIcon>
     <Constants>Sabitler</Constants>
+    <Contains>İçerir</Contains>
     <ContinueWithCurrentSelection>Geçerli seçimle devam et</ContinueWithCurrentSelection>
     <CopyLevel>Düzeyi Kopyala</CopyLevel>
+    <CurrentArray>Geçerli dizi</CurrentArray>
+    <CurrentRegion>Geçerli bölge</CurrentRegion>
+    <CustomAutoFilter>Özel otomatik filtre</CustomAutoFilter>
     <CustomSort>Özel Sıralama</CustomSort>
     <DataValidation>Veri Doğrulama</DataValidation>
     <DateUnit>Tarih birimi</DateUnit>
     <DeleteLevel>Düzeyi Sil</DeleteLevel>
+    <Dependents>Etkilenenler</Dependents>
+    <DirectOnly>Yalnızca doğrudan</DirectOnly>
+    <DoesNotBeginWith>Şununla başlamaz</DoesNotBeginWith>
+    <DoesNotContain>İçermez</DoesNotContain>
+    <DoesNotEndWith>Şununla bitmez</DoesNotEndWith>
+    <DoesNotEqual>Eşit değildir</DoesNotEqual>
     <Editing>Düzenleme</Editing>
+    <EndsWith>Şununla biter</EndsWith>
+    <Equals>Eşittir</Equals>
     <ExpandSelection>Seçimi genişlet</ExpandSelection>
+    <FilterByColor>Renge göre filtrele</FilterByColor>
+    <FilterBySelectedCellColor>Seçili hücrenin rengine göre filtrele</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Seçili hücrenin yazı tipi rengine göre filtrele</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Seçili hücrenin simgesine göre filtrele</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Seçili hücrenin değerine göre filtrele</FilterBySelectedCellValue>
+    <FilterCannotChange>Bu işlem, çalışma sayfanızdaki filtrelenmiş bir aralığı değiştirir. İşlemi tamamlamak için otomatik filtreleri kaldırın.</FilterCannotChange>
+    <FilterNoData>Bu işlem seçili aralığa uygulanamaz. Aralıkta tek bir hücre seçip yeniden deneyin.</FilterNoData>
     <FindAll>Tümünü Bul</FindAll>
     <FindAndReplace>Bul ve Değiştir</FindAndReplace>
     <FindAndSelect>Bul &amp; Seç</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Git</GoTo>
     <GoToLabel>Git:</GoToLabel>
     <GoToSpecial>Özel Git</GoToSpecial>
+    <GreaterThanOrEqualTo>Büyük veya eşittir</GreaterThanOrEqualTo>
     <Growth>Büyüme</Growth>
     <LargestToSmallest>En Büyükten En Küçüğe</LargestToSmallest>
+    <LastCell>Son hücre</LastCell>
+    <LessThanOrEqualTo>Küçük veya eşittir</LessThanOrEqualTo>
+    <Logicals>Mantıksal değerler</Logicals>
     <LookIn>Bakılacak yer:</LookIn>
     <MatchCase>Büyük/küçük harf eşleştir</MatchCase>
     <MatchEntireCell>Tüm hücre içeriğini eşleştir</MatchEntireCell>
     <MoreFunctions>Diğer Fonksiyonlar</MoreFunctions>
+    <MultipleSelections>Bu işlem birden çok seçimde çalışmaz.</MultipleSelections>
     <MyDataHasHeaders>Verilerimde üst bilgi var</MyDataHasHeaders>
     <NewestToOldest>En Yeniden En Eskiye</NewestToOldest>
     <NoCellFill>Hücre Dolgusu Yok</NoCellFill>
     <NoCellIcon>Hücre Simgesi Yok</NoCellIcon>
+    <NoCellsFound>Hiçbir hücre bulunamadı.</NoCellsFound>
     <NotFound>Aradığınızı bulamadık.</NotFound>
     <Notes>Notlar</Notes>
+    <Numbers>Sayılar</Numbers>
     <OldestToNewest>En Eskiden En Yeniye</OldestToNewest>
     <OnBottom>Altta</OnBottom>
     <OnTop>Üstte</OnTop>
+    <PasteAreaSize>Kopyalama alanı ile yapıştırma alanı aynı boyutta olmadığından buraya yapıştıramazsınız. Yapıştırma alanında yalnızca bir hücre veya aynı boyutta bir alan seçip yeniden yapıştırmayı deneyin.</PasteAreaSize>
+    <Precedents>Etkileyenler</Precedents>
+    <PutSelectedCellColorOnTop>Seçili hücre rengini en üste yerleştir</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Seçili yazı tipi rengini en üste yerleştir</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Seçili biçimlendirme simgesini en üste yerleştir</PutSelectedFormattingIconOnTop>
     <Reapply>Yeniden Uygula</Reapply>
     <Reference>Başvuru:</Reference>
     <ReferenceNotValid>Başvuru geçerli değil.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Tümünü Değiştir</ReplaceAll>
     <Replacements>Tümü tamamlandı. {0} değiştirme yapıldı.</Replacements>
     <Row>Satır</Row>
+    <RowDifferences>Satır farkları</RowDifferences>
+    <Same>Aynı</Same>
     <Search>Ara:</Search>
+    <SelectAllSearchResults>(Tüm arama sonuçlarını seç)</SelectAllSearchResults>
     <SelectObjects>Nesneleri Seç</SelectObjects>
     <SelectionPane>Seçim Bölmesi</SelectionPane>
     <Series>Seri</Series>
     <SeriesIn>Seri yönü</SeriesIn>
     <Sheet>Sayfa</Sheet>
+    <ShowRowsWhere>Şu koşula uyan satırları göster</ShowRowsWhere>
     <SmallestToLargest>En Küçükten En Büyüğe</SmallestToLargest>
     <SortAndFilter>Sırala &amp; Filtrele</SortAndFilter>
+    <SortByColor>Renge göre sırala</SortByColor>
     <SortLeftToRight>Soldan sağa sırala</SortLeftToRight>
     <SortMergedCells>Bunu yapmak için tüm birleştirilmiş hücrelerin aynı boyutta olması gerekir.</SortMergedCells>
     <SortOn>Sıralama Ölçütü</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Seçiminizin yanında veri var. Bu veriyi seçmediğiniz için sıralanmayacak.</SortWarningText>
     <StepValue>Adım değeri:</StepValue>
     <StopValue>Bitiş değeri:</StopValue>
+    <TextFilters>Metin filtreleri</TextFilters>
+    <Top10>İlk 10</Top10>
+    <Top10AutoFilter>İlk 10 otomatik filtresi</Top10AutoFilter>
+    <VisibleCellsOnly>Yalnızca görünür hücreler</VisibleCellsOnly>
     <Weekday>Hafta içi günü</Weekday>
     <WhatDoYouWantToDo>Ne yapmak istiyorsunuz?</WhatDoYouWantToDo>
+    <WildcardSeries>Herhangi bir karakter dizisini temsil etmek için * kullanın</WildcardSeries>
+    <WildcardSingle>Herhangi bir tek karakteri temsil etmek için ? kullanın</WildcardSingle>
     <Within>İçinde:</Within>
     <Workbook>Çalışma Kitabı</Workbook>
     <ZToA>Z'den A'ya</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Fonksiyon Ekle</title>
     <TooFewArguments>Bu fonksiyon için çok az bağımsız değişken girdiniz.</TooFewArguments>
     <TooManyArguments>Bu fonksiyon için çok fazla bağımsız değişken girdiniz.</TooManyArguments>
+    <WrongFormula>Bu formülde bir sorun var.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Tüm gruplar daraltılmış. Daraltılmış ifadesi: {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Yeni Öğeler</NewItems>
     <NewReportDescription>Yeni bir rapor oluşturulduğunda veri sözlüğüne ne olacağı.</NewReportDescription>
     <NugetPackages>NuGet Paketleri</NugetPackages>
+    <RecentItems>Son kullanılan öğeler</RecentItems>
+    <RecentItemsDescription>Son kullanılan raporlar, bağlantılar, yazı tipleri, renkler, köprüler, dosyalar ve aramalar</RecentItemsDescription>
     <ReportCache>Rapor Önbelleği</ReportCache>
     <ReportCacheDescription>Diske kaydedilen işlenmiş rapor sayfaları.</ReportCacheDescription>
     <RequestChangesDescription>Bir rapor buluta her kaydedildiğinde neyin değiştiğini sorar.</RequestChangesDescription>
     <SamplePage>Örnek sayfa. Veri bandının Unit Price hücresi seçili.</SamplePage>
+    <SavedSignatures>Kayıtlı imzalar</SavedSignatures>
+    <SavedSignaturesDescription>İmza düzenleyicisinde kaydedilen imzalar</SavedSignaturesDescription>
     <SaveReportEvery>Her Raporu Kaydet:</SaveReportEvery>
     <ScaleMode>Ölçek Modu</ScaleMode>
     <ScriptSecurityDescription>Güvenli mod, rapordaki bir betiğin bu bilgisayarda nelere erişebileceğini sınırlar.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Başlangıç ve Yeni Öğeler</StartAndNewItems>
     <StartScreen>Başlangıç ​​Ekranı</StartScreen>
     <Storage>Depolama</Storage>
+    <StorageClearNote>"{0}" hemen geçerli olur. "{1}" bu işlemi geri almaz.</StorageClearNote>
     <StorageNote>"{0}" dosyaları hemen kaldırır. "{1}" onları geri getirmez.</StorageNote>
     <StorageTotal>tasarımcı tarafından bu bilgisayarda tutuluyor</StorageTotal>
     <Theme>Tema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Şeffaflık</Transparency>
     <Width>En:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternatif metin</AltText>
+    <BringForward>Bir öne getir</BringForward>
+    <ChangePicture>Resmi değiştir</ChangePicture>
+    <DistributeHorizontally>Yatay olarak dağıt</DistributeHorizontally>
+    <DistributeVertically>Dikey olarak dağıt</DistributeVertically>
+    <DontMoveOrSize>Hücrelerle birlikte taşınmaz ve boyutlanmaz</DontMoveOrSize>
+    <FromClipboard>Panodan</FromClipboard>
+    <FromFile>Dosyadan</FromFile>
+    <InsertPicture>Resim ekle</InsertPicture>
+    <LockAspectRatio>En boy oranını kilitle</LockAspectRatio>
+    <MoveAndSize>Hücrelerle birlikte taşınır ve boyutlanır</MoveAndSize>
+    <MoveButDontSize>Hücrelerle birlikte taşınır ancak boyutlanmaz</MoveButDontSize>
+    <NotValid>Bu dosya içe aktarılırken bir hata oluştu.</NotValid>
+    <OriginalSize>Orijinal boyut</OriginalSize>
+    <PicturesHint>Bilgisayarınızdan resim ekleyin.</PicturesHint>
+    <PlaceInCell>Hücreye yerleştir</PlaceInCell>
+    <PlaceOverCells>Hücrelerin üzerine yerleştir</PlaceOverCells>
+    <ResetPictureAndSize>Resmi ve boyutu sıfırla</ResetPictureAndSize>
+    <Rotate>Döndür</Rotate>
+    <RotateLeft>Sola 90° döndür</RotateLeft>
+    <RotateRight>Sağa 90° döndür</RotateRight>
+    <SaveAsPicture>Resim olarak kaydet</SaveAsPicture>
+    <ScaleHeight>Yükseklik ölçeği</ScaleHeight>
+    <ScaleWidth>Genişlik ölçeği</ScaleWidth>
+    <SendBackward>Bir geriye gönder</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Tüm alanlar kullanımda</AllFieldsInUse>
     <ColumnGrandTotals>Sütun genel toplamları</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Metinden çıkmak için Ctrl+Tab tuşlarına basın.</TabHint>
     <title>Zengin Metin Düzenleyici</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Artan (A'dan Z'ye)</AscendingAZ>
+    <Caption>Başlık</Caption>
+    <DescendingZA>Azalan (Z'den A'ya)</DescendingZA>
+    <DisplayHeader>Üst bilgiyi göster</DisplayHeader>
+    <FormulaName>Formüllerde kullanılacak ad:</FormulaName>
+    <HideNoData>Veri içermeyen öğeleri gizle</HideNoData>
+    <IndicateNoData>Veri içermeyen öğeleri görsel olarak belirt</IndicateNoData>
+    <InsertSlicer>Dilimleyici ekle</InsertSlicer>
+    <InsertSlicers>Dilimleyici ekle</InsertSlicers>
+    <InsertSlicersHint>Tabloyu filtrelemek için kullanılacak sütunları seçin.</InsertSlicersHint>
+    <ItemSorting>Öğe sıralama ve filtreleme</ItemSorting>
+    <MultiSelect>Çoklu seçim</MultiSelect>
+    <NameExists>Filtre denetimi adı zaten kullanılıyor. Benzersiz bir ad girin.</NameExists>
+    <NameNotValid>Filtre denetimi adı geçerli değil.</NameNotValid>
+    <NoDataLast>Veri içermeyen öğeleri en sonda göster</NoDataLast>
+    <OutOfDate>Güncel değil</OutOfDate>
+    <RemoveSlicer>"{0}" öğesini kaldır</RemoveSlicer>
+    <Slicer>Dilimleyici</Slicer>
+    <SlicerCaption>Dilimleyici başlığı</SlicerCaption>
+    <SlicerSettings>Dilimleyici ayarları</SlicerSettings>
+    <SlicerStyles>Dilimleyici stilleri</SlicerStyles>
+    <SourceName>Kaynak adı:</SourceName>
+    <StyleDark>Dilimleyici stili koyu {0}</StyleDark>
+    <StyleLight>Dilimleyici stili açık {0}</StyleLight>
+    <StyleOther>Dilimleyici stili diğer {0}</StyleOther>
+    <UseCustomLists>Sıralarken özel listeleri kullan</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Stil Ekle</Add>
     <AddCollectionName>Koleksiyon Adı Ekle</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Sayfa</SummaryRunningByPage>
     <SummaryRunningByReport>Rapor</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>İlk toplam hücresi</FirstTotalCell>
+    <WholeTable>Tüm tablo</WholeTable>
+    <FirstRowStripe>Birinci satır şeridi</FirstRowStripe>
+    <SetAsDefault>Varsayılan olarak ayarla</SetAsDefault>
+    <ModifyTableStyle>Tablo stilini değiştir</ModifyTableStyle>
+    <TableElement>Tablo öğesi</TableElement>
+    <SetAsDefaultStyle>Bu dokümanın varsayılan tablo stili olarak ayarla</SetAsDefaultStyle>
+    <TableStyleNumber>Tablo stili {0}</TableStyleNumber>
+    <FirstHeaderCell>İlk üst bilgi hücresi</FirstHeaderCell>
+    <LastTotalCell>Son toplam hücresi</LastTotalCell>
+    <SecondColumnStripe>İkinci sütun şeridi</SecondColumnStripe>
+    <StripeSize>Şerit boyutu</StripeSize>
+    <FirstColumnStripe>Birinci sütun şeridi</FirstColumnStripe>
+    <ElementFormatting>Öğe biçimlendirmesi</ElementFormatting>
+    <LastHeaderCell>Son üst bilgi hücresi</LastHeaderCell>
+    <SecondRowStripe>İkinci satır şeridi</SecondRowStripe>
+    <NewTableStyle>Yeni tablo stili</NewTableStyle>
+    <WrongReference>Bu formülde bir sorun var. Var olmayan bir tabloya veya sütuna başvuruyor.</WrongReference>
+    <WhereIsData>Tablonuzun verileri nerede?</WhereIsData>
+    <Variance>Var</Variance>
+    <TotalRow>Toplam satırı</TotalRow>
+    <TableRowsBelow>Alttaki tablo satırları</TableRowsBelow>
+    <TableRowsAbove>Üstteki tablo satırları</TableRowsAbove>
+    <TableRows>Tablo satırları</TableRows>
+    <TableRow>Tablo satırı</TableRow>
+    <TableName>Tablo adı</TableName>
+    <TableHint>İlgili verileri düzenlemek ve çözümlemek için bir tablo oluşturun. Tablolar, sayfadaki verileri sıralamayı, filtrelemeyi ve biçimlendirmeyi kolaylaştırır.</TableHint>
+    <TableDesign>Tablo tasarımı</TableDesign>
+    <TableColumnsRight>Sağdaki tablo sütunları</TableColumnsRight>
+    <TableColumnsLeft>Soldaki tablo sütunları</TableColumnsLeft>
+    <TableColumns>Tablo sütunları</TableColumns>
+    <TableColumnData>Tablo sütunu verileri</TableColumnData>
+    <StyleOptions>Tablo stili seçenekleri</StyleOptions>
+    <StandardDeviation>StdSapma</StandardDeviation>
+    <SelectNewRange>Tablonuz için yeni veri aralığını seçin</SelectNewRange>
+    <ResizeTable>Tabloyu yeniden boyutlandır</ResizeTable>
+    <ResizeHint>Üst bilgiler aynı satırda kalmalı ve elde edilen tablo aralığı özgün tablo aralığıyla örtüşmelidir.</ResizeHint>
+    <RemoveDuplicates>Yinelenenleri kaldır</RemoveDuplicates>
+    <NoRoom>Sayfada bu tablo için yeterli yer yok.</NoRoom>
+    <NoDuplicates>Yinelenen değer bulunamadı.</NoDuplicates>
+    <NameNotValid>Bu tablo adı geçerli değil. Ad bir harfle veya alt çizgiyle başlamalı, boşluk içermemeli, hücre başvurusuna benzememeli ve başka bir tablonun adıyla aynı olmamalıdır.</NameNotValid>
+    <MyTableHasHeaders>Tablomda üst bilgi var</MyTableHasHeaders>
+    <LastColumn>Son sütun</LastColumn>
+    <InsertTableRowsBelow>Alta tablo satırı ekle</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Üste tablo satırı ekle</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Sağa tablo sütunu ekle</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Sola tablo sütunu ekle</InsertTableColumnsLeft>
+    <HeaderRow>Üst bilgi satırı</HeaderRow>
+    <FormatAsTableHint>Bir hücre aralığını kendi stili olan bir tabloya dönüştürün.</FormatAsTableHint>
+    <FormatAsTable>Tablo olarak biçimlendir</FormatAsTable>
+    <FirstColumn>İlk sütun</FirstColumn>
+    <FilterButton>Filtre düğmesi</FilterButton>
+    <EntireTableColumn>Tüm tablo sütunu</EntireTableColumn>
+    <EntireSheetRow>Tüm sayfa satırı</EntireSheetRow>
+    <DuplicatesRemoved>{0} yinelenen değer bulundu ve kaldırıldı; {1} benzersiz değer kaldı. Sayılara boş hücrelerin, boşlukların vb. dahil olabileceğini unutmayın.</DuplicatesRemoved>
+    <DuplicatesHint>Yinelenen değerleri silmek için yinelenen değer içeren bir veya daha fazla sütun seçin.</DuplicatesHint>
+    <DeleteTableRows>Tablo satırlarını sil</DeleteTableRows>
+    <DeleteTableColumns>Tablo sütunlarını sil</DeleteTableColumns>
+    <CreateTable>Tablo oluştur</CreateTable>
+    <ConvertToRange>Aralığa dönüştür</ConvertToRange>
+    <ConvertQuestion>Tabloyu normal bir aralığa dönüştürmek istiyor musunuz?</ConvertQuestion>
+    <CannotResize>Bu aralık mevcut tabloyla hizalı olmadığından kullanılamaz. Tablonun üst bilgileri aynı satırda kalmalı, tablo en az bir veri satırı içermeli ve yeni aralık mevcut tabloyla örtüşmelidir.</CannotResize>
+    <CannotOverlap>Bir tablo başka bir tabloyla örtüşemez.</CannotOverlap>
+    <CannotMoveCells>Çalışma sayfanızdaki bir tabloda bulunan hücreleri taşıyacağı için bu işlem yapılamaz.</CannotMoveCells>
+    <BandedRows>Şeritli satırlar</BandedRows>
+    <BandedColumns>Şeritli sütunlar</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Grafik Sihirbazı</ChartWizardForm>
     <CodeEditorForm>Kod Düzenleyici</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Araç Çubukları</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Haritayı değiştir</ChangeMap>
+    <ColorEachRegion>Her bölgeyi ayrı renklendir</ColorEachRegion>
+    <GroupLegendHint>Grup toplamları</GroupLegendHint>
+    <GroupLegendShadesHint>Grup toplamları. Bir grup içinde daha koyu ton daha yüksek bir değer anlamına gelir.</GroupLegendShadesHint>
+    <GroupsCount>{0} grup</GroupsCount>
+    <IndividualMapsOnly>Yalnızca "Bireysel" türündeki haritalar için</IndividualMapsOnly>
+    <KeyValuesMatchHint>Anahtar değerleri harita anahtarlarıyla tam olarak eşleşmelidir, örneğin {0}.</KeyValuesMatchHint>
     <LinkDataForm>Bağlantı Verisi</LinkDataForm>
     <MapEditorForm>Harita Editörü</MapEditorForm>
+    <MapTypeGroupDescription>Aynı gruptaki bölgeler tek bir rengi ve toplamı paylaşır.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Bölgeler en düşük değerden en yüksek değere doğru tonlandırılır.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Bölgeler gruplandırılır, ardından her grup içinde değere göre tonlandırılır.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Her bölge, kendi değeri olan ayrı bir nesnedir.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Her veri satırı haritada bir nokta olur. Koordinatlar ondalık derece cinsindendir, örneğin 55.676 ve 12.568.</OnlineCoordinatesHint>
+    <PointsCount>{0} nokta</PointsCount>
+    <RegionNames>Bölge adları</RegionNames>
+    <RegionsCount>{0} bölge</RegionsCount>
+    <ShowValues>Değerleri göster</ShowValues>
+    <WithValuesCount>Değeri olan: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabe</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>Zamanlayıcı kendisini çalıştıramaz!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Aboneliğiniz, içerdiğinden daha fazla geliştirici koltuğu kullanıyor. Kesintisiz çalışmaya devam etmek için planınızı {0} tarihinden önce yükseltin.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Aboneliğiniz, içerdiğinden daha fazla geliştirici koltuğu kullanıyor. Devam etmek için planınızı yükseltin. Bu pencereyi kapatmak uygulamayı da kapatır.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Sunucu şu anda kullanılamıyor. Bağlantınızı kontrol edip daha sonra tekrar deneyin.</ServerIsNotAvailableNow>
     <SessionTimeOut>Oturum zaman aşımı</SessionTimeOut>
     <SnapshotAlreadyProcessed>Rapor anlık görüntüsü zaten işlendi!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Belirtilen öğe "{0}" değil!</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Sütun Türüne Aktar</CastToColumnType>
     <Categories>Kategoriler</Categories>
     <Category>Kategori</Category>
+    <CategoryAxis>Kategori ekseni</CategoryAxis>
     <CategoryConnections>Bağlantılar</CategoryConnections>
     <CellAlignment>Hücre Hizalaması</CellAlignment>
     <CellBackColor>Hücre Arka Rengi</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Hücre Genişliği</CellWidth>
     <Center>Merkez</Center>
     <CenterPoint>Merkez Noktası</CenterPoint>
+    <ChartArea>Grafik alanı</ChartArea>
     <ChartAreaBorderColor>Kenarlık Rengi</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Grafik Alanı Kenar Kalınlığı</ChartAreaBorderThickness>
     <ChartAreaBrush>Alan Fırçası</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Renkler</Colors>
     <ColorScaleCondition>Renk Ölçeği Koşulu</ColorScaleCondition>
     <ColorScaleType>Renk Ölçeği Türü</ColorScaleType>
+    <ColorScheme>Renk şeması</ColorScheme>
     <Column>Sütun</Column>
     <ColumnCount>Sütun Sayısı </ColumnCount>
     <ColumnDirection>Sütun Yönü</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Veri Sütunları</DataColumns>
     <DataField>Veri Alanı</DataField>
     <DataForeground>Veri Ön Planı</DataForeground>
+    <DataRange>Veri aralığı</DataRange>
     <DataRelation>Veri İlişkisi</DataRelation>
     <DataRows>Veri Satırları</DataRows>
     <DataSource>Veri Kaynağı</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Yönlendirme</Direction>
     <Disabled>Devre Dışı</Disabled>
     <DisplayNameType>Görünen Ad Türü</DisplayNameType>
+    <DisplayUnit>Görüntüleme birimi</DisplayUnit>
     <DisplayValue>Ekran Değeri</DisplayValue>
     <Distance>Mesafe</Distance>
     <DistanceBetweenTabs>Sekmeler Arası Mesafe</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Boş Kenarlık Fırçası</EmptyBorderBrush>
     <EmptyBorderWidth>Boş Sınır Genişliği</EmptyBorderWidth>
     <EmptyBrush>Boş Fırça</EmptyBrush>
+    <EmptyCells>Boş hücreler</EmptyCells>
     <EmptyValue>Boş Değer</EmptyValue>
     <Enabled>Etkin </Enabled>
     <EnableLog>Günlüğü Etkinleştir</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Excel Sayfası</ExcelSheet>
     <ExcelValue>Excel Değeri</ExcelValue>
     <Expand>Genişlet</Expand>
+    <Explosion>Dilim ayırma</Explosion>
     <Exponential>Üstel</Exponential>
     <ExportAsImage>Resim olarak dışa aktar</ExportAsImage>
     <ExportSettings>Ayarları Dışa Aktar</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Fonksiyon </Function>
     <Functions>Fonksiyonlar</Functions>
     <GapAfterLastColumn>Son Sütun Sonrası Boşluk</GapAfterLastColumn>
+    <GapWidth>Boşluk genişliği</GapWidth>
     <GisSettings>Gis Ayarları</GisSettings>
     <GlobalizationStrings>Küreselleştirme Dizileri</GlobalizationStrings>
     <GlobalizedName>Küreselleştirilmiş Ad</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Izgara Rengi</GridColor>
     <GridColumns>Izgara Sütunları</GridColumns>
     <GridLineColor> Izgara Çizgi Rengi</GridLineColor>
+    <GridLines>Kılavuz çizgileri</GridLines>
     <GridLinesHor>Yatay Kılavuz Çizgileri</GridLinesHor>
     <GridLinesHorColor>Yatay Kılavuz Çizgi Renkleri</GridLinesHorColor>
     <GridLinesHorRight>Yatay Kılavuz Çizgileri Sağ</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>Yüksek</High>
     <HighlightCondition>Vurgu Koşulu</HighlightCondition>
     <HighValues>Yüksek Değerler</HighValues>
+    <HoleSize>Delik boyutu</HoleSize>
     <HorAlignment>Yatay Hizalama</HorAlignment>
     <HorSpacing>Yatay Boşluk</HorSpacing>
     <HotBackColor>Sıcak Arka Renk</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert> Dikey Geçiş</InterlacingVert>
     <InterlacingVertBrush>Dikey Geçmeli Fırça</InterlacingVertBrush>
     <Interpolation>Ara Değerleme</Interpolation>
+    <InvertIfNegative>Negatifse ters çevir</InvertIfNegative>
     <IsReversed>Ters Çevirildi</IsReversed>
     <Italic>Yatık</Italic>
     <Item>Öğe</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Anahtarlar</KeyMeters>
     <Keys>Anahtarlar</Keys>
     <Label>Etiket </Label>
+    <LabelBackColor>Etiket arka rengi</LabelBackColor>
+    <LabelBorderColor>Etiket kenarlık rengi</LabelBorderColor>
     <LabelColor>Etiket Rengi</LabelColor>
+    <LabelFont>Etiket yazı tipi</LabelFont>
     <LabelForeground>Etiket Ön Planı</LabelForeground>
+    <LabelFormat>Etiket biçimi</LabelFormat>
+    <LabelInterval>Etiket aralığı</LabelInterval>
+    <LabelPosition>Etiket konumu</LabelPosition>
     <LabelRotationMode>Etiket Döndürme Modu</LabelRotationMode>
     <Labels>Etiketler </Labels>
     <LabelsColor>Etiket Rengi</LabelsColor>
+    <LabelSeparator>Etiket ayırıcısı</LabelSeparator>
     <LabelShadowForeground>Etiket Gölge Ön Planı</LabelShadowForeground>
     <LabelsOffset>Etiketlerin Ofseti</LabelsOffset>
     <Language>Dil</Language>
@@ -5356,6 +5591,7 @@
     <Low>Düşük</Low>
     <LowValues>Düşük Değerler</LowValues>
     <MajorInterval>Birincil Aralık</MajorInterval>
+    <MajorUnit>Birincil birim</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Asya</MapAsia>
     <MapCustom>Özel</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>İşaretleyici Hizalaması</MarkerAlignment>
     <MarkerAngle>İşaretçi Açısı</MarkerAngle>
     <MarkerBorder>İşaretleyici Kenarlığı</MarkerBorder>
+    <MarkerBorderColor>İşaretleyici kenarlık rengi</MarkerBorderColor>
     <MarkerBrush>İşaretçi Fırçası</MarkerBrush>
     <MarkerColor>İşaretleyici Rengi</MarkerColor>
     <MarkerSize>İşaretleyici Boyutu </MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>İkincil Aralık</MinorInterval>
     <MinorLength>İkincil Uzunluk</MinorLength>
     <MinorStyle>İkincil Stil</MinorStyle>
+    <MinorTicks>İkincil tikler</MinorTicks>
+    <MinorUnit>İkincil birim</MinorUnit>
     <MinorVisible>İkincil Görünür</MinorVisible>
     <MinRowsInColumn>Sütun İçindeki Min Satırlar</MinRowsInColumn>
     <MinSize>Min Boyut</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Dış Çizgi</Outline>
     <OutlineColor>Dış Çizgi Rengi</OutlineColor>
     <OutlineSize>Dış Çizgi Boyutu</OutlineSize>
+    <Overlap>Örtüşme</Overlap>
     <OverlappedColor>Üst üste binen renk</OverlappedColor>
+    <Overlay>Grafiğin üzerine bindir</Overlay>
     <Padding>Dolgu</Padding>
     <PageHeight>Sayfa Yüksekliği</PageHeight>
     <PageNumbers>Sayfa Numaraları</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Yol Verisi</PathData>
     <PathSchema>Yol Şeması</PathSchema>
     <Pattern>Desen</Pattern>
+    <PatternColor>Desen rengi</PatternColor>
     <PDFPreview>PDF Önizlemesi</PDFPreview>
     <PixelSnapping>Piksele Hizalama</PixelSnapping>
     <Placeholder>Yer Tutucu</Placeholder>
     <Placement>Yerleşim</Placement>
     <PlaceOnToolbox>Araç Kutusuna Yerleştirin</PlaceOnToolbox>
     <Platform>Platform</Platform>
+    <PlotArea>Çizim alanı</PlotArea>
+    <PlotVisibleOnly>Yalnızca görünür hücreleri çiz</PlotVisibleOnly>
+    <Point>Veri noktası</Point>
     <PointAtCenter>Merkez Nokta</PointAtCenter>
     <Position>Konum</Position>
     <Positive>Pozitif</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Komut Dosyası Zaman Aşımı</ScriptTimeout>
     <ScrollTime>Kaydırma Zamanı</ScrollTime>
     <Second>Saniye</Second>
+    <SecondaryAxis>İkincil eksen</SecondaryAxis>
     <Seconds>Saniye</Seconds>
     <SegmentCount>Segment Sayısı</SegmentCount>
     <SegmentIndex>Segment Endeksi</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Arkasında Göster</ShowBehind>
     <ShowBlanks>Boşlukları Göster</ShowBlanks>
     <ShowBubble>Balonu Göster</ShowBubble>
+    <ShowCategory>Kategoriyi göster</ShowCategory>
     <ShowDialog>İletişim Kutusunu Göster</ShowDialog>
     <ShowEdgeValues>Kenar Değerlerini Göster</ShowEdgeValues>
     <ShowHyperlink>Köprüyü Göster</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Kaydırma Çubuğunu Göster</ShowScrollBar>
     <ShowSelectAll>Tümünü Seç'i Göster</ShowSelectAll>
     <ShowSeriesLabels>Seri Etiketlerini Göster</ShowSeriesLabels>
+    <ShowSeriesName>Seri adını göster</ShowSeriesName>
     <ShowShadow>Gölgeyi Göster</ShowShadow>
     <ShowTotal>Toplamı Göster</ShowTotal>
     <ShowTotalSummary>Toplam Özeti Göster</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Şeffaf Renk</TransparentColor>
     <TrendLine>Trend Çizgisi</TrendLine>
     <TrendLineColor>Renk </TrendLineColor>
+    <TrendLineName>Trend çizgisi adı</TrendLineName>
     <TrendLines>Trend Çizgileri</TrendLines>
     <TrendLineShowShadow>Gölgeyi Göster </TrendLineShowShadow>
+    <TrendLineStyle>Trend çizgisi stili</TrendLineStyle>
+    <TrendLineWidth>Trend çizgisi genişliği</TrendLineWidth>
     <TrimExcessData>Aşırı Verileri Kes</TrimExcessData>
     <Trimming>Kırpma</Trimming>
     <Type>Tür </Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Belirtilen Aralıktan Değerleri Kullanın</UseValuesFromTheSpecifiedRange>
     <Validation>Doğrulama</Validation>
     <Value>Değer</Value>
+    <ValueAxis>Değer ekseni</ValueAxis>
     <ValueClose>Kapalı Değer</ValueClose>
     <ValueDataColumn>Değer Veri Sütunu</ValueDataColumn>
     <ValueDataColumnClose>Değer Veri Sütunu Kapalı</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Sorguyu Kontrol Et</CheckQuery>
     <CheckWithStimulAI>Stimul AI ile kontrol et</CheckWithStimulAI>
     <ClickToPreview>Önizleme için tıklayın</ClickToPreview>
+    <Connecting>Bağlanıyor...</Connecting>
     <ConnectionStringExampleWithAI>Stimul AI ile bağlantı dizesi örneği</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Bağlantı dizesi testi</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Bir görevi tanımlayın veya bir soru sorun</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Stimul AI ile düzelt</FixWithAI>
     <GenerateNewQuery>Yeni Sorgu Oluştur</GenerateNewQuery>
     <HidePreview>Önizlemeyi gizle</HidePreview>
+    <Listening>Dinleniyor...</Listening>
+    <MicrophoneNotAvailable>Mikrofon kullanılamıyor.</MicrophoneNotAvailable>
     <OpenInDesigner>Tasarımcıda Aç</OpenInDesigner>
     <OptimizeQuery>Sorguyu Optimize Et</OptimizeQuery>
     <QueryWithStimulAI>Stimul AI ile Sorgula</QueryWithStimulAI>
+    <SpeechNotRecognized>Konuşma tanınamadı.</SpeechNotRecognized>
+    <StopVoiceInput>Sesli girişi durdur</StopVoiceInput>
+    <Transcribing>Yazıya dönüştürülüyor...</Transcribing>
     <Translate>Stimul AI kullanarak tercüme edin</Translate>
     <Try>Stimul AI ile dene</Try>
     <TryConvertScriptToBlockly>Önceki {0} komutunu {1} komutuna dönüştürmeyi dene.</TryConvertScriptToBlockly>
+    <VoiceInput>Sesli giriş</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Geçerli sütun numarasını döndürür (1'den başlar).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Boş Form</BlankForm>
     <BlankReport>Boş Rapor</BlankReport>
     <BlankScreen>Boş Ekran</BlankScreen>
+    <BlankSpreadsheet>Boş elektronik tablo</BlankSpreadsheet>
     <ButtonBack>Geri</ButtonBack>
     <ButtonCancel>İptal</ButtonCancel>
     <ButtonFinish>Bitir</ButtonFinish>

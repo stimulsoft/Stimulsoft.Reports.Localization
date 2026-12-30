@@ -253,6 +253,8 @@
     <Area>محیط</Area>
     <Axes>محورها</Axes>
     <AxisReverse>برعکس</AxisReverse>
+    <AxisTitle>عنوان محور</AxisTitle>
+    <AxisTitles>عنوان‌های محورها</AxisTitles>
     <AxisX> Xمحور </AxisX>
     <AxisY> Yمحور </AxisY>
     <Bar>میله</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>شرایط</ChartConditionsCollectionForm>
     <ChartEditorForm>ویرایشگر نمودار</ChartEditorForm>
     <ChartFiltersCollectionForm>فیلترها</ChartFiltersCollectionForm>
+    <ChartNoData>سلول‌های دارای داده نمودار را انتخاب کنید.</ChartNoData>
+    <ChartStockOrder>برای ایجاد نمودار سهام، داده‌ها را به این ترتیب بچینید: بالاترین قیمت، پایین‌ترین قیمت، قیمت پایانی. قیمت آغازین می‌تواند پیش از آن‌ها بیاید. از تاریخ‌ها یا نام سهام به‌عنوان برچسب استفاده کنید.</ChartStockOrder>
+    <ChartTitle>عنوان نمودار</ChartTitle>
     <ChartType>نوع نمودار</ChartType>
     <CheckBoxAutoRotation>چرخش خودکار</CheckBoxAutoRotation>
     <ClusteredBar>میله دسته ای</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>خط ثابت</ConstantLine>
     <ConstantLinesEditorForm>ویرایشگر خط ثابت</ConstantLinesEditorForm>
     <DataColumns>ستون های داده</DataColumns>
+    <DataLabels>برچسب‌های داده</DataLabels>
+    <Decrease>کاهش</Decrease>
     <Doughnut>حلقه ای</Doughnut>
     <Financial>مالی</Financial>
     <Flow>جریان</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>درهم آمیختن</GridInterlaced>
     <GridLines>خط های شبکه ای</GridLines>
+    <GridLinesMajorHorizontal>افقی اصلی</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>عمودی اصلی</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>افقی فرعی</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>عمودی فرعی</GridLinesMinorVertical>
     <Heatmap>نقشه حرارتی</Heatmap>
     <Histogram>هیستوگرام</Histogram>
+    <Increase>افزایش</Increase>
     <LabelAlignment>تنظیم</LabelAlignment>
     <LabelAlignmentHorizontal>افقی:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>عمودی:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>شمارش کوچک:</LabelMinorCount>
     <LabelOpenValueDataColumn>ستون داده مقدار باز شدن:</LabelOpenValueDataColumn>
     <Labels>برچسب ها</Labels>
+    <LabelsAbove>بالا</LabelsAbove>
+    <LabelsBelow>پایین</LabelsBelow>
     <LabelsCenter>مرکز</LabelsCenter>
     <LabelSeriesName>نام سری ها:</LabelSeriesName>
     <LabelsInside>داخل</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>شبکه</Network>
     <NoConditions>بدون شرط</NoConditions>
     <NoFilters>بدون فیلتر</NoFilters>
+    <PaletteColorful>پالت رنگارنگ {0}</PaletteColorful>
+    <PaletteMonochromatic>پالت تک‌رنگ {0}</PaletteMonochromatic>
     <Pareto>پارتو</Pareto>
     <Pictorial>تصویری</Pictorial>
     <PictorialStacked>تصویری پشته‌ای</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>خط کشی&amp;بیرون</Outlining>
     <Paragraph>پاراگراف</Paragraph>
     <PromptOnReplace>اجازه برای جایگزینی</PromptOnReplace>
+    <PromptReplaceQuestion>این مورد جایگزین شود؟</PromptReplaceQuestion>
     <Replace>&amp;جایگزین</Replace>
     <ReplaceAll>همه&amp;جایگزین</ReplaceAll>
     <Replaced>جایگزین شد: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>ایجاد یک کپی</CreateCopy>
     <DefaultWidth>عرض پیش‌فرض</DefaultWidth>
     <DeleteCells>حذف سلول‌ها</DeleteCells>
+    <DeleteEntireRowQuestion>کل ردیف برگه حذف شود؟</DeleteEntireRowQuestion>
     <DeleteSheetColumns>حذف ستون‌های برگه</DeleteSheetColumns>
     <DeleteSheetRows>حذف ردیف‌های برگه</DeleteSheetRows>
     <HideAndUnhide>پنهان کردن و نمایش</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>پنهان کردن ردیف‌ها</HideRows>
     <HideSheet>پنهان کردن برگه</HideSheet>
     <InsertCells>درج سلول‌ها</InsertCells>
+    <InsertRow>درج ردیف</InsertRow>
     <InsertSheetColumns>درج ستون‌های برگه</InsertSheetColumns>
     <InsertSheetRows>درج ردیف‌های برگه</InsertSheetRows>
     <LockCell>قفل کردن سلول</LockCell>
@@ -1969,8 +1988,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>الف تا ی</AToZ>
+    <AddSelectionToFilter>افزودن انتخاب فعلی به فیلتر</AddSelectionToFilter>
+    <After>بعد از</After>
+    <AllDatesInPeriod>همه تاریخ‌های دوره</AllDatesInPeriod>
+    <AllLevels>همه سطح‌ها</AllLevels>
     <AutoFill>پر کردن خودکار</AutoFill>
     <AutoSum>جمع خودکار</AutoSum>
+    <Before>قبل از</Before>
+    <BeginsWith>شروع می‌شود با</BeginsWith>
     <ByColumns>بر اساس ستون‌ها</ByColumns>
     <ByRows>بر اساس ردیف‌ها</ByRows>
     <CaseSensitive>حساس به حروف کوچک و بزرگ</CaseSensitive>
@@ -1979,18 +2004,40 @@
     <CellsFound>{0} سلول پیدا شد</CellsFound>
     <ClearAll>پاک کردن همه</ClearAll>
     <ClearCommentsAndNotes>پاک کردن نظرها و یادداشت‌ها</ClearCommentsAndNotes>
+    <ClearFilter>پاک کردن فیلتر</ClearFilter>
     <ClearFormats>پاک کردن قالب‌ها</ClearFormats>
     <ClearHyperlinks>پاک کردن ابرپیوندها</ClearHyperlinks>
+    <ColumnDifferences>تفاوت‌های ستون</ColumnDifferences>
+    <ConditionalFormats>قالب‌های شرطی</ConditionalFormats>
     <ConditionalFormattingIcon>آیکون قالب‌بندی شرطی</ConditionalFormattingIcon>
     <Constants>ثابت‌ها</Constants>
+    <Contains>شامل است</Contains>
     <ContinueWithCurrentSelection>ادامه با انتخاب فعلی</ContinueWithCurrentSelection>
     <CopyLevel>کپی سطح</CopyLevel>
+    <CurrentArray>آرایه فعلی</CurrentArray>
+    <CurrentRegion>ناحیه فعلی</CurrentRegion>
+    <CustomAutoFilter>فیلتر خودکار سفارشی</CustomAutoFilter>
     <CustomSort>مرتب‌سازی سفارشی</CustomSort>
     <DataValidation>اعتبارسنجی داده</DataValidation>
     <DateUnit>واحد تاریخ</DateUnit>
     <DeleteLevel>حذف سطح</DeleteLevel>
+    <Dependents>وابسته‌ها</Dependents>
+    <DirectOnly>فقط مستقیم</DirectOnly>
+    <DoesNotBeginWith>شروع نمی‌شود با</DoesNotBeginWith>
+    <DoesNotContain>شامل نیست</DoesNotContain>
+    <DoesNotEndWith>ختم نمی‌شود به</DoesNotEndWith>
+    <DoesNotEqual>نامساوی با</DoesNotEqual>
     <Editing>ویرایش</Editing>
+    <EndsWith>ختم می‌شود به</EndsWith>
+    <Equals>مساوی با</Equals>
     <ExpandSelection>گسترش انتخاب</ExpandSelection>
+    <FilterByColor>فیلتر بر اساس رنگ</FilterByColor>
+    <FilterBySelectedCellColor>فیلتر بر اساس رنگ سلول انتخاب‌شده</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>فیلتر بر اساس رنگ فونت سلول انتخاب‌شده</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>فیلتر بر اساس آیکون سلول انتخاب‌شده</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>فیلتر بر اساس مقدار سلول انتخاب‌شده</FilterBySelectedCellValue>
+    <FilterCannotChange>این کار محدوده فیلترشده‌ای را در کاربرگ شما تغییر می‌دهد. برای انجام آن، فیلترهای خودکار را حذف کنید.</FilterCannotChange>
+    <FilterNoData>این کار را نمی‌توان روی محدوده انتخاب‌شده انجام داد. یک سلول تکی از یک محدوده را انتخاب کنید و دوباره تلاش کنید.</FilterNoData>
     <FindAll>پیدا کردن همه</FindAll>
     <FindAndReplace>پیدا کردن و جایگزینی</FindAndReplace>
     <FindAndSelect>پیدا کردن و انتخاب</FindAndSelect>
@@ -1998,21 +2045,33 @@
     <GoTo>رفتن به</GoTo>
     <GoToLabel>رفتن به:</GoToLabel>
     <GoToSpecial>رفتن به موارد خاص</GoToSpecial>
+    <GreaterThanOrEqualTo>بزرگ‌تر از یا مساوی با</GreaterThanOrEqualTo>
     <Growth>رشد</Growth>
     <LargestToSmallest>بزرگ‌ترین به کوچک‌ترین</LargestToSmallest>
+    <LastCell>آخرین سلول</LastCell>
+    <LessThanOrEqualTo>کمتر از یا مساوی با</LessThanOrEqualTo>
+    <Logicals>مقادیر منطقی</Logicals>
     <LookIn>جستجو در:</LookIn>
     <MatchCase>تطابق حروف کوچک و بزرگ</MatchCase>
     <MatchEntireCell>تطابق با کل محتوای سلول</MatchEntireCell>
     <MoreFunctions>توابع بیشتر</MoreFunctions>
+    <MultipleSelections>این کار روی چند انتخاب هم‌زمان انجام نمی‌شود.</MultipleSelections>
     <MyDataHasHeaders>داده‌های من سرآیند دارند</MyDataHasHeaders>
     <NewestToOldest>جدیدترین به قدیمی‌ترین</NewestToOldest>
     <NoCellFill>بدون پر کردن سلول</NoCellFill>
     <NoCellIcon>بدون آیکون سلول</NoCellIcon>
+    <NoCellsFound>هیچ سلولی پیدا نشد.</NoCellsFound>
     <NotFound>آنچه را که به دنبالش بودید پیدا نکردیم.</NotFound>
     <Notes>یادداشت‌ها</Notes>
+    <Numbers>اعداد</Numbers>
     <OldestToNewest>قدیمی‌ترین به جدیدترین</OldestToNewest>
     <OnBottom>در پایین</OnBottom>
     <OnTop>در بالا</OnTop>
+    <PasteAreaSize>نمی‌توانید اینجا جای‌گذاری کنید، زیرا ناحیه کپی و ناحیه جای‌گذاری هم‌اندازه نیستند. فقط یک سلول از ناحیه جای‌گذاری یا ناحیه‌ای هم‌اندازه را انتخاب کنید و دوباره جای‌گذاری کنید.</PasteAreaSize>
+    <Precedents>پیش‌نیازها</Precedents>
+    <PutSelectedCellColorOnTop>قرار دادن رنگ سلول انتخاب‌شده در بالا</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>قرار دادن رنگ فونت انتخاب‌شده در بالا</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>قرار دادن آیکون قالب‌بندی انتخاب‌شده در بالا</PutSelectedFormattingIconOnTop>
     <Reapply>اعمال مجدد</Reapply>
     <Reference>ارجاع:</Reference>
     <ReferenceNotValid>ارجاع معتبر نیست.</ReferenceNotValid>
@@ -2020,14 +2079,19 @@
     <ReplaceAll>جایگزینی همه</ReplaceAll>
     <Replacements>انجام شد. {0} جایگزینی انجام دادیم.</Replacements>
     <Row>ردیف</Row>
+    <RowDifferences>تفاوت‌های ردیف</RowDifferences>
+    <Same>یکسان</Same>
     <Search>جستجو:</Search>
+    <SelectAllSearchResults>(انتخاب همه نتایج جستجو)</SelectAllSearchResults>
     <SelectObjects>انتخاب اشیا</SelectObjects>
     <SelectionPane>صفحه انتخاب</SelectionPane>
     <Series>سری</Series>
     <SeriesIn>سری در</SeriesIn>
     <Sheet>برگه</Sheet>
+    <ShowRowsWhere>نمایش ردیف‌هایی که در آن‌ها</ShowRowsWhere>
     <SmallestToLargest>کوچک‌ترین به بزرگ‌ترین</SmallestToLargest>
     <SortAndFilter>مرتب‌سازی و فیلتر</SortAndFilter>
+    <SortByColor>مرتب‌سازی بر اساس رنگ</SortByColor>
     <SortLeftToRight>مرتب‌سازی از چپ به راست</SortLeftToRight>
     <SortMergedCells>برای انجام این کار، همه سلول‌های ادغام‌شده باید هم‌اندازه باشند.</SortMergedCells>
     <SortOn>مرتب‌سازی بر اساس</SortOn>
@@ -2037,8 +2101,14 @@
     <SortWarningText>در کنار انتخاب شما داده وجود دارد. چون این داده را انتخاب نکرده‌اید، مرتب نخواهد شد.</SortWarningText>
     <StepValue>مقدار گام:</StepValue>
     <StopValue>مقدار توقف:</StopValue>
+    <TextFilters>فیلترهای متن</TextFilters>
+    <Top10>10 مورد بالا</Top10>
+    <Top10AutoFilter>فیلتر خودکار 10 مورد بالا</Top10AutoFilter>
+    <VisibleCellsOnly>فقط سلول‌های قابل مشاهده</VisibleCellsOnly>
     <Weekday>روز هفته</Weekday>
     <WhatDoYouWantToDo>می‌خواهید چه کاری انجام دهید؟</WhatDoYouWantToDo>
+    <WildcardSeries>از * به جای هر دنباله‌ای از نویسه‌ها استفاده کنید</WildcardSeries>
+    <WildcardSingle>از ? به جای هر نویسه تکی استفاده کنید</WildcardSingle>
     <Within>در محدوده:</Within>
     <Workbook>کتاب کار</Workbook>
     <ZToA>ی تا الف</ZToA>
@@ -2191,6 +2261,7 @@
     <title>درج تابع</title>
     <TooFewArguments>آرگومان‌های واردشده برای این تابع خیلی کم است.</TooFewArguments>
     <TooManyArguments>آرگومان‌های واردشده برای این تابع خیلی زیاد است.</TooManyArguments>
+    <WrongFormula>این فرمول مشکلی دارد.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>همه گروه‌ها جمع شده‌اند. عبارت جمع‌شده برابر {0} است.</CollapsedGroupHint>
@@ -2325,10 +2396,14 @@
     <NewItems>موارد جدید</NewItems>
     <NewReportDescription>هنگام ایجاد گزارش جدید چه اتفاقی برای دیکشنری داده می‌افتد.</NewReportDescription>
     <NugetPackages>بسته‌های NuGet</NugetPackages>
+    <RecentItems>موارد اخیر</RecentItems>
+    <RecentItemsDescription>گزارش‌ها، ارتباطات، فونت‌ها، رنگ‌ها، پیوندها، فایل‌ها و جستجوهایی که اخیراً استفاده شده‌اند</RecentItemsDescription>
     <ReportCache>حافظه نهان گزارش‌ها</ReportCache>
     <ReportCacheDescription>صفحات آماده گزارش که روی دیسک ذخیره شده‌اند.</ReportCacheDescription>
     <RequestChangesDescription>هر بار که گزارشی در فضای ابری ذخیره می‌شود می‌پرسد چه چیزی تغییر کرده است.</RequestChangesDescription>
     <SamplePage>صفحه نمونه. سلول Unit Price نوار داده انتخاب شده است.</SamplePage>
+    <SavedSignatures>امضاهای ذخیره‌شده</SavedSignatures>
+    <SavedSignaturesDescription>امضاهای ذخیره‌شده در ویرایشگر امضا</SavedSignaturesDescription>
     <SaveReportEvery>ذخیره گزارش هر</SaveReportEvery>
     <ScaleMode>حالت مقیاس</ScaleMode>
     <ScriptSecurityDescription>حالت ایمن آنچه را که اسکریپت یک گزارش در این رایانه به آن دسترسی دارد محدود می‌کند.</ScriptSecurityDescription>
@@ -2350,6 +2425,7 @@
     <StartAndNewItems>شروع و موارد جدید</StartAndNewItems>
     <StartScreen>صفحه شروع</StartScreen>
     <Storage>فضای ذخیره‌سازی</Storage>
+    <StorageClearNote>«{0}» فوراً اعمال می‌شود. «{1}» آن را برنمی‌گرداند.</StorageClearNote>
     <StorageNote>«{0}» فایل‌ها را فوراً حذف می‌کند. «{1}» آن‌ها را برنمی‌گرداند.</StorageNote>
     <StorageTotal>توسط طراح در این رایانه نگهداری می‌شود</StorageTotal>
     <Theme>پوسته</Theme>
@@ -2418,6 +2494,33 @@
     <Transparency>شفافیت</Transparency>
     <Width>عرض:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>متن جایگزین</AltText>
+    <BringForward>جلوتر آوردن</BringForward>
+    <ChangePicture>تغییر تصویر</ChangePicture>
+    <DistributeHorizontally>توزیع افقی</DistributeHorizontally>
+    <DistributeVertically>توزیع عمودی</DistributeVertically>
+    <DontMoveOrSize>با سلول‌ها جابه‌جا نشود و تغییر اندازه ندهد</DontMoveOrSize>
+    <FromClipboard>از حافظه موقت</FromClipboard>
+    <FromFile>از فایل</FromFile>
+    <InsertPicture>درج تصویر</InsertPicture>
+    <LockAspectRatio>قفل کردن نسبت ابعاد</LockAspectRatio>
+    <MoveAndSize>با سلول‌ها جابه‌جا شود و تغییر اندازه دهد</MoveAndSize>
+    <MoveButDontSize>با سلول‌ها جابه‌جا شود ولی تغییر اندازه ندهد</MoveButDontSize>
+    <NotValid>هنگام وارد کردن این فایل خطایی رخ داد.</NotValid>
+    <OriginalSize>اندازه اصلی</OriginalSize>
+    <PicturesHint>تصویرها را از رایانه خود درج کنید.</PicturesHint>
+    <PlaceInCell>قرار دادن در سلول</PlaceInCell>
+    <PlaceOverCells>قرار دادن روی سلول‌ها</PlaceOverCells>
+    <ResetPictureAndSize>بازنشانی تصویر و اندازه</ResetPictureAndSize>
+    <Rotate>چرخش</Rotate>
+    <RotateLeft>چرخش 90° به چپ</RotateLeft>
+    <RotateRight>چرخش 90° به راست</RotateRight>
+    <SaveAsPicture>ذخیره به‌صورت تصویر</SaveAsPicture>
+    <ScaleHeight>مقیاس ارتفاع</ScaleHeight>
+    <ScaleWidth>مقیاس عرض</ScaleWidth>
+    <SendBackward>عقب‌تر بردن</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>همه فیلدها در حال استفاده هستند</AllFieldsInUse>
     <ColumnGrandTotals>جمع کل ستون‌ها</ColumnGrandTotals>
@@ -2495,6 +2598,34 @@
     <TabHint>برای خروج از متن Ctrl+Tab را فشار دهید.</TabHint>
     <title>Rich Text ویرایشگر</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>صعودی (الف تا ی)</AscendingAZ>
+    <Caption>عنوان</Caption>
+    <DescendingZA>نزولی (ی تا الف)</DescendingZA>
+    <DisplayHeader>نمایش سرآیند</DisplayHeader>
+    <FormulaName>نام برای استفاده در فرمول‌ها:</FormulaName>
+    <HideNoData>پنهان کردن موارد بدون داده</HideNoData>
+    <IndicateNoData>متمایز نشان دادن موارد بدون داده</IndicateNoData>
+    <InsertSlicer>درج اسلایسر</InsertSlicer>
+    <InsertSlicers>درج اسلایسرها</InsertSlicers>
+    <InsertSlicersHint>ستون‌هایی را که جدول باید بر اساس آن‌ها فیلتر شود انتخاب کنید.</InsertSlicersHint>
+    <ItemSorting>مرتب‌سازی و فیلتر کردن موارد</ItemSorting>
+    <MultiSelect>انتخاب چندگانه</MultiSelect>
+    <NameExists>نام کنترل فیلتر از قبل استفاده شده است. یک نام یکتا وارد کنید.</NameExists>
+    <NameNotValid>نام کنترل فیلتر معتبر نیست.</NameNotValid>
+    <NoDataLast>نمایش موارد بدون داده در انتها</NoDataLast>
+    <OutOfDate>به‌روز نیست</OutOfDate>
+    <RemoveSlicer>حذف '{0}'</RemoveSlicer>
+    <Slicer>اسلایسر</Slicer>
+    <SlicerCaption>عنوان اسلایسر</SlicerCaption>
+    <SlicerSettings>تنظیمات اسلایسر</SlicerSettings>
+    <SlicerStyles>سبک‌های اسلایسر</SlicerStyles>
+    <SourceName>نام منبع:</SourceName>
+    <StyleDark>سبک اسلایسر تیره {0}</StyleDark>
+    <StyleLight>سبک اسلایسر روشن {0}</StyleLight>
+    <StyleOther>سبک اسلایسر متفرقه {0}</StyleOther>
+    <UseCustomLists>استفاده از لیست‌های سفارشی هنگام مرتب‌سازی</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>اضافه کردن سبک</Add>
     <AddCollectionName>افزودن نام مجموعه</AddCollectionName>
@@ -2540,6 +2671,74 @@
     <SummaryRunningByPage>صفحه</SummaryRunningByPage>
     <SummaryRunningByReport>گزارش</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>اولین سلول مجموع</FirstTotalCell>
+    <WholeTable>کل جدول</WholeTable>
+    <FirstRowStripe>اولین نوار ردیف</FirstRowStripe>
+    <SetAsDefault>تنظیم به‌عنوان پیش‌فرض</SetAsDefault>
+    <ModifyTableStyle>تغییر سبک جدول</ModifyTableStyle>
+    <TableElement>عنصر جدول</TableElement>
+    <SetAsDefaultStyle>تنظیم به‌عنوان سبک پیش‌فرض جدول برای این سند</SetAsDefaultStyle>
+    <TableStyleNumber>سبک جدول {0}</TableStyleNumber>
+    <FirstHeaderCell>اولین سلول سرآیند</FirstHeaderCell>
+    <LastTotalCell>آخرین سلول مجموع</LastTotalCell>
+    <SecondColumnStripe>دومین نوار ستون</SecondColumnStripe>
+    <StripeSize>اندازه نوار</StripeSize>
+    <FirstColumnStripe>اولین نوار ستون</FirstColumnStripe>
+    <ElementFormatting>قالب‌بندی عنصر</ElementFormatting>
+    <LastHeaderCell>آخرین سلول سرآیند</LastHeaderCell>
+    <SecondRowStripe>دومین نوار ردیف</SecondRowStripe>
+    <NewTableStyle>سبک جدول جدید</NewTableStyle>
+    <WrongReference>این فرمول مشکلی دارد. به جدول یا ستونی ارجاع می‌دهد که وجود ندارد.</WrongReference>
+    <WhereIsData>داده‌های جدول شما کجاست؟</WhereIsData>
+    <Variance>واریانس</Variance>
+    <TotalRow>ردیف مجموع</TotalRow>
+    <TableRowsBelow>ردیف‌های جدول در پایین</TableRowsBelow>
+    <TableRowsAbove>ردیف‌های جدول در بالا</TableRowsAbove>
+    <TableRows>ردیف‌های جدول</TableRows>
+    <TableRow>ردیف جدول</TableRow>
+    <TableName>نام جدول</TableName>
+    <TableHint>برای سازماندهی و تحلیل داده‌های مرتبط، یک جدول ایجاد کنید. جدول‌ها مرتب‌سازی، فیلتر کردن و قالب‌بندی داده‌ها را در برگه آسان می‌کنند.</TableHint>
+    <TableDesign>طراحی جدول</TableDesign>
+    <TableColumnsRight>ستون‌های جدول در راست</TableColumnsRight>
+    <TableColumnsLeft>ستون‌های جدول در چپ</TableColumnsLeft>
+    <TableColumns>ستون‌های جدول</TableColumns>
+    <TableColumnData>داده‌های ستون جدول</TableColumnData>
+    <StyleOptions>گزینه‌های سبک جدول</StyleOptions>
+    <StandardDeviation>انحراف معیار</StandardDeviation>
+    <SelectNewRange>محدوده داده جدید جدول را انتخاب کنید</SelectNewRange>
+    <ResizeTable>تغییر اندازه جدول</ResizeTable>
+    <ResizeHint>سرآیندها باید در همان ردیف باقی بمانند و محدوده جدید جدول باید با محدوده اصلی آن هم‌پوشانی داشته باشد.</ResizeHint>
+    <RemoveDuplicates>حذف موارد تکراری</RemoveDuplicates>
+    <NoRoom>در برگه فضای کافی برای این جدول وجود ندارد.</NoRoom>
+    <NoDuplicates>هیچ مقدار تکراری پیدا نشد.</NoDuplicates>
+    <NameNotValid>این نام جدول معتبر نیست. نام باید با حرف یا زیرخط شروع شود، فاصله نداشته باشد، شبیه ارجاع سلول نباشد و نام جدول دیگری نباشد.</NameNotValid>
+    <MyTableHasHeaders>جدول من سرآیند دارد</MyTableHasHeaders>
+    <LastColumn>ستون آخر</LastColumn>
+    <InsertTableRowsBelow>درج ردیف‌های جدول در پایین</InsertTableRowsBelow>
+    <InsertTableRowsAbove>درج ردیف‌های جدول در بالا</InsertTableRowsAbove>
+    <InsertTableColumnsRight>درج ستون‌های جدول در راست</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>درج ستون‌های جدول در چپ</InsertTableColumnsLeft>
+    <HeaderRow>ردیف سرآیند</HeaderRow>
+    <FormatAsTableHint>محدوده‌ای از سلول‌ها را به جدولی با سبک خاص خودش تبدیل کنید.</FormatAsTableHint>
+    <FormatAsTable>قالب‌بندی به‌عنوان جدول</FormatAsTable>
+    <FirstColumn>ستون اول</FirstColumn>
+    <FilterButton>دکمه فیلتر</FilterButton>
+    <EntireTableColumn>کل ستون جدول</EntireTableColumn>
+    <EntireSheetRow>کل ردیف برگه</EntireSheetRow>
+    <DuplicatesRemoved>{0} مقدار تکراری پیدا و حذف شد؛ {1} مقدار یکتا باقی ماند. توجه کنید که این تعدادها ممکن است سلول‌های خالی، فاصله‌ها و مانند آن را نیز در بر بگیرند.</DuplicatesRemoved>
+    <DuplicatesHint>برای حذف مقادیر تکراری، یک یا چند ستون دارای موارد تکراری را انتخاب کنید.</DuplicatesHint>
+    <DeleteTableRows>حذف ردیف‌های جدول</DeleteTableRows>
+    <DeleteTableColumns>حذف ستون‌های جدول</DeleteTableColumns>
+    <CreateTable>ایجاد جدول</CreateTable>
+    <ConvertToRange>تبدیل به محدوده</ConvertToRange>
+    <ConvertQuestion>آیا می‌خواهید جدول را به یک محدوده عادی تبدیل کنید؟</ConvertQuestion>
+    <CannotResize>این محدوده قابل استفاده نیست، زیرا با جدول موجود مطابقت ندارد. سرآیندهای جدول باید در همان ردیف بمانند، جدول باید دست‌کم یک ردیف داده داشته باشد و محدوده جدید باید با جدول موجود هم‌پوشانی داشته باشد.</CannotResize>
+    <CannotOverlap>یک جدول نمی‌تواند با جدول دیگری هم‌پوشانی داشته باشد.</CannotOverlap>
+    <CannotMoveCells>این کار ممکن نیست، زیرا سلول‌های یک جدول را در کاربرگ شما جابه‌جا می‌کند.</CannotMoveCells>
+    <BandedRows>ردیف‌های نواری</BandedRows>
+    <BandedColumns>ستون‌های نواری</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>جادوگر نمودار</ChartWizardForm>
     <CodeEditorForm>ویرایشگر کد</CodeEditorForm>
@@ -3328,8 +3527,25 @@
     <menuViewToolbars>نوار ابزار</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>تغییر نقشه</ChangeMap>
+    <ColorEachRegion>رنگ‌آمیزی هر منطقه</ColorEachRegion>
+    <GroupLegendHint>مجموع گروه‌ها</GroupLegendHint>
+    <GroupLegendShadesHint>مجموع گروه‌ها. درون هر گروه، سایه تیره‌تر به معنی مقدار بالاتر است.</GroupLegendShadesHint>
+    <GroupsCount>گروه‌ها: {0}</GroupsCount>
+    <IndividualMapsOnly>فقط برای نقشه‌های فردی</IndividualMapsOnly>
+    <KeyValuesMatchHint>مقادیر کلید باید دقیقاً با کلیدهای نقشه مطابقت داشته باشند، برای مثال {0}.</KeyValuesMatchHint>
     <LinkDataForm>پیوند داده</LinkDataForm>
     <MapEditorForm>ویرایشگر نقشه</MapEditorForm>
+    <MapTypeGroupDescription>مناطقی که در یک گروه هستند، یک رنگ و یک مجموع مشترک دارند.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>مناطق از پایین‌ترین تا بالاترین مقدار سایه‌دار می‌شوند.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>مناطق گروه‌بندی می‌شوند و سپس درون هر گروه بر اساس مقدار سایه‌دار می‌شوند.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>هر منطقه یک شیء جداگانه با مقدار خاص خود است.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>هر ردیف داده به یک نقطه روی نقشه تبدیل می‌شود. مختصات بر حسب درجه اعشاری است، برای مثال 55.676 و 12.568.</OnlineCoordinatesHint>
+    <PointsCount>نقاط: {0}</PointsCount>
+    <RegionNames>نام مناطق</RegionNames>
+    <RegionsCount>مناطق: {0}</RegionsCount>
+    <ShowValues>نمایش مقادیر</ShowValues>
+    <WithValuesCount>دارای مقدار: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>الفباها</Alphabets>
@@ -3535,6 +3751,7 @@
     <SchedulerCantRunItSelf>زمان‌بند نمی‌تواند خودش را اجرا کند!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>اشتراک شما از صندلی‌های توسعه‌دهنده بیشتری از تعداد مجاز استفاده می‌کند. برای ادامه کار بدون وقفه، پیش از {0} طرح خود را ارتقا دهید.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>اشتراک شما از صندلی‌های توسعه‌دهنده بیشتری از تعداد مجاز استفاده می‌کند. برای ادامه، طرح خود را ارتقا دهید. بستن این پنجره، برنامه را نیز می‌بندد.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>سرور اکنون در دسترس نیست. اتصال خود را بررسی کنید و بعداً دوباره تلاش کنید.</ServerIsNotAvailableNow>
     <SessionTimeOut>پایان مهلت جلسه</SessionTimeOut>
     <SnapshotAlreadyProcessed>تصویر لحظه‌ای گزارش قبلاً پردازش شده است!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>مورد مشخص‌شده "{0}" نیست!</SpecifiedItemIsNot>
@@ -4908,6 +5125,7 @@
     <CastToColumnType>تبدیل به نوع ستون</CastToColumnType>
     <Categories>دسته ها</Categories>
     <Category>دسته</Category>
+    <CategoryAxis>محور دسته‌ها</CategoryAxis>
     <CategoryConnections>ارتباطات</CategoryConnections>
     <CellAlignment>تراز سلول</CellAlignment>
     <CellBackColor>رنگ پس‌زمینه سلول</CellBackColor>
@@ -4919,6 +5137,7 @@
     <CellWidth>عرض سلول</CellWidth>
     <Center>مرکز</Center>
     <CenterPoint>نقطه مرکز</CenterPoint>
+    <ChartArea>ناحیه نمودار</ChartArea>
     <ChartAreaBorderColor>رنگ کادر ناحیه نمودار</ChartAreaBorderColor>
     <ChartAreaBorderThickness>ضخامت کادر ناحیه نمودار</ChartAreaBorderThickness>
     <ChartAreaBrush>قلم‌موی ناحیه نمودار</ChartAreaBrush>
@@ -4958,6 +5177,7 @@
     <Colors>رنگ‌ها</Colors>
     <ColorScaleCondition>شرط مقیاس رنگ</ColorScaleCondition>
     <ColorScaleType>نوع مقیاس رنگ</ColorScaleType>
+    <ColorScheme>طرح رنگ</ColorScheme>
     <Column>ستون</Column>
     <ColumnCount>تعداد ستون</ColumnCount>
     <ColumnDirection>جهت ستون</ColumnDirection>
@@ -5011,6 +5231,7 @@
     <DataColumns>ستون‌های داده</DataColumns>
     <DataField>فیلد داده</DataField>
     <DataForeground>رنگ پیش‌زمینه داده</DataForeground>
+    <DataRange>محدوده داده</DataRange>
     <DataRelation>ارتباط داده</DataRelation>
     <DataRows>ردیف‌های داده</DataRows>
     <DataSource>منبع داده</DataSource>
@@ -5041,6 +5262,7 @@
     <Direction>جهت</Direction>
     <Disabled>غیرفعال</Disabled>
     <DisplayNameType>نوع نام نمایشی</DisplayNameType>
+    <DisplayUnit>واحد نمایش</DisplayUnit>
     <DisplayValue>نمایش مقدار</DisplayValue>
     <Distance>فاصله</Distance>
     <DistanceBetweenTabs>فاصله ی میان فاصله گدارها</DistanceBetweenTabs>
@@ -5072,6 +5294,7 @@
     <EmptyBorderBrush>قلم‌موی کادر خالی</EmptyBorderBrush>
     <EmptyBorderWidth>عرض کادر خالی</EmptyBorderWidth>
     <EmptyBrush>قلم‌موی خالی</EmptyBrush>
+    <EmptyCells>سلول‌های خالی</EmptyCells>
     <EmptyValue>داده ی پوچ</EmptyValue>
     <Enabled>فعال شده</Enabled>
     <EnableLog>ثبت وقایع فعال شده</EnableLog>
@@ -5092,6 +5315,7 @@
     <ExcelSheet>صفحه excel</ExcelSheet>
     <ExcelValue>Excel مقدار</ExcelValue>
     <Expand>گسترش</Expand>
+    <Explosion>جداسازی برش‌ها</Explosion>
     <Exponential>نمایی</Exponential>
     <ExportAsImage>صادر کردن به عنوان عکس</ExportAsImage>
     <ExportSettings>تنظیمات خروجی</ExportSettings>
@@ -5165,6 +5389,7 @@
     <Function>تابع</Function>
     <Functions>توابع</Functions>
     <GapAfterLastColumn>فاصله پس از آخرین ستون</GapAfterLastColumn>
+    <GapWidth>عرض فاصله</GapWidth>
     <GisSettings>تنظیمات GIS</GisSettings>
     <GlobalizationStrings>رشته های عمومی شده</GlobalizationStrings>
     <GlobalizedName>نام عمومی</GlobalizedName>
@@ -5172,6 +5397,7 @@
     <GridColor>رنگ شبکه</GridColor>
     <GridColumns>ستون‌های شبکه</GridColumns>
     <GridLineColor>رنگ خط پنجره</GridLineColor>
+    <GridLines>خطوط شبکه</GridLines>
     <GridLinesHor>خطوط پنجره افقی</GridLinesHor>
     <GridLinesHorColor>رنگ خطوط شبکه افقی</GridLinesHorColor>
     <GridLinesHorRight>خطوط بهم پیچیده ی راست افقی</GridLinesHorRight>
@@ -5215,6 +5441,7 @@
     <High>ارتفاع</High>
     <HighlightCondition>جلوه سازی شرط</HighlightCondition>
     <HighValues>مقادیر بالا</HighValues>
+    <HoleSize>اندازه حفره</HoleSize>
     <HorAlignment>توازن افقی</HorAlignment>
     <HorSpacing>فضای افقی</HorSpacing>
     <HotBackColor>رنگ پس‌زمینه هنگام اشاره</HotBackColor>
@@ -5280,6 +5507,7 @@
     <InterlacingVert>بافته شده عمودی</InterlacingVert>
     <InterlacingVertBrush>قلم‌موی یک‌درمیان عمودی</InterlacingVertBrush>
     <Interpolation>درون‌یابی</Interpolation>
+    <InvertIfNegative>معکوس کردن در صورت منفی بودن</InvertIfNegative>
     <IsReversed>معکوس است</IsReversed>
     <Italic>خط کج</Italic>
     <Item>مورد</Item>
@@ -5304,11 +5532,18 @@
     <KeyMeters>سنجه‌های کلید</KeyMeters>
     <Keys>کلیدها</Keys>
     <Label>برچسب</Label>
+    <LabelBackColor>رنگ پس‌زمینه برچسب</LabelBackColor>
+    <LabelBorderColor>رنگ کادر برچسب</LabelBorderColor>
     <LabelColor>برچسب رنگ</LabelColor>
+    <LabelFont>فونت برچسب</LabelFont>
     <LabelForeground>رنگ پیش‌زمینه برچسب</LabelForeground>
+    <LabelFormat>قالب برچسب</LabelFormat>
+    <LabelInterval>فاصله بین برچسب‌ها</LabelInterval>
+    <LabelPosition>موقعیت برچسب</LabelPosition>
     <LabelRotationMode>حالت چرخش برچسب</LabelRotationMode>
     <Labels>برچسب ها</Labels>
     <LabelsColor>رنگ برچسب ها</LabelsColor>
+    <LabelSeparator>جداکننده برچسب</LabelSeparator>
     <LabelShadowForeground>رنگ پیش‌زمینه سایه برچسب</LabelShadowForeground>
     <LabelsOffset>یرچسب های افست</LabelsOffset>
     <Language>زبان</Language>
@@ -5370,6 +5605,7 @@
     <Low>پایین</Low>
     <LowValues>مقادیر پایین</LowValues>
     <MajorInterval>فاصله اصلی</MajorInterval>
+    <MajorUnit>واحد اصلی</MajorUnit>
     <MapAfrica>آفریقا</MapAfrica>
     <MapAsia>آسیا</MapAsia>
     <MapCustom>سفارشی</MapCustom>
@@ -5388,6 +5624,7 @@
     <MarkerAlignment>توازن نشانه گذارها</MarkerAlignment>
     <MarkerAngle>زاویه نشانه‌گذار</MarkerAngle>
     <MarkerBorder>کادر نشانه‌گذار</MarkerBorder>
+    <MarkerBorderColor>رنگ کادر نشانه‌گذار</MarkerBorderColor>
     <MarkerBrush>قلم‌موی نشانه‌گذار</MarkerBrush>
     <MarkerColor>رنگ نشانه گذار</MarkerColor>
     <MarkerSize>سایزنشانه گذار</MarkerSize>
@@ -5420,6 +5657,8 @@
     <MinorInterval>فاصله فرعی</MinorInterval>
     <MinorLength>طول کم</MinorLength>
     <MinorStyle>سبک کم</MinorStyle>
+    <MinorTicks>تیک‌های فرعی</MinorTicks>
+    <MinorUnit>واحد فرعی</MinorUnit>
     <MinorVisible>مشاهده کم</MinorVisible>
     <MinRowsInColumn>کمترین ردیف ها در ستون</MinRowsInColumn>
     <MinSize>کمترین اندازه</MinSize>
@@ -5486,7 +5725,9 @@
     <Outline>خط دور</Outline>
     <OutlineColor>رنگ خط دور</OutlineColor>
     <OutlineSize>اندازه خط دور</OutlineSize>
+    <Overlap>هم‌پوشانی</Overlap>
     <OverlappedColor>رنگ روی هم</OverlappedColor>
+    <Overlay>روی هم</Overlay>
     <Padding>فاصله داخلی</Padding>
     <PageHeight>ارتفاع صفحه</PageHeight>
     <PageNumbers>شماره های صفخه</PageNumbers>
@@ -5513,12 +5754,16 @@
     <PathData>داده مسیر</PathData>
     <PathSchema>طرح‌واره مسیر</PathSchema>
     <Pattern>الگو</Pattern>
+    <PatternColor>رنگ الگو</PatternColor>
     <PDFPreview>پیش‌نمایش PDF</PDFPreview>
     <PixelSnapping>چسبیدن به پیکسل</PixelSnapping>
     <Placeholder>متن جایگزین</Placeholder>
     <Placement>قراردادن</Placement>
     <PlaceOnToolbox>جایگذاری با جعبه ابزار</PlaceOnToolbox>
     <Platform>پلتفرم</Platform>
+    <PlotArea>ناحیه رسم</PlotArea>
+    <PlotVisibleOnly>رسم فقط سلول‌های قابل مشاهده</PlotVisibleOnly>
+    <Point>نقطه</Point>
     <PointAtCenter>نقطه در مرکز</PointAtCenter>
     <Position>موقعیت</Position>
     <Positive>مثبت</Positive>
@@ -5630,6 +5875,7 @@
     <ScriptTimeout>مهلت اسکریپت</ScriptTimeout>
     <ScrollTime>زمان پیمایش</ScrollTime>
     <Second>دوم</Second>
+    <SecondaryAxis>محور ثانویه</SecondaryAxis>
     <Seconds>ثانیه</Seconds>
     <SegmentCount>تعداد قسمت‌ها</SegmentCount>
     <SegmentIndex>اندیس قسمت</SegmentIndex>
@@ -5685,6 +5931,7 @@
     <ShowBehind>نمایش پشت</ShowBehind>
     <ShowBlanks>نمایش خالی‌ها</ShowBlanks>
     <ShowBubble>نمایش حباب</ShowBubble>
+    <ShowCategory>نمایش دسته</ShowCategory>
     <ShowDialog>نمایش دیالوگ</ShowDialog>
     <ShowEdgeValues>نمایش مقادیر لبه</ShowEdgeValues>
     <ShowHyperlink>نمایش ابرلینک</ShowHyperlink>
@@ -5708,6 +5955,7 @@
     <ShowScrollBar>نمایش نوار پیمایش</ShowScrollBar>
     <ShowSelectAll>نمایش انتخاب همه</ShowSelectAll>
     <ShowSeriesLabels>نمایش برچسب‌های سری</ShowSeriesLabels>
+    <ShowSeriesName>نمایش نام سری</ShowSeriesName>
     <ShowOnZeroValues>نمایش مقادیرروی صفر</ShowOnZeroValues>
     <ShowShadow>نمایش سایه</ShowShadow>
     <ShowTotal>نمایش جمع</ShowTotal>
@@ -5879,8 +6127,11 @@
     <TransparentColor>رنگ شفاف</TransparentColor>
     <TrendLine>خط روند</TrendLine>
     <TrendLineColor>رنگ خط روند</TrendLineColor>
+    <TrendLineName>نام خط روند</TrendLineName>
     <TrendLines>خطوط روند</TrendLines>
     <TrendLineShowShadow>نمایش سایه خط روند</TrendLineShowShadow>
+    <TrendLineStyle>سبک خط روند</TrendLineStyle>
+    <TrendLineWidth>عرض خط روند</TrendLineWidth>
     <TrimExcessData>حذف داده‌های اضافی</TrimExcessData>
     <Trimming>مرتب کردن</Trimming>
     <Type>نوع</Type>
@@ -5910,6 +6161,7 @@
     <UseValuesFromTheSpecifiedRange>استفاده از مقادیر بازه مشخص‌شده</UseValuesFromTheSpecifiedRange>
     <Validation>اعتبارسنجی</Validation>
     <Value>مقدار</Value>
+    <ValueAxis>محور مقادیر</ValueAxis>
     <ValueClose>مقدار بسته شدن</ValueClose>
     <ValueDataColumn>مقدار ستون داده</ValueDataColumn>
     <ValueDataColumnClose>ستون داده مقدار بسته شدن</ValueDataColumnClose>
@@ -6464,6 +6716,7 @@
     <CheckQuery>بررسی پرس‌وجو</CheckQuery>
     <CheckWithStimulAI>بررسی با Stimul AI</CheckWithStimulAI>
     <ClickToPreview>برای پیش‌نمایش کلیک کنید</ClickToPreview>
+    <Connecting>در حال اتصال...</Connecting>
     <ConnectionStringExampleWithAI>نمونه رشته ارتباط با Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>آزمایش رشته ارتباط</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>یک کار را شرح دهید یا سؤالی بپرسید</DescribeTaskOrAskQuestion>
@@ -6471,12 +6724,18 @@
     <FixWithAI>اصلاح با Stimul AI</FixWithAI>
     <GenerateNewQuery>ایجاد پرس‌وجوی جدید</GenerateNewQuery>
     <HidePreview>پنهان کردن پیش‌نمایش</HidePreview>
+    <Listening>در حال گوش دادن...</Listening>
+    <MicrophoneNotAvailable>میکروفون در دسترس نیست.</MicrophoneNotAvailable>
     <OpenInDesigner>باز کردن در طراح</OpenInDesigner>
     <OptimizeQuery>بهینه‌سازی پرس‌وجو</OptimizeQuery>
     <QueryWithStimulAI>پرس‌وجو با Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>گفتار شناسایی نشد.</SpeechNotRecognized>
+    <StopVoiceInput>توقف ورودی صوتی</StopVoiceInput>
+    <Transcribing>در حال تبدیل گفتار به متن...</Transcribing>
     <Translate>ترجمه با Stimul AI</Translate>
     <Try>امتحان با Stimul AI</Try>
     <TryConvertScriptToBlockly>تبدیل اسکریپت {0} قبلی به اسکریپت {1} را امتحان کنید.</TryConvertScriptToBlockly>
+    <VoiceInput>ورودی صوتی</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>شماره ستون فعلی را برمی‌گرداند (از 1 شروع می‌شود).</Column>
@@ -6650,6 +6909,7 @@
     <BlankForm>فرم خالی</BlankForm>
     <BlankReport>گزارش خالی</BlankReport>
     <BlankScreen>صفحه خالی</BlankScreen>
+    <BlankSpreadsheet>صفحه گسترده خالی</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;پشتی</ButtonBack>
     <ButtonCancel>حذف</ButtonCancel>
     <ButtonFinish>&amp;پایان</ButtonFinish>

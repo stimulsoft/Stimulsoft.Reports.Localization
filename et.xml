@@ -253,6 +253,8 @@
     <Area>Pindala</Area>
     <Axes>Teljed</Axes>
     <AxisReverse>Pööra ümber</AxisReverse>
+    <AxisTitle>Telje pealkiri</AxisTitle>
+    <AxisTitles>Telgede pealkirjad</AxisTitles>
     <AxisX>X-telg</AxisX>
     <AxisY>Y-telg</AxisY>
     <Bar>Tulp</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Tingimused</ChartConditionsCollectionForm>
     <ChartEditorForm>Diagrammiredaktor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtrid</ChartFiltersCollectionForm>
+    <ChartNoData>Valige lahtrid, milles on diagrammi andmed.</ChartNoData>
+    <ChartStockOrder>Aktsiadiagrammi loomiseks paigutage andmed järgmises järjekorras: kõrgeim hind, madalaim hind, sulgemishind. Nende ees võib olla avamishind. Kasutage siltidena kuupäevi või aktsiate nimesid.</ChartStockOrder>
+    <ChartTitle>Diagrammi pealkiri</ChartTitle>
     <ChartType>Diagrammi tüüp</ChartType>
     <CheckBoxAutoRotation>Automaatne pööramine</CheckBoxAutoRotation>
     <ClusteredBar>Rühmitatud tulp</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Konstantne joon</ConstantLine>
     <ConstantLinesEditorForm>Konstantsete joonte redaktor</ConstantLinesEditorForm>
     <DataColumns>Andmeveerud</DataColumns>
+    <DataLabels>Andmesildid</DataLabels>
+    <Decrease>Vähenemine</Decrease>
     <Doughnut>Sõõrik</Doughnut>
     <Financial>Finants</Financial>
     <Flow>Voog</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Vahelduv</GridInterlaced>
     <GridLines>Ruudujooned</GridLines>
+    <GridLinesMajorHorizontal>Horisontaalsed põhijooned</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Vertikaalsed põhijooned</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Horisontaalsed abijooned</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Vertikaalsed abijooned</GridLinesMinorVertical>
     <Heatmap>Soojuskaart</Heatmap>
     <Histogram>Histogramm</Histogram>
+    <Increase>Suurenemine</Increase>
     <LabelAlignment>Joondus:</LabelAlignment>
     <LabelAlignmentHorizontal>Horisontaalne:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertikaalne:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Väikejaotiste arv:</LabelMinorCount>
     <LabelOpenValueDataColumn>Avamisväärtuse andmeveerg:</LabelOpenValueDataColumn>
     <Labels>Sildid</Labels>
+    <LabelsAbove>Kohal</LabelsAbove>
+    <LabelsBelow>All</LabelsBelow>
     <LabelsCenter>Keskel</LabelsCenter>
     <LabelSeriesName>Seeria nimi:</LabelSeriesName>
     <LabelsInside>Sees</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Võrgustik</Network>
     <NoConditions>Tingimusi pole</NoConditions>
     <NoFilters>Filtreid pole</NoFilters>
+    <PaletteColorful>Värviline palett {0}</PaletteColorful>
+    <PaletteMonochromatic>Ühevärviline palett {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Piltdiagramm</Pictorial>
     <PictorialStacked>Virnastatud piltdiagramm</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>&amp;Liigendus</Outlining>
     <Paragraph>Lõik</Paragraph>
     <PromptOnReplace>Küsi enne asendamist</PromptOnReplace>
+    <PromptReplaceQuestion>Kas asendada see esinemiskord?</PromptReplaceQuestion>
     <Replace>&amp;Asenda</Replace>
     <ReplaceAll>Asenda &amp;kõik</ReplaceAll>
     <Replaced>Asendatud: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Loo koopia</CreateCopy>
     <DefaultWidth>Vaikelaius</DefaultWidth>
     <DeleteCells>Kustuta lahtrid</DeleteCells>
+    <DeleteEntireRowQuestion>Kas kustutada lehe terve rida?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Kustuta lehe veerud</DeleteSheetColumns>
     <DeleteSheetRows>Kustuta lehe read</DeleteSheetRows>
     <HideAndUnhide>Peida ja too nähtavale</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Peida read</HideRows>
     <HideSheet>Peida leht</HideSheet>
     <InsertCells>Lisa lahtrid</InsertCells>
+    <InsertRow>Lisa rida</InsertRow>
     <InsertSheetColumns>Lisa lehe veerud</InsertSheetColumns>
     <InsertSheetRows>Lisa lehe read</InsertSheetRows>
     <LockCell>Lukusta lahter</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A-st Y-ni</AToZ>
+    <AddSelectionToFilter>Lisa praegune valik filtrisse</AddSelectionToFilter>
+    <After>Pärast</After>
+    <AllDatesInPeriod>Kõik perioodi kuupäevad</AllDatesInPeriod>
+    <AllLevels>Kõik tasemed</AllLevels>
     <AutoFill>Automaattäide</AutoFill>
     <AutoSum>Automaatsumma</AutoSum>
+    <Before>Enne</Before>
+    <BeginsWith>Algab tekstiga</BeginsWith>
     <ByColumns>Veergude kaupa</ByColumns>
     <ByRows>Ridade kaupa</ByRows>
     <CaseSensitive>Tõstutundlik</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Leitud lahtreid: {0}</CellsFound>
     <ClearAll>Tühjenda kõik</ClearAll>
     <ClearCommentsAndNotes>Tühjenda kommentaarid ja märkmed</ClearCommentsAndNotes>
+    <ClearFilter>Tühjenda filter</ClearFilter>
     <ClearFormats>Tühjenda vormingud</ClearFormats>
     <ClearHyperlinks>Tühjenda hüperlingid</ClearHyperlinks>
+    <ColumnDifferences>Veergude erinevused</ColumnDifferences>
+    <ConditionalFormats>Tingimusvormingud</ConditionalFormats>
     <ConditionalFormattingIcon>Tingimusvormingu ikoon</ConditionalFormattingIcon>
     <Constants>Konstandid</Constants>
+    <Contains>Sisaldab</Contains>
     <ContinueWithCurrentSelection>Jätka praeguse valikuga</ContinueWithCurrentSelection>
     <CopyLevel>Kopeeri tase</CopyLevel>
+    <CurrentArray>Praegune massiiv</CurrentArray>
+    <CurrentRegion>Praegune piirkond</CurrentRegion>
+    <CustomAutoFilter>Kohandatud automaatfilter</CustomAutoFilter>
     <CustomSort>Kohandatud sortimine</CustomSort>
     <DataValidation>Andmete valideerimine</DataValidation>
     <DateUnit>Kuupäevaühik</DateUnit>
     <DeleteLevel>Kustuta tase</DeleteLevel>
+    <Dependents>Sõltuvad lahtrid</Dependents>
+    <DirectOnly>Ainult otsesed</DirectOnly>
+    <DoesNotBeginWith>Ei alga tekstiga</DoesNotBeginWith>
+    <DoesNotContain>Ei sisalda</DoesNotContain>
+    <DoesNotEndWith>Ei lõpe tekstiga</DoesNotEndWith>
+    <DoesNotEqual>Ei võrdu</DoesNotEqual>
     <Editing>Redigeerimine</Editing>
+    <EndsWith>Lõpeb tekstiga</EndsWith>
+    <Equals>Võrdub</Equals>
     <ExpandSelection>Laienda valikut</ExpandSelection>
+    <FilterByColor>Filtreeri värvi järgi</FilterByColor>
+    <FilterBySelectedCellColor>Filtreeri valitud lahtri värvi järgi</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtreeri valitud lahtri fondi värvi järgi</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtreeri valitud lahtri ikooni järgi</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtreeri valitud lahtri väärtuse järgi</FilterBySelectedCellValue>
+    <FilterCannotChange>See toiming muudab töölehe filtreeritud vahemikku. Toimingu lõpuleviimiseks eemaldage automaatfiltrid.</FilterCannotChange>
+    <FilterNoData>Seda ei saa valitud vahemikule rakendada. Valige vahemikus üks lahter ja proovige uuesti.</FilterNoData>
     <FindAll>Otsi kõik</FindAll>
     <FindAndReplace>Otsimine ja asendamine</FindAndReplace>
     <FindAndSelect>Otsi ja vali</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Mine</GoTo>
     <GoToLabel>Mine:</GoToLabel>
     <GoToSpecial>Mine eriobjektini</GoToSpecial>
+    <GreaterThanOrEqualTo>Suurem või võrdne</GreaterThanOrEqualTo>
     <Growth>Kasv</Growth>
     <LargestToSmallest>Suurimast väikseimani</LargestToSmallest>
+    <LastCell>Viimane lahter</LastCell>
+    <LessThanOrEqualTo>Väiksem või võrdne</LessThanOrEqualTo>
+    <Logicals>Loogikaväärtused</Logicals>
     <LookIn>Otsingukoht:</LookIn>
     <MatchCase>Erista suurtähti</MatchCase>
     <MatchEntireCell>Kogu lahtri sisu vastendamine</MatchEntireCell>
     <MoreFunctions>Veel funktsioone</MoreFunctions>
+    <MultipleSelections>See toiming ei tööta mitme valiku korral.</MultipleSelections>
     <MyDataHasHeaders>Minu andmetel on päised</MyDataHasHeaders>
     <NewestToOldest>Uusimast vanimani</NewestToOldest>
     <NoCellFill>Lahtri täiteta</NoCellFill>
     <NoCellIcon>Lahtri ikoonita</NoCellIcon>
+    <NoCellsFound>Lahtreid ei leitud.</NoCellsFound>
     <NotFound>Otsitavat ei leitud.</NotFound>
     <Notes>Märkmed</Notes>
+    <Numbers>Arvud</Numbers>
     <OldestToNewest>Vanimast uusimani</OldestToNewest>
     <OnBottom>All</OnBottom>
     <OnTop>Üleval</OnTop>
+    <PasteAreaSize>Siia ei saa kleepida, sest kopeerimisala ja kleepimisala ei ole sama suured. Valige kleepimisalas ainult üks lahter või sama suur ala ja proovige uuesti kleepida.</PasteAreaSize>
+    <Precedents>Mõjutavad lahtrid</Precedents>
+    <PutSelectedCellColorOnTop>Paiguta valitud lahtri värv üles</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Paiguta valitud fondivärv üles</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Paiguta valitud vorminguikoon üles</PutSelectedFormattingIconOnTop>
     <Reapply>Rakenda uuesti</Reapply>
     <Reference>Viide:</Reference>
     <ReferenceNotValid>Viide pole sobiv.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Asenda kõik</ReplaceAll>
     <Replacements>Valmis. Tehtud asendusi: {0}.</Replacements>
     <Row>Rida</Row>
+    <RowDifferences>Ridade erinevused</RowDifferences>
+    <Same>Samad</Same>
     <Search>Otsing:</Search>
+    <SelectAllSearchResults>(Vali kõik otsingutulemused)</SelectAllSearchResults>
     <SelectObjects>Vali objektid</SelectObjects>
     <SelectionPane>Valikupaan</SelectionPane>
     <Series>Jada</Series>
     <SeriesIn>Jada suund</SeriesIn>
     <Sheet>Leht</Sheet>
+    <ShowRowsWhere>Kuva read, kus</ShowRowsWhere>
     <SmallestToLargest>Väikseimast suurimani</SmallestToLargest>
     <SortAndFilter>Sordi ja filtreeri</SortAndFilter>
+    <SortByColor>Sordi värvi järgi</SortByColor>
     <SortLeftToRight>Sordi vasakult paremale</SortLeftToRight>
     <SortMergedCells>Selleks peavad kõik ühendatud lahtrid olema sama suurusega.</SortMergedCells>
     <SortOn>Sortimisalus</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Teie valiku kõrval on andmeid. Kuna te pole neid andmeid valinud, siis neid ei sordita.</SortWarningText>
     <StepValue>Sammu väärtus:</StepValue>
     <StopValue>Lõppväärtus:</StopValue>
+    <TextFilters>Tekstifiltrid</TextFilters>
+    <Top10>Esimesed 10</Top10>
+    <Top10AutoFilter>Esimese 10 automaatfilter</Top10AutoFilter>
+    <VisibleCellsOnly>Ainult nähtavad lahtrid</VisibleCellsOnly>
     <Weekday>Tööpäev</Weekday>
     <WhatDoYouWantToDo>Mida soovite teha?</WhatDoYouWantToDo>
+    <WildcardSeries>Märk * tähistab suvalist märgijada</WildcardSeries>
+    <WildcardSingle>Märk ? tähistab üht suvalist märki</WildcardSingle>
     <Within>Ulatus:</Within>
     <Workbook>Töövihik</Workbook>
     <ZToA>Y-st A-ni</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Funktsiooni lisamine</title>
     <TooFewArguments>Sisestasite selle funktsiooni jaoks liiga vähe argumente.</TooFewArguments>
     <TooManyArguments>Sisestasite selle funktsiooni jaoks liiga palju argumente.</TooManyArguments>
+    <WrongFormula>Selles valemis on viga.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Kõik rühmad on ahendatud. Ahendamise avaldis on {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Uued üksused</NewItems>
     <NewReportDescription>Mis juhtub andmesõnastikuga uue aruande loomisel.</NewReportDescription>
     <NugetPackages>NuGet-paketid</NugetPackages>
+    <RecentItems>Viimatised üksused</RecentItems>
+    <RecentItemsDescription>Viimati kasutatud aruanded, ühendused, fondid, värvid, lingid, failid ja otsingud</RecentItemsDescription>
     <ReportCache>Aruande vahemälu</ReportCache>
     <ReportCacheDescription>Kettale salvestatud aruannete renderdatud leheküljed.</ReportCacheDescription>
     <RequestChangesDescription>Küsib iga kord aruande pilve salvestamisel, mida muudeti.</RequestChangesDescription>
     <SamplePage>Näidislehekülg. Andmeriba lahter Unit Price on valitud.</SamplePage>
+    <SavedSignatures>Salvestatud allkirjad</SavedSignatures>
+    <SavedSignaturesDescription>Allkirjaredaktoris salvestatud allkirjad</SavedSignaturesDescription>
     <SaveReportEvery>Salvesta aruanne iga:</SaveReportEvery>
     <ScaleMode>Skaleerimisrežiim</ScaleMode>
     <ScriptSecurityDescription>Turvarežiim piirab, millele aruande skript selles arvutis juurde pääseb.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Algus ja uued üksused</StartAndNewItems>
     <StartScreen>Avakuva</StartScreen>
     <Storage>Salvestusruum</Storage>
+    <StorageClearNote>{0} jõustub kohe. {1} ei võta seda tagasi.</StorageClearNote>
     <StorageNote>{0} eemaldab failid kohe. {1} ei too neid tagasi.</StorageNote>
     <StorageTotal>kujundaja salvestatud selles arvutis</StorageTotal>
     <Theme>Teema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Läbipaistvus</Transparency>
     <Width>Laius:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Asetekst</AltText>
+    <BringForward>Too ettepoole</BringForward>
+    <ChangePicture>Vaheta pilt</ChangePicture>
+    <DistributeHorizontally>Jaota horisontaalselt</DistributeHorizontally>
+    <DistributeVertically>Jaota vertikaalselt</DistributeVertically>
+    <DontMoveOrSize>Ära teisalda ega muuda suurust koos lahtritega</DontMoveOrSize>
+    <FromClipboard>Lõikelaualt</FromClipboard>
+    <FromFile>Failist</FromFile>
+    <InsertPicture>Lisa pilt</InsertPicture>
+    <LockAspectRatio>Lukusta kuvasuhe</LockAspectRatio>
+    <MoveAndSize>Teisalda ja muuda suurust koos lahtritega</MoveAndSize>
+    <MoveButDontSize>Teisalda koos lahtritega, kuid ära muuda suurust</MoveButDontSize>
+    <NotValid>Selle faili importimisel ilmnes viga.</NotValid>
+    <OriginalSize>Algne suurus</OriginalSize>
+    <PicturesHint>Lisa pilte oma arvutist.</PicturesHint>
+    <PlaceInCell>Paiguta lahtrisse</PlaceInCell>
+    <PlaceOverCells>Paiguta lahtrite peale</PlaceOverCells>
+    <ResetPictureAndSize>Lähtesta pilt ja suurus</ResetPictureAndSize>
+    <Rotate>Pööra</Rotate>
+    <RotateLeft>Pööra 90° vasakule</RotateLeft>
+    <RotateRight>Pööra 90° paremale</RotateRight>
+    <SaveAsPicture>Salvesta pildina</SaveAsPicture>
+    <ScaleHeight>Kõrguse skaala</ScaleHeight>
+    <ScaleWidth>Laiuse skaala</ScaleWidth>
+    <SendBackward>Vii tahapoole</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Kõik väljad on kasutusel</AllFieldsInUse>
     <ColumnGrandTotals>Veergude üldkokkuvõtted</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Tekstist lahkumiseks vajutage Ctrl+Tab.</TabHint>
     <title>Vormindatud teksti redaktor</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Kasvav (A-st Y-ni)</AscendingAZ>
+    <Caption>Pealkiri</Caption>
+    <DescendingZA>Kahanev (Y-st A-ni)</DescendingZA>
+    <DisplayHeader>Kuva päis</DisplayHeader>
+    <FormulaName>Valemites kasutatav nimi:</FormulaName>
+    <HideNoData>Peida andmeteta üksused</HideNoData>
+    <IndicateNoData>Tähista andmeteta üksused visuaalselt</IndicateNoData>
+    <InsertSlicer>Lisa tükeldi</InsertSlicer>
+    <InsertSlicers>Lisa tükeldid</InsertSlicers>
+    <InsertSlicersHint>Valige veerud, mille järgi tabelit filtreerida.</InsertSlicersHint>
+    <ItemSorting>Üksuste sortimine ja filtreerimine</ItemSorting>
+    <MultiSelect>Mitmikvalik</MultiSelect>
+    <NameExists>Filtri juhtelemendi nimi on juba kasutusel. Sisestage kordumatu nimi.</NameExists>
+    <NameNotValid>Filtri juhtelemendi nimi pole sobiv.</NameNotValid>
+    <NoDataLast>Kuva andmeteta üksused viimasena</NoDataLast>
+    <OutOfDate>Aegunud</OutOfDate>
+    <RemoveSlicer>Eemalda '{0}'</RemoveSlicer>
+    <Slicer>Tükeldi</Slicer>
+    <SlicerCaption>Tükeldi pealkiri</SlicerCaption>
+    <SlicerSettings>Tükeldi sätted</SlicerSettings>
+    <SlicerStyles>Tükeldi stiilid</SlicerStyles>
+    <SourceName>Allika nimi:</SourceName>
+    <StyleDark>Tükeldi tume stiil {0}</StyleDark>
+    <StyleLight>Tükeldi hele stiil {0}</StyleLight>
+    <StyleOther>Tükeldi muu stiil {0}</StyleOther>
+    <UseCustomLists>Kasuta sortimisel kohandatud loendeid</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Lisa stiil</Add>
     <AddCollectionName>Lisa kogumi nimi</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Lehekülg</SummaryRunningByPage>
     <SummaryRunningByReport>Aruanne</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Esimene kokkuvõttelahter</FirstTotalCell>
+    <WholeTable>Kogu tabel</WholeTable>
+    <FirstRowStripe>Esimene reavööt</FirstRowStripe>
+    <SetAsDefault>Määra vaikestiiliks</SetAsDefault>
+    <ModifyTableStyle>Muuda tabelistiili</ModifyTableStyle>
+    <TableElement>Tabeli element</TableElement>
+    <SetAsDefaultStyle>Määra selle dokumendi vaiketabelistiiliks</SetAsDefaultStyle>
+    <TableStyleNumber>Tabelistiil {0}</TableStyleNumber>
+    <FirstHeaderCell>Esimene päiselahter</FirstHeaderCell>
+    <LastTotalCell>Viimane kokkuvõttelahter</LastTotalCell>
+    <SecondColumnStripe>Teine veeruvööt</SecondColumnStripe>
+    <StripeSize>Vöödi suurus</StripeSize>
+    <FirstColumnStripe>Esimene veeruvööt</FirstColumnStripe>
+    <ElementFormatting>Elemendi vorming</ElementFormatting>
+    <LastHeaderCell>Viimane päiselahter</LastHeaderCell>
+    <SecondRowStripe>Teine reavööt</SecondRowStripe>
+    <NewTableStyle>Uus tabelistiil</NewTableStyle>
+    <WrongReference>Selles valemis on viga. See viitab tabelile või veerule, mida pole olemas.</WrongReference>
+    <WhereIsData>Kus asuvad tabeli andmed?</WhereIsData>
+    <Variance>Dispersioon</Variance>
+    <TotalRow>Kokkuvõtterida</TotalRow>
+    <TableRowsBelow>Tabeli read allapoole</TableRowsBelow>
+    <TableRowsAbove>Tabeli read ülespoole</TableRowsAbove>
+    <TableRows>Tabeli read</TableRows>
+    <TableRow>Tabeli rida</TableRow>
+    <TableName>Tabeli nimi</TableName>
+    <TableHint>Looge tabel seotud andmete korraldamiseks ja analüüsimiseks. Tabelites on andmeid lihtne lehe piires sortida, filtreerida ja vormindada.</TableHint>
+    <TableDesign>Tabeli kujundus</TableDesign>
+    <TableColumnsRight>Tabeli veerud paremale</TableColumnsRight>
+    <TableColumnsLeft>Tabeli veerud vasakule</TableColumnsLeft>
+    <TableColumns>Tabeli veerud</TableColumns>
+    <TableColumnData>Tabeli veeru andmed</TableColumnData>
+    <StyleOptions>Tabelistiili suvandid</StyleOptions>
+    <StandardDeviation>Standardhälve</StandardDeviation>
+    <SelectNewRange>Valige tabeli uus andmevahemik</SelectNewRange>
+    <ResizeTable>Muuda tabeli suurust</ResizeTable>
+    <ResizeHint>Päised peavad jääma samasse ritta ja uus tabelivahemik peab kattuma algse tabelivahemikuga.</ResizeHint>
+    <RemoveDuplicates>Eemalda duplikaadid</RemoveDuplicates>
+    <NoRoom>Lehel pole selle tabeli jaoks piisavalt ruumi.</NoRoom>
+    <NoDuplicates>Duplikaatväärtusi ei leitud.</NoDuplicates>
+    <NameNotValid>See tabeli nimi pole sobiv. Nimi algab tähe või allkriipsuga, ei sisalda tühikuid, ei sarnane lahtriviitega ega ole mõne teise tabeli nimi.</NameNotValid>
+    <MyTableHasHeaders>Minu tabelil on päised</MyTableHasHeaders>
+    <LastColumn>Viimane veerg</LastColumn>
+    <InsertTableRowsBelow>Lisa tabeli read allapoole</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Lisa tabeli read ülespoole</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Lisa tabeli veerud paremale</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Lisa tabeli veerud vasakule</InsertTableColumnsLeft>
+    <HeaderRow>Päiserida</HeaderRow>
+    <FormatAsTableHint>Teisenda lahtrivahemik oma stiiliga tabeliks.</FormatAsTableHint>
+    <FormatAsTable>Vorminda tabelina</FormatAsTable>
+    <FirstColumn>Esimene veerg</FirstColumn>
+    <FilterButton>Filtrinupp</FilterButton>
+    <EntireTableColumn>Tabeli terve veerg</EntireTableColumn>
+    <EntireSheetRow>Lehe terve rida</EntireSheetRow>
+    <DuplicatesRemoved>Leitud ja eemaldatud duplikaatväärtusi: {0}. Alles jäänud kordumatuid väärtusi: {1}. Arvestage, et need arvud võivad hõlmata ka tühje lahtreid, tühikuid jms.</DuplicatesRemoved>
+    <DuplicatesHint>Duplikaatväärtuste kustutamiseks valige üks või mitu veergu, mis sisaldavad duplikaate.</DuplicatesHint>
+    <DeleteTableRows>Kustuta tabeli read</DeleteTableRows>
+    <DeleteTableColumns>Kustuta tabeli veerud</DeleteTableColumns>
+    <CreateTable>Loo tabel</CreateTable>
+    <ConvertToRange>Teisenda vahemikuks</ConvertToRange>
+    <ConvertQuestion>Kas soovite tabeli tavaliseks vahemikuks teisendada?</ConvertQuestion>
+    <CannotResize>See vahemik ei sobi, sest see ei ole olemasoleva tabeliga joondatud. Tabeli päised peavad jääma samasse ritta, vahemikus peab olema vähemalt üks andmerida ja uus vahemik peab kattuma olemasoleva tabeliga.</CannotResize>
+    <CannotOverlap>Tabel ei saa kattuda teise tabeliga.</CannotOverlap>
+    <CannotMoveCells>Seda ei saa teha, sest see nihutaks töölehel oleva tabeli lahtreid.</CannotMoveCells>
+    <BandedRows>Vöödilised read</BandedRows>
+    <BandedColumns>Vöödilised veerud</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Diagrammiviisard</ChartWizardForm>
     <CodeEditorForm>Koodiredaktor</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Tööriistaribad</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Vaheta kaart</ChangeMap>
+    <ColorEachRegion>Värvi iga piirkond</ColorEachRegion>
+    <GroupLegendHint>Rühmade kokkuvõtted</GroupLegendHint>
+    <GroupLegendShadesHint>Rühmade kokkuvõtted. Rühma sees tähendab tumedam toon suuremat väärtust.</GroupLegendShadesHint>
+    <GroupsCount>Rühmi: {0}</GroupsCount>
+    <IndividualMapsOnly>Ainult individuaalsete kaartide puhul</IndividualMapsOnly>
+    <KeyValuesMatchHint>Võtmeväärtused peavad täpselt vastama kaardi võtmetele, näiteks {0}.</KeyValuesMatchHint>
     <LinkDataForm>Seo andmed</LinkDataForm>
     <MapEditorForm>Kaardiredaktor</MapEditorForm>
+    <MapTypeGroupDescription>Sama rühma piirkondadel on ühine värv ja ühine kogusumma.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Piirkonnad toonitakse väikseimast väärtusest suurimani.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Piirkonnad rühmitatakse ja toonitakse seejärel iga rühma sees väärtuse järgi.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Iga piirkond on eraldi objekt oma väärtusega.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Igast andmereast saab punkt kaardil. Koordinaadid on kümnendkraadides, näiteks 55.676 ja 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punkte: {0}</PointsCount>
+    <RegionNames>Piirkondade nimed</RegionNames>
+    <RegionsCount>Piirkondi: {0}</RegionsCount>
+    <ShowValues>Kuva väärtused</ShowValues>
+    <WithValuesCount>Väärtustega: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Tähestikud</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>Ajastaja ei saa iseennast käivitada!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Teie tellimus kasutab rohkem arendajakohti, kui see sisaldab. Katkestusteta töö jätkamiseks täiendage oma plaani enne {0}.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Teie tellimus kasutab rohkem arendajakohti, kui see sisaldab. Jätkamiseks täiendage oma plaani. Selle akna sulgemine sulgeb ka rakenduse.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Server pole praegu saadaval. Kontrollige ühendust ja proovige hiljem uuesti.</ServerIsNotAvailableNow>
     <SessionTimeOut>Seansi ajalõpp</SessionTimeOut>
     <SnapshotAlreadyProcessed>Aruande hetktõmmis on juba töödeldud!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Määratud üksus ei ole "{0}"!</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Teisenda veeru tüübiks</CastToColumnType>
     <Categories>Kategooriad</Categories>
     <Category>Kategooria</Category>
+    <CategoryAxis>Kategooriatelg</CategoryAxis>
     <CategoryConnections>Ühendused</CategoryConnections>
     <CellAlignment>Lahtri joondus</CellAlignment>
     <CellBackColor>Lahtri taustavärv</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Lahtri laius</CellWidth>
     <Center>Keskel</Center>
     <CenterPoint>Keskpunkt</CenterPoint>
+    <ChartArea>Diagrammiala</ChartArea>
     <ChartAreaBorderColor>Diagrammiala äärise värv</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Diagrammiala äärise paksus</ChartAreaBorderThickness>
     <ChartAreaBrush>Diagrammiala pintsel</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Värvid</Colors>
     <ColorScaleCondition>Värviskaala tingimus</ColorScaleCondition>
     <ColorScaleType>Värviskaala tüüp</ColorScaleType>
+    <ColorScheme>Värviskeem</ColorScheme>
     <Column>Sammas</Column>
     <ColumnCount>Veergude arv</ColumnCount>
     <ColumnDirection>Veergude suund</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Andmeveerud</DataColumns>
     <DataField>Andmeväli</DataField>
     <DataForeground>Andmete esiplaan</DataForeground>
+    <DataRange>Andmevahemik</DataRange>
     <DataRelation>Andmeseos</DataRelation>
     <DataRows>Andmeread</DataRows>
     <DataSource>Andmeallikas</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Suund</Direction>
     <Disabled>Keelatud</Disabled>
     <DisplayNameType>Kuvanime tüüp</DisplayNameType>
+    <DisplayUnit>Kuvaühik</DisplayUnit>
     <DisplayValue>Kuvatav väärtus</DisplayValue>
     <Distance>Kaugus</Distance>
     <DistanceBetweenTabs>Tabelduskohtade vahe</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Tühja äärise pintsel</EmptyBorderBrush>
     <EmptyBorderWidth>Tühja äärise laius</EmptyBorderWidth>
     <EmptyBrush>Tühi pintsel</EmptyBrush>
+    <EmptyCells>Tühjad lahtrid</EmptyCells>
     <EmptyValue>Tühi väärtus</EmptyValue>
     <Enabled>Lubatud</Enabled>
     <EnableLog>Luba logi</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Exceli leht</ExcelSheet>
     <ExcelValue>Exceli väärtus</ExcelValue>
     <Expand>Laienda</Expand>
+    <Explosion>Sektori eraldamine</Explosion>
     <Exponential>Eksponentsiaalne</Exponential>
     <ExportAsImage>Ekspordi pildina</ExportAsImage>
     <ExportSettings>Ekspordi sätted</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Funktsioon</Function>
     <Functions>Funktsioonid</Functions>
     <GapAfterLastColumn>Vahe pärast viimast veergu</GapAfterLastColumn>
+    <GapWidth>Vahe laius</GapWidth>
     <GisSettings>GIS-sätted</GisSettings>
     <GlobalizationStrings>Globaliseerimise stringid</GlobalizationStrings>
     <GlobalizedName>Globaliseeritud nimi</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Ruudustiku värv</GridColor>
     <GridColumns>Ruudustiku veerud</GridColumns>
     <GridLineColor>Ruudujoone värv</GridLineColor>
+    <GridLines>Ruudujooned</GridLines>
     <GridLinesHor>Horisontaalsed ruudujooned</GridLinesHor>
     <GridLinesHorColor>Horisontaalsete ruudujoonte värv</GridLinesHorColor>
     <GridLinesHorRight>Horisontaalsed ruudujooned paremal</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>Kõrge</High>
     <HighlightCondition>Esiletõstmise tingimus</HighlightCondition>
     <HighValues>Kõrged väärtused</HighValues>
+    <HoleSize>Ava suurus</HoleSize>
     <HorAlignment>Horisontaalne joondus</HorAlignment>
     <HorSpacing>Horisontaalne vahe</HorSpacing>
     <HotBackColor>Kursori all taustavärv</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert>Vertikaalne vaheldus</InterlacingVert>
     <InterlacingVertBrush>Vertikaalse vahelduse pintsel</InterlacingVertBrush>
     <Interpolation>Interpolatsioon</Interpolation>
+    <InvertIfNegative>Pööra ümber, kui negatiivne</InvertIfNegative>
     <IsReversed>Pööratud</IsReversed>
     <Italic>Kaldkiri</Italic>
     <Item>Üksus</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Võtme mõõdikud</KeyMeters>
     <Keys>Võtmed</Keys>
     <Label>Silt</Label>
+    <LabelBackColor>Sildi taustavärv</LabelBackColor>
+    <LabelBorderColor>Sildi äärise värv</LabelBorderColor>
     <LabelColor>Sildi värv</LabelColor>
+    <LabelFont>Sildi font</LabelFont>
     <LabelForeground>Sildi esiplaan</LabelForeground>
+    <LabelFormat>Sildi vorming</LabelFormat>
+    <LabelInterval>Siltide intervall</LabelInterval>
+    <LabelPosition>Sildi asukoht</LabelPosition>
     <LabelRotationMode>Sildi pööramise režiim</LabelRotationMode>
     <Labels>Sildid</Labels>
     <LabelsColor>Siltide värv</LabelsColor>
+    <LabelSeparator>Sildi eraldaja</LabelSeparator>
     <LabelShadowForeground>Sildi varju esiplaan</LabelShadowForeground>
     <LabelsOffset>Siltide nihe</LabelsOffset>
     <Language>Keel</Language>
@@ -5356,6 +5591,7 @@
     <Low>Madal</Low>
     <LowValues>Madalad väärtused</LowValues>
     <MajorInterval>Põhijaotuse intervall</MajorInterval>
+    <MajorUnit>Põhiühik</MajorUnit>
     <MapAfrica>Aafrika</MapAfrica>
     <MapAsia>Aasia</MapAsia>
     <MapCustom>Kohandatud</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>Markeri joondus</MarkerAlignment>
     <MarkerAngle>Markeri nurk</MarkerAngle>
     <MarkerBorder>Markeri ääris</MarkerBorder>
+    <MarkerBorderColor>Markeri äärise värv</MarkerBorderColor>
     <MarkerBrush>Markeri pintsel</MarkerBrush>
     <MarkerColor>Markeri värv</MarkerColor>
     <MarkerSize>Markeri suurus</MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>Abijaotuse intervall</MinorInterval>
     <MinorLength>Abijaotuse pikkus</MinorLength>
     <MinorStyle>Abijaotuse stiil</MinorStyle>
+    <MinorTicks>Abijaotised</MinorTicks>
+    <MinorUnit>Abiühik</MinorUnit>
     <MinorVisible>Abijaotus nähtav</MinorVisible>
     <MinRowsInColumn>Ridade miinimumarv veerus</MinRowsInColumn>
     <MinSize>Väikseim suurus</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Kontuur</Outline>
     <OutlineColor>Kontuuri värv</OutlineColor>
     <OutlineSize>Kontuuri suurus</OutlineSize>
+    <Overlap>Kattuvus</Overlap>
     <OverlappedColor>Kattuvuse värv</OverlappedColor>
+    <Overlay>Aseta diagrammi peale</Overlay>
     <Padding>Sisevahe</Padding>
     <PageHeight>Lehekülje kõrgus</PageHeight>
     <PageNumbers>Leheküljenumbrid</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Tee andmed</PathData>
     <PathSchema>Tee skeem</PathSchema>
     <Pattern>Muster</Pattern>
+    <PatternColor>Mustri värv</PatternColor>
     <PDFPreview>PDF-eelvaade</PDFPreview>
     <PixelSnapping>Piksliteni joondamine</PixelSnapping>
     <Placeholder>Kohatäide</Placeholder>
     <Placement>Paigutus</Placement>
     <PlaceOnToolbox>Paiguta tööriistakasti</PlaceOnToolbox>
     <Platform>Platvorm</Platform>
+    <PlotArea>Joonestusala</PlotArea>
+    <PlotVisibleOnly>Joonesta ainult nähtavad lahtrid</PlotVisibleOnly>
+    <Point>Punkt</Point>
     <PointAtCenter>Punkt keskel</PointAtCenter>
     <Position>Asukoht</Position>
     <Positive>Positiivne</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Skripti ajalõpp</ScriptTimeout>
     <ScrollTime>Kerimisaeg</ScrollTime>
     <Second>Sekund</Second>
+    <SecondaryAxis>Teisene telg</SecondaryAxis>
     <Seconds>Sekundid</Seconds>
     <SegmentCount>Segmentide arv</SegmentCount>
     <SegmentIndex>Segmendi indeks</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Kuva taustal</ShowBehind>
     <ShowBlanks>Näita tühje</ShowBlanks>
     <ShowBubble>Kuva mull</ShowBubble>
+    <ShowCategory>Kuva kategooria</ShowCategory>
     <ShowDialog>Kuva dialoog</ShowDialog>
     <ShowEdgeValues>Kuva servaväärtused</ShowEdgeValues>
     <ShowHyperlink>Näita hüperlinki</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Kuva kerimisriba</ShowScrollBar>
     <ShowSelectAll>Kuva "Vali kõik"</ShowSelectAll>
     <ShowSeriesLabels>Kuva seeria sildid</ShowSeriesLabels>
+    <ShowSeriesName>Kuva seeria nimi</ShowSeriesName>
     <ShowShadow>Kuva vari</ShowShadow>
     <ShowTotal>Kuva kogusumma</ShowTotal>
     <ShowTotalSummary>Kuva üldkokkuvõte</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Läbipaistev värv</TransparentColor>
     <TrendLine>Trendijoon</TrendLine>
     <TrendLineColor>Trendijoone värv</TrendLineColor>
+    <TrendLineName>Trendijoone nimi</TrendLineName>
     <TrendLines>Trendijooned</TrendLines>
     <TrendLineShowShadow>Trendijoone vari nähtav</TrendLineShowShadow>
+    <TrendLineStyle>Trendijoone stiil</TrendLineStyle>
+    <TrendLineWidth>Trendijoone laius</TrendLineWidth>
     <TrimExcessData>Kärbi liigsed andmed</TrimExcessData>
     <Trimming>Kärpimine</Trimming>
     <Type>Trüki</Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Kasuta väärtusi määratud vahemikust</UseValuesFromTheSpecifiedRange>
     <Validation>Valideerimine</Validation>
     <Value>Väärtus</Value>
+    <ValueAxis>Väärtustelg</ValueAxis>
     <ValueClose>Sulgemisväärtus</ValueClose>
     <ValueDataColumn>Väärtuse andmeveerg</ValueDataColumn>
     <ValueDataColumnClose>Sulgemisväärtuse andmeveerg</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Kontrolli päringut</CheckQuery>
     <CheckWithStimulAI>Kontrolli Stimul AI abil</CheckWithStimulAI>
     <ClickToPreview>Klõpsake eelvaateks</ClickToPreview>
+    <Connecting>Ühendamine...</Connecting>
     <ConnectionStringExampleWithAI>Ühendusstringi näidis Stimul AI abil</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Ühendusstringi testimine</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Kirjeldage ülesannet või esitage küsimus</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Paranda Stimul AI abil</FixWithAI>
     <GenerateNewQuery>Genereeri uus päring</GenerateNewQuery>
     <HidePreview>Peida eelvaade</HidePreview>
+    <Listening>Kuulamine...</Listening>
+    <MicrophoneNotAvailable>Mikrofon pole saadaval.</MicrophoneNotAvailable>
     <OpenInDesigner>Ava kujundajas</OpenInDesigner>
     <OptimizeQuery>Optimeeri päringut</OptimizeQuery>
     <QueryWithStimulAI>Päring Stimul AI abil</QueryWithStimulAI>
+    <SpeechNotRecognized>Kõnet ei tuvastatud.</SpeechNotRecognized>
+    <StopVoiceInput>Peata häälsisestus</StopVoiceInput>
+    <Transcribing>Kõne tekstiks teisendamine...</Transcribing>
     <Translate>Tõlgi Stimul AI abil</Translate>
     <Try>Proovi Stimul AI abil</Try>
     <TryConvertScriptToBlockly>Proovige teisendada eelmine {0}-skript {1}-skriptiks.</TryConvertScriptToBlockly>
+    <VoiceInput>Häälsisestus</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Tagastab praeguse veeru numbri (algab 1-st).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Tühi vorm</BlankForm>
     <BlankReport>Tühi aruanne</BlankReport>
     <BlankScreen>Tühi ekraan</BlankScreen>
+    <BlankSpreadsheet>Tühi arvutustabel</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Tagasi</ButtonBack>
     <ButtonCancel>Loobu</ButtonCancel>
     <ButtonFinish>&amp;Lõpeta</ButtonFinish>

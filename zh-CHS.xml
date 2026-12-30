@@ -253,6 +253,8 @@
     <Area>面积图</Area>
     <Axes>坐标</Axes>
     <AxisReverse>反转</AxisReverse>
+    <AxisTitle>坐标轴标题</AxisTitle>
+    <AxisTitles>坐标轴标题</AxisTitles>
     <AxisX>X 轴</AxisX>
     <AxisY>Y 轴</AxisY>
     <Bar>条形图</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>条件</ChartConditionsCollectionForm>
     <ChartEditorForm>图表编辑器</ChartEditorForm>
     <ChartFiltersCollectionForm>过滤</ChartFiltersCollectionForm>
+    <ChartNoData>请选择包含图表数据的单元格。</ChartNoData>
+    <ChartStockOrder>若要创建股票图，请按以下顺序排列数据：最高价、最低价、收盘价。开盘价可以放在它们之前。请使用日期或股票名称作为标签。</ChartStockOrder>
+    <ChartTitle>图表标题</ChartTitle>
     <ChartType>图表类型</ChartType>
     <CheckBoxAutoRotation>自动旋转</CheckBoxAutoRotation>
     <ClusteredBar>簇状条形图
@@ -272,6 +277,8 @@
     <ConstantLine>恒定线</ConstantLine>
     <ConstantLinesEditorForm>恒定线编辑器</ConstantLinesEditorForm>
     <DataColumns>数据列</DataColumns>
+    <DataLabels>数据标签</DataLabels>
+    <Decrease>减少</Decrease>
     <Doughnut>圆环图</Doughnut>
     <Financial>金融类</Financial>
     <Flow>流向图</Flow>
@@ -286,8 +293,13 @@
     <Gantt>甘特图</Gantt>
     <GridInterlaced>隔行</GridInterlaced>
     <GridLines>网格线</GridLines>
+    <GridLinesMajorHorizontal>主要水平网格线</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>主要垂直网格线</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>次要水平网格线</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>次要垂直网格线</GridLinesMinorVertical>
     <Heatmap>热图</Heatmap>
     <Histogram>柱状图</Histogram>
+    <Increase>增加</Increase>
     <LabelAlignment>对齐方式:</LabelAlignment>
     <LabelAlignmentHorizontal>水平:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>垂直:</LabelAlignmentVertical>
@@ -302,6 +314,8 @@
     <LabelMinorCount>Minor Count:</LabelMinorCount>
     <LabelOpenValueDataColumn>开盘值数据列:</LabelOpenValueDataColumn>
     <Labels>标签</Labels>
+    <LabelsAbove>上方</LabelsAbove>
+    <LabelsBelow>下方</LabelsBelow>
     <LabelsCenter>居中</LabelsCenter>
     <LabelSeriesName>Series 名称:</LabelSeriesName>
     <LabelsInside>之内</LabelsInside>
@@ -341,6 +355,8 @@
     <Network>网络</Network>
     <NoConditions>无条件</NoConditions>
     <NoFilters>无过滤</NoFilters>
+    <PaletteColorful>彩色调色板 {0}</PaletteColorful>
+    <PaletteMonochromatic>单色调色板 {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>图示</Pictorial>
     <PictorialStacked>图形叠加</PictorialStacked>
@@ -1080,6 +1096,7 @@
     <Outlining>大纲视图(&amp;L)</Outlining>
     <Paragraph>段落</Paragraph>
     <PromptOnReplace>替换时提示</PromptOnReplace>
+    <PromptReplaceQuestion>是否替换此匹配项?</PromptReplaceQuestion>
     <Replace>替换(&amp;R)</Replace>
     <ReplaceAll>全部替换(&amp;A)</ReplaceAll>
     <Replaced>已替换：{0}</Replaced>
@@ -1457,6 +1474,7 @@
     <CreateCopy>建立副本</CreateCopy>
     <DefaultWidth>默认宽度</DefaultWidth>
     <DeleteCells>删除单元格</DeleteCells>
+    <DeleteEntireRowQuestion>是否删除工作表整行？</DeleteEntireRowQuestion>
     <DeleteSheetColumns>删除工作表列</DeleteSheetColumns>
     <DeleteSheetRows>删除工作表行</DeleteSheetRows>
     <HideAndUnhide>隐藏和取消隐藏</HideAndUnhide>
@@ -1464,6 +1482,7 @@
     <HideRows>隐藏行</HideRows>
     <HideSheet>隐藏工作表</HideSheet>
     <InsertCells>插入单元格</InsertCells>
+    <InsertRow>插入行</InsertRow>
     <InsertSheetColumns>插入工作表列</InsertSheetColumns>
     <InsertSheetRows>插入工作表行</InsertSheetRows>
     <LockCell>锁定单元格</LockCell>
@@ -1970,8 +1989,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A 到 Z</AToZ>
+    <AddSelectionToFilter>将当前所选内容添加到筛选器</AddSelectionToFilter>
+    <After>之后</After>
+    <AllDatesInPeriod>期间所有日期</AllDatesInPeriod>
+    <AllLevels>所有级别</AllLevels>
     <AutoFill>自动填充</AutoFill>
     <AutoSum>自动求和</AutoSum>
+    <Before>之前</Before>
+    <BeginsWith>开头是</BeginsWith>
     <ByColumns>按列</ByColumns>
     <ByRows>按行</ByRows>
     <CaseSensitive>区分大小写</CaseSensitive>
@@ -1980,18 +2005,40 @@
     <CellsFound>找到 {0} 个单元格</CellsFound>
     <ClearAll>全部清除</ClearAll>
     <ClearCommentsAndNotes>清除批注和注释</ClearCommentsAndNotes>
+    <ClearFilter>清除筛选</ClearFilter>
     <ClearFormats>清除格式</ClearFormats>
     <ClearHyperlinks>清除超链接</ClearHyperlinks>
+    <ColumnDifferences>列内容差异单元格</ColumnDifferences>
+    <ConditionalFormats>条件格式</ConditionalFormats>
     <ConditionalFormattingIcon>条件格式图标</ConditionalFormattingIcon>
     <Constants>常量</Constants>
+    <Contains>包含</Contains>
     <ContinueWithCurrentSelection>以当前选定区域继续</ContinueWithCurrentSelection>
     <CopyLevel>复制条件</CopyLevel>
+    <CurrentArray>当前数组</CurrentArray>
+    <CurrentRegion>当前区域</CurrentRegion>
+    <CustomAutoFilter>自定义自动筛选</CustomAutoFilter>
     <CustomSort>自定义排序</CustomSort>
     <DataValidation>数据验证</DataValidation>
     <DateUnit>日期单位</DateUnit>
     <DeleteLevel>删除条件</DeleteLevel>
+    <Dependents>从属单元格</Dependents>
+    <DirectOnly>仅直属</DirectOnly>
+    <DoesNotBeginWith>开头不是</DoesNotBeginWith>
+    <DoesNotContain>不包含</DoesNotContain>
+    <DoesNotEndWith>结尾不是</DoesNotEndWith>
+    <DoesNotEqual>不等于</DoesNotEqual>
     <Editing>编辑</Editing>
+    <EndsWith>结尾是</EndsWith>
+    <Equals>等于</Equals>
     <ExpandSelection>扩展选定区域</ExpandSelection>
+    <FilterByColor>按颜色筛选</FilterByColor>
+    <FilterBySelectedCellColor>按所选单元格的颜色筛选</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>按所选单元格的字体颜色筛选</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>按所选单元格的图标筛选</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>按所选单元格的值筛选</FilterBySelectedCellValue>
+    <FilterCannotChange>此操作会更改工作表中经过筛选的区域。若要完成此操作，请取消自动筛选。</FilterCannotChange>
+    <FilterNoData>此操作无法应用于所选区域。请选择区域中的单个单元格，然后重试。</FilterNoData>
     <FindAll>查找全部</FindAll>
     <FindAndReplace>查找和替换</FindAndReplace>
     <FindAndSelect>查找和选择</FindAndSelect>
@@ -1999,21 +2046,33 @@
     <GoTo>定位</GoTo>
     <GoToLabel>定位：</GoToLabel>
     <GoToSpecial>定位条件</GoToSpecial>
+    <GreaterThanOrEqualTo>大于或等于</GreaterThanOrEqualTo>
     <Growth>等比序列</Growth>
     <LargestToSmallest>从大到小</LargestToSmallest>
+    <LastCell>最后一个单元格</LastCell>
+    <LessThanOrEqualTo>小于或等于</LessThanOrEqualTo>
+    <Logicals>逻辑值</Logicals>
     <LookIn>查找范围：</LookIn>
     <MatchCase>区分大小写</MatchCase>
     <MatchEntireCell>单元格匹配</MatchEntireCell>
     <MoreFunctions>其他函数</MoreFunctions>
+    <MultipleSelections>无法对多个选定区域执行此操作。</MultipleSelections>
     <MyDataHasHeaders>数据包含标题</MyDataHasHeaders>
     <NewestToOldest>从新到旧</NewestToOldest>
     <NoCellFill>无单元格填充</NoCellFill>
     <NoCellIcon>无单元格图标</NoCellIcon>
+    <NoCellsFound>未找到单元格。</NoCellsFound>
     <NotFound>找不到正在搜索的内容。</NotFound>
     <Notes>注释</Notes>
+    <Numbers>数字</Numbers>
     <OldestToNewest>从旧到新</OldestToNewest>
     <OnBottom>在底端</OnBottom>
     <OnTop>在顶端</OnTop>
+    <PasteAreaSize>无法在此处粘贴，因为复制区域和粘贴区域的大小不同。请在粘贴区域中只选择一个单元格，或选择大小相同的区域，然后重新粘贴。</PasteAreaSize>
+    <Precedents>引用单元格</Precedents>
+    <PutSelectedCellColorOnTop>将所选单元格颜色放在最前面</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>将所选字体颜色放在最前面</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>将所选格式图标放在最前面</PutSelectedFormattingIconOnTop>
     <Reapply>重新应用</Reapply>
     <Reference>引用位置：</Reference>
     <ReferenceNotValid>引用无效。</ReferenceNotValid>
@@ -2021,14 +2080,19 @@
     <ReplaceAll>全部替换</ReplaceAll>
     <Replacements>全部完成。完成 {0} 处替换。</Replacements>
     <Row>行</Row>
+    <RowDifferences>行内容差异单元格</RowDifferences>
+    <Same>相同</Same>
     <Search>搜索：</Search>
+    <SelectAllSearchResults>(选择所有搜索结果)</SelectAllSearchResults>
     <SelectObjects>选择对象</SelectObjects>
     <SelectionPane>选择窗格</SelectionPane>
     <Series>序列</Series>
     <SeriesIn>序列产生在</SeriesIn>
     <Sheet>工作表</Sheet>
+    <ShowRowsWhere>显示符合以下条件的行</ShowRowsWhere>
     <SmallestToLargest>从小到大</SmallestToLargest>
     <SortAndFilter>排序和筛选</SortAndFilter>
+    <SortByColor>按颜色排序</SortByColor>
     <SortLeftToRight>按行排序</SortLeftToRight>
     <SortMergedCells>若要执行此操作，所有合并单元格的大小必须相同。</SortMergedCells>
     <SortOn>排序依据</SortOn>
@@ -2038,8 +2102,14 @@
     <SortWarningText>在选定区域旁边有数据。由于未选择该数据，它将不参与排序。</SortWarningText>
     <StepValue>步长值：</StepValue>
     <StopValue>终止值：</StopValue>
+    <TextFilters>文本筛选</TextFilters>
+    <Top10>前 10 项</Top10>
+    <Top10AutoFilter>自动筛选前 10 项</Top10AutoFilter>
+    <VisibleCellsOnly>仅可见单元格</VisibleCellsOnly>
     <Weekday>工作日</Weekday>
     <WhatDoYouWantToDo>您希望执行何种操作？</WhatDoYouWantToDo>
+    <WildcardSeries>使用 * 代表任意一串字符</WildcardSeries>
+    <WildcardSingle>使用 ? 代表任意单个字符</WildcardSingle>
     <Within>范围：</Within>
     <Workbook>工作簿</Workbook>
     <ZToA>Z 到 A</ZToA>
@@ -2192,6 +2262,7 @@
     <title>插入函数</title>
     <TooFewArguments>为此函数输入的参数过少。</TooFewArguments>
     <TooManyArguments>为此函数输入的参数过多。</TooManyArguments>
+    <WrongFormula>此公式有问题。</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>所有分组均已折叠。折叠表达式为 {0}。</CollapsedGroupHint>
@@ -2326,10 +2397,14 @@
     <NewItems>新项目</NewItems>
     <NewReportDescription>创建新报表时数据字典的处理方式。</NewReportDescription>
     <NugetPackages>NuGet 包</NugetPackages>
+    <RecentItems>最近使用的项目</RecentItems>
+    <RecentItemsDescription>最近使用的报表、连接、字体、颜色、链接、文件和搜索</RecentItemsDescription>
     <ReportCache>报表缓存</ReportCache>
     <ReportCacheDescription>保存到磁盘的已渲染报表页面。</ReportCacheDescription>
     <RequestChangesDescription>每次将报表保存到云端时询问更改了什么。</RequestChangesDescription>
     <SamplePage>示例页面。已选中数据区的 Unit Price 单元格。</SamplePage>
+    <SavedSignatures>已保存的签名</SavedSignatures>
+    <SavedSignaturesDescription>在签名编辑器中保存的签名</SavedSignaturesDescription>
     <SaveReportEvery>保存全部报表</SaveReportEvery>
     <ScaleMode>缩放模式</ScaleMode>
     <ScriptSecurityDescription>安全模式限制报表中的脚本在此计算机上可以访问的内容。</ScriptSecurityDescription>
@@ -2351,6 +2426,7 @@
     <StartAndNewItems>启动和新项目</StartAndNewItems>
     <StartScreen>启动屏幕</StartScreen>
     <Storage>存储</Storage>
+    <StorageClearNote>“{0}”会立即生效。“{1}”不会撤销该操作。</StorageClearNote>
     <StorageNote>“{0}”会立即删除文件。“{1}”不会恢复它们。</StorageNote>
     <StorageTotal>由设计器保存在此计算机上</StorageTotal>
     <Theme>主题</Theme>
@@ -2419,6 +2495,33 @@
     <Transparency>透明度</Transparency>
     <Width>宽:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>替换文字</AltText>
+    <BringForward>上移一层</BringForward>
+    <ChangePicture>更改图片</ChangePicture>
+    <DistributeHorizontally>横向分布</DistributeHorizontally>
+    <DistributeVertically>纵向分布</DistributeVertically>
+    <DontMoveOrSize>不随单元格改变位置和大小</DontMoveOrSize>
+    <FromClipboard>来自剪贴板</FromClipboard>
+    <FromFile>来自文件</FromFile>
+    <InsertPicture>插入图片</InsertPicture>
+    <LockAspectRatio>锁定纵横比</LockAspectRatio>
+    <MoveAndSize>随单元格改变位置和大小</MoveAndSize>
+    <MoveButDontSize>随单元格改变位置，但不改变大小</MoveButDontSize>
+    <NotValid>导入此文件时出错。</NotValid>
+    <OriginalSize>原始大小</OriginalSize>
+    <PicturesHint>插入计算机中的图片。</PicturesHint>
+    <PlaceInCell>放置在单元格中</PlaceInCell>
+    <PlaceOverCells>放置在单元格上</PlaceOverCells>
+    <ResetPictureAndSize>重置图片和大小</ResetPictureAndSize>
+    <Rotate>旋转</Rotate>
+    <RotateLeft>向左旋转 90°</RotateLeft>
+    <RotateRight>向右旋转 90°</RotateRight>
+    <SaveAsPicture>另存为图片</SaveAsPicture>
+    <ScaleHeight>缩放高度</ScaleHeight>
+    <ScaleWidth>缩放宽度</ScaleWidth>
+    <SendBackward>下移一层</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>所有字段均已使用</AllFieldsInUse>
     <ColumnGrandTotals>列总计</ColumnGrandTotals>
@@ -2496,6 +2599,34 @@
     <TabHint>按 Ctrl+Tab 离开文本。</TabHint>
     <title>Rich Text 编辑器</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>升序 (A 到 Z)</AscendingAZ>
+    <Caption>标题</Caption>
+    <DescendingZA>降序 (Z 到 A)</DescendingZA>
+    <DisplayHeader>显示页眉</DisplayHeader>
+    <FormulaName>公式中使用的名称：</FormulaName>
+    <HideNoData>隐藏没有数据的项</HideNoData>
+    <IndicateNoData>直观地标示没有数据的项</IndicateNoData>
+    <InsertSlicer>插入切片器</InsertSlicer>
+    <InsertSlicers>插入切片器</InsertSlicers>
+    <InsertSlicersHint>请选择用于筛选表格的列。</InsertSlicersHint>
+    <ItemSorting>项目排序和筛选</ItemSorting>
+    <MultiSelect>多选</MultiSelect>
+    <NameExists>筛选器控件名称已被使用。请输入唯一的名称。</NameExists>
+    <NameNotValid>筛选器控件名称无效。</NameNotValid>
+    <NoDataLast>最后显示没有数据的项</NoDataLast>
+    <OutOfDate>已过时</OutOfDate>
+    <RemoveSlicer>删除“{0}”</RemoveSlicer>
+    <Slicer>切片器</Slicer>
+    <SlicerCaption>切片器标题</SlicerCaption>
+    <SlicerSettings>切片器设置</SlicerSettings>
+    <SlicerStyles>切片器样式</SlicerStyles>
+    <SourceName>源名称：</SourceName>
+    <StyleDark>切片器样式深色 {0}</StyleDark>
+    <StyleLight>切片器样式浅色 {0}</StyleLight>
+    <StyleOther>切片器样式其他 {0}</StyleOther>
+    <UseCustomLists>排序时使用自定义列表</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>添加样式</Add>
     <AddCollectionName>添加集合名称</AddCollectionName>
@@ -2541,6 +2672,74 @@
     <SummaryRunningByPage>页</SummaryRunningByPage>
     <SummaryRunningByReport>报表</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>第一个汇总单元格</FirstTotalCell>
+    <WholeTable>整个表格</WholeTable>
+    <FirstRowStripe>第一行条纹</FirstRowStripe>
+    <SetAsDefault>设置为默认值</SetAsDefault>
+    <ModifyTableStyle>修改表格样式</ModifyTableStyle>
+    <TableElement>表格元素</TableElement>
+    <SetAsDefaultStyle>设置为此文档的默认表格样式</SetAsDefaultStyle>
+    <TableStyleNumber>表格样式 {0}</TableStyleNumber>
+    <FirstHeaderCell>第一个标题单元格</FirstHeaderCell>
+    <LastTotalCell>最后一个汇总单元格</LastTotalCell>
+    <SecondColumnStripe>第二列条纹</SecondColumnStripe>
+    <StripeSize>条纹大小</StripeSize>
+    <FirstColumnStripe>第一列条纹</FirstColumnStripe>
+    <ElementFormatting>元素格式</ElementFormatting>
+    <LastHeaderCell>最后一个标题单元格</LastHeaderCell>
+    <SecondRowStripe>第二行条纹</SecondRowStripe>
+    <NewTableStyle>新建表格样式</NewTableStyle>
+    <WrongReference>此公式有问题。它引用了不存在的表格或列。</WrongReference>
+    <WhereIsData>表格的数据位于哪里？</WhereIsData>
+    <Variance>方差</Variance>
+    <TotalRow>汇总行</TotalRow>
+    <TableRowsBelow>下方表格行</TableRowsBelow>
+    <TableRowsAbove>上方表格行</TableRowsAbove>
+    <TableRows>表格行</TableRows>
+    <TableRow>表格行</TableRow>
+    <TableName>表格名称</TableName>
+    <TableHint>创建表格以组织和分析相关数据。使用表格可以轻松地对工作表中的数据进行排序、筛选和格式设置。</TableHint>
+    <TableDesign>表格设计</TableDesign>
+    <TableColumnsRight>右侧表格列</TableColumnsRight>
+    <TableColumnsLeft>左侧表格列</TableColumnsLeft>
+    <TableColumns>表格列</TableColumns>
+    <TableColumnData>表格列数据</TableColumnData>
+    <StyleOptions>表格样式选项</StyleOptions>
+    <StandardDeviation>标准偏差</StandardDeviation>
+    <SelectNewRange>为表格选择新的数据区域</SelectNewRange>
+    <ResizeTable>调整表格大小</ResizeTable>
+    <ResizeHint>标题必须保留在同一行，并且调整后的表格区域必须与原表格区域重叠。</ResizeHint>
+    <RemoveDuplicates>删除重复值</RemoveDuplicates>
+    <NoRoom>工作表中没有足够的空间放置此表格。</NoRoom>
+    <NoDuplicates>未发现重复值。</NoDuplicates>
+    <NameNotValid>此表格名称无效。名称必须以字母或下划线开头，不能包含空格，不能与单元格引用相似，也不能与其他表格的名称相同。</NameNotValid>
+    <MyTableHasHeaders>表格包含标题</MyTableHasHeaders>
+    <LastColumn>最后一列</LastColumn>
+    <InsertTableRowsBelow>在下方插入表格行</InsertTableRowsBelow>
+    <InsertTableRowsAbove>在上方插入表格行</InsertTableRowsAbove>
+    <InsertTableColumnsRight>在右侧插入表格列</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>在左侧插入表格列</InsertTableColumnsLeft>
+    <HeaderRow>标题行</HeaderRow>
+    <FormatAsTableHint>将单元格区域转换为具有自己样式的表格。</FormatAsTableHint>
+    <FormatAsTable>套用表格格式</FormatAsTable>
+    <FirstColumn>第一列</FirstColumn>
+    <FilterButton>筛选按钮</FilterButton>
+    <EntireTableColumn>整个表格列</EntireTableColumn>
+    <EntireSheetRow>工作表整行</EntireSheetRow>
+    <DuplicatesRemoved>发现并删除了 {0} 个重复值；保留了 {1} 个唯一值。请注意，计数可能包括空单元格、空格等。</DuplicatesRemoved>
+    <DuplicatesHint>若要删除重复值，请选择一个或多个包含重复值的列。</DuplicatesHint>
+    <DeleteTableRows>删除表格行</DeleteTableRows>
+    <DeleteTableColumns>删除表格列</DeleteTableColumns>
+    <CreateTable>创建表格</CreateTable>
+    <ConvertToRange>转换为区域</ConvertToRange>
+    <ConvertQuestion>是否将表格转换为普通区域？</ConvertQuestion>
+    <CannotResize>无法使用此区域，因为它与现有表格不对齐。表格的标题必须保留在同一行，表格必须至少包含一行数据，并且新区域应与现有表格重叠。</CannotResize>
+    <CannotOverlap>表格不能与其他表格重叠。</CannotOverlap>
+    <CannotMoveCells>无法执行此操作，因为它会移动工作表中表格的单元格。</CannotMoveCells>
+    <BandedRows>镶边行</BandedRows>
+    <BandedColumns>镶边列</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>图表向导</ChartWizardForm>
     <CodeEditorForm>代码编辑器</CodeEditorForm>
@@ -3320,8 +3519,25 @@
     <menuViewToolbars>工具栏</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>更改地图</ChangeMap>
+    <ColorEachRegion>为每个区域单独着色</ColorEachRegion>
+    <GroupLegendHint>各组总计</GroupLegendHint>
+    <GroupLegendShadesHint>各组总计。在同一组内，颜色越深表示值越大。</GroupLegendShadesHint>
+    <GroupsCount>{0} 个组</GroupsCount>
+    <IndividualMapsOnly>仅适用于“个体”地图</IndividualMapsOnly>
+    <KeyValuesMatchHint>键值必须与地图的键完全匹配，例如 {0}。</KeyValuesMatchHint>
     <LinkDataForm>链接数据</LinkDataForm>
     <MapEditorForm>地图编辑器</MapEditorForm>
+    <MapTypeGroupDescription>同一组的区域使用同一种颜色，并共用一个总计。</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>按照从最低到最高的值，以由浅到深的颜色为区域着色。</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>先将区域分组，然后在每个组内按值以深浅不同的颜色着色。</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>每个区域都是独立的对象，并有自己的值。</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>每个数据行对应地图上的一个点。坐标以十进制度数表示，例如 55.676 和 12.568。</OnlineCoordinatesHint>
+    <PointsCount>{0} 个点</PointsCount>
+    <RegionNames>区域名称</RegionNames>
+    <RegionsCount>{0} 个区域</RegionsCount>
+    <ShowValues>显示值</ShowValues>
+    <WithValuesCount>{0} 个有值</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>字母</Alphabets>
@@ -3530,6 +3746,7 @@
     <SchedulerCantRunItSelf>调度程序无法自行运行！</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>您的订阅使用的开发者席位超出了其包含的数量。请在 {0} 之前升级您的计划，以便继续不间断地工作。</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>您的订阅使用的开发者席位超出了其包含的数量。请升级您的计划以继续。关闭此窗口也会关闭应用程序。</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>服务器目前不可用。请检查连接，稍后再试。</ServerIsNotAvailableNow>
     <SessionTimeOut>会话超时</SessionTimeOut>
     <SnapshotAlreadyProcessed>报表快照已处理完毕!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>"{0}"不是指定项!</SpecifiedItemIsNot>
@@ -4904,6 +5121,7 @@
     <CastToColumnType>转换为列类型</CastToColumnType>
     <Categories>分类</Categories>
     <Category>分类</Category>
+    <CategoryAxis>类别轴</CategoryAxis>
     <CategoryConnections>连接</CategoryConnections>
     <CellAlignment>单元格对齐</CellAlignment>
     <CellBackColor>单元格背景色</CellBackColor>
@@ -4915,6 +5133,7 @@
     <CellWidth>单元格宽度</CellWidth>
     <Center>中心</Center>
     <CenterPoint>中心点</CenterPoint>
+    <ChartArea>图表区</ChartArea>
     <ChartAreaBorderColor>图表区边框颜色</ChartAreaBorderColor>
     <ChartAreaBorderThickness>图表区域边框厚度</ChartAreaBorderThickness>
     <ChartAreaBrush>图表区刷</ChartAreaBrush>
@@ -4954,6 +5173,7 @@
     <Colors>颜色</Colors>
     <ColorScaleCondition>色度条件</ColorScaleCondition>
     <ColorScaleType>色度类型</ColorScaleType>
+    <ColorScheme>配色方案</ColorScheme>
     <Column>栏</Column>
     <ColumnCount>列个数</ColumnCount>
     <ColumnDirection>方向</ColumnDirection>
@@ -5007,6 +5227,7 @@
     <DataColumns>数据列</DataColumns>
     <DataField>数据字段</DataField>
     <DataForeground>数据前景</DataForeground>
+    <DataRange>数据区域</DataRange>
     <DataRelation>数据关系</DataRelation>
     <DataRows>数据行</DataRows>
     <DataSource>数据源</DataSource>
@@ -5037,6 +5258,7 @@
     <Direction>方向</Direction>
     <Disabled>残缺</Disabled>
     <DisplayNameType>显示名称类型</DisplayNameType>
+    <DisplayUnit>显示单位</DisplayUnit>
     <DisplayValue>显示值</DisplayValue>
     <Distance>距离</Distance>
     <DistanceBetweenTabs>制表符间距</DistanceBetweenTabs>
@@ -5068,6 +5290,7 @@
     <EmptyBorderBrush>清空边框刷</EmptyBorderBrush>
     <EmptyBorderWidth>清空边框宽度</EmptyBorderWidth>
     <EmptyBrush>清空画刷</EmptyBrush>
+    <EmptyCells>空单元格</EmptyCells>
     <EmptyValue>空值</EmptyValue>
     <Enabled>可用</Enabled>
     <EnableLog>使用日志</EnableLog>
@@ -5088,6 +5311,7 @@
     <ExcelSheet>Excel Sheet</ExcelSheet>
     <ExcelValue>Excel值</ExcelValue>
     <Expand>扩展</Expand>
+    <Explosion>分离程度</Explosion>
     <Exponential>指数</Exponential>
     <ExportAsImage>导出为图像</ExportAsImage>
     <ExportSettings>导出设置</ExportSettings>
@@ -5161,6 +5385,7 @@
     <Function>函数</Function>
     <Functions>函数</Functions>
     <GapAfterLastColumn>最后一列后的间隔</GapAfterLastColumn>
+    <GapWidth>间隙宽度</GapWidth>
     <GisSettings>Gis设置</GisSettings>
     <GlobalizationStrings>全局字符串</GlobalizationStrings>
     <GlobalizedName>全局名称</GlobalizedName>
@@ -5168,6 +5393,7 @@
     <GridColor>网格颜色</GridColor>
     <GridColumns>网格列</GridColumns>
     <GridLineColor>网格线颜色</GridLineColor>
+    <GridLines>网格线</GridLines>
     <GridLinesHor>水平网格线</GridLinesHor>
     <GridLinesHorColor>网格线水平颜色</GridLinesHorColor>
     <GridLinesHorRight>网格线水平向右</GridLinesHorRight>
@@ -5211,6 +5437,7 @@
     <High>高</High>
     <HighlightCondition>高亮条件</HighlightCondition>
     <HighValues>高值</HighValues>
+    <HoleSize>内径大小</HoleSize>
     <HorAlignment>水平位置</HorAlignment>
     <HorSpacing>水平间距</HorSpacing>
     <HotBackColor>热门背景色</HotBackColor>
@@ -5276,6 +5503,7 @@
     <InterlacingVert>垂直行距</InterlacingVert>
     <InterlacingVertBrush>隔行垂直刷</InterlacingVertBrush>
     <Interpolation>插值</Interpolation>
+    <InvertIfNegative>以互补色代表负值</InvertIfNegative>
     <IsReversed>反向</IsReversed>
     <Italic>斜体</Italic>
     <Item>项目</Item>
@@ -5300,11 +5528,18 @@
     <KeyMeters>键</KeyMeters>
     <Keys>密钥</Keys>
     <Label>标签</Label>
+    <LabelBackColor>标签背景色</LabelBackColor>
+    <LabelBorderColor>标签边框颜色</LabelBorderColor>
     <LabelColor>标签颜色</LabelColor>
+    <LabelFont>标签字体</LabelFont>
     <LabelForeground>前景加标签</LabelForeground>
+    <LabelFormat>标签格式</LabelFormat>
+    <LabelInterval>标签间隔</LabelInterval>
+    <LabelPosition>标签位置</LabelPosition>
     <LabelRotationMode>旋转模式加标签</LabelRotationMode>
     <Labels>标签</Labels>
     <LabelsColor>标签颜色</LabelsColor>
+    <LabelSeparator>标签分隔符</LabelSeparator>
     <LabelShadowForeground>前景加标签阴影</LabelShadowForeground>
     <LabelsOffset>Labels Offset</LabelsOffset>
     <Language>语言</Language>
@@ -5366,6 +5601,7 @@
     <Low>低</Low>
     <LowValues>低值</LowValues>
     <MajorInterval>主区间</MajorInterval>
+    <MajorUnit>主要单位</MajorUnit>
     <MapAfrica>非洲</MapAfrica>
     <MapAsia>亚洲</MapAsia>
     <MapCustom>自定义</MapCustom>
@@ -5384,6 +5620,7 @@
     <MarkerAlignment>对齐标注</MarkerAlignment>
     <MarkerAngle>标记角</MarkerAngle>
     <MarkerBorder>书签边框</MarkerBorder>
+    <MarkerBorderColor>标记边框颜色</MarkerBorderColor>
     <MarkerBrush>标记刷</MarkerBrush>
     <MarkerColor>标注颜色</MarkerColor>
     <MarkerSize>标注尺寸</MarkerSize>
@@ -5416,6 +5653,8 @@
     <MinorInterval>次要间隔</MinorInterval>
     <MinorLength>Minor 长度</MinorLength>
     <MinorStyle>Minor 样式</MinorStyle>
+    <MinorTicks>次要刻度</MinorTicks>
+    <MinorUnit>次要单位</MinorUnit>
     <MinorVisible>Minor 可见</MinorVisible>
     <MinRowsInColumn>栏内最少行数</MinRowsInColumn>
     <MinSize>最小尺寸</MinSize>
@@ -5482,7 +5721,9 @@
     <Outline>轮廓</Outline>
     <OutlineColor>轮廓颜色</OutlineColor>
     <OutlineSize>轮廓尺寸</OutlineSize>
+    <Overlap>重叠</Overlap>
     <OverlappedColor>颜色重叠</OverlappedColor>
+    <Overlay>叠加在图表上</Overlay>
     <Padding>填充</Padding>
     <PageHeight>页高</PageHeight>
     <PageNumbers>页码</PageNumbers>
@@ -5511,12 +5752,16 @@
     <PathData>路径数据</PathData>
     <PathSchema>路径图示</PathSchema>
     <Pattern>模式</Pattern>
+    <PatternColor>图案颜色</PatternColor>
     <PDFPreview>PDF预览</PDFPreview>
     <PixelSnapping>像素对齐</PixelSnapping>
     <Placeholder>占位符</Placeholder>
     <Placement>放置</Placement>
     <PlaceOnToolbox>放置工具箱</PlaceOnToolbox>
     <Platform>平台</Platform>
+    <PlotArea>绘图区</PlotArea>
+    <PlotVisibleOnly>仅绘制可见单元格</PlotVisibleOnly>
+    <Point>数据点</Point>
     <PointAtCenter>指向中心</PointAtCenter>
     <Position>位置</Position>
     <Positive>正</Positive>
@@ -5628,6 +5873,7 @@
     <ScriptTimeout>脚本超时</ScriptTimeout>
     <ScrollTime>滚动时间</ScrollTime>
     <Second>第二</Second>
+    <SecondaryAxis>次坐标轴</SecondaryAxis>
     <Seconds>秒</Seconds>
     <SegmentCount>段数量</SegmentCount>
     <SegmentIndex>段索引</SegmentIndex>
@@ -5683,6 +5929,7 @@
     <ShowBehind>显示于后面</ShowBehind>
     <ShowBlanks>显示空白</ShowBlanks>
     <ShowBubble>显示气泡</ShowBubble>
+    <ShowCategory>显示类别</ShowCategory>
     <ShowDialog>显示对话框</ShowDialog>
     <ShowEdgeValues>显示边框值</ShowEdgeValues>
     <ShowHyperlink>显示超链接</ShowHyperlink>
@@ -5707,6 +5954,7 @@
     <ShowScrollBar>显示滚动条</ShowScrollBar>
     <ShowSelectAll>显示全选</ShowSelectAll>
     <ShowSeriesLabels>显示系列标签</ShowSeriesLabels>
+    <ShowSeriesName>显示系列名称</ShowSeriesName>
     <ShowShadow>显示阴影</ShowShadow>
     <ShowTotal>显示合计</ShowTotal>
     <ShowTotalSummary>显示Total Summary</ShowTotalSummary>
@@ -5877,8 +6125,11 @@
     <TransparentColor>透明色</TransparentColor>
     <TrendLine>趋势线</TrendLine>
     <TrendLineColor>趋线颜色</TrendLineColor>
+    <TrendLineName>趋势线名称</TrendLineName>
     <TrendLines>趋势线</TrendLines>
     <TrendLineShowShadow>趋线显示阴影</TrendLineShowShadow>
+    <TrendLineStyle>趋势线样式</TrendLineStyle>
+    <TrendLineWidth>趋势线宽度</TrendLineWidth>
     <TrimExcessData>清理多余数据</TrimExcessData>
     <Trimming>截断</Trimming>
     <Type>类型</Type>
@@ -5908,6 +6159,7 @@
     <UseValuesFromTheSpecifiedRange>使用指定范围内的值</UseValuesFromTheSpecifiedRange>
     <Validation>验证</Validation>
     <Value>值</Value>
+    <ValueAxis>数值轴</ValueAxis>
     <ValueClose>收盘值</ValueClose>
     <ValueDataColumn>值数据列</ValueDataColumn>
     <ValueDataColumnClose>收盘值数据列</ValueDataColumnClose>
@@ -6465,6 +6717,7 @@
     <CheckQuery>检查查询</CheckQuery>
     <CheckWithStimulAI>使用 Stimul AI进行检查</CheckWithStimulAI>
     <ClickToPreview>点击预览</ClickToPreview>
+    <Connecting>正在连接...</Connecting>
     <ConnectionStringExampleWithAI>使用Stimul AI连接字符串示例</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>连接串测试</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>描述任务或提出问题</DescribeTaskOrAskQuestion>
@@ -6472,12 +6725,18 @@
     <FixWithAI>使用Stimul AI进行修复</FixWithAI>
     <GenerateNewQuery>生成新查询</GenerateNewQuery>
     <HidePreview>隐藏预览</HidePreview>
+    <Listening>正在聆听...</Listening>
+    <MicrophoneNotAvailable>麦克风不可用。</MicrophoneNotAvailable>
     <OpenInDesigner>在设计器中打开</OpenInDesigner>
     <OptimizeQuery>优化查询</OptimizeQuery>
     <QueryWithStimulAI>使用Stimul AI进行查询</QueryWithStimulAI>
+    <SpeechNotRecognized>未能识别语音。</SpeechNotRecognized>
+    <StopVoiceInput>停止语音输入</StopVoiceInput>
+    <Transcribing>正在转写...</Transcribing>
     <Translate>使用 Stimul AI 翻译</Translate>
     <Try>尝试使用Stimul AI</Try>
     <TryConvertScriptToBlockly>请尝试将以前的{0}脚本转换为{1}脚本。</TryConvertScriptToBlockly>
+    <VoiceInput>语音输入</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>返回当前的列号(从1开始).</Column>
@@ -6651,6 +6910,7 @@
     <BlankForm>空白格式</BlankForm>
     <BlankReport>空白报表</BlankReport>
     <BlankScreen>黑屏</BlankScreen>
+    <BlankSpreadsheet>空白电子表格</BlankSpreadsheet>
     <ButtonBack>&lt; 上一步(&amp;B)</ButtonBack>
     <ButtonCancel>取消</ButtonCancel>
     <ButtonFinish>完成(&amp;F)</ButtonFinish>

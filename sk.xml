@@ -253,6 +253,8 @@
     <Area>Oblasť</Area>
     <Axes>Osi</Axes>
     <AxisReverse>Prevrátiť</AxisReverse>
+    <AxisTitle>Názov osi</AxisTitle>
+    <AxisTitles>Názvy osí</AxisTitles>
     <AxisX>Os X</AxisX>
     <AxisY>Os Y</AxisY>
     <Bar>Pruhový</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Podmienky</ChartConditionsCollectionForm>
     <ChartEditorForm>Editor grafov</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtre</ChartFiltersCollectionForm>
+    <ChartNoData>Vyberte bunky s údajmi pre graf.</ChartNoData>
+    <ChartStockOrder>Ak chcete vytvoriť burzový graf, usporiadajte údaje v tomto poradí: najvyššia cena, najnižšia cena, záverečná cena. Pred nimi môže byť uvedená otváracia cena. Ako štítky použite dátumy alebo názvy akcií.</ChartStockOrder>
+    <ChartTitle>Názov grafu</ChartTitle>
     <ChartType>Typ grafu</ChartType>
     <CheckBoxAutoRotation>Autorotácia</CheckBoxAutoRotation>
     <ClusteredBar>Skladaný pruhový</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Čiara konštanty</ConstantLine>
     <ConstantLinesEditorForm>Editor čiary konštanty</ConstantLinesEditorForm>
     <DataColumns>Dátové stĺpce</DataColumns>
+    <DataLabels>Štítky údajov</DataLabels>
+    <Decrease>Pokles</Decrease>
     <Doughnut>Výsekový</Doughnut>
     <Financial>Finančný</Financial>
     <Flow>Tok</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Ganttov diagram</Gantt>
     <GridInterlaced>Prekladane</GridInterlaced>
     <GridLines>Čiary mriežky</GridLines>
+    <GridLinesMajorHorizontal>Hlavné vodorovné</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Hlavné zvislé</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Vedľajšie vodorovné</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Vedľajšie zvislé</GridLinesMinorVertical>
     <Heatmap>Teplotná mapa</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Nárast</Increase>
     <LabelAlignment>Zarovnanie:</LabelAlignment>
     <LabelAlignmentHorizontal>Vodorovne:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Zvisle:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Vedľajší počet:</LabelMinorCount>
     <LabelOpenValueDataColumn>Začiatok:</LabelOpenValueDataColumn>
     <Labels>Štítky</Labels>
+    <LabelsAbove>Hore</LabelsAbove>
+    <LabelsBelow>Dole</LabelsBelow>
     <LabelsCenter>Stred</LabelsCenter>
     <LabelSeriesName>Meno série:</LabelSeriesName>
     <LabelsInside>Vnútri</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Sieť</Network>
     <NoConditions>Žiadne podmienky</NoConditions>
     <NoFilters>Žiadne filtre</NoFilters>
+    <PaletteColorful>Farebná paleta {0}</PaletteColorful>
+    <PaletteMonochromatic>Monochromatická paleta {0}</PaletteMonochromatic>
     <Pareto>Pareto diagram</Pareto>
     <Pictorial>Obrázkový</Pictorial>
     <PictorialStacked>Obrazový skladaný</PictorialStacked>
@@ -1080,6 +1096,7 @@
     <Outlining>&amp;Rozbaľovanie</Outlining>
     <Paragraph>Odsek</Paragraph>
     <PromptOnReplace>Potvrdzovať nahradenie</PromptOnReplace>
+    <PromptReplaceQuestion>Nahradiť tento výskyt?</PromptReplaceQuestion>
     <Replace>Na&amp;hradiť</Replace>
     <ReplaceAll>Nahradiť &amp;všetko</ReplaceAll>
     <Replaced>Nahradené: {0}</Replaced>
@@ -1458,6 +1475,7 @@
     <CreateCopy>Vytvoriť kópiu</CreateCopy>
     <DefaultWidth>Predvolená šírka</DefaultWidth>
     <DeleteCells>Odstrániť bunky</DeleteCells>
+    <DeleteEntireRowQuestion>Chcete odstrániť celý riadok hárka?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Odstrániť stĺpce hárka</DeleteSheetColumns>
     <DeleteSheetRows>Odstrániť riadky hárka</DeleteSheetRows>
     <HideAndUnhide>Skryť a zobraziť</HideAndUnhide>
@@ -1465,6 +1483,7 @@
     <HideRows>Skryť riadky</HideRows>
     <HideSheet>Skryť hárok</HideSheet>
     <InsertCells>Vložiť bunky</InsertCells>
+    <InsertRow>Vložiť riadok</InsertRow>
     <InsertSheetColumns>Vložiť stĺpce hárka</InsertSheetColumns>
     <InsertSheetRows>Vložiť riadky hárka</InsertSheetRows>
     <LockCell>Zamknúť bunku</LockCell>
@@ -1971,8 +1990,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>Od A po Z</AToZ>
+    <AddSelectionToFilter>Pridať aktuálny výber do filtra</AddSelectionToFilter>
+    <After>Po</After>
+    <AllDatesInPeriod>Všetky dátumy v období</AllDatesInPeriod>
+    <AllLevels>Všetky úrovne</AllLevels>
     <AutoFill>Automatické vyplnenie</AutoFill>
     <AutoSum>Automatický súčet</AutoSum>
+    <Before>Pred</Before>
+    <BeginsWith>Začína na</BeginsWith>
     <ByColumns>Podľa stĺpcov</ByColumns>
     <ByRows>Podľa riadkov</ByRows>
     <CaseSensitive>Rozlišovať veľké a malé písmená</CaseSensitive>
@@ -1981,18 +2006,40 @@
     <CellsFound>Počet nájdených buniek: {0}</CellsFound>
     <ClearAll>Vymazať všetko</ClearAll>
     <ClearCommentsAndNotes>Vymazať komentáre a poznámky</ClearCommentsAndNotes>
+    <ClearFilter>Vymazať filter</ClearFilter>
     <ClearFormats>Vymazať formáty</ClearFormats>
     <ClearHyperlinks>Vymazať hypertextové prepojenia</ClearHyperlinks>
+    <ColumnDifferences>Rozdiely v stĺpcoch</ColumnDifferences>
+    <ConditionalFormats>Podmienené formáty</ConditionalFormats>
     <ConditionalFormattingIcon>Ikona podmieneného formátovania</ConditionalFormattingIcon>
     <Constants>Konštanty</Constants>
+    <Contains>Obsahuje</Contains>
     <ContinueWithCurrentSelection>Pokračovať s aktuálnym výberom</ContinueWithCurrentSelection>
     <CopyLevel>Kopírovať úroveň</CopyLevel>
+    <CurrentArray>Aktuálne pole</CurrentArray>
+    <CurrentRegion>Aktuálna oblasť</CurrentRegion>
+    <CustomAutoFilter>Vlastný automatický filter</CustomAutoFilter>
     <CustomSort>Vlastné zoradenie</CustomSort>
     <DataValidation>Overenie údajov</DataValidation>
     <DateUnit>Jednotka dátumu</DateUnit>
     <DeleteLevel>Odstrániť úroveň</DeleteLevel>
+    <Dependents>Závislé bunky</Dependents>
+    <DirectOnly>Iba priame</DirectOnly>
+    <DoesNotBeginWith>Nezačína na</DoesNotBeginWith>
+    <DoesNotContain>Neobsahuje</DoesNotContain>
+    <DoesNotEndWith>Nekončí na</DoesNotEndWith>
+    <DoesNotEqual>Nerovná sa</DoesNotEqual>
     <Editing>Úpravy</Editing>
+    <EndsWith>Končí na</EndsWith>
+    <Equals>Rovná sa</Equals>
     <ExpandSelection>Rozšíriť výber</ExpandSelection>
+    <FilterByColor>Filtrovať podľa farby</FilterByColor>
+    <FilterBySelectedCellColor>Filtrovať podľa farby vybratej bunky</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrovať podľa farby písma vybratej bunky</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrovať podľa ikony vybratej bunky</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrovať podľa hodnoty vybratej bunky</FilterBySelectedCellValue>
+    <FilterCannotChange>Táto akcia by zmenila filtrovaný rozsah v hárku. Ak ju chcete dokončiť, odstráňte automatické filtre.</FilterCannotChange>
+    <FilterNoData>Na vybratý rozsah to nemožno použiť. Vyberte jednu bunku v rozsahu a skúste to znova.</FilterNoData>
     <FindAll>Nájsť všetko</FindAll>
     <FindAndReplace>Nájsť a nahradiť</FindAndReplace>
     <FindAndSelect>Nájsť a vybrať</FindAndSelect>
@@ -2000,21 +2047,33 @@
     <GoTo>Prejsť na</GoTo>
     <GoToLabel>Prejsť na:</GoToLabel>
     <GoToSpecial>Prejsť na špeciálne</GoToSpecial>
+    <GreaterThanOrEqualTo>Väčšie alebo rovné</GreaterThanOrEqualTo>
     <Growth>Rast</Growth>
     <LargestToSmallest>Od najväčšieho po najmenšie</LargestToSmallest>
+    <LastCell>Posledná bunka</LastCell>
+    <LessThanOrEqualTo>Menšie alebo rovné</LessThanOrEqualTo>
+    <Logicals>Logické hodnoty</Logicals>
     <LookIn>Hľadať v:</LookIn>
     <MatchCase>Rozlišovať malé a veľké písmená</MatchCase>
     <MatchEntireCell>Zhoda s celým obsahom bunky</MatchEntireCell>
     <MoreFunctions>Ďalšie funkcie</MoreFunctions>
+    <MultipleSelections>Túto akciu nemožno vykonať s viacnásobným výberom.</MultipleSelections>
     <MyDataHasHeaders>Údaje obsahujú hlavičky</MyDataHasHeaders>
     <NewestToOldest>Od najnovšieho po najstaršie</NewestToOldest>
     <NoCellFill>Bez výplne bunky</NoCellFill>
     <NoCellIcon>Bez ikony bunky</NoCellIcon>
+    <NoCellsFound>Nenašli sa žiadne bunky.</NoCellsFound>
     <NotFound>Hľadaný výraz sa nenašiel.</NotFound>
     <Notes>Poznámky</Notes>
+    <Numbers>Čísla</Numbers>
     <OldestToNewest>Od najstaršieho po najnovšie</OldestToNewest>
     <OnBottom>Dole</OnBottom>
     <OnTop>Hore</OnTop>
+    <PasteAreaSize>Údaje sem nemožno prilepiť, pretože oblasť kopírovania a oblasť prilepenia nemajú rovnakú veľkosť. Vyberte v oblasti prilepenia iba jednu bunku alebo oblasť rovnakej veľkosti a skúste údaje prilepiť znova.</PasteAreaSize>
+    <Precedents>Predchádzajúce bunky</Precedents>
+    <PutSelectedCellColorOnTop>Umiestniť vybratú farbu bunky hore</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Umiestniť vybratú farbu písma hore</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Umiestniť vybratú ikonu formátovania hore</PutSelectedFormattingIconOnTop>
     <Reapply>Znova použiť</Reapply>
     <Reference>Odkaz:</Reference>
     <ReferenceNotValid>Odkaz nie je platný.</ReferenceNotValid>
@@ -2022,14 +2081,19 @@
     <ReplaceAll>Nahradiť všetko</ReplaceAll>
     <Replacements>Hotovo. Počet vykonaných nahradení: {0}.</Replacements>
     <Row>Riadok</Row>
+    <RowDifferences>Rozdiely v riadkoch</RowDifferences>
+    <Same>Rovnaké</Same>
     <Search>Hľadať:</Search>
+    <SelectAllSearchResults>(Vybrať všetky výsledky hľadania)</SelectAllSearchResults>
     <SelectObjects>Vybrať objekty</SelectObjects>
     <SelectionPane>Tabla výberu</SelectionPane>
     <Series>Rady</Series>
     <SeriesIn>Rady v</SeriesIn>
     <Sheet>Hárok</Sheet>
+    <ShowRowsWhere>Zobraziť riadky, kde</ShowRowsWhere>
     <SmallestToLargest>Od najmenšieho po najväčšie</SmallestToLargest>
     <SortAndFilter>Zoradiť a filtrovať</SortAndFilter>
+    <SortByColor>Zoradiť podľa farby</SortByColor>
     <SortLeftToRight>Zoradiť zľava doprava</SortLeftToRight>
     <SortMergedCells>Na vykonanie tejto akcie musia mať všetky zlúčené bunky rovnakú veľkosť.</SortMergedCells>
     <SortOn>Zoradiť podľa</SortOn>
@@ -2039,8 +2103,14 @@
     <SortWarningText>Vedľa výberu sa nachádzajú údaje. Keďže ste tieto údaje nevybrali, nebudú zoradené.</SortWarningText>
     <StepValue>Hodnota kroku:</StepValue>
     <StopValue>Koncová hodnota:</StopValue>
+    <TextFilters>Filtre textu</TextFilters>
+    <Top10>Prvých 10</Top10>
+    <Top10AutoFilter>Automatický filter: prvých 10</Top10AutoFilter>
+    <VisibleCellsOnly>Iba viditeľné bunky</VisibleCellsOnly>
     <Weekday>Pracovný deň</Weekday>
     <WhatDoYouWantToDo>Čo chcete urobiť?</WhatDoYouWantToDo>
+    <WildcardSeries>Znak * zastupuje ľubovoľnú skupinu znakov</WildcardSeries>
+    <WildcardSingle>Znak ? zastupuje jeden ľubovoľný znak</WildcardSingle>
     <Within>V rámci:</Within>
     <Workbook>Zošit</Workbook>
     <ZToA>Od Z po A</ZToA>
@@ -2193,6 +2263,7 @@
     <title>Vložiť funkciu</title>
     <TooFewArguments>Pre túto funkciu ste zadali príliš málo argumentov.</TooFewArguments>
     <TooManyArguments>Pre túto funkciu ste zadali príliš veľa argumentov.</TooManyArguments>
+    <WrongFormula>V tomto vzorci je chyba.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Všetky skupiny sú zbalené. Vlastnosť Zbalená: {0}.</CollapsedGroupHint>
@@ -2327,10 +2398,14 @@
     <NewItems>Nové položky</NewItems>
     <NewReportDescription>Čo sa stane s dátovým slovníkom pri vytvorení novej zostavy.</NewReportDescription>
     <NugetPackages>Balíky NuGet</NugetPackages>
+    <RecentItems>Posledné položky</RecentItems>
+    <RecentItemsDescription>Naposledy použité zostavy, pripojenia, písma, farby, odkazy, súbory a hľadania</RecentItemsDescription>
     <ReportCache>Vyrovnávacia pamäť zostáv</ReportCache>
     <ReportCacheDescription>Vykreslené stránky zostáv uložené na disk.</ReportCacheDescription>
     <RequestChangesDescription>Opýta sa, čo bolo zmenené, pri každom uložení zostavy do cloudu.</RequestChangesDescription>
     <SamplePage>Ukážková stránka. Je vybratá bunka Unit Price dátového pásu.</SamplePage>
+    <SavedSignatures>Uložené podpisy</SavedSignatures>
+    <SavedSignaturesDescription>Podpisy uložené v editore podpisov</SavedSignaturesDescription>
     <SaveReportEvery>Uložiť zostavu každých</SaveReportEvery>
     <ScaleMode>Režim mierky</ScaleMode>
     <ScriptSecurityDescription>Bezpečný režim obmedzuje, k čomu má skript v zostave na tomto počítači prístup.</ScriptSecurityDescription>
@@ -2352,6 +2427,7 @@
     <StartAndNewItems>Štart a nové položky</StartAndNewItems>
     <StartScreen>Úvodná obrazovka</StartScreen>
     <Storage>Úložisko</Storage>
+    <StorageClearNote>„{0}“ sa prejaví ihneď. „{1}“ to nevráti späť.</StorageClearNote>
     <StorageNote>„{0}“ odstráni súbory ihneď. „{1}“ ich nevráti.</StorageNote>
     <StorageTotal>uchováva návrhár v tomto počítači</StorageTotal>
     <Theme>Motív</Theme>
@@ -2420,6 +2496,33 @@
     <Transparency>Priehľadnosť</Transparency>
     <Width>Šírka:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternatívny text</AltText>
+    <BringForward>Preniesť bližšie</BringForward>
+    <ChangePicture>Zmeniť obrázok</ChangePicture>
+    <DistributeHorizontally>Rozmiestniť vodorovne</DistributeHorizontally>
+    <DistributeVertically>Rozmiestniť zvisle</DistributeVertically>
+    <DontMoveOrSize>Nepresúvať ani nemeniť veľkosť s bunkami</DontMoveOrSize>
+    <FromClipboard>Zo schránky</FromClipboard>
+    <FromFile>Zo súboru</FromFile>
+    <InsertPicture>Vložiť obrázok</InsertPicture>
+    <LockAspectRatio>Zamknúť pomer strán</LockAspectRatio>
+    <MoveAndSize>Presúvať a meniť veľkosť s bunkami</MoveAndSize>
+    <MoveButDontSize>Presúvať, ale nemeniť veľkosť s bunkami</MoveButDontSize>
+    <NotValid>Pri importovaní tohto súboru sa vyskytla chyba.</NotValid>
+    <OriginalSize>Pôvodná veľkosť</OriginalSize>
+    <PicturesHint>Vložte obrázky zo svojho počítača.</PicturesHint>
+    <PlaceInCell>Umiestniť do bunky</PlaceInCell>
+    <PlaceOverCells>Umiestniť cez bunky</PlaceOverCells>
+    <ResetPictureAndSize>Obnoviť obrázok a veľkosť</ResetPictureAndSize>
+    <Rotate>Otočiť</Rotate>
+    <RotateLeft>Otočiť doľava o 90°</RotateLeft>
+    <RotateRight>Otočiť doprava o 90°</RotateRight>
+    <SaveAsPicture>Uložiť ako obrázok</SaveAsPicture>
+    <ScaleHeight>Mierka výšky</ScaleHeight>
+    <ScaleWidth>Mierka šírky</ScaleWidth>
+    <SendBackward>Preniesť ďalej</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Všetky polia sa používajú</AllFieldsInUse>
     <ColumnGrandTotals>Celkové súčty stĺpcov</ColumnGrandTotals>
@@ -2497,6 +2600,34 @@
     <TabHint>Stlačením Ctrl+Tab opustíte text.</TabHint>
     <title>Editor formátovaného textu</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Vzostupne (od A po Z)</AscendingAZ>
+    <Caption>Titulok</Caption>
+    <DescendingZA>Zostupne (od Z po A)</DescendingZA>
+    <DisplayHeader>Zobraziť hlavičku</DisplayHeader>
+    <FormulaName>Názov na použitie vo vzorcoch:</FormulaName>
+    <HideNoData>Skryť položky bez údajov</HideNoData>
+    <IndicateNoData>Vizuálne označiť položky bez údajov</IndicateNoData>
+    <InsertSlicer>Vložiť rýchly filter</InsertSlicer>
+    <InsertSlicers>Vložiť rýchle filtre</InsertSlicers>
+    <InsertSlicersHint>Vyberte stĺpce, podľa ktorých chcete tabuľku filtrovať.</InsertSlicersHint>
+    <ItemSorting>Zoradenie a filtrovanie položiek</ItemSorting>
+    <MultiSelect>Viacnásobný výber</MultiSelect>
+    <NameExists>Tento názov rýchleho filtra sa už používa. Zadajte jedinečný názov.</NameExists>
+    <NameNotValid>Názov rýchleho filtra nie je platný.</NameNotValid>
+    <NoDataLast>Zobraziť položky bez údajov na konci</NoDataLast>
+    <OutOfDate>Neaktuálny</OutOfDate>
+    <RemoveSlicer>Odstrániť „{0}“</RemoveSlicer>
+    <Slicer>Rýchly filter</Slicer>
+    <SlicerCaption>Titulok rýchleho filtra</SlicerCaption>
+    <SlicerSettings>Nastavenia rýchleho filtra</SlicerSettings>
+    <SlicerStyles>Štýly rýchleho filtra</SlicerStyles>
+    <SourceName>Názov zdroja:</SourceName>
+    <StyleDark>Tmavý štýl rýchleho filtra {0}</StyleDark>
+    <StyleLight>Svetlý štýl rýchleho filtra {0}</StyleLight>
+    <StyleOther>Iný štýl rýchleho filtra {0}</StyleOther>
+    <UseCustomLists>Pri zoraďovaní použiť vlastné zoznamy</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Pridať štýl</Add>
     <AddCollectionName>Pridať názov kolekcie</AddCollectionName>
@@ -2543,6 +2674,74 @@
     <SummaryRunningByPage>Strana</SummaryRunningByPage>
     <SummaryRunningByReport>Zostava</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Prvá bunka súčtov</FirstTotalCell>
+    <WholeTable>Celá tabuľka</WholeTable>
+    <FirstRowStripe>Prvý pruh riadkov</FirstRowStripe>
+    <SetAsDefault>Nastaviť ako predvolený</SetAsDefault>
+    <ModifyTableStyle>Upraviť štýl tabuľky</ModifyTableStyle>
+    <TableElement>Prvok tabuľky</TableElement>
+    <SetAsDefaultStyle>Nastaviť ako predvolený štýl tabuľky pre tento dokument</SetAsDefaultStyle>
+    <TableStyleNumber>Štýl tabuľky {0}</TableStyleNumber>
+    <FirstHeaderCell>Prvá bunka hlavičky</FirstHeaderCell>
+    <LastTotalCell>Posledná bunka súčtov</LastTotalCell>
+    <SecondColumnStripe>Druhý pruh stĺpcov</SecondColumnStripe>
+    <StripeSize>Veľkosť pruhu</StripeSize>
+    <FirstColumnStripe>Prvý pruh stĺpcov</FirstColumnStripe>
+    <ElementFormatting>Formátovanie prvku</ElementFormatting>
+    <LastHeaderCell>Posledná bunka hlavičky</LastHeaderCell>
+    <SecondRowStripe>Druhý pruh riadkov</SecondRowStripe>
+    <NewTableStyle>Nový štýl tabuľky</NewTableStyle>
+    <WrongReference>V tomto vzorci je chyba. Odkazuje na tabuľku alebo stĺpec, ktoré neexistujú.</WrongReference>
+    <WhereIsData>Kde sú údaje pre tabuľku?</WhereIsData>
+    <Variance>Rozptyl</Variance>
+    <TotalRow>Riadok súčtov</TotalRow>
+    <TableRowsBelow>Riadky tabuľky pod</TableRowsBelow>
+    <TableRowsAbove>Riadky tabuľky nad</TableRowsAbove>
+    <TableRows>Riadky tabuľky</TableRows>
+    <TableRow>Riadok tabuľky</TableRow>
+    <TableName>Názov tabuľky</TableName>
+    <TableHint>Vytvorte tabuľku na usporiadanie a analýzu súvisiacich údajov. V tabuľkách sa údaje v hárku jednoducho zoraďujú, filtrujú a formátujú.</TableHint>
+    <TableDesign>Návrh tabuľky</TableDesign>
+    <TableColumnsRight>Stĺpce tabuľky vpravo</TableColumnsRight>
+    <TableColumnsLeft>Stĺpce tabuľky vľavo</TableColumnsLeft>
+    <TableColumns>Stĺpce tabuľky</TableColumns>
+    <TableColumnData>Údaje stĺpca tabuľky</TableColumnData>
+    <StyleOptions>Možnosti štýlu tabuľky</StyleOptions>
+    <StandardDeviation>Smer. odch.</StandardDeviation>
+    <SelectNewRange>Vyberte nový rozsah údajov pre tabuľku</SelectNewRange>
+    <ResizeTable>Zmeniť veľkosť tabuľky</ResizeTable>
+    <ResizeHint>Hlavičky musia zostať v tom istom riadku a nový rozsah tabuľky sa musí prekrývať s pôvodným rozsahom tabuľky.</ResizeHint>
+    <RemoveDuplicates>Odstrániť duplicity</RemoveDuplicates>
+    <NoRoom>V hárku nie je pre túto tabuľku dosť miesta.</NoRoom>
+    <NoDuplicates>Nenašli sa žiadne duplicitné hodnoty.</NoDuplicates>
+    <NameNotValid>Tento názov tabuľky nie je platný. Názov sa musí začínať písmenom alebo podčiarkovníkom, nesmie obsahovať medzery, vyzerať ako odkaz na bunku ani byť názvom inej tabuľky.</NameNotValid>
+    <MyTableHasHeaders>Tabuľka obsahuje hlavičky</MyTableHasHeaders>
+    <LastColumn>Posledný stĺpec</LastColumn>
+    <InsertTableRowsBelow>Vložiť riadky tabuľky pod</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Vložiť riadky tabuľky nad</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Vložiť stĺpce tabuľky vpravo</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Vložiť stĺpce tabuľky vľavo</InsertTableColumnsLeft>
+    <HeaderRow>Riadok hlavičky</HeaderRow>
+    <FormatAsTableHint>Konvertujte rozsah buniek na tabuľku s vlastným štýlom.</FormatAsTableHint>
+    <FormatAsTable>Formátovať ako tabuľku</FormatAsTable>
+    <FirstColumn>Prvý stĺpec</FirstColumn>
+    <FilterButton>Tlačidlo filtra</FilterButton>
+    <EntireTableColumn>Celý stĺpec tabuľky</EntireTableColumn>
+    <EntireSheetRow>Celý riadok hárka</EntireSheetRow>
+    <DuplicatesRemoved>Nájdené a odstránené duplicitné hodnoty: {0}. Zostávajúce jedinečné hodnoty: {1}. Tieto počty môžu zahŕňať prázdne bunky, medzery a podobne.</DuplicatesRemoved>
+    <DuplicatesHint>Ak chcete odstrániť duplicitné hodnoty, vyberte jeden alebo viac stĺpcov, ktoré obsahujú duplicity.</DuplicatesHint>
+    <DeleteTableRows>Odstrániť riadky tabuľky</DeleteTableRows>
+    <DeleteTableColumns>Odstrániť stĺpce tabuľky</DeleteTableColumns>
+    <CreateTable>Vytvoriť tabuľku</CreateTable>
+    <ConvertToRange>Konvertovať na rozsah</ConvertToRange>
+    <ConvertQuestion>Chcete konvertovať tabuľku na normálny rozsah?</ConvertQuestion>
+    <CannotResize>Tento rozsah nemožno použiť, pretože nezodpovedá existujúcej tabuľke. Hlavičky tabuľky musia zostať v tom istom riadku, tabuľka musí obsahovať aspoň jeden riadok údajov a nový rozsah sa musí prekrývať s existujúcou tabuľkou.</CannotResize>
+    <CannotOverlap>Tabuľka sa nemôže prekrývať s inou tabuľkou.</CannotOverlap>
+    <CannotMoveCells>Túto akciu nemožno vykonať, pretože by presunula bunky v tabuľke v hárku.</CannotMoveCells>
+    <BandedRows>Pruhované riadky</BandedRows>
+    <BandedColumns>Pruhované stĺpce</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Sprievodca grafmi</ChartWizardForm>
     <CodeEditorForm>Editor kódu</CodeEditorForm>
@@ -3322,6 +3521,13 @@
     <menuViewToolbars>Panely nástrojov</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Zmeniť mapu</ChangeMap>
+    <ColorEachRegion>Zafarbiť každý región</ColorEachRegion>
+    <GroupLegendHint>Súhrny skupín</GroupLegendHint>
+    <GroupLegendShadesHint>Súhrny skupín. Tmavší odtieň v rámci skupiny znamená vyššiu hodnotu.</GroupLegendShadesHint>
+    <GroupsCount>Skupiny: {0}</GroupsCount>
+    <IndividualMapsOnly>Iba pre individuálne mapy</IndividualMapsOnly>
+    <KeyValuesMatchHint>Hodnoty kľúča musia presne zodpovedať kľúčom mapy, napríklad {0}.</KeyValuesMatchHint>
     <GroupAsia>Ázia</GroupAsia>
     <GroupEurope>Európa</GroupEurope>
     <GroupNorthAmerica>Severná Amerika</GroupNorthAmerica>
@@ -3330,6 +3536,16 @@
     <GroupWorld>Svet</GroupWorld>
     <LinkDataForm>Linkované údaje</LinkDataForm>
     <MapEditorForm>Editor máp</MapEditorForm>
+    <MapTypeGroupDescription>Regióny v tej istej skupine majú spoločnú farbu a spoločný súhrn.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Regióny sú tieňované od najnižšej hodnoty po najvyššiu.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Regióny sú zoskupené a v každej skupine tieňované podľa hodnoty.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Každý región je samostatný objekt s vlastnou hodnotou.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Z každého riadka údajov sa stane bod na mape. Súradnice sa zadávajú v desatinných stupňoch, napríklad 55.676 a 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Body: {0}</PointsCount>
+    <RegionNames>Názvy regiónov</RegionNames>
+    <RegionsCount>Regióny: {0}</RegionsCount>
+    <ShowValues>Zobraziť hodnoty</ShowValues>
+    <WithValuesCount>S hodnotami: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Abecedy</Alphabets>
@@ -3536,6 +3752,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <SchedulerCantRunItSelf>Plánovač nemôže byť cyklicky spustený!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Vaše predplatné využíva viac vývojárskych miest, než zahŕňa. Rozšírte svoj plán do {0}, aby ste mohli pracovať bez prerušenia.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Vaše predplatné využíva viac vývojárskych miest, než zahŕňa. Ak chcete pokračovať, rozšírte svoj plán. Zatvorením tohto okna sa zatvorí aj aplikácia.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Server momentálne nie je k dispozícii. Skontrolujte pripojenie a skúste to neskôr.</ServerIsNotAvailableNow>
     <SessionTimeOut>Časový limit pre reláciu (session)</SessionTimeOut>
     <SnapshotAlreadyProcessed>Snímka zostavy je práve spracovávaná!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Daná položka nie je "{0}"!</SpecifiedItemIsNot>
@@ -4926,6 +5143,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <CastToColumnType>Preniesť na typ stĺpca</CastToColumnType>
     <Categories>Kategórie</Categories>
     <Category>Kategória</Category>
+    <CategoryAxis>Os kategórií</CategoryAxis>
     <CategoryConnections>Pripojenia</CategoryConnections>
     <CellAlignment>Zarovnanie buniek</CellAlignment>
     <CellBackColor>Farba pozadia bunky</CellBackColor>
@@ -4937,6 +5155,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <CellWidth>Šírka bunky</CellWidth>
     <Center>Stred</Center>
     <CenterPoint>Stredový bod</CenterPoint>
+    <ChartArea>Oblasť grafu</ChartArea>
     <ChartAreaBorderColor>Farba okraja</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Hrúbka okraja oblasti grafu</ChartAreaBorderThickness>
     <ChartAreaBrush>Výpň plochy</ChartAreaBrush>
@@ -4976,6 +5195,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <Colors>Farby</Colors>
     <ColorScaleCondition>Podmienka farebnej škály</ColorScaleCondition>
     <ColorScaleType>Typ farebnej škály</ColorScaleType>
+    <ColorScheme>Farebná schéma</ColorScheme>
     <Column>Stĺpec</Column>
     <ColumnCount>Počet stĺpcov</ColumnCount>
     <ColumnDirection>Smer stĺpca</ColumnDirection>
@@ -5029,6 +5249,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <DataColumns>Dátové stĺpce</DataColumns>
     <DataField>Pole dát</DataField>
     <DataForeground>Farba pozadia pre dáta</DataForeground>
+    <DataRange>Rozsah údajov</DataRange>
     <DataRelation>Závislosť dát</DataRelation>
     <DataRows>Dátové riadky</DataRows>
     <DataSource>Dátový zdroj</DataSource>
@@ -5059,6 +5280,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <Direction>Smer</Direction>
     <Disabled>Blokovaný</Disabled>
     <DisplayNameType>Zobraziť názov typu</DisplayNameType>
+    <DisplayUnit>Zobrazená jednotka</DisplayUnit>
     <DisplayValue>Zobraziť hodnotu</DisplayValue>
     <Distance>Vzdialenosť</Distance>
     <DistanceBetweenTabs>Vzdialenosť medzi tabmi</DistanceBetweenTabs>
@@ -5090,6 +5312,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <EmptyBorderBrush>Žiadna výplň okraja</EmptyBorderBrush>
     <EmptyBorderWidth>Nulová šírka okraja</EmptyBorderWidth>
     <EmptyBrush>Žiadna výplň</EmptyBrush>
+    <EmptyCells>Prázdne bunky</EmptyCells>
     <EmptyValue>Prázdna hodnota</EmptyValue>
     <Enabled>Povolené</Enabled>
     <EnableLog>Povolenie logu</EnableLog>
@@ -5110,6 +5333,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <ExcelSheet>Excel list</ExcelSheet>
     <ExcelValue>Excel hodnota</ExcelValue>
     <Expand>Rozbaliť</Expand>
+    <Explosion>Vysunutie výseku</Explosion>
     <Exponential>Exponenciálne</Exponential>
     <ExportAsImage>Exportovať ako obrázok</ExportAsImage>
     <ExportSettings>Nastavenia exportu</ExportSettings>
@@ -5183,6 +5407,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <Function>Funkcia</Function>
     <Functions>Funkcie</Functions>
     <GapAfterLastColumn>Medzera za posledným stĺpcom</GapAfterLastColumn>
+    <GapWidth>Šírka medzery</GapWidth>
     <GisSettings>Gis nastavenia</GisSettings>
     <GlobalizationStrings>Globalizačné reťazce</GlobalizationStrings>
     <GlobalizedName>Globalizačné meno</GlobalizedName>
@@ -5190,6 +5415,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <GridColor>Farba gridu</GridColor>
     <GridColumns>Stĺpce mriežky</GridColumns>
     <GridLineColor>Farba čiary mriežky</GridLineColor>
+    <GridLines>Čiary mriežky</GridLines>
     <GridLinesHor>Vodorovné čiary mriežky</GridLinesHor>
     <GridLinesHorColor>Farba horizontálnych čiar mriežky</GridLinesHorColor>
     <GridLinesHorRight>Čiary vodorovne vpravo</GridLinesHorRight>
@@ -5233,6 +5459,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <High>Horný</High>
     <HighlightCondition>Podmienka zvýraznenia</HighlightCondition>
     <HighValues>Maximálne hodnoty</HighValues>
+    <HoleSize>Veľkosť otvoru</HoleSize>
     <HorAlignment>Vodorovné zarovnanie</HorAlignment>
     <HorSpacing>Vodorovný rozstup</HorSpacing>
     <HotBackColor>Aktuálna farba pozadia</HotBackColor>
@@ -5299,6 +5526,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <InterlacingVert>Zvislé prekladanie</InterlacingVert>
     <InterlacingVertBrush>Prekladaná vertikálna výplň</InterlacingVertBrush>
     <Interpolation>Interpolácia</Interpolation>
+    <InvertIfNegative>Invertovať záporné hodnoty</InvertIfNegative>
     <IsReversed>Rezervované</IsReversed>
     <Italic>Kurzíva</Italic>
     <Item>Položka</Item>
@@ -5323,11 +5551,18 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <KeyMeters>Kľúče</KeyMeters>
     <Keys>Kľúče</Keys>
     <Label>Štítok</Label>
+    <LabelBackColor>Farba pozadia štítku</LabelBackColor>
+    <LabelBorderColor>Farba okraja štítku</LabelBorderColor>
     <LabelColor>Farba štítku</LabelColor>
+    <LabelFont>Písmo štítku</LabelFont>
     <LabelForeground>Pozadie popisu</LabelForeground>
+    <LabelFormat>Formát štítku</LabelFormat>
+    <LabelInterval>Interval štítkov</LabelInterval>
+    <LabelPosition>Pozícia štítku</LabelPosition>
     <LabelRotationMode>Mód otáčania</LabelRotationMode>
     <Labels>Štítky</Labels>
     <LabelsColor>Farba štítkov</LabelsColor>
+    <LabelSeparator>Oddeľovač štítku</LabelSeparator>
     <LabelShadowForeground>Tieň pozadia popisu</LabelShadowForeground>
     <LabelsOffset>Odsadenie popisu</LabelsOffset>
     <Language>Jazyk</Language>
@@ -5389,6 +5624,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <Low>Nízky</Low>
     <LowValues>Minimálne hodnoty</LowValues>
     <MajorInterval>Hlavný interval</MajorInterval>
+    <MajorUnit>Hlavná jednotka</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Ázia</MapAsia>
     <MapCustom>Vlastné</MapCustom>
@@ -5407,6 +5643,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <MarkerAlignment>Zarovnanie značky</MarkerAlignment>
     <MarkerAngle>Uhol značky</MarkerAngle>
     <MarkerBorder>Značka okraja</MarkerBorder>
+    <MarkerBorderColor>Farba okraja značky</MarkerBorderColor>
     <MarkerBrush>Výplň značky</MarkerBrush>
     <MarkerColor>farba značky</MarkerColor>
     <MarkerSize>veľkosť značky</MarkerSize>
@@ -5439,6 +5676,8 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <MinorInterval>Vedľajší interval</MinorInterval>
     <MinorLength>Vedľajšia dĺžka</MinorLength>
     <MinorStyle>Vedľajší štýl</MinorStyle>
+    <MinorTicks>Vedľajšie značky osi</MinorTicks>
+    <MinorUnit>Vedľajšia jednotka</MinorUnit>
     <MinorVisible>Vedľajšia viditelnosť</MinorVisible>
     <MinRowsInColumn>Minimálny počet riadkov v stĺpci</MinRowsInColumn>
     <MinSize>Minimálna veľkosť</MinSize>
@@ -5505,7 +5744,9 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <Outline>Obrys</Outline>
     <OutlineColor>Farba obrysu</OutlineColor>
     <OutlineSize>Veľkosť obrysu</OutlineSize>
+    <Overlap>Prekrytie radov</Overlap>
     <OverlappedColor>Farba prekrytia</OverlappedColor>
+    <Overlay>Prekrytie grafu</Overlay>
     <Padding>Výplň</Padding>
     <PageHeight>Výška strany</PageHeight>
     <PageNumbers>Čísla strán</PageNumbers>
@@ -5534,12 +5775,16 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <PathData>Cesta k dátam</PathData>
     <PathSchema>Cesta k schéme</PathSchema>
     <Pattern>Formát</Pattern>
+    <PatternColor>Farba vzorky</PatternColor>
     <PDFPreview>Ukážka PDF</PDFPreview>
     <PixelSnapping>Prichytenie k pixelom</PixelSnapping>
     <Placeholder>Zástupný symbol</Placeholder>
     <Placement>Umiestenie</Placement>
     <PlaceOnToolbox>Umiestniť do panelu nástrojov</PlaceOnToolbox>
     <Platform>Platforma</Platform>
+    <PlotArea>Oblasť vykresľovania</PlotArea>
+    <PlotVisibleOnly>Vykresliť iba viditeľné bunky</PlotVisibleOnly>
+    <Point>Bod</Point>
     <PointAtCenter>Na stred</PointAtCenter>
     <Position>Pozícia</Position>
     <Positive>Kladná</Positive>
@@ -5651,6 +5896,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <ScriptTimeout>Časový limit skriptu</ScriptTimeout>
     <ScrollTime>Čas posúvania</ScrollTime>
     <Second>Druhé</Second>
+    <SecondaryAxis>Vedľajšia os</SecondaryAxis>
     <Seconds>Sekundy</Seconds>
     <SegmentCount>Počet segmentov</SegmentCount>
     <SegmentIndex>Index segmentu</SegmentIndex>
@@ -5706,6 +5952,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <ShowBehind>Zobraziť pozadie</ShowBehind>
     <ShowBlanks>Zobraziť prázdne miesta</ShowBlanks>
     <ShowBubble>Ukázať nápovedu</ShowBubble>
+    <ShowCategory>Zobraziť kategóriu</ShowCategory>
     <ShowDialog>Zobraziť dialóg</ShowDialog>
     <ShowEdgeValues>Ukáž hraničné hodnoty</ShowEdgeValues>
     <ShowHyperlink>Ukázať hyperlinku</ShowHyperlink>
@@ -5730,6 +5977,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <ShowScrollBar>Ukázať posuvník</ShowScrollBar>
     <ShowSelectAll>Ukázať všetko vybrané</ShowSelectAll>
     <ShowSeriesLabels>Ukázať popisy sérií</ShowSeriesLabels>
+    <ShowSeriesName>Zobraziť názov radu</ShowSeriesName>
     <ShowShadow>Zobraziť tieň</ShowShadow>
     <ShowTotal>Ukázať súčet</ShowTotal>
     <ShowTotalSummary>Zobraziť celkové súčty</ShowTotalSummary>
@@ -5900,8 +6148,11 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <TransparentColor>Farba priehľadnosti</TransparentColor>
     <TrendLine>Trend</TrendLine>
     <TrendLineColor>Farba</TrendLineColor>
+    <TrendLineName>Názov čiary trendu</TrendLineName>
     <TrendLines>Trendové spojnice</TrendLines>
     <TrendLineShowShadow>Ukázať tieň</TrendLineShowShadow>
+    <TrendLineStyle>Štýl čiary trendu</TrendLineStyle>
+    <TrendLineWidth>Šírka čiary trendu</TrendLineWidth>
     <TrimExcessData>Orezanie nadbytočných dát</TrimExcessData>
     <Trimming>Orezávanie</Trimming>
     <Type>Typ</Type>
@@ -5931,6 +6182,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <UseValuesFromTheSpecifiedRange>Použiť hodnoty zo špecifického rozsahu</UseValuesFromTheSpecifiedRange>
     <Validation>Validácia</Validation>
     <Value>Hodnota</Value>
+    <ValueAxis>Os hodnôt</ValueAxis>
     <ValueClose>Hodnota konca</ValueClose>
     <ValueDataColumn>Hodnota dátového stĺpca</ValueDataColumn>
     <ValueDataColumnClose>Stĺpec hodnoty konca</ValueDataColumnClose>
@@ -6492,6 +6744,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <CheckQuery>Skontrolujte dopyt</CheckQuery>
     <CheckWithStimulAI>Skontrolujte pomocou Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Kliknite pre zobrazenie ukážky</ClickToPreview>
+    <Connecting>Pripájanie...</Connecting>
     <ConnectionStringExampleWithAI>Vzorová definícia pripojenia so Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Test definície pripojenia</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Opíšte úlohu alebo položte otázku</DescribeTaskOrAskQuestion>
@@ -6499,12 +6752,18 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <FixWithAI>Opraviť pomocou Stimul AI</FixWithAI>
     <GenerateNewQuery>Generovať nový dopyt</GenerateNewQuery>
     <HidePreview>Skryť náhľad</HidePreview>
+    <Listening>Počúvanie...</Listening>
+    <MicrophoneNotAvailable>Mikrofón nie je k dispozícii.</MicrophoneNotAvailable>
     <OpenInDesigner>Otvoriť v návrhári</OpenInDesigner>
     <OptimizeQuery>Optimalizovať dopyt</OptimizeQuery>
     <QueryWithStimulAI>Dopyt pomocou Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Reč sa nepodarilo rozpoznať.</SpeechNotRecognized>
+    <StopVoiceInput>Zastaviť hlasové zadávanie</StopVoiceInput>
+    <Transcribing>Prepisovanie...</Transcribing>
     <Translate>Prekladať pomocou Stimul AI</Translate>
     <Try>Skúsiť pomocou Stimul AI</Try>
     <TryConvertScriptToBlockly>Skúsiť skonvertovať predchádzajúci skript {0} na skript {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Hlasové zadávanie</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Aktuálny počet stĺpcov (začínajúc od 1).</Column>
@@ -6678,6 +6937,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <BlankForm>Prázdny formulár</BlankForm>
     <BlankReport>Prázdna zostava</BlankReport>
     <BlankScreen>Prázdna obrazovka</BlankScreen>
+    <BlankSpreadsheet>Prázdna tabuľka</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Späť</ButtonBack>
     <ButtonCancel>Storno</ButtonCancel>
     <ButtonFinish>Do&amp;končiť</ButtonFinish>

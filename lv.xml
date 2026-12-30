@@ -253,6 +253,8 @@
     <Area>Apgabals</Area>
     <Axes>Asis</Axes>
     <AxisReverse>Apgriezt</AxisReverse>
+    <AxisTitle>Ass virsraksts</AxisTitle>
+    <AxisTitles>Asu virsraksti</AxisTitles>
     <AxisX>X ass</AxisX>
     <AxisY>Y ass</AxisY>
     <Bar>Josla</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Nosacījumi</ChartConditionsCollectionForm>
     <ChartEditorForm>Diagrammas redaktors</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtri</ChartFiltersCollectionForm>
+    <ChartNoData>Atlasiet šūnas ar diagrammas datiem.</ChartNoData>
+    <ChartStockOrder>Lai izveidotu akciju diagrammu, sakārtojiet datus šādā secībā: augstākā cena, zemākā cena, slēgšanas cena. Pirms tām var būt atvēršanas cena. Kā etiķetes izmantojiet datumus vai akciju nosaukumus.</ChartStockOrder>
+    <ChartTitle>Diagrammas virsraksts</ChartTitle>
     <ChartType>Diagrammas tips</ChartType>
     <CheckBoxAutoRotation>Automātiska pagriešana</CheckBoxAutoRotation>
     <ClusteredBar>Grupēta josla</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Konstantes līnija</ConstantLine>
     <ConstantLinesEditorForm>Konstantes līniju redaktors</ConstantLinesEditorForm>
     <DataColumns>Datu kolonnas</DataColumns>
+    <DataLabels>Datu etiķetes</DataLabels>
+    <Decrease>Samazinājums</Decrease>
     <Doughnut>Gredzens</Doughnut>
     <Financial>Finanšu</Financial>
     <Flow>Plūsma</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Ganta</Gantt>
     <GridInterlaced>Mijas</GridInterlaced>
     <GridLines>Režģlīnijas</GridLines>
+    <GridLinesMajorHorizontal>Galvenās horizontālās</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Galvenās vertikālās</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Papildu horizontālās</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Papildu vertikālās</GridLinesMinorVertical>
     <Heatmap>Siltumkarte</Heatmap>
     <Histogram>Histogramma</Histogram>
+    <Increase>Palielinājums</Increase>
     <LabelAlignment>Līdzinājums:</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontāli:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertikāli:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Papildu iedaļu skaits:</LabelMinorCount>
     <LabelOpenValueDataColumn>Atvēršanas vērtības datu kolonna:</LabelOpenValueDataColumn>
     <Labels>Etiķetes</Labels>
+    <LabelsAbove>Virs</LabelsAbove>
+    <LabelsBelow>Zem</LabelsBelow>
     <LabelsCenter>Centrā</LabelsCenter>
     <LabelSeriesName>Sērijas nosaukums:</LabelSeriesName>
     <LabelsInside>Iekšpusē</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Tīkls</Network>
     <NoConditions>Nav nosacījumu</NoConditions>
     <NoFilters>Nav filtru</NoFilters>
+    <PaletteColorful>Krāsaina palete {0}</PaletteColorful>
+    <PaletteMonochromatic>Vienkrāsaina palete {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Piktogrāfiska</Pictorial>
     <PictorialStacked>Piktogrāfiska grēdota</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>&amp;Struktūra</Outlining>
     <Paragraph>Rindkopa</Paragraph>
     <PromptOnReplace>Vaicāt pirms aizstāšanas</PromptOnReplace>
+    <PromptReplaceQuestion>Vai aizstāt šo atradumu?</PromptReplaceQuestion>
     <Replace>&amp;Aizstāt</Replace>
     <ReplaceAll>Aizstāt &amp;visu</ReplaceAll>
     <Replaced>Aizstāti: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Izveidot kopiju</CreateCopy>
     <DefaultWidth>Noklusējuma platums</DefaultWidth>
     <DeleteCells>Dzēst šūnas</DeleteCells>
+    <DeleteEntireRowQuestion>Vai dzēst visu lapas rindu?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Dzēst lapas kolonnas</DeleteSheetColumns>
     <DeleteSheetRows>Dzēst lapas rindas</DeleteSheetRows>
     <HideAndUnhide>Paslēpt un parādīt</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Paslēpt rindas</HideRows>
     <HideSheet>Paslēpt lapu</HideSheet>
     <InsertCells>Ievietot šūnas</InsertCells>
+    <InsertRow>Ievietot rindu</InsertRow>
     <InsertSheetColumns>Ievietot lapas kolonnas</InsertSheetColumns>
     <InsertSheetRows>Ievietot lapas rindas</InsertSheetRows>
     <LockCell>Bloķēt šūnu</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>No A līdz Z</AToZ>
+    <AddSelectionToFilter>Pievienot pašreizējo atlasi filtram</AddSelectionToFilter>
+    <After>Pēc</After>
+    <AllDatesInPeriod>Visi perioda datumi</AllDatesInPeriod>
+    <AllLevels>Visi līmeņi</AllLevels>
     <AutoFill>Automātiskā aizpildīšana</AutoFill>
     <AutoSum>Automātiskā summēšana</AutoSum>
+    <Before>Pirms</Before>
+    <BeginsWith>Sākas ar</BeginsWith>
     <ByColumns>Pa kolonnām</ByColumns>
     <ByRows>Pa rindām</ByRows>
     <CaseSensitive>Reģistrjutīgs</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Atrastas šūnas: {0}</CellsFound>
     <ClearAll>Notīrīt visu</ClearAll>
     <ClearCommentsAndNotes>Notīrīt komentārus un piezīmes</ClearCommentsAndNotes>
+    <ClearFilter>Notīrīt filtru</ClearFilter>
     <ClearFormats>Notīrīt formātus</ClearFormats>
     <ClearHyperlinks>Notīrīt hipersaites</ClearHyperlinks>
+    <ColumnDifferences>Kolonnu atšķirības</ColumnDifferences>
+    <ConditionalFormats>Nosacījumformāti</ConditionalFormats>
     <ConditionalFormattingIcon>Nosacījumformatēšanas ikona</ConditionalFormattingIcon>
     <Constants>Konstantes</Constants>
+    <Contains>Satur</Contains>
     <ContinueWithCurrentSelection>Turpināt ar pašreizējo atlasi</ContinueWithCurrentSelection>
     <CopyLevel>Kopēt līmeni</CopyLevel>
+    <CurrentArray>Pašreizējais masīvs</CurrentArray>
+    <CurrentRegion>Pašreizējais apgabals</CurrentRegion>
+    <CustomAutoFilter>Pielāgots automātiskais filtrs</CustomAutoFilter>
     <CustomSort>Pielāgota kārtošana</CustomSort>
     <DataValidation>Datu validācija</DataValidation>
     <DateUnit>Datuma vienība</DateUnit>
     <DeleteLevel>Dzēst līmeni</DeleteLevel>
+    <Dependents>Atkarīgās šūnas</Dependents>
+    <DirectOnly>Tikai tiešās</DirectOnly>
+    <DoesNotBeginWith>Nesākas ar</DoesNotBeginWith>
+    <DoesNotContain>Nesatur</DoesNotContain>
+    <DoesNotEndWith>Nebeidzas ar</DoesNotEndWith>
+    <DoesNotEqual>Nav vienāds ar</DoesNotEqual>
     <Editing>Rediģēšana</Editing>
+    <EndsWith>Beidzas ar</EndsWith>
+    <Equals>Vienāds ar</Equals>
     <ExpandSelection>Izvērst atlasi</ExpandSelection>
+    <FilterByColor>Filtrēt pēc krāsas</FilterByColor>
+    <FilterBySelectedCellColor>Filtrēt pēc atlasītās šūnas krāsas</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrēt pēc atlasītās šūnas fonta krāsas</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrēt pēc atlasītās šūnas ikonas</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrēt pēc atlasītās šūnas vērtības</FilterBySelectedCellValue>
+    <FilterCannotChange>Šī darbība mainīs filtrētu diapazonu darblapā. Lai to pabeigtu, noņemiet automātiskos filtrus.</FilterCannotChange>
+    <FilterNoData>To nevar lietot atlasītajam diapazonam. Atlasiet vienu diapazona šūnu un mēģiniet vēlreiz.</FilterNoData>
     <FindAll>Atrast visu</FindAll>
     <FindAndReplace>Atrast un aizstāt</FindAndReplace>
     <FindAndSelect>Atrast un atlasīt</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Pāriet uz</GoTo>
     <GoToLabel>Pāriet uz:</GoToLabel>
     <GoToSpecial>Pāriet uz īpašo</GoToSpecial>
+    <GreaterThanOrEqualTo>Lielāks vai vienāds ar</GreaterThanOrEqualTo>
     <Growth>Pieaugums</Growth>
     <LargestToSmallest>No lielākā līdz mazākajam</LargestToSmallest>
+    <LastCell>Pēdējā šūna</LastCell>
+    <LessThanOrEqualTo>Mazāks vai vienāds ar</LessThanOrEqualTo>
+    <Logicals>Loģiskās vērtības</Logicals>
     <LookIn>Meklēt:</LookIn>
     <MatchCase>Saskaņot reģistru</MatchCase>
     <MatchEntireCell>Saskaņot visu šūnas saturu</MatchEntireCell>
     <MoreFunctions>Citas funkcijas</MoreFunctions>
+    <MultipleSelections>Šo darbību nevar veikt ar vairākām atlasēm.</MultipleSelections>
     <MyDataHasHeaders>Maniem datiem ir galvenes</MyDataHasHeaders>
     <NewestToOldest>No jaunākā līdz vecākajam</NewestToOldest>
     <NoCellFill>Nav šūnas aizpildījuma</NoCellFill>
     <NoCellIcon>Nav šūnas ikonas</NoCellIcon>
+    <NoCellsFound>Neviena šūna netika atrasta.</NoCellsFound>
     <NotFound>Neizdevās atrast meklēto.</NotFound>
     <Notes>Piezīmes</Notes>
+    <Numbers>Skaitļi</Numbers>
     <OldestToNewest>No vecākā līdz jaunākajam</OldestToNewest>
     <OnBottom>Apakšā</OnBottom>
     <OnTop>Augšā</OnTop>
+    <PasteAreaSize>Šeit nevar ielīmēt, jo kopēšanas apgabals un ielīmēšanas apgabals nav vienāda izmēra. Ielīmēšanas apgabalā atlasiet tikai vienu šūnu vai tāda paša izmēra apgabalu un mēģiniet ielīmēt vēlreiz.</PasteAreaSize>
+    <Precedents>Ietekmējošās šūnas</Precedents>
+    <PutSelectedCellColorOnTop>Novietot atlasītās šūnas krāsu augšā</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Novietot atlasīto fonta krāsu augšā</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Novietot atlasīto formatēšanas ikonu augšā</PutSelectedFormattingIconOnTop>
     <Reapply>Lietot atkārtoti</Reapply>
     <Reference>Atsauce:</Reference>
     <ReferenceNotValid>Atsauce nav derīga.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Aizstāt visu</ReplaceAll>
     <Replacements>Gatavs. Veikto aizstāšanu skaits: {0}.</Replacements>
     <Row>Rinda</Row>
+    <RowDifferences>Rindu atšķirības</RowDifferences>
+    <Same>Vienādas</Same>
     <Search>Meklēšana:</Search>
+    <SelectAllSearchResults>(Atlasīt visus meklēšanas rezultātus)</SelectAllSearchResults>
     <SelectObjects>Atlasīt objektus</SelectObjects>
     <SelectionPane>Atlases rūts</SelectionPane>
     <Series>Sērija</Series>
     <SeriesIn>Sērija pa</SeriesIn>
     <Sheet>Lapa</Sheet>
+    <ShowRowsWhere>Rādīt rindas, kurās</ShowRowsWhere>
     <SmallestToLargest>No mazākā līdz lielākajam</SmallestToLargest>
     <SortAndFilter>Kārtot un filtrēt</SortAndFilter>
+    <SortByColor>Kārtot pēc krāsas</SortByColor>
     <SortLeftToRight>Kārtot no kreisās uz labo</SortLeftToRight>
     <SortMergedCells>Lai to izdarītu, visām sapludinātajām šūnām jābūt vienāda izmēra.</SortMergedCells>
     <SortOn>Kārtot pēc</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Blakus atlasei ir dati. Tā kā šie dati nav atlasīti, tie netiks kārtoti.</SortWarningText>
     <StepValue>Soļa vērtība:</StepValue>
     <StopValue>Beigu vērtība:</StopValue>
+    <TextFilters>Teksta filtri</TextFilters>
+    <Top10>Pirmie 10</Top10>
+    <Top10AutoFilter>Pirmo 10 automātiskais filtrs</Top10AutoFilter>
+    <VisibleCellsOnly>Tikai redzamās šūnas</VisibleCellsOnly>
     <Weekday>Darbdiena</Weekday>
     <WhatDoYouWantToDo>Ko vēlaties darīt?</WhatDoYouWantToDo>
+    <WildcardSeries>Izmantojiet *, lai apzīmētu jebkuru rakstzīmju virkni</WildcardSeries>
+    <WildcardSingle>Izmantojiet ?, lai apzīmētu jebkuru vienu rakstzīmi</WildcardSingle>
     <Within>Kur:</Within>
     <Workbook>Darbgrāmata</Workbook>
     <ZToA>No Z līdz A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Ievietot funkciju</title>
     <TooFewArguments>Šai funkcijai ievadīts pārāk maz argumentu.</TooFewArguments>
     <TooManyArguments>Šai funkcijai ievadīts pārāk daudz argumentu.</TooManyArguments>
+    <WrongFormula>Šajā formulā ir kļūda.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Visas grupas ir sakļautas. Izteiksme Collapsed ir {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Jauni vienumi</NewItems>
     <NewReportDescription>Kas notiek ar datu vārdnīcu, kad tiek izveidota jauna atskaite.</NewReportDescription>
     <NugetPackages>NuGet pakotnes</NugetPackages>
+    <RecentItems>Nesenie vienumi</RecentItems>
+    <RecentItemsDescription>Pēdējās izmantotās atskaites, savienojumi, fonti, krāsas, saites, faili un meklējumi</RecentItemsDescription>
     <ReportCache>Atskaites kešatmiņa</ReportCache>
     <ReportCacheDescription>Diskā glabātās renderētās atskaišu lapas.</ReportCacheDescription>
     <RequestChangesDescription>Katru reizi, kad atskaite tiek saglabāta mākonī, jautā, kas tika mainīts.</RequestChangesDescription>
     <SamplePage>Lapas paraugs. Ir atlasīta datu joslas šūna Unit Price.</SamplePage>
+    <SavedSignatures>Saglabātie paraksti</SavedSignatures>
+    <SavedSignaturesDescription>Parakstu redaktorā saglabātie paraksti</SavedSignaturesDescription>
     <SaveReportEvery>Saglabāt atskaiti ik pēc:</SaveReportEvery>
     <ScaleMode>Mērogošanas režīms</ScaleMode>
     <ScriptSecurityDescription>Drošais režīms ierobežo, kam atskaites skripts var piekļūt šajā datorā.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Sākums un jauni vienumi</StartAndNewItems>
     <StartScreen>Sākuma ekrāns</StartScreen>
     <Storage>Krātuve</Storage>
+    <StorageClearNote>{0} stājas spēkā uzreiz. {1} to neatsauc.</StorageClearNote>
     <StorageNote>{0} uzreiz noņem failus. {1} tos neatjauno.</StorageNote>
     <StorageTotal>ko dizainers glabā šajā datorā</StorageTotal>
     <Theme>Dizaina motīvs</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Caurspīdīgums</Transparency>
     <Width>Platums:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternatīvais teksts</AltText>
+    <BringForward>Pārvietot uz priekšu</BringForward>
+    <ChangePicture>Mainīt attēlu</ChangePicture>
+    <DistributeHorizontally>Vienmērīgi sadalīt horizontāli</DistributeHorizontally>
+    <DistributeVertically>Vienmērīgi sadalīt vertikāli</DistributeVertically>
+    <DontMoveOrSize>Nepārvietot un nemainīt izmēru kopā ar šūnām</DontMoveOrSize>
+    <FromClipboard>No starpliktuves</FromClipboard>
+    <FromFile>No faila</FromFile>
+    <InsertPicture>Ievietot attēlu</InsertPicture>
+    <LockAspectRatio>Bloķēt malu attiecību</LockAspectRatio>
+    <MoveAndSize>Pārvietot un mainīt izmēru kopā ar šūnām</MoveAndSize>
+    <MoveButDontSize>Pārvietot kopā ar šūnām, bet nemainīt izmēru</MoveButDontSize>
+    <NotValid>Importējot šo failu, radās kļūda.</NotValid>
+    <OriginalSize>Sākotnējais izmērs</OriginalSize>
+    <PicturesHint>Ievietot attēlus no datora.</PicturesHint>
+    <PlaceInCell>Novietot šūnā</PlaceInCell>
+    <PlaceOverCells>Novietot virs šūnām</PlaceOverCells>
+    <ResetPictureAndSize>Atiestatīt attēlu un izmēru</ResetPictureAndSize>
+    <Rotate>Pagriezt</Rotate>
+    <RotateLeft>Pagriezt par 90° pa kreisi</RotateLeft>
+    <RotateRight>Pagriezt par 90° pa labi</RotateRight>
+    <SaveAsPicture>Saglabāt kā attēlu</SaveAsPicture>
+    <ScaleHeight>Augstuma mērogs</ScaleHeight>
+    <ScaleWidth>Platuma mērogs</ScaleWidth>
+    <SendBackward>Pārvietot atpakaļ</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Visi lauki tiek izmantoti</AllFieldsInUse>
     <ColumnGrandTotals>Kolonnu gala kopsummas</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Nospiediet Ctrl+Tab, lai izietu no teksta.</TabHint>
     <title>Formatēta teksta redaktors</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Augošā secībā (no A līdz Z)</AscendingAZ>
+    <Caption>Virsraksts</Caption>
+    <DescendingZA>Dilstošā secībā (no Z līdz A)</DescendingZA>
+    <DisplayHeader>Rādīt galveni</DisplayHeader>
+    <FormulaName>Formulās izmantojamais nosaukums:</FormulaName>
+    <HideNoData>Paslēpt vienumus bez datiem</HideNoData>
+    <IndicateNoData>Vizuāli norādīt vienumus bez datiem</IndicateNoData>
+    <InsertSlicer>Ievietot datu griezumu</InsertSlicer>
+    <InsertSlicers>Ievietot datu griezumus</InsertSlicers>
+    <InsertSlicersHint>Atlasiet kolonnas, pēc kurām filtrēt tabulu.</InsertSlicersHint>
+    <ItemSorting>Vienumu kārtošana un filtrēšana</ItemSorting>
+    <MultiSelect>Vairāku vienumu atlase</MultiSelect>
+    <NameExists>Filtra vadīklas nosaukums jau tiek izmantots. Ievadiet unikālu nosaukumu.</NameExists>
+    <NameNotValid>Filtra vadīklas nosaukums nav derīgs.</NameNotValid>
+    <NoDataLast>Rādīt vienumus bez datiem beigās</NoDataLast>
+    <OutOfDate>Novecojis</OutOfDate>
+    <RemoveSlicer>Noņemt '{0}'</RemoveSlicer>
+    <Slicer>Datu griezums</Slicer>
+    <SlicerCaption>Datu griezuma virsraksts</SlicerCaption>
+    <SlicerSettings>Datu griezuma iestatījumi</SlicerSettings>
+    <SlicerStyles>Datu griezuma stili</SlicerStyles>
+    <SourceName>Avota nosaukums:</SourceName>
+    <StyleDark>Tumšs datu griezuma stils {0}</StyleDark>
+    <StyleLight>Gaišs datu griezuma stils {0}</StyleLight>
+    <StyleOther>Cits datu griezuma stils {0}</StyleOther>
+    <UseCustomLists>Kārtojot izmantot pielāgotos sarakstus</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Pievienot stilu</Add>
     <AddCollectionName>Pievienot kolekcijas nosaukumu</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Lapa</SummaryRunningByPage>
     <SummaryRunningByReport>Atskaite</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Pirmā kopsummas šūna</FirstTotalCell>
+    <WholeTable>Visa tabula</WholeTable>
+    <FirstRowStripe>Pirmā rindu josla</FirstRowStripe>
+    <SetAsDefault>Iestatīt kā noklusējumu</SetAsDefault>
+    <ModifyTableStyle>Modificēt tabulas stilu</ModifyTableStyle>
+    <TableElement>Tabulas elements</TableElement>
+    <SetAsDefaultStyle>Iestatīt kā šī dokumenta noklusējuma tabulas stilu</SetAsDefaultStyle>
+    <TableStyleNumber>Tabulas stils {0}</TableStyleNumber>
+    <FirstHeaderCell>Pirmā galvenes šūna</FirstHeaderCell>
+    <LastTotalCell>Pēdējā kopsummas šūna</LastTotalCell>
+    <SecondColumnStripe>Otrā kolonnu josla</SecondColumnStripe>
+    <StripeSize>Joslas izmērs</StripeSize>
+    <FirstColumnStripe>Pirmā kolonnu josla</FirstColumnStripe>
+    <ElementFormatting>Elementa formatējums</ElementFormatting>
+    <LastHeaderCell>Pēdējā galvenes šūna</LastHeaderCell>
+    <SecondRowStripe>Otrā rindu josla</SecondRowStripe>
+    <NewTableStyle>Jauns tabulas stils</NewTableStyle>
+    <WrongReference>Šajā formulā ir kļūda. Tā atsaucas uz tabulu vai kolonnu, kas nepastāv.</WrongReference>
+    <WhereIsData>Kur atrodas tabulas dati?</WhereIsData>
+    <Variance>Dispersija</Variance>
+    <TotalRow>Kopsummas rinda</TotalRow>
+    <TableRowsBelow>Tabulas rindas apakšā</TableRowsBelow>
+    <TableRowsAbove>Tabulas rindas augšā</TableRowsAbove>
+    <TableRows>Tabulas rindas</TableRows>
+    <TableRow>Tabulas rinda</TableRow>
+    <TableName>Tabulas nosaukums</TableName>
+    <TableHint>Izveidojiet tabulu, lai sakārtotu un analizētu saistītus datus. Tabulās ir viegli kārtot, filtrēt un formatēt lapas datus.</TableHint>
+    <TableDesign>Tabulas noformējums</TableDesign>
+    <TableColumnsRight>Tabulas kolonnas pa labi</TableColumnsRight>
+    <TableColumnsLeft>Tabulas kolonnas pa kreisi</TableColumnsLeft>
+    <TableColumns>Tabulas kolonnas</TableColumns>
+    <TableColumnData>Tabulas kolonnas dati</TableColumnData>
+    <StyleOptions>Tabulas stila opcijas</StyleOptions>
+    <StandardDeviation>Standartnovirze</StandardDeviation>
+    <SelectNewRange>Atlasiet jauno tabulas datu diapazonu</SelectNewRange>
+    <ResizeTable>Mainīt tabulas izmēru</ResizeTable>
+    <ResizeHint>Galvenēm jāpaliek tajā pašā rindā, un jaunajam tabulas diapazonam jāpārklājas ar sākotnējo tabulas diapazonu.</ResizeHint>
+    <RemoveDuplicates>Noņemt dublikātus</RemoveDuplicates>
+    <NoRoom>Lapā nepietiek vietas šai tabulai.</NoRoom>
+    <NoDuplicates>Dublētas vērtības netika atrastas.</NoDuplicates>
+    <NameNotValid>Šis tabulas nosaukums nav derīgs. Nosaukums sākas ar burtu vai pasvītrojuma zīmi, tajā nav atstarpju, tas nelīdzinās šūnas atsaucei un nav citas tabulas nosaukums.</NameNotValid>
+    <MyTableHasHeaders>Manai tabulai ir galvenes</MyTableHasHeaders>
+    <LastColumn>Pēdējā kolonna</LastColumn>
+    <InsertTableRowsBelow>Ievietot tabulas rindas apakšā</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Ievietot tabulas rindas augšā</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Ievietot tabulas kolonnas pa labi</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Ievietot tabulas kolonnas pa kreisi</InsertTableColumnsLeft>
+    <HeaderRow>Galvenes rinda</HeaderRow>
+    <FormatAsTableHint>Pārveidot šūnu diapazonu par tabulu ar savu stilu.</FormatAsTableHint>
+    <FormatAsTable>Formatēt kā tabulu</FormatAsTable>
+    <FirstColumn>Pirmā kolonna</FirstColumn>
+    <FilterButton>Filtra poga</FilterButton>
+    <EntireTableColumn>Visa tabulas kolonna</EntireTableColumn>
+    <EntireSheetRow>Visa lapas rinda</EntireSheetRow>
+    <DuplicatesRemoved>Atrasto un noņemto dublēto vērtību skaits: {0}. Atlikušo unikālo vērtību skaits: {1}. Ņemiet vērā, ka šajos skaitļos var būt ietvertas arī tukšas šūnas, atstarpes u.c.</DuplicatesRemoved>
+    <DuplicatesHint>Lai dzēstu dublētās vērtības, atlasiet vienu vai vairākas kolonnas, kurās ir dublikāti.</DuplicatesHint>
+    <DeleteTableRows>Dzēst tabulas rindas</DeleteTableRows>
+    <DeleteTableColumns>Dzēst tabulas kolonnas</DeleteTableColumns>
+    <CreateTable>Izveidot tabulu</CreateTable>
+    <ConvertToRange>Pārveidot par diapazonu</ConvertToRange>
+    <ConvertQuestion>Vai vēlaties pārveidot tabulu par parastu diapazonu?</ConvertQuestion>
+    <CannotResize>Šis diapazons neder, jo tas neatbilst esošās tabulas novietojumam. Tabulas galvenēm jāpaliek tajā pašā rindā, diapazonā jābūt vismaz vienai datu rindai, un tam jāpārklājas ar esošo tabulu.</CannotResize>
+    <CannotOverlap>Tabula nevar pārklāties ar citu tabulu.</CannotOverlap>
+    <CannotMoveCells>To nevar izdarīt, jo tiktu pārvietotas darblapas tabulas šūnas.</CannotMoveCells>
+    <BandedRows>Rindas ar joslām</BandedRows>
+    <BandedColumns>Kolonnas ar joslām</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Diagrammu vednis</ChartWizardForm>
     <CodeEditorForm>Koda redaktors</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Rīkjoslas</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Mainīt karti</ChangeMap>
+    <ColorEachRegion>Iekrāsot katru reģionu</ColorEachRegion>
+    <GroupLegendHint>Grupu kopsummas</GroupLegendHint>
+    <GroupLegendShadesHint>Grupu kopsummas. Grupas ietvaros tumšāka nokrāsa nozīmē lielāku vērtību.</GroupLegendShadesHint>
+    <GroupsCount>Grupas: {0}</GroupsCount>
+    <IndividualMapsOnly>Tikai individuālām kartēm</IndividualMapsOnly>
+    <KeyValuesMatchHint>Atslēgu vērtībām precīzi jāatbilst kartes atslēgām, piemēram, {0}.</KeyValuesMatchHint>
     <LinkDataForm>Saistīt datus</LinkDataForm>
     <MapEditorForm>Karšu redaktors</MapEditorForm>
+    <MapTypeGroupDescription>Vienas grupas reģioniem ir kopīga krāsa un kopsumma.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Reģioni tiek ietonēti no zemākās vērtības līdz augstākajai.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Reģioni tiek grupēti un pēc tam katrā grupā ietonēti pēc vērtības.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Katrs reģions ir atsevišķs objekts ar savu vērtību.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Katra datu rinda kļūst par punktu kartē. Koordinātas ir decimālgrādos, piemēram, 55.676 un 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punkti: {0}</PointsCount>
+    <RegionNames>Reģionu nosaukumi</RegionNames>
+    <RegionsCount>Reģioni: {0}</RegionsCount>
+    <ShowValues>Rādīt vērtības</ShowValues>
+    <WithValuesCount>Ar vērtībām: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabēti</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>Plānotājs nevar palaist pats sevi!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Jūsu abonements izmanto vairāk izstrādātāju vietu, nekā tajā iekļauts. Jauniniet savu plānu līdz {0}, lai turpinātu darbu bez pārtraukumiem.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Jūsu abonements izmanto vairāk izstrādātāju vietu, nekā tajā iekļauts. Lai turpinātu, jauniniet savu plānu. Aizverot šo logu, tiks aizvērta arī lietojumprogramma.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Serveris pašlaik nav pieejams. Pārbaudiet savienojumu un mēģiniet vēlreiz vēlāk.</ServerIsNotAvailableNow>
     <SessionTimeOut>Sesijas noildze</SessionTimeOut>
     <SnapshotAlreadyProcessed>Atskaites momentuzņēmums jau ir apstrādāts!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Norādītais vienums nav "{0}"!</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Pārveidot uz kolonnas tipu</CastToColumnType>
     <Categories>Kategorijas</Categories>
     <Category>Kategorija</Category>
+    <CategoryAxis>Kategoriju ass</CategoryAxis>
     <CategoryConnections>Savienojumi</CategoryConnections>
     <CellAlignment>Šūnas līdzinājums</CellAlignment>
     <CellBackColor>Šūnas fona krāsa</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Šūnas platums</CellWidth>
     <Center>Centrā</Center>
     <CenterPoint>Centra punkts</CenterPoint>
+    <ChartArea>Diagrammas apgabals</ChartArea>
     <ChartAreaBorderColor>Diagrammas apgabala apmales krāsa</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Diagrammas apgabala apmales biezums</ChartAreaBorderThickness>
     <ChartAreaBrush>Diagrammas apgabala ota</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Krāsas</Colors>
     <ColorScaleCondition>Krāsu skalas nosacījums</ColorScaleCondition>
     <ColorScaleType>Krāsu skalas tips</ColorScaleType>
+    <ColorScheme>Krāsu shēma</ColorScheme>
     <Column>Kolonna</Column>
     <ColumnCount>Kolonnu skaits</ColumnCount>
     <ColumnDirection>Kolonnu virziens</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Datu kolonnas</DataColumns>
     <DataField>Datu lauks</DataField>
     <DataForeground>Datu priekšplāns</DataForeground>
+    <DataRange>Datu diapazons</DataRange>
     <DataRelation>Datu relācija</DataRelation>
     <DataRows>Datu rindas</DataRows>
     <DataSource>Datu avots</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Virziens</Direction>
     <Disabled>Atspējots</Disabled>
     <DisplayNameType>Parādāmā nosaukuma tips</DisplayNameType>
+    <DisplayUnit>Attēlojuma vienība</DisplayUnit>
     <DisplayValue>Parādāmā vērtība</DisplayValue>
     <Distance>Attālums</Distance>
     <DistanceBetweenTabs>Attālums starp tabulēšanas pozīcijām</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Tukšās daļas apmales ota</EmptyBorderBrush>
     <EmptyBorderWidth>Tukšās daļas apmales biezums</EmptyBorderWidth>
     <EmptyBrush>Tukšās daļas ota</EmptyBrush>
+    <EmptyCells>Tukšās šūnas</EmptyCells>
     <EmptyValue>Tukša vērtība</EmptyValue>
     <Enabled>Iespējots</Enabled>
     <EnableLog>Iespējot žurnālu</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Excel lapa</ExcelSheet>
     <ExcelValue>Excel vērtība</ExcelValue>
     <Expand>Izvērst</Expand>
+    <Explosion>Sektora izvirzījums</Explosion>
     <Exponential>Eksponenciāls</Exponential>
     <ExportAsImage>Eksportēt kā attēlu</ExportAsImage>
     <ExportSettings>Eksporta iestatījumi</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Funkcija</Function>
     <Functions>Funkcijas</Functions>
     <GapAfterLastColumn>Atstarpe aiz pēdējās kolonnas</GapAfterLastColumn>
+    <GapWidth>Atstarpes platums</GapWidth>
     <GisSettings>GIS iestatījumi</GisSettings>
     <GlobalizationStrings>Globalizācijas virknes</GlobalizationStrings>
     <GlobalizedName>Globalizētais nosaukums</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Režģa krāsa</GridColor>
     <GridColumns>Režģa kolonnas</GridColumns>
     <GridLineColor>Režģa līnijas krāsa</GridLineColor>
+    <GridLines>Režģa līnijas</GridLines>
     <GridLinesHor>Horizontālās režģa līnijas</GridLinesHor>
     <GridLinesHorColor>Horizontālo režģa līniju krāsa</GridLinesHorColor>
     <GridLinesHorRight>Horizontālās režģa līnijas labajā pusē</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>Augstākā</High>
     <HighlightCondition>Izcelšanas nosacījums</HighlightCondition>
     <HighValues>Augstākās vērtības</HighValues>
+    <HoleSize>Cauruma izmērs</HoleSize>
     <HorAlignment>Horizontālais līdzinājums</HorAlignment>
     <HorSpacing>Horizontālā atstarpe</HorSpacing>
     <HotBackColor>Fona krāsa, novietojot kursoru</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert>Vertikālas pārmaiņus joslas</InterlacingVert>
     <InterlacingVertBrush>Vertikālo pārmaiņus joslu ota</InterlacingVertBrush>
     <Interpolation>Interpolācija</Interpolation>
+    <InvertIfNegative>Invertēt, ja negatīvs</InvertIfNegative>
     <IsReversed>Apgriezts</IsReversed>
     <Italic>Slīpraksts</Italic>
     <Item>Vienums</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Atslēgas mēri</KeyMeters>
     <Keys>Atslēgas</Keys>
     <Label>Etiķete</Label>
+    <LabelBackColor>Etiķetes fona krāsa</LabelBackColor>
+    <LabelBorderColor>Etiķetes apmales krāsa</LabelBorderColor>
     <LabelColor>Etiķetes krāsa</LabelColor>
+    <LabelFont>Etiķetes fonts</LabelFont>
     <LabelForeground>Etiķetes priekšplāns</LabelForeground>
+    <LabelFormat>Etiķetes formāts</LabelFormat>
+    <LabelInterval>Etiķešu intervāls</LabelInterval>
+    <LabelPosition>Etiķetes pozīcija</LabelPosition>
     <LabelRotationMode>Etiķetes pagriešanas režīms</LabelRotationMode>
     <Labels>Etiķetes</Labels>
     <LabelsColor>Etiķešu krāsa</LabelsColor>
+    <LabelSeparator>Etiķetes atdalītājs</LabelSeparator>
     <LabelShadowForeground>Etiķetes ēnas priekšplāns</LabelShadowForeground>
     <LabelsOffset>Etiķešu nobīde</LabelsOffset>
     <Language>Valoda</Language>
@@ -5356,6 +5591,7 @@
     <Low>Zemākā</Low>
     <LowValues>Zemākās vērtības</LowValues>
     <MajorInterval>Galvenais intervāls</MajorInterval>
+    <MajorUnit>Galvenā vienība</MajorUnit>
     <MapAfrica>Āfrika</MapAfrica>
     <MapAsia>Āzija</MapAsia>
     <MapCustom>Pielāgota</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>Marķiera līdzinājums</MarkerAlignment>
     <MarkerAngle>Marķiera leņķis</MarkerAngle>
     <MarkerBorder>Marķiera apmale</MarkerBorder>
+    <MarkerBorderColor>Marķiera apmales krāsa</MarkerBorderColor>
     <MarkerBrush>Marķiera ota</MarkerBrush>
     <MarkerColor>Marķiera krāsa</MarkerColor>
     <MarkerSize>Marķiera izmērs</MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>Starplīniju intervāls</MinorInterval>
     <MinorLength>Starplīniju garums</MinorLength>
     <MinorStyle>Starplīniju stils</MinorStyle>
+    <MinorTicks>Papildu iedaļas</MinorTicks>
+    <MinorUnit>Papildu vienība</MinorUnit>
     <MinorVisible>Starplīnijas redzamas</MinorVisible>
     <MinRowsInColumn>Min. rindu skaits kolonnā</MinRowsInColumn>
     <MinSize>Min. izmērs</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Kontūra</Outline>
     <OutlineColor>Kontūras krāsa</OutlineColor>
     <OutlineSize>Kontūras izmērs</OutlineSize>
+    <Overlap>Pārklāšanās</Overlap>
     <OverlappedColor>Pārklāšanās krāsa</OverlappedColor>
+    <Overlay>Uzklāt uz diagrammas</Overlay>
     <Padding>Iekšējā atkāpe</Padding>
     <PageHeight>Lapas augstums</PageHeight>
     <PageNumbers>Lappušu numuri</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Ceļa dati</PathData>
     <PathSchema>Shēmas ceļš</PathSchema>
     <Pattern>Raksts</Pattern>
+    <PatternColor>Raksta krāsa</PatternColor>
     <PDFPreview>PDF priekšskatījums</PDFPreview>
     <PixelSnapping>Piesaiste pikseļiem</PixelSnapping>
     <Placeholder>Vietturis</Placeholder>
     <Placement>Izvietojums</Placement>
     <PlaceOnToolbox>Novietot rīkkopā</PlaceOnToolbox>
     <Platform>Platforma</Platform>
+    <PlotArea>Zīmējuma apgabals</PlotArea>
+    <PlotVisibleOnly>Attēlot tikai redzamās šūnas</PlotVisibleOnly>
+    <Point>Punkts</Point>
     <PointAtCenter>Punkts centrā</PointAtCenter>
     <Position>Pozīcija</Position>
     <Positive>Pozitīvs</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Skripta noildze</ScriptTimeout>
     <ScrollTime>Ritināšanas laiks</ScrollTime>
     <Second>Otrais</Second>
+    <SecondaryAxis>Sekundārā ass</SecondaryAxis>
     <Seconds>Sekundes</Seconds>
     <SegmentCount>Segmentu skaits</SegmentCount>
     <SegmentIndex>Segmenta indekss</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Rādīt aizmugurē</ShowBehind>
     <ShowBlanks>Rādīt tukšās vērtības</ShowBlanks>
     <ShowBubble>Rādīt burbuli</ShowBubble>
+    <ShowCategory>Rādīt kategoriju</ShowCategory>
     <ShowDialog>Rādīt dialogu</ShowDialog>
     <ShowEdgeValues>Rādīt malējās vērtības</ShowEdgeValues>
     <ShowHyperlink>Rādīt hipersaiti</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Rādīt ritjoslu</ShowScrollBar>
     <ShowSelectAll>Rādīt "Atlasīt visu"</ShowSelectAll>
     <ShowSeriesLabels>Rādīt sērijas etiķetes</ShowSeriesLabels>
+    <ShowSeriesName>Rādīt sērijas nosaukumu</ShowSeriesName>
     <ShowShadow>Rādīt ēnu</ShowShadow>
     <ShowTotal>Rādīt kopsummu</ShowTotal>
     <ShowTotalSummary>Rādīt kopējo kopsavilkumu</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Caurspīdīgā krāsa</TransparentColor>
     <TrendLine>Tendences līnija</TrendLine>
     <TrendLineColor>Tendences līnijas krāsa</TrendLineColor>
+    <TrendLineName>Tendences līnijas nosaukums</TrendLineName>
     <TrendLines>Tendences līnijas</TrendLines>
     <TrendLineShowShadow>Rādīt tendences līnijas ēnu</TrendLineShowShadow>
+    <TrendLineStyle>Tendences līnijas stils</TrendLineStyle>
+    <TrendLineWidth>Tendences līnijas biezums</TrendLineWidth>
     <TrimExcessData>Apgriezt liekos datus</TrimExcessData>
     <Trimming>Apgriešana</Trimming>
     <Type>Tips</Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Izmantot vērtības no norādītā diapazona</UseValuesFromTheSpecifiedRange>
     <Validation>Validācija</Validation>
     <Value>Vērtība</Value>
+    <ValueAxis>Vērtību ass</ValueAxis>
     <ValueClose>Slēgšanas vērtība</ValueClose>
     <ValueDataColumn>Vērtības datu kolonna</ValueDataColumn>
     <ValueDataColumnClose>Slēgšanas vērtības datu kolonna</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Pārbaudīt vaicājumu</CheckQuery>
     <CheckWithStimulAI>Pārbaudīt ar Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Noklikšķiniet, lai priekšskatītu</ClickToPreview>
+    <Connecting>Savienojas...</Connecting>
     <ConnectionStringExampleWithAI>Savienojuma virknes paraugs ar Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Savienojuma virknes testēšana</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Aprakstiet uzdevumu vai uzdodiet jautājumu</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Labot ar Stimul AI</FixWithAI>
     <GenerateNewQuery>Ģenerēt jaunu vaicājumu</GenerateNewQuery>
     <HidePreview>Paslēpt priekšskatījumu</HidePreview>
+    <Listening>Klausās...</Listening>
+    <MicrophoneNotAvailable>Mikrofons nav pieejams.</MicrophoneNotAvailable>
     <OpenInDesigner>Atvērt dizainerā</OpenInDesigner>
     <OptimizeQuery>Optimizēt vaicājumu</OptimizeQuery>
     <QueryWithStimulAI>Vaicājums ar Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Runa netika atpazīta.</SpeechNotRecognized>
+    <StopVoiceInput>Apturēt balss ievadi</StopVoiceInput>
+    <Transcribing>Pārvērš runu tekstā...</Transcribing>
     <Translate>Tulkot, izmantojot Stimul AI</Translate>
     <Try>Izmēģināt ar Stimul AI</Try>
     <TryConvertScriptToBlockly>Mēģiniet pārveidot iepriekšējo {0} skriptu par {1} skriptu.</TryConvertScriptToBlockly>
+    <VoiceInput>Balss ievade</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Atgriež pašreizējās kolonnas numuru (sākot no 1).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Tukša forma</BlankForm>
     <BlankReport>Tukša atskaite</BlankReport>
     <BlankScreen>Tukšs ekrāns</BlankScreen>
+    <BlankSpreadsheet>Tukša izklājlapa</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Atpakaļ</ButtonBack>
     <ButtonCancel>Atcelt</ButtonCancel>
     <ButtonFinish>&amp;Pabeigt</ButtonFinish>

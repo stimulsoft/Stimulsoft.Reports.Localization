@@ -253,6 +253,8 @@
     <Area>Alue</Area>
     <Axes>Akselit</Axes>
     <AxisReverse>Käänteinen</AxisReverse>
+    <AxisTitle>Akselin otsikko</AxisTitle>
+    <AxisTitles>Akselien otsikot</AxisTitles>
     <AxisX>X-akseli</AxisX>
     <AxisY>Y-akseli</AxisY>
     <Bar>Palkki</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Ehdot</ChartConditionsCollectionForm>
     <ChartEditorForm>Kaavioeditori</ChartEditorForm>
     <ChartFiltersCollectionForm>Suodattimet</ChartFiltersCollectionForm>
+    <ChartNoData>Valitse solut, joissa on kaavion tiedot.</ChartNoData>
+    <ChartStockOrder>Jos haluat luoda pörssikaavion, järjestä tiedot näin: ylin kurssi, alin kurssi, päätöskurssi. Avauskurssi voi olla ennen niitä. Käytä otsikoina päivämääriä tai osakkeiden nimiä.</ChartStockOrder>
+    <ChartTitle>Kaavion otsikko</ChartTitle>
     <ChartType>Kaaviolaji</ChartType>
     <CheckBoxAutoRotation>Automaattinen kierto</CheckBoxAutoRotation>
     <ClusteredBar>Ryhmitelty palkki</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Vakioviiva</ConstantLine>
     <ConstantLinesEditorForm>Vakioviivaeditori</ConstantLinesEditorForm>
     <DataColumns>Tietosarakkeet</DataColumns>
+    <DataLabels>Arvo-otsikot</DataLabels>
+    <Decrease>Vähennys</Decrease>
     <Doughnut>Rengas</Doughnut>
     <Financial>Rahoitus</Financial>
     <Flow>Virtaus</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Raidoitus</GridInterlaced>
     <GridLines>Ruudukkoviivat</GridLines>
+    <GridLinesMajorHorizontal>Vaakasuuntaiset pääviivat</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Pystysuuntaiset pääviivat</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Vaakasuuntaiset aliviivat</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Pystysuuntaiset aliviivat</GridLinesMinorVertical>
     <Heatmap>Lämpökartta</Heatmap>
     <Histogram>Histogrammi</Histogram>
+    <Increase>Lisäys</Increase>
     <LabelAlignment>Tasaus:</LabelAlignment>
     <LabelAlignmentHorizontal>Vaaka:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Pysty:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Alijakojen määrä:</LabelMinorCount>
     <LabelOpenValueDataColumn>Avausarvon tietosarake:</LabelOpenValueDataColumn>
     <Labels>Arvo-otsikot</Labels>
+    <LabelsAbove>Yläpuolella</LabelsAbove>
+    <LabelsBelow>Alapuolella</LabelsBelow>
     <LabelsCenter>Keskellä</LabelsCenter>
     <LabelSeriesName>Sarjan nimi:</LabelSeriesName>
     <LabelsInside>Sisällä</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Verkosto</Network>
     <NoConditions>Ei ehtoja</NoConditions>
     <NoFilters>Ei suodattimia</NoFilters>
+    <PaletteColorful>Värikäs paletti {0}</PaletteColorful>
+    <PaletteMonochromatic>Yksivärinen paletti {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Kuvasymboli</Pictorial>
     <PictorialStacked>Pinottu kuvasymboli</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>&amp;Jäsennys</Outlining>
     <Paragraph>Kappale</Paragraph>
     <PromptOnReplace>Vahvista korvaus</PromptOnReplace>
+    <PromptReplaceQuestion>Korvataanko tämä esiintymä?</PromptReplaceQuestion>
     <Replace>&amp;Korvaa</Replace>
     <ReplaceAll>Korvaa k&amp;aikki</ReplaceAll>
     <Replaced>Korvattu: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Luo kopio</CreateCopy>
     <DefaultWidth>Oletusleveys</DefaultWidth>
     <DeleteCells>Poista solut</DeleteCells>
+    <DeleteEntireRowQuestion>Poistetaanko laskentataulukon koko rivi?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Poista taulukon sarakkeet</DeleteSheetColumns>
     <DeleteSheetRows>Poista taulukon rivit</DeleteSheetRows>
     <HideAndUnhide>Piilota ja näytä</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Piilota rivit</HideRows>
     <HideSheet>Piilota taulukko</HideSheet>
     <InsertCells>Lisää soluja</InsertCells>
+    <InsertRow>Lisää rivi</InsertRow>
     <InsertSheetColumns>Lisää taulukon sarakkeita</InsertSheetColumns>
     <InsertSheetRows>Lisää taulukon rivejä</InsertSheetRows>
     <LockCell>Lukitse solu</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A-Ö</AToZ>
+    <AddSelectionToFilter>Lisää nykyinen valinta suodattimeen</AddSelectionToFilter>
+    <After>Jälkeen</After>
+    <AllDatesInPeriod>Kaikki jakson päivämäärät</AllDatesInPeriod>
+    <AllLevels>Kaikki tasot</AllLevels>
     <AutoFill>Automaattinen täyttö</AutoFill>
     <AutoSum>Automaattinen summa</AutoSum>
+    <Before>Ennen</Before>
+    <BeginsWith>Alussa on</BeginsWith>
     <ByColumns>Sarakkeittain</ByColumns>
     <ByRows>Riveittäin</ByRows>
     <CaseSensitive>Sama kirjainkoko</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Löytyneitä soluja: {0}</CellsFound>
     <ClearAll>Tyhjennä kaikki</ClearAll>
     <ClearCommentsAndNotes>Tyhjennä kommentit ja muistiinpanot</ClearCommentsAndNotes>
+    <ClearFilter>Tyhjennä suodatin</ClearFilter>
     <ClearFormats>Tyhjennä muotoilut</ClearFormats>
     <ClearHyperlinks>Tyhjennä hyperlinkit</ClearHyperlinks>
+    <ColumnDifferences>Sarake-erot</ColumnDifferences>
+    <ConditionalFormats>Ehdolliset muotoilut</ConditionalFormats>
     <ConditionalFormattingIcon>Ehdollisen muotoilun kuvake</ConditionalFormattingIcon>
     <Constants>Vakiot</Constants>
+    <Contains>Sisältää</Contains>
     <ContinueWithCurrentSelection>Jatka nykyisellä valinnalla</ContinueWithCurrentSelection>
     <CopyLevel>Kopioi taso</CopyLevel>
+    <CurrentArray>Nykyinen matriisi</CurrentArray>
+    <CurrentRegion>Nykyinen alue</CurrentRegion>
+    <CustomAutoFilter>Mukautettu automaattinen suodatus</CustomAutoFilter>
     <CustomSort>Mukautettu lajittelu</CustomSort>
     <DataValidation>Tietojen kelpoisuus</DataValidation>
     <DateUnit>Aikayksikkö</DateUnit>
     <DeleteLevel>Poista taso</DeleteLevel>
+    <Dependents>Seuraajat</Dependents>
+    <DirectOnly>Vain suorat</DirectOnly>
+    <DoesNotBeginWith>Alussa ei ole</DoesNotBeginWith>
+    <DoesNotContain>Ei sisällä</DoesNotContain>
+    <DoesNotEndWith>Lopussa ei ole</DoesNotEndWith>
+    <DoesNotEqual>On erisuuri kuin</DoesNotEqual>
     <Editing>Muokkaus</Editing>
+    <EndsWith>Lopussa on</EndsWith>
+    <Equals>On yhtä suuri kuin</Equals>
     <ExpandSelection>Laajenna valintaa</ExpandSelection>
+    <FilterByColor>Suodata värin mukaan</FilterByColor>
+    <FilterBySelectedCellColor>Suodata valitun solun värin mukaan</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Suodata valitun solun fontin värin mukaan</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Suodata valitun solun kuvakkeen mukaan</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Suodata valitun solun arvon mukaan</FilterBySelectedCellValue>
+    <FilterCannotChange>Tämä muuttaa laskentataulukon suodatettua aluetta. Suorita toiminto loppuun poistamalla automaattiset suodatukset.</FilterCannotChange>
+    <FilterNoData>Tätä ei voi käyttää valitulla alueella. Valitse alueelta yksi solu ja yritä uudelleen.</FilterNoData>
     <FindAll>Etsi kaikki</FindAll>
     <FindAndReplace>Etsi ja korvaa</FindAndReplace>
     <FindAndSelect>Etsi ja valitse</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Siirry</GoTo>
     <GoToLabel>Siirry kohteeseen:</GoToLabel>
     <GoToSpecial>Siirry määräten</GoToSpecial>
+    <GreaterThanOrEqualTo>Suurempi tai yhtä suuri kuin</GreaterThanOrEqualTo>
     <Growth>Kasvu</Growth>
     <LargestToSmallest>Suurimmasta pienimpään</LargestToSmallest>
+    <LastCell>Viimeinen solu</LastCell>
+    <LessThanOrEqualTo>Pienempi tai yhtä suuri kuin</LessThanOrEqualTo>
+    <Logicals>Totuusarvot</Logicals>
     <LookIn>Kohde:</LookIn>
     <MatchCase>Sama kirjainkoko</MatchCase>
     <MatchEntireCell>Koko solun sisältö</MatchEntireCell>
     <MoreFunctions>Lisää funktioita</MoreFunctions>
+    <MultipleSelections>Tätä toimintoa ei voi käyttää, kun useita alueita on valittuna.</MultipleSelections>
     <MyDataHasHeaders>Tiedoissa on otsikot</MyDataHasHeaders>
     <NewestToOldest>Uusimmasta vanhimpaan</NewestToOldest>
     <NoCellFill>Ei solun täyttöä</NoCellFill>
     <NoCellIcon>Ei solun kuvaketta</NoCellIcon>
+    <NoCellsFound>Soluja ei löytynyt.</NoCellsFound>
     <NotFound>Etsimääsi ei löytynyt.</NotFound>
     <Notes>Muistiinpanot</Notes>
+    <Numbers>Luvut</Numbers>
     <OldestToNewest>Vanhimmasta uusimpaan</OldestToNewest>
     <OnBottom>Alimpana</OnBottom>
     <OnTop>Ylimpänä</OnTop>
+    <PasteAreaSize>Tietoja ei voi liittää tähän, koska kopiointialue ja liittämisalue ovat erikokoiset. Valitse liittämisalueelta vain yksi solu tai samankokoinen alue ja yritä liittää uudelleen.</PasteAreaSize>
+    <Precedents>Edeltäjät</Precedents>
+    <PutSelectedCellColorOnTop>Aseta valittu solun väri ylimmäksi</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Aseta valittu fontin väri ylimmäksi</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Aseta valittu muotoilukuvake ylimmäksi</PutSelectedFormattingIconOnTop>
     <Reapply>Käytä uudelleen</Reapply>
     <Reference>Viittaus:</Reference>
     <ReferenceNotValid>Viittaus ei kelpaa.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Korvaa kaikki</ReplaceAll>
     <Replacements>Valmis. Korvauksia tehtiin: {0}.</Replacements>
     <Row>Rivi</Row>
+    <RowDifferences>Rivierot</RowDifferences>
+    <Same>Samat</Same>
     <Search>Hakusuunta:</Search>
+    <SelectAllSearchResults>(Valitse kaikki hakutulokset)</SelectAllSearchResults>
     <SelectObjects>Valitse objektit</SelectObjects>
     <SelectionPane>Valintapaneeli</SelectionPane>
     <Series>Sarja</Series>
     <SeriesIn>Sarjan suunta</SeriesIn>
     <Sheet>Taulukko</Sheet>
+    <ShowRowsWhere>Näytä rivit, joilla</ShowRowsWhere>
     <SmallestToLargest>Pienimmästä suurimpaan</SmallestToLargest>
     <SortAndFilter>Lajittele ja suodata</SortAndFilter>
+    <SortByColor>Lajittele värin mukaan</SortByColor>
     <SortLeftToRight>Lajittele vasemmalta oikealle</SortLeftToRight>
     <SortMergedCells>Toiminto edellyttää, että kaikki yhdistetyt solut ovat samankokoisia.</SortMergedCells>
     <SortOn>Lajittelukohde</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Valinnan vieressä on tietoja. Niitä ei lajitella, koska et ole valinnut niitä.</SortWarningText>
     <StepValue>Askelarvo:</StepValue>
     <StopValue>Loppuarvo:</StopValue>
+    <TextFilters>Tekstisuodattimet</TextFilters>
+    <Top10>10 ylintä</Top10>
+    <Top10AutoFilter>Automaattinen suodatus: 10 ylintä</Top10AutoFilter>
+    <VisibleCellsOnly>Vain näkyvät solut</VisibleCellsOnly>
     <Weekday>Arkipäivä</Weekday>
     <WhatDoYouWantToDo>Mitä haluat tehdä?</WhatDoYouWantToDo>
+    <WildcardSeries>Merkki * vastaa mitä tahansa merkkijonoa</WildcardSeries>
+    <WildcardSingle>Merkki ? vastaa mitä tahansa yksittäistä merkkiä</WildcardSingle>
     <Within>Hakualue:</Within>
     <Workbook>Työkirja</Workbook>
     <ZToA>Ö-A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Lisää funktio</title>
     <TooFewArguments>Annoit tälle funktiolle liian vähän argumentteja.</TooFewArguments>
     <TooManyArguments>Annoit tälle funktiolle liian monta argumenttia.</TooManyArguments>
+    <WrongFormula>Tässä kaavassa on ongelma.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Kaikki ryhmät on tiivistetty. Tiivistetty-lauseke on {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Uudet kohteet</NewItems>
     <NewReportDescription>Mitä tietohakemistolle tapahtuu, kun uusi raportti luodaan.</NewReportDescription>
     <NugetPackages>NuGet-paketit</NugetPackages>
+    <RecentItems>Viimeisimmät kohteet</RecentItems>
+    <RecentItemsDescription>Viimeksi käytetyt raportit, yhteydet, fontit, värit, linkit, tiedostot ja haut</RecentItemsDescription>
     <ReportCache>Raporttien välimuisti</ReportCache>
     <ReportCacheDescription>Raporttien muodostetut sivut, jotka on tallennettu levylle.</ReportCacheDescription>
     <RequestChangesDescription>Kysyy muutosten kuvausta aina, kun raportti tallennetaan pilveen.</RequestChangesDescription>
     <SamplePage>Esimerkkisivu. Tietovyöhykkeen Yksikköhinta-solu on valittuna.</SamplePage>
+    <SavedSignatures>Tallennetut allekirjoitukset</SavedSignatures>
+    <SavedSignaturesDescription>Allekirjoituseditorissa tallennetut allekirjoitukset</SavedSignaturesDescription>
     <SaveReportEvery>Tallennusväli:</SaveReportEvery>
     <ScaleMode>Skaalaustila</ScaleMode>
     <ScriptSecurityDescription>Turvallinen tila rajoittaa sitä, mihin raportin komentosarja pääsee käsiksi tässä tietokoneessa.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Aloitus ja uudet kohteet</StartAndNewItems>
     <StartScreen>Aloitusnäyttö</StartScreen>
     <Storage>Tallennustila</Storage>
+    <StorageClearNote>Painike {0} vaikuttaa heti. Painike {1} ei kumoa sitä.</StorageClearNote>
     <StorageNote>Painike {0} poistaa tiedostot heti. Painike {1} ei palauta niitä.</StorageNote>
     <StorageTotal>suunnittelutyökalun tietoja tässä tietokoneessa</StorageTotal>
     <Theme>Teema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Läpinäkyvyys</Transparency>
     <Width>Leveys:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Vaihtoehtoinen teksti</AltText>
+    <BringForward>Siirrä eteenpäin</BringForward>
+    <ChangePicture>Vaihda kuva</ChangePicture>
+    <DistributeHorizontally>Jaa vaakasuunnassa</DistributeHorizontally>
+    <DistributeVertically>Jaa pystysuunnassa</DistributeVertically>
+    <DontMoveOrSize>Älä siirrä tai muuta kokoa solujen mukana</DontMoveOrSize>
+    <FromClipboard>Leikepöydältä</FromClipboard>
+    <FromFile>Tiedostosta</FromFile>
+    <InsertPicture>Lisää kuva</InsertPicture>
+    <LockAspectRatio>Lukitse kuvasuhde</LockAspectRatio>
+    <MoveAndSize>Siirrä ja muuta kokoa solujen mukana</MoveAndSize>
+    <MoveButDontSize>Siirrä solujen mukana, mutta älä muuta kokoa</MoveButDontSize>
+    <NotValid>Tiedoston tuonnissa tapahtui virhe.</NotValid>
+    <OriginalSize>Alkuperäinen koko</OriginalSize>
+    <PicturesHint>Lisää kuvia tietokoneeltasi.</PicturesHint>
+    <PlaceInCell>Sijoita soluun</PlaceInCell>
+    <PlaceOverCells>Sijoita solujen päälle</PlaceOverCells>
+    <ResetPictureAndSize>Palauta kuva ja koko</ResetPictureAndSize>
+    <Rotate>Kierrä</Rotate>
+    <RotateLeft>Kierrä 90° vasemmalle</RotateLeft>
+    <RotateRight>Kierrä 90° oikealle</RotateRight>
+    <SaveAsPicture>Tallenna kuvana</SaveAsPicture>
+    <ScaleHeight>Skaalaa korkeus</ScaleHeight>
+    <ScaleWidth>Skaalaa leveys</ScaleWidth>
+    <SendBackward>Siirrä taaksepäin</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Kaikki kentät ovat käytössä</AllFieldsInUse>
     <ColumnGrandTotals>Sarakkeiden loppusummat</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Poistu tekstistä painamalla Ctrl+Tab.</TabHint>
     <title>Muotoillun tekstin editori</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Nouseva (A-Ö)</AscendingAZ>
+    <Caption>Otsikko</Caption>
+    <DescendingZA>Laskeva (Ö-A)</DescendingZA>
+    <DisplayHeader>Näytä otsikkorivi</DisplayHeader>
+    <FormulaName>Kaavoissa käytettävä nimi:</FormulaName>
+    <HideNoData>Piilota kohteet, joissa ei ole tietoja</HideNoData>
+    <IndicateNoData>Merkitse visuaalisesti kohteet, joissa ei ole tietoja</IndicateNoData>
+    <InsertSlicer>Lisää osittaja</InsertSlicer>
+    <InsertSlicers>Lisää osittajia</InsertSlicers>
+    <InsertSlicersHint>Valitse sarakkeet, joiden mukaan taulukko suodatetaan.</InsertSlicersHint>
+    <ItemSorting>Kohteiden lajittelu ja suodatus</ItemSorting>
+    <MultiSelect>Monivalinta</MultiSelect>
+    <NameExists>Suodatinohjausobjektin nimi on jo käytössä. Anna yksilöllinen nimi.</NameExists>
+    <NameNotValid>Suodatinohjausobjektin nimi ei kelpaa.</NameNotValid>
+    <NoDataLast>Näytä viimeisenä kohteet, joissa ei ole tietoja</NoDataLast>
+    <OutOfDate>Vanhentunut</OutOfDate>
+    <RemoveSlicer>Poista '{0}'</RemoveSlicer>
+    <Slicer>Osittaja</Slicer>
+    <SlicerCaption>Osittajan otsikko</SlicerCaption>
+    <SlicerSettings>Osittajan asetukset</SlicerSettings>
+    <SlicerStyles>Osittajatyylit</SlicerStyles>
+    <SourceName>Lähteen nimi:</SourceName>
+    <StyleDark>Osittajatyyli, tumma {0}</StyleDark>
+    <StyleLight>Osittajatyyli, vaalea {0}</StyleLight>
+    <StyleOther>Osittajatyyli, muu {0}</StyleOther>
+    <UseCustomLists>Käytä mukautettuja luetteloita lajittelussa</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Lisää tyyli</Add>
     <AddCollectionName>Lisää kokoelman nimi</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Sivu</SummaryRunningByPage>
     <SummaryRunningByReport>Raportti</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Ensimmäinen summasolu</FirstTotalCell>
+    <WholeTable>Koko taulukko</WholeTable>
+    <FirstRowStripe>Ensimmäinen riviraita</FirstRowStripe>
+    <SetAsDefault>Aseta oletukseksi</SetAsDefault>
+    <ModifyTableStyle>Muokkaa taulukkotyyliä</ModifyTableStyle>
+    <TableElement>Taulukon elementti</TableElement>
+    <SetAsDefaultStyle>Aseta tämän asiakirjan oletustaulukkotyyliksi</SetAsDefaultStyle>
+    <TableStyleNumber>Taulukkotyyli {0}</TableStyleNumber>
+    <FirstHeaderCell>Ensimmäinen otsikkosolu</FirstHeaderCell>
+    <LastTotalCell>Viimeinen summasolu</LastTotalCell>
+    <SecondColumnStripe>Toinen sarakeraita</SecondColumnStripe>
+    <StripeSize>Raidan koko</StripeSize>
+    <FirstColumnStripe>Ensimmäinen sarakeraita</FirstColumnStripe>
+    <ElementFormatting>Elementin muotoilu</ElementFormatting>
+    <LastHeaderCell>Viimeinen otsikkosolu</LastHeaderCell>
+    <SecondRowStripe>Toinen riviraita</SecondRowStripe>
+    <NewTableStyle>Uusi taulukkotyyli</NewTableStyle>
+    <WrongReference>Tässä kaavassa on ongelma. Kaava viittaa taulukkoon tai sarakkeeseen, jota ei ole.</WrongReference>
+    <WhereIsData>Missä taulukon tiedot ovat?</WhereIsData>
+    <Variance>Varianssi</Variance>
+    <TotalRow>Summarivi</TotalRow>
+    <TableRowsBelow>Taulukon rivit alapuolelle</TableRowsBelow>
+    <TableRowsAbove>Taulukon rivit yläpuolelle</TableRowsAbove>
+    <TableRows>Taulukon rivit</TableRows>
+    <TableRow>Taulukon rivi</TableRow>
+    <TableName>Taulukon nimi</TableName>
+    <TableHint>Järjestä ja analysoi toisiinsa liittyviä tietoja luomalla taulukko. Taulukoiden avulla laskentataulukon tietoja on helppo lajitella, suodattaa ja muotoilla.</TableHint>
+    <TableDesign>Taulukon rakenne</TableDesign>
+    <TableColumnsRight>Taulukon sarakkeet oikealle</TableColumnsRight>
+    <TableColumnsLeft>Taulukon sarakkeet vasemmalle</TableColumnsLeft>
+    <TableColumns>Taulukon sarakkeet</TableColumns>
+    <TableColumnData>Taulukon sarakkeen tiedot</TableColumnData>
+    <StyleOptions>Taulukkotyylin asetukset</StyleOptions>
+    <StandardDeviation>Keskihajonta</StandardDeviation>
+    <SelectNewRange>Valitse taulukon uusi tietoalue</SelectNewRange>
+    <ResizeTable>Muuta taulukon kokoa</ResizeTable>
+    <ResizeHint>Otsikoiden on pysyttävä samalla rivillä, ja uuden taulukkoalueen on oltava osittain päällekkäin alkuperäisen taulukkoalueen kanssa.</ResizeHint>
+    <RemoveDuplicates>Poista kaksoisarvot</RemoveDuplicates>
+    <NoRoom>Laskentataulukossa ei ole tarpeeksi tilaa tälle taulukolle.</NoRoom>
+    <NoDuplicates>Kaksoisarvoja ei löytynyt.</NoDuplicates>
+    <NameNotValid>Tämä taulukon nimi ei kelpaa. Nimi alkaa kirjaimella tai alaviivalla, siinä ei ole välilyöntejä, se ei näytä soluviittaukselta eikä se ole toisen taulukon nimi.</NameNotValid>
+    <MyTableHasHeaders>Taulukossa on otsikot</MyTableHasHeaders>
+    <LastColumn>Viimeinen sarake</LastColumn>
+    <InsertTableRowsBelow>Lisää taulukon rivejä alapuolelle</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Lisää taulukon rivejä yläpuolelle</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Lisää taulukon sarakkeita oikealle</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Lisää taulukon sarakkeita vasemmalle</InsertTableColumnsLeft>
+    <HeaderRow>Otsikkorivi</HeaderRow>
+    <FormatAsTableHint>Muunna solualue taulukoksi, jolla on oma tyyli.</FormatAsTableHint>
+    <FormatAsTable>Muotoile taulukoksi</FormatAsTable>
+    <FirstColumn>Ensimmäinen sarake</FirstColumn>
+    <FilterButton>Suodatuspainike</FilterButton>
+    <EntireTableColumn>Taulukon koko sarake</EntireTableColumn>
+    <EntireSheetRow>Laskentataulukon koko rivi</EntireSheetRow>
+    <DuplicatesRemoved>Löydettyjä ja poistettuja kaksoisarvoja: {0}; jäljellä olevia yksilöllisiä arvoja: {1}. Huomaa, että määriin voi sisältyä tyhjiä soluja, välilyöntejä jne.</DuplicatesRemoved>
+    <DuplicatesHint>Jos haluat poistaa kaksoisarvot, valitse vähintään yksi sarake, jossa on kaksoisarvoja.</DuplicatesHint>
+    <DeleteTableRows>Poista taulukon rivit</DeleteTableRows>
+    <DeleteTableColumns>Poista taulukon sarakkeet</DeleteTableColumns>
+    <CreateTable>Luo taulukko</CreateTable>
+    <ConvertToRange>Muunna alueeksi</ConvertToRange>
+    <ConvertQuestion>Haluatko muuntaa taulukon tavalliseksi alueeksi?</ConvertQuestion>
+    <CannotResize>Tätä aluetta ei voi käyttää, koska se ei vastaa nykyistä taulukkoa. Taulukon otsikoiden on pysyttävä samalla rivillä, taulukossa on oltava vähintään yksi tietorivi ja uuden alueen on oltava osittain päällekkäin nykyisen taulukon kanssa.</CannotResize>
+    <CannotOverlap>Taulukko ei voi olla päällekkäin toisen taulukon kanssa.</CannotOverlap>
+    <CannotMoveCells>Tämä ei onnistu, koska se siirtäisi laskentataulukossa olevan taulukon soluja.</CannotMoveCells>
+    <BandedRows>Raidalliset rivit</BandedRows>
+    <BandedColumns>Raidalliset sarakkeet</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Ohjattu kaavion luonti</ChartWizardForm>
     <CodeEditorForm>Koodieditori</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Työkalurivit</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Vaihda kartta</ChangeMap>
+    <ColorEachRegion>Väritä jokainen alue</ColorEachRegion>
+    <GroupLegendHint>Ryhmien summat</GroupLegendHint>
+    <GroupLegendShadesHint>Ryhmien summat. Ryhmän sisällä tummempi sävy tarkoittaa suurempaa arvoa.</GroupLegendShadesHint>
+    <GroupsCount>Ryhmiä: {0}</GroupsCount>
+    <IndividualMapsOnly>Vain yksilöllisille kartoille</IndividualMapsOnly>
+    <KeyValuesMatchHint>Avainarvojen on vastattava täsmälleen kartan avaimia, esimerkiksi {0}.</KeyValuesMatchHint>
     <LinkDataForm>Linkitä tiedot</LinkDataForm>
     <MapEditorForm>Karttaeditori</MapEditorForm>
+    <MapTypeGroupDescription>Samaan ryhmään kuuluvilla alueilla on yhteinen väri ja summa.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Alueet sävytetään pienimmästä arvosta suurimpaan.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Alueet ryhmitellään ja sävytetään sitten arvon mukaan kunkin ryhmän sisällä.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Jokainen alue on erillinen objekti, jolla on oma arvo.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Jokaisesta tietorivistä tulee piste kartalle. Koordinaatit ovat desimaaliasteina, esimerkiksi 55.676 ja 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Pisteitä: {0}</PointsCount>
+    <RegionNames>Alueiden nimet</RegionNames>
+    <RegionsCount>Alueita: {0}</RegionsCount>
+    <ShowValues>Näytä arvot</ShowValues>
+    <WithValuesCount>Arvoja: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Aakkostot</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>Ajoitus ei voi suorittaa itseään!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Tilauksessasi on käytössä enemmän kehittäjäpaikkoja kuin siihen sisältyy. Laajenna tilausta ennen päivämäärää {0}, jotta voit jatkaa työtä keskeytyksettä.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Tilauksessasi on käytössä enemmän kehittäjäpaikkoja kuin siihen sisältyy. Jatka laajentamalla tilausta. Tämän ikkunan sulkeminen sulkee myös sovelluksen.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Palvelin ei ole juuri nyt käytettävissä. Tarkista yhteys ja yritä myöhemmin uudelleen.</ServerIsNotAvailableNow>
     <SessionTimeOut>Istunnon aikakatkaisu</SessionTimeOut>
     <SnapshotAlreadyProcessed>Raportin tilannevedos on jo käsitelty!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Määritetty kohde ei ole "{0}"!</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Muunna sarakkeen tyypiksi</CastToColumnType>
     <Categories>Luokat</Categories>
     <Category>Luokka</Category>
+    <CategoryAxis>Luokka-akseli</CategoryAxis>
     <CategoryConnections>Yhteydet</CategoryConnections>
     <CellAlignment>Solun tasaus</CellAlignment>
     <CellBackColor>Solun taustaväri</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Solun leveys</CellWidth>
     <Center>Keskikohta</Center>
     <CenterPoint>Keskipiste</CenterPoint>
+    <ChartArea>Kaavioalue</ChartArea>
     <ChartAreaBorderColor>Kaavioalueen reunan väri</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Kaavioalueen reunan paksuus</ChartAreaBorderThickness>
     <ChartAreaBrush>Kaavioalueen sivellin</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Värit</Colors>
     <ColorScaleCondition>Väriskaalaehto</ColorScaleCondition>
     <ColorScaleType>Väriskaalan tyyppi</ColorScaleType>
+    <ColorScheme>Värimalli</ColorScheme>
     <Column>Sarake</Column>
     <ColumnCount>Sarakkeiden määrä</ColumnCount>
     <ColumnDirection>Sarakkeiden suunta</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Tietosarakkeet</DataColumns>
     <DataField>Tietokenttä</DataField>
     <DataForeground>Tietojen edusta</DataForeground>
+    <DataRange>Tietoalue</DataRange>
     <DataRelation>Tietosuhde</DataRelation>
     <DataRows>Tietorivit</DataRows>
     <DataSource>Tietolähde</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Suunta</Direction>
     <Disabled>Pois käytöstä</Disabled>
     <DisplayNameType>Nimen näyttötapa</DisplayNameType>
+    <DisplayUnit>Näyttöyksikkö</DisplayUnit>
     <DisplayValue>Näyttöarvo</DisplayValue>
     <Distance>Etäisyys</Distance>
     <DistanceBetweenTabs>Sarkainten väli</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Tyhjän osan reunan sivellin</EmptyBorderBrush>
     <EmptyBorderWidth>Tyhjän osan reunan leveys</EmptyBorderWidth>
     <EmptyBrush>Tyhjän osan sivellin</EmptyBrush>
+    <EmptyCells>Tyhjät solut</EmptyCells>
     <EmptyValue>Tyhjä arvo</EmptyValue>
     <Enabled>Käytössä</Enabled>
     <EnableLog>Ota loki käyttöön</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Excel-taulukko</ExcelSheet>
     <ExcelValue>Excel-arvo</ExcelValue>
     <Expand>Laajenna</Expand>
+    <Explosion>Sektorin irrotus</Explosion>
     <Exponential>Eksponentiaalinen</Exponential>
     <ExportAsImage>Vie kuvana</ExportAsImage>
     <ExportSettings>Vientiasetukset</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Funktio</Function>
     <Functions>Funktiot</Functions>
     <GapAfterLastColumn>Väli viimeisen sarakkeen jälkeen</GapAfterLastColumn>
+    <GapWidth>Välin leveys</GapWidth>
     <GisSettings>GIS-asetukset</GisSettings>
     <GlobalizationStrings>Globalisointimerkkijonot</GlobalizationStrings>
     <GlobalizedName>Globalisoitu nimi</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Ruudukon väri</GridColor>
     <GridColumns>Ruudukon sarakkeet</GridColumns>
     <GridLineColor>Ruudukkoviivan väri</GridLineColor>
+    <GridLines>Ruudukkoviivat</GridLines>
     <GridLinesHor>Vaakaruudukkoviivat</GridLinesHor>
     <GridLinesHorColor>Vaakaruudukkoviivojen väri</GridLinesHorColor>
     <GridLinesHorRight>Oikeat vaakaruudukkoviivat</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>Korkea</High>
     <HighlightCondition>Korostusehto</HighlightCondition>
     <HighValues>Ylimmät arvot</HighValues>
+    <HoleSize>Reiän koko</HoleSize>
     <HorAlignment>Vaakatasaus</HorAlignment>
     <HorSpacing>Vaakavälistys</HorSpacing>
     <HotBackColor>Taustaväri osoitettaessa</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert>Pystyraidoitus</InterlacingVert>
     <InterlacingVertBrush>Pystyraidoituksen sivellin</InterlacingVertBrush>
     <Interpolation>Interpolointi</Interpolation>
+    <InvertIfNegative>Käännä, jos negatiivinen</InvertIfNegative>
     <IsReversed>Käänteinen</IsReversed>
     <Italic>Kursivointi</Italic>
     <Item>Kohde</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Avainkentät</KeyMeters>
     <Keys>Avaimet</Keys>
     <Label>Selite</Label>
+    <LabelBackColor>Arvo-otsikon taustaväri</LabelBackColor>
+    <LabelBorderColor>Arvo-otsikon reunan väri</LabelBorderColor>
     <LabelColor>Arvo-otsikon väri</LabelColor>
+    <LabelFont>Arvo-otsikon fontti</LabelFont>
     <LabelForeground>Arvo-otsikon edusta</LabelForeground>
+    <LabelFormat>Arvo-otsikon muotoilu</LabelFormat>
+    <LabelInterval>Otsikoiden väli</LabelInterval>
+    <LabelPosition>Arvo-otsikon sijainti</LabelPosition>
     <LabelRotationMode>Arvo-otsikon kiertotila</LabelRotationMode>
     <Labels>Arvo-otsikot</Labels>
     <LabelsColor>Arvo-otsikoiden väri</LabelsColor>
+    <LabelSeparator>Arvo-otsikon erotin</LabelSeparator>
     <LabelShadowForeground>Arvo-otsikon varjon edusta</LabelShadowForeground>
     <LabelsOffset>Arvo-otsikoiden siirtymä</LabelsOffset>
     <Language>Kieli</Language>
@@ -5356,6 +5591,7 @@
     <Low>Matala</Low>
     <LowValues>Alimmat arvot</LowValues>
     <MajorInterval>Pääväli</MajorInterval>
+    <MajorUnit>Pääyksikkö</MajorUnit>
     <MapAfrica>Afrikka</MapAfrica>
     <MapAsia>Aasia</MapAsia>
     <MapCustom>Mukautettu</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>Merkin tasaus</MarkerAlignment>
     <MarkerAngle>Merkin kulma</MarkerAngle>
     <MarkerBorder>Merkin reuna</MarkerBorder>
+    <MarkerBorderColor>Merkin reunan väri</MarkerBorderColor>
     <MarkerBrush>Merkin sivellin</MarkerBrush>
     <MarkerColor>Merkin väri</MarkerColor>
     <MarkerSize>Merkin koko</MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>Aliväli</MinorInterval>
     <MinorLength>Aliviivojen pituus</MinorLength>
     <MinorStyle>Aliviivojen tyyli</MinorStyle>
+    <MinorTicks>Alijakomerkit</MinorTicks>
+    <MinorUnit>Aliyksikkö</MinorUnit>
     <MinorVisible>Aliviivat näkyvissä</MinorVisible>
     <MinRowsInColumn>Sarakkeen rivejä vähintään</MinRowsInColumn>
     <MinSize>Vähimmäiskoko</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Ääriviiva</Outline>
     <OutlineColor>Ääriviivan väri</OutlineColor>
     <OutlineSize>Ääriviivan koko</OutlineSize>
+    <Overlap>Päällekkäisyys</Overlap>
     <OverlappedColor>Päällekkäisyyden väri</OverlappedColor>
+    <Overlay>Sijoita kaavion päälle</Overlay>
     <Padding>Täyte</Padding>
     <PageHeight>Sivun korkeus</PageHeight>
     <PageNumbers>Sivunumerot</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Tietojen polku</PathData>
     <PathSchema>Rakenteen polku</PathSchema>
     <Pattern>Kuvio</Pattern>
+    <PatternColor>Kuvion väri</PatternColor>
     <PDFPreview>PDF-esikatselu</PDFPreview>
     <PixelSnapping>Pikselikohdistus</PixelSnapping>
     <Placeholder>Paikkamerkki</Placeholder>
     <Placement>Sijoittelu</Placement>
     <PlaceOnToolbox>Sijoita työkaluryhmään</PlaceOnToolbox>
     <Platform>Alusta</Platform>
+    <PlotArea>Piirtoalue</PlotArea>
+    <PlotVisibleOnly>Piirrä vain näkyvät solut</PlotVisibleOnly>
+    <Point>Piste</Point>
     <PointAtCenter>Piste keskellä</PointAtCenter>
     <Position>Sijainti</Position>
     <Positive>Positiivinen</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Komentosarjan aikakatkaisu</ScriptTimeout>
     <ScrollTime>Vieritysaika</ScrollTime>
     <Second>Toinen</Second>
+    <SecondaryAxis>Toissijainen akseli</SecondaryAxis>
     <Seconds>Sekunnit</Seconds>
     <SegmentCount>Segmenttien määrä</SegmentCount>
     <SegmentIndex>Segmentin indeksi</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Näytä taustalla</ShowBehind>
     <ShowBlanks>Näytä tyhjät</ShowBlanks>
     <ShowBubble>Näytä kupla</ShowBubble>
+    <ShowCategory>Näytä luokka</ShowCategory>
     <ShowDialog>Näytä valintaikkuna</ShowDialog>
     <ShowEdgeValues>Näytä reuna-arvot</ShowEdgeValues>
     <ShowHyperlink>Näytä hyperlinkki</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Näytä vierityspalkki</ShowScrollBar>
     <ShowSelectAll>Näytä Valitse kaikki</ShowSelectAll>
     <ShowSeriesLabels>Näytä arvo-otsikot</ShowSeriesLabels>
+    <ShowSeriesName>Näytä sarjan nimi</ShowSeriesName>
     <ShowShadow>Näytä varjo</ShowShadow>
     <ShowTotal>Näytä yhteensä</ShowTotal>
     <ShowTotalSummary>Näytä loppuyhteenveto</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Läpinäkyvä väri</TransparentColor>
     <TrendLine>Trendiviiva</TrendLine>
     <TrendLineColor>Trendiviivan väri</TrendLineColor>
+    <TrendLineName>Trendiviivan nimi</TrendLineName>
     <TrendLines>Trendiviivat</TrendLines>
     <TrendLineShowShadow>Näytä trendiviivan varjo</TrendLineShowShadow>
+    <TrendLineStyle>Trendiviivan tyyli</TrendLineStyle>
+    <TrendLineWidth>Trendiviivan leveys</TrendLineWidth>
     <TrimExcessData>Karsi ylimääräiset tiedot</TrimExcessData>
     <Trimming>Lyhennys</Trimming>
     <Type>Tyyppi</Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Käytä määritetyn välin arvoja</UseValuesFromTheSpecifiedRange>
     <Validation>Tarkistus</Validation>
     <Value>Arvo</Value>
+    <ValueAxis>Arvoakseli</ValueAxis>
     <ValueClose>Päätösarvo</ValueClose>
     <ValueDataColumn>Arvojen tietosarake</ValueDataColumn>
     <ValueDataColumnClose>Päätösarvojen tietosarake</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Tarkista kysely</CheckQuery>
     <CheckWithStimulAI>Tarkista Stimul AI:lla</CheckWithStimulAI>
     <ClickToPreview>Esikatsele napsauttamalla</ClickToPreview>
+    <Connecting>Yhdistetään...</Connecting>
     <ConnectionStringExampleWithAI>Esimerkki yhteysmerkkijonosta Stimul AI:lla</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Yhteysmerkkijonon testaus</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Kuvaile tehtävä tai esitä kysymys</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Korjaa Stimul AI:lla</FixWithAI>
     <GenerateNewQuery>Luo uusi kysely</GenerateNewQuery>
     <HidePreview>Piilota esikatselu</HidePreview>
+    <Listening>Kuunnellaan...</Listening>
+    <MicrophoneNotAvailable>Mikrofoni ei ole käytettävissä.</MicrophoneNotAvailable>
     <OpenInDesigner>Avaa suunnittelutyökalussa</OpenInDesigner>
     <OptimizeQuery>Optimoi kysely</OptimizeQuery>
     <QueryWithStimulAI>Kysely Stimul AI:lla</QueryWithStimulAI>
+    <SpeechNotRecognized>Puhetta ei tunnistettu.</SpeechNotRecognized>
+    <StopVoiceInput>Lopeta puhesyöte</StopVoiceInput>
+    <Transcribing>Muunnetaan tekstiksi...</Transcribing>
     <Translate>Käännä Stimul AI:lla</Translate>
     <Try>Kokeile Stimul AI:lla</Try>
     <TryConvertScriptToBlockly>Yritä muuntaa edellinen komentosarja kieleltä {0} kielelle {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Puhesyöte</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Palauttaa nykyisen sarakkeen numeron (alkaa numerosta 1).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Tyhjä lomake</BlankForm>
     <BlankReport>Tyhjä raportti</BlankReport>
     <BlankScreen>Tyhjä näyttö</BlankScreen>
+    <BlankSpreadsheet>Tyhjä laskentataulukko</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Takaisin</ButtonBack>
     <ButtonCancel>Peruuta</ButtonCancel>
     <ButtonFinish>&amp;Valmis</ButtonFinish>

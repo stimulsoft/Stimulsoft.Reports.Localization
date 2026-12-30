@@ -255,6 +255,8 @@
     <Area>Plotas</Area>
     <Axes>Ašys</Axes>
     <AxisReverse>Atvirkštinė</AxisReverse>
+    <AxisTitle>Ašies antraštė</AxisTitle>
+    <AxisTitles>Ašių antraštės</AxisTitles>
     <AxisX>X ašis</AxisX>
     <AxisY>Y ašis</AxisY>
     <Bar>Juostos</Bar>
@@ -264,6 +266,9 @@
     <ChartConditionsCollectionForm>Sąlygos</ChartConditionsCollectionForm>
     <ChartEditorForm>Grafiko redaktorius</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtrai</ChartFiltersCollectionForm>
+    <ChartNoData>Pasirinkite langelius su grafiko duomenimis.</ChartNoData>
+    <ChartStockOrder>Norėdami sukurti akcijų grafiką, išdėstykite duomenis šia tvarka: didžiausia kaina, mažiausia kaina, uždarymo kaina. Prieš jas gali būti atidarymo kaina. Kaip etiketes naudokite datas arba akcijų pavadinimus.</ChartStockOrder>
+    <ChartTitle>Grafiko antraštė</ChartTitle>
     <ChartType>Grafiko tipas</ChartType>
     <CheckBoxAutoRotation>Automatinis pasukimas</CheckBoxAutoRotation>
     <ClusteredBar>Grupuotos juostos</ClusteredBar>
@@ -273,6 +278,8 @@
     <ConstantLine>Pastovi linija</ConstantLine>
     <ConstantLinesEditorForm>Pastovių linijų redaktorius</ConstantLinesEditorForm>
     <DataColumns>Duomenų stulpeliai</DataColumns>
+    <DataLabels>Duomenų etiketės</DataLabels>
+    <Decrease>Sumažėjimas</Decrease>
     <Doughnut>Žiedas</Doughnut>
     <Financial>Finansiniai</Financial>
     <Flow>Srautas</Flow>
@@ -287,8 +294,13 @@
     <Gantt>Ganto diagrama</Gantt>
     <GridInterlaced>Kaitaliojimas</GridInterlaced>
     <GridLines>Tinklelio linijos</GridLines>
+    <GridLinesMajorHorizontal>Pagrindinės horizontalios</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Pagrindinės vertikalios</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Tarpinės horizontalios</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Tarpinės vertikalios</GridLinesMinorVertical>
     <Heatmap>Šilumos žemėlapis</Heatmap>
     <Histogram>Histograma</Histogram>
+    <Increase>Padidėjimas</Increase>
     <LabelAlignment>Lygiavimas:</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontaliai:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertikaliai:</LabelAlignmentVertical>
@@ -303,6 +315,8 @@
     <LabelMinorCount>Pagalbinių linijų skaičius:</LabelMinorCount>
     <LabelOpenValueDataColumn>Atidarymo reikšmės duomenų stulpelis:</LabelOpenValueDataColumn>
     <Labels>Etiketės</Labels>
+    <LabelsAbove>Viršuje</LabelsAbove>
+    <LabelsBelow>Apačioje</LabelsBelow>
     <LabelsCenter>Centre</LabelsCenter>
     <LabelSeriesName>Serijos pavadinimas:</LabelSeriesName>
     <LabelsInside>Viduje</LabelsInside>
@@ -342,6 +356,8 @@
     <Network>Tinklas</Network>
     <NoConditions>Sąlygų nėra</NoConditions>
     <NoFilters>Filtrų nėra</NoFilters>
+    <PaletteColorful>Spalvinga paletė {0}</PaletteColorful>
+    <PaletteMonochromatic>Vienspalvė paletė {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Piktogramos</Pictorial>
     <PictorialStacked>Sudėtinės piktogramos</PictorialStacked>
@@ -1080,6 +1096,7 @@
     <Outlining>&amp;Piešti kontūrus</Outlining>
     <Paragraph>Pastraipa</Paragraph>
     <PromptOnReplace>Klausti prieš keičiant</PromptOnReplace>
+    <PromptReplaceQuestion>Pakeisti šį atitikmenį?</PromptReplaceQuestion>
     <Replace>&amp;Keisti</Replace>
     <ReplaceAll>Keisti &amp;visus</ReplaceAll>
     <Replaced>Pakeista: {0}</Replaced>
@@ -1470,6 +1487,7 @@
     <CreateCopy>Sukurti kopiją</CreateCopy>
     <DefaultWidth>Numatytasis plotis</DefaultWidth>
     <DeleteCells>Ištrinti langelius</DeleteCells>
+    <DeleteEntireRowQuestion>Ištrinti visą lapo eilutę?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Ištrinti lapo stulpelius</DeleteSheetColumns>
     <DeleteSheetRows>Ištrinti lapo eilutes</DeleteSheetRows>
     <HideAndUnhide>Slėpti ir rodyti</HideAndUnhide>
@@ -1477,6 +1495,7 @@
     <HideRows>Slėpti eilutes</HideRows>
     <HideSheet>Slėpti lapą</HideSheet>
     <InsertCells>Įterpti langelius</InsertCells>
+    <InsertRow>Įterpti eilutę</InsertRow>
     <InsertSheetColumns>Įterpti lapo stulpelius</InsertSheetColumns>
     <InsertSheetRows>Įterpti lapo eilutes</InsertSheetRows>
     <LockCell>Užrakinti langelį</LockCell>
@@ -1985,8 +2004,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>Nuo A iki Z</AToZ>
+    <AddSelectionToFilter>Įtraukti dabartinį pasirinkimą į filtrą</AddSelectionToFilter>
+    <After>Po</After>
+    <AllDatesInPeriod>Visos laikotarpio datos</AllDatesInPeriod>
+    <AllLevels>Visi lygiai</AllLevels>
     <AutoFill>Automatinis užpildymas</AutoFill>
     <AutoSum>Automatinė suma</AutoSum>
+    <Before>Prieš</Before>
+    <BeginsWith>Prasideda</BeginsWith>
     <ByColumns>Pagal stulpelius</ByColumns>
     <ByRows>Pagal eilutes</ByRows>
     <CaseSensitive>Skirti didžiąsias ir mažąsias raides</CaseSensitive>
@@ -1995,18 +2020,40 @@
     <CellsFound>Rasta langelių: {0}</CellsFound>
     <ClearAll>Išvalyti viską</ClearAll>
     <ClearCommentsAndNotes>Išvalyti komentarus ir pastabas</ClearCommentsAndNotes>
+    <ClearFilter>Išvalyti filtrą</ClearFilter>
     <ClearFormats>Išvalyti formatus</ClearFormats>
     <ClearHyperlinks>Išvalyti hipersaitus</ClearHyperlinks>
+    <ColumnDifferences>Stulpelių skirtumai</ColumnDifferences>
+    <ConditionalFormats>Sąlyginiai formatai</ConditionalFormats>
     <ConditionalFormattingIcon>Sąlyginio formatavimo piktograma</ConditionalFormattingIcon>
     <Constants>Konstantos</Constants>
+    <Contains>Turi</Contains>
     <ContinueWithCurrentSelection>Tęsti su dabartiniu pasirinkimu</ContinueWithCurrentSelection>
     <CopyLevel>Kopijuoti lygį</CopyLevel>
+    <CurrentArray>Dabartinis masyvas</CurrentArray>
+    <CurrentRegion>Dabartinė sritis</CurrentRegion>
+    <CustomAutoFilter>Pasirinktinis automatinis filtras</CustomAutoFilter>
     <CustomSort>Pasirinktinis rūšiavimas</CustomSort>
     <DataValidation>Duomenų tikrinimas</DataValidation>
     <DateUnit>Datos vienetas</DateUnit>
     <DeleteLevel>Ištrinti lygį</DeleteLevel>
+    <Dependents>Priklausomi langeliai</Dependents>
+    <DirectOnly>Tik tiesioginiai</DirectOnly>
+    <DoesNotBeginWith>Neprasideda</DoesNotBeginWith>
+    <DoesNotContain>Neturi</DoesNotContain>
+    <DoesNotEndWith>Nesibaigia</DoesNotEndWith>
+    <DoesNotEqual>Nelygu</DoesNotEqual>
     <Editing>Redagavimas</Editing>
+    <EndsWith>Baigiasi</EndsWith>
+    <Equals>Lygu</Equals>
     <ExpandSelection>Išplėsti pasirinkimą</ExpandSelection>
+    <FilterByColor>Filtruoti pagal spalvą</FilterByColor>
+    <FilterBySelectedCellColor>Filtruoti pagal pasirinkto langelio spalvą</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtruoti pagal pasirinkto langelio šrifto spalvą</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtruoti pagal pasirinkto langelio piktogramą</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtruoti pagal pasirinkto langelio reikšmę</FilterBySelectedCellValue>
+    <FilterCannotChange>Šis veiksmas pakeis filtruotą darbalapio intervalą. Norėdami jį užbaigti, pašalinkite automatinius filtrus.</FilterCannotChange>
+    <FilterNoData>To negalima pritaikyti pasirinktam intervalui. Pasirinkite vieną intervalo langelį ir bandykite dar kartą.</FilterNoData>
     <FindAll>Rasti viską</FindAll>
     <FindAndReplace>Rasti ir pakeisti</FindAndReplace>
     <FindAndSelect>Rasti ir pasirinkti</FindAndSelect>
@@ -2014,21 +2061,33 @@
     <GoTo>Eiti į</GoTo>
     <GoToLabel>Eiti į:</GoToLabel>
     <GoToSpecial>Eiti į specialųjį</GoToSpecial>
+    <GreaterThanOrEqualTo>Daugiau arba lygu</GreaterThanOrEqualTo>
     <Growth>Augimas</Growth>
     <LargestToSmallest>Nuo didžiausio iki mažiausio</LargestToSmallest>
+    <LastCell>Paskutinis langelis</LastCell>
+    <LessThanOrEqualTo>Mažiau arba lygu</LessThanOrEqualTo>
+    <Logicals>Loginės reikšmės</Logicals>
     <LookIn>Ieškoti tarp:</LookIn>
     <MatchCase>Skirti didžiąsias ir mažąsias raides</MatchCase>
     <MatchEntireCell>Atitikti visą langelio turinį</MatchEntireCell>
     <MoreFunctions>Daugiau funkcijų</MoreFunctions>
+    <MultipleSelections>Šio veiksmo negalima atlikti pasirinkus kelias sritis.</MultipleSelections>
     <MyDataHasHeaders>Mano duomenys turi antraštes</MyDataHasHeaders>
     <NewestToOldest>Nuo naujausio iki seniausio</NewestToOldest>
     <NoCellFill>Be langelio užpildo</NoCellFill>
     <NoCellIcon>Be langelio piktogramos</NoCellIcon>
+    <NoCellsFound>Langelių nerasta.</NoCellsFound>
     <NotFound>Nepavyko rasti to, ko ieškojote.</NotFound>
     <Notes>Pastabos</Notes>
+    <Numbers>Skaičiai</Numbers>
     <OldestToNewest>Nuo seniausio iki naujausio</OldestToNewest>
     <OnBottom>Apačioje</OnBottom>
     <OnTop>Viršuje</OnTop>
+    <PasteAreaSize>Čia įklijuoti negalima, nes kopijavimo ir įklijavimo sritys yra skirtingo dydžio. Įklijavimo srityje pasirinkite tik vieną langelį arba tokio paties dydžio sritį ir bandykite įklijuoti dar kartą.</PasteAreaSize>
+    <Precedents>Pirmtakų langeliai</Precedents>
+    <PutSelectedCellColorOnTop>Perkelti pasirinkto langelio spalvą į viršų</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Perkelti pasirinktą šrifto spalvą į viršų</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Perkelti pasirinktą formatavimo piktogramą į viršų</PutSelectedFormattingIconOnTop>
     <Reapply>Taikyti iš naujo</Reapply>
     <Reference>Nuoroda:</Reference>
     <ReferenceNotValid>Nuoroda neteisinga.</ReferenceNotValid>
@@ -2036,14 +2095,19 @@
     <ReplaceAll>Pakeisti viską</ReplaceAll>
     <Replacements>Atlikta. Pakeitimų skaičius: {0}.</Replacements>
     <Row>Eilutė</Row>
+    <RowDifferences>Eilučių skirtumai</RowDifferences>
+    <Same>Tokie patys</Same>
     <Search>Ieškoti:</Search>
+    <SelectAllSearchResults>(Pasirinkti visus paieškos rezultatus)</SelectAllSearchResults>
     <SelectObjects>Pasirinkti objektus</SelectObjects>
     <SelectionPane>Pasirinkimo sritis</SelectionPane>
     <Series>Serija</Series>
     <SeriesIn>Serija pagal</SeriesIn>
     <Sheet>Lapas</Sheet>
+    <ShowRowsWhere>Rodyti eilutes, kuriose</ShowRowsWhere>
     <SmallestToLargest>Nuo mažiausio iki didžiausio</SmallestToLargest>
     <SortAndFilter>Rūšiuoti ir filtruoti</SortAndFilter>
+    <SortByColor>Rūšiuoti pagal spalvą</SortByColor>
     <SortLeftToRight>Rūšiuoti iš kairės į dešinę</SortLeftToRight>
     <SortMergedCells>Kad tai atliktumėte, visi sulieti langeliai turi būti vienodo dydžio.</SortMergedCells>
     <SortOn>Rūšiuoti pagal</SortOn>
@@ -2053,8 +2117,14 @@
     <SortWarningText>Šalia jūsų pasirinkimo yra duomenų. Kadangi šių duomenų nepasirinkote, jie nebus surūšiuoti.</SortWarningText>
     <StepValue>Žingsnio reikšmė:</StepValue>
     <StopValue>Galutinė reikšmė:</StopValue>
+    <TextFilters>Teksto filtrai</TextFilters>
+    <Top10>10 pirmųjų</Top10>
+    <Top10AutoFilter>10 pirmųjų automatinis filtras</Top10AutoFilter>
+    <VisibleCellsOnly>Tik matomi langeliai</VisibleCellsOnly>
     <Weekday>Darbo diena</Weekday>
     <WhatDoYouWantToDo>Ką norite daryti?</WhatDoYouWantToDo>
+    <WildcardSeries>Naudokite * bet kokiai simbolių sekai žymėti</WildcardSeries>
+    <WildcardSingle>Naudokite ? bet kuriam vienam simboliui žymėti</WildcardSingle>
     <Within>Srityje:</Within>
     <Workbook>Darbaknygė</Workbook>
     <ZToA>Nuo Z iki A</ZToA>
@@ -2213,6 +2283,7 @@
     <title>Įterpti funkciją</title>
     <TooFewArguments>Šiai funkcijai įvedėte per mažai argumentų.</TooFewArguments>
     <TooManyArguments>Šiai funkcijai įvedėte per daug argumentų.</TooManyArguments>
+    <WrongFormula>Šioje formulėje yra klaida.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Visos grupės suskleistos. Išraiška Suskleistas yra {0}.</CollapsedGroupHint>
@@ -2347,10 +2418,14 @@
     <NewItems>Nauji elementai</NewItems>
     <NewReportDescription>Kas nutinka duomenų žodynui, kai sukuriama nauja ataskaita.</NewReportDescription>
     <NugetPackages>NuGet paketai</NugetPackages>
+    <RecentItems>Naujausi elementai</RecentItems>
+    <RecentItemsDescription>Neseniai naudotos ataskaitos, prisijungimai, šriftai, spalvos, saitai, failai ir paieškos</RecentItemsDescription>
     <ReportCache>Ataskaitų podėlis</ReportCache>
     <ReportCacheDescription>Sugeneruoti ataskaitų puslapiai, išsaugoti diske.</ReportCacheDescription>
     <RequestChangesDescription>Klausia, kas pakeista, kaskart išsaugant ataskaitą debesyje.</RequestChangesDescription>
     <SamplePage>Pavyzdinis puslapis. Pažymėtas duomenų juostos langelis Unit Price.</SamplePage>
+    <SavedSignatures>Išsaugoti parašai</SavedSignatures>
+    <SavedSignaturesDescription>Parašų redaktoriuje išsaugoti parašai</SavedSignaturesDescription>
     <SaveReportEvery>Išsaugoti ataskaitą kas:</SaveReportEvery>
     <ScaleMode>Mastelio režimas</ScaleMode>
     <ScriptSecurityDescription>Saugusis režimas riboja, ką ataskaitos scenarijus gali pasiekti šiame kompiuteryje.</ScriptSecurityDescription>
@@ -2372,6 +2447,7 @@
     <StartAndNewItems>Pradžia ir nauji elementai</StartAndNewItems>
     <StartScreen>Pradžios ekranas</StartScreen>
     <Storage>Saugykla</Storage>
+    <StorageClearNote>„{0}“ įsigalioja iš karto. „{1}“ to neatšaukia.</StorageClearNote>
     <StorageNote>„{0}“ pašalina failus iš karto. „{1}“ jų negrąžina.</StorageNote>
     <StorageTotal>dizaineris laiko šiame kompiuteryje</StorageTotal>
     <Theme>Tema</Theme>
@@ -2443,6 +2519,33 @@
     <Transparency>Skaidrumas</Transparency>
     <Width>Plotis:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternatyvusis tekstas</AltText>
+    <BringForward>Perkelti pirmyn</BringForward>
+    <ChangePicture>Keisti paveikslėlį</ChangePicture>
+    <DistributeHorizontally>Paskirstyti horizontaliai</DistributeHorizontally>
+    <DistributeVertically>Paskirstyti vertikaliai</DistributeVertically>
+    <DontMoveOrSize>Neperkelti ir nekeisti dydžio kartu su langeliais</DontMoveOrSize>
+    <FromClipboard>Iš mainų srities</FromClipboard>
+    <FromFile>Iš failo</FromFile>
+    <InsertPicture>Įterpti paveikslėlį</InsertPicture>
+    <LockAspectRatio>Užrakinti kraštinių santykį</LockAspectRatio>
+    <MoveAndSize>Perkelti ir keisti dydį kartu su langeliais</MoveAndSize>
+    <MoveButDontSize>Perkelti kartu su langeliais, bet nekeisti dydžio</MoveButDontSize>
+    <NotValid>Importuojant šį failą įvyko klaida.</NotValid>
+    <OriginalSize>Originalus dydis</OriginalSize>
+    <PicturesHint>Įterpti paveikslėlius iš kompiuterio.</PicturesHint>
+    <PlaceInCell>Įdėti į langelį</PlaceInCell>
+    <PlaceOverCells>Įdėti virš langelių</PlaceOverCells>
+    <ResetPictureAndSize>Atkurti paveikslėlį ir dydį</ResetPictureAndSize>
+    <Rotate>Pasukti</Rotate>
+    <RotateLeft>Pasukti 90° į kairę</RotateLeft>
+    <RotateRight>Pasukti 90° į dešinę</RotateRight>
+    <SaveAsPicture>Išsaugoti kaip paveikslėlį</SaveAsPicture>
+    <ScaleHeight>Aukščio mastelis</ScaleHeight>
+    <ScaleWidth>Pločio mastelis</ScaleWidth>
+    <SendBackward>Perkelti atgal</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Visi laukai naudojami</AllFieldsInUse>
     <ColumnGrandTotals>Stulpelių bendrosios sumos</ColumnGrandTotals>
@@ -2521,6 +2624,34 @@
     <TabHint>Norėdami išeiti iš teksto, paspauskite Ctrl+Tab.</TabHint>
     <title>Rich teksto redaktorius</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Didėjančiai (nuo A iki Z)</AscendingAZ>
+    <Caption>Antraštė</Caption>
+    <DescendingZA>Mažėjančiai (nuo Z iki A)</DescendingZA>
+    <DisplayHeader>Rodyti antraštę</DisplayHeader>
+    <FormulaName>Formulėse naudojamas pavadinimas:</FormulaName>
+    <HideNoData>Slėpti elementus be duomenų</HideNoData>
+    <IndicateNoData>Vizualiai pažymėti elementus be duomenų</IndicateNoData>
+    <InsertSlicer>Įterpti duomenų filtrą</InsertSlicer>
+    <InsertSlicers>Įterpti duomenų filtrus</InsertSlicers>
+    <InsertSlicersHint>Pasirinkite stulpelius, pagal kuriuos bus filtruojama lentelė.</InsertSlicersHint>
+    <ItemSorting>Elementų rūšiavimas ir filtravimas</ItemSorting>
+    <MultiSelect>Kelių elementų pasirinkimas</MultiSelect>
+    <NameExists>Filtro valdiklio pavadinimas jau naudojamas. Įveskite unikalų pavadinimą.</NameExists>
+    <NameNotValid>Filtro valdiklio pavadinimas neteisingas.</NameNotValid>
+    <NoDataLast>Elementus be duomenų rodyti pabaigoje</NoDataLast>
+    <OutOfDate>Pasenęs</OutOfDate>
+    <RemoveSlicer>Pašalinti '{0}'</RemoveSlicer>
+    <Slicer>Duomenų filtras</Slicer>
+    <SlicerCaption>Duomenų filtro antraštė</SlicerCaption>
+    <SlicerSettings>Duomenų filtro nustatymai</SlicerSettings>
+    <SlicerStyles>Duomenų filtro stiliai</SlicerStyles>
+    <SourceName>Šaltinio pavadinimas:</SourceName>
+    <StyleDark>Tamsus duomenų filtro stilius {0}</StyleDark>
+    <StyleLight>Šviesus duomenų filtro stilius {0}</StyleLight>
+    <StyleOther>Kitas duomenų filtro stilius {0}</StyleOther>
+    <UseCustomLists>Rūšiuojant naudoti pasirinktinius sąrašus</UseCustomLists>
+  </FormSlicers>
   <FormServicesConfigurator>
     <AddServices>Pridėti servisą</AddServices>
     <NewServicesAreNotFound>Naujų servisų nerasta</NewServicesAreNotFound>
@@ -2574,6 +2705,74 @@
     <SummaryRunningByPage>Puslapis</SummaryRunningByPage>
     <SummaryRunningByReport>Ataskaita</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Pirmasis sumos langelis</FirstTotalCell>
+    <WholeTable>Visa lentelė</WholeTable>
+    <FirstRowStripe>Pirmoji eilučių juosta</FirstRowStripe>
+    <SetAsDefault>Nustatyti kaip numatytąjį</SetAsDefault>
+    <ModifyTableStyle>Keisti lentelės stilių</ModifyTableStyle>
+    <TableElement>Lentelės elementas</TableElement>
+    <SetAsDefaultStyle>Nustatyti kaip numatytąjį šio dokumento lentelės stilių</SetAsDefaultStyle>
+    <TableStyleNumber>Lentelės stilius {0}</TableStyleNumber>
+    <FirstHeaderCell>Pirmasis antraštės langelis</FirstHeaderCell>
+    <LastTotalCell>Paskutinis sumos langelis</LastTotalCell>
+    <SecondColumnStripe>Antroji stulpelių juosta</SecondColumnStripe>
+    <StripeSize>Juostos dydis</StripeSize>
+    <FirstColumnStripe>Pirmoji stulpelių juosta</FirstColumnStripe>
+    <ElementFormatting>Elemento formatavimas</ElementFormatting>
+    <LastHeaderCell>Paskutinis antraštės langelis</LastHeaderCell>
+    <SecondRowStripe>Antroji eilučių juosta</SecondRowStripe>
+    <NewTableStyle>Naujas lentelės stilius</NewTableStyle>
+    <WrongReference>Šioje formulėje yra klaida. Ji nurodo lentelę arba stulpelį, kurio nėra.</WrongReference>
+    <WhereIsData>Kur yra lentelės duomenys?</WhereIsData>
+    <Variance>Dispersija</Variance>
+    <TotalRow>Sumos eilutė</TotalRow>
+    <TableRowsBelow>Lentelės eilutės apačioje</TableRowsBelow>
+    <TableRowsAbove>Lentelės eilutės viršuje</TableRowsAbove>
+    <TableRows>Lentelės eilutės</TableRows>
+    <TableRow>Lentelės eilutė</TableRow>
+    <TableName>Lentelės pavadinimas</TableName>
+    <TableHint>Sukurkite lentelę susijusiems duomenims tvarkyti ir analizuoti. Lentelėse lengva rūšiuoti, filtruoti ir formatuoti lapo duomenis.</TableHint>
+    <TableDesign>Lentelės dizainas</TableDesign>
+    <TableColumnsRight>Lentelės stulpeliai dešinėje</TableColumnsRight>
+    <TableColumnsLeft>Lentelės stulpeliai kairėje</TableColumnsLeft>
+    <TableColumns>Lentelės stulpeliai</TableColumns>
+    <TableColumnData>Lentelės stulpelio duomenys</TableColumnData>
+    <StyleOptions>Lentelės stiliaus parinktys</StyleOptions>
+    <StandardDeviation>Standartinis nuokrypis</StandardDeviation>
+    <SelectNewRange>Pasirinkite naują lentelės duomenų intervalą</SelectNewRange>
+    <ResizeTable>Keisti lentelės dydį</ResizeTable>
+    <ResizeHint>Antraštės turi likti toje pačioje eilutėje, o naujas lentelės intervalas turi persidengti su pradiniu lentelės intervalu.</ResizeHint>
+    <RemoveDuplicates>Pašalinti dublikatus</RemoveDuplicates>
+    <NoRoom>Lape nepakanka vietos šiai lentelei.</NoRoom>
+    <NoDuplicates>Pasikartojančių reikšmių nerasta.</NoDuplicates>
+    <NameNotValid>Šis lentelės pavadinimas neteisingas. Pavadinimas turi prasidėti raide arba pabraukimo brūkšniu, jame negali būti tarpų, jis negali būti panašus į langelio nuorodą ar sutapti su kitos lentelės pavadinimu.</NameNotValid>
+    <MyTableHasHeaders>Mano lentelė turi antraštes</MyTableHasHeaders>
+    <LastColumn>Paskutinis stulpelis</LastColumn>
+    <InsertTableRowsBelow>Įterpti lentelės eilutes apačioje</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Įterpti lentelės eilutes viršuje</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Įterpti lentelės stulpelius dešinėje</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Įterpti lentelės stulpelius kairėje</InsertTableColumnsLeft>
+    <HeaderRow>Antraštės eilutė</HeaderRow>
+    <FormatAsTableHint>Konvertuoti langelių intervalą į lentelę su savo stiliumi.</FormatAsTableHint>
+    <FormatAsTable>Formatuoti kaip lentelę</FormatAsTable>
+    <FirstColumn>Pirmasis stulpelis</FirstColumn>
+    <FilterButton>Filtro mygtukas</FilterButton>
+    <EntireTableColumn>Visas lentelės stulpelis</EntireTableColumn>
+    <EntireSheetRow>Visa lapo eilutė</EntireSheetRow>
+    <DuplicatesRemoved>Rasta ir pašalinta pasikartojančių reikšmių: {0}. Liko unikalių reikšmių: {1}. Į šiuos skaičius gali būti įtraukti tušti langeliai, tarpai ir pan.</DuplicatesRemoved>
+    <DuplicatesHint>Norėdami ištrinti pasikartojančias reikšmes, pasirinkite vieną ar daugiau stulpelių, kuriuose yra dublikatų.</DuplicatesHint>
+    <DeleteTableRows>Ištrinti lentelės eilutes</DeleteTableRows>
+    <DeleteTableColumns>Ištrinti lentelės stulpelius</DeleteTableColumns>
+    <CreateTable>Sukurti lentelę</CreateTable>
+    <ConvertToRange>Konvertuoti į intervalą</ConvertToRange>
+    <ConvertQuestion>Ar norite konvertuoti lentelę į įprastą intervalą?</ConvertQuestion>
+    <CannotResize>Šis intervalas netinka, nes nesutampa su esamos lentelės padėtimi. Lentelės antraštės turi likti toje pačioje eilutėje, intervale turi būti bent viena duomenų eilutė ir jis turi persidengti su esama lentele.</CannotResize>
+    <CannotOverlap>Lentelė negali persidengti su kita lentele.</CannotOverlap>
+    <CannotMoveCells>To padaryti negalima, nes būtų perkelti darbalapio lentelės langeliai.</CannotMoveCells>
+    <BandedRows>Juostuotos eilutės</BandedRows>
+    <BandedColumns>Juostuoti stulpeliai</BandedColumns>
+  </FormTables>
   <FormTipOfTheDay>
     <DidYouKnow>Ar žinojote kad</DidYouKnow>
     <NextTip>&amp;Kitas patarimas</NextTip>
@@ -3377,8 +3576,25 @@
     <menuViewToolbars>Įrankių juostos</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Keisti žemėlapį</ChangeMap>
+    <ColorEachRegion>Spalvinti kiekvieną regioną</ColorEachRegion>
+    <GroupLegendHint>Grupių sumos</GroupLegendHint>
+    <GroupLegendShadesHint>Grupių sumos. Grupės viduje tamsesnis atspalvis reiškia didesnę reikšmę.</GroupLegendShadesHint>
+    <GroupsCount>Grupės: {0}</GroupsCount>
+    <IndividualMapsOnly>Tik individualiems žemėlapiams</IndividualMapsOnly>
+    <KeyValuesMatchHint>Raktų reikšmės turi tiksliai sutapti su žemėlapio raktais, pavyzdžiui, {0}.</KeyValuesMatchHint>
     <LinkDataForm>Susieti duomenis</LinkDataForm>
     <MapEditorForm>Žemėlapio redaktorius</MapEditorForm>
+    <MapTypeGroupDescription>Tos pačios grupės regionai turi bendrą spalvą ir bendrą sumą.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Regionai spalvinami atspalviais nuo mažiausios iki didžiausios reikšmės.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Regionai sugrupuojami, tada kiekvienoje grupėje spalvinami atspalviais pagal reikšmę.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Kiekvienas regionas yra atskiras objektas su savo reikšme.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Kiekviena duomenų eilutė tampa tašku žemėlapyje. Koordinatės nurodomos dešimtainiais laipsniais, pavyzdžiui, 55.676 ir 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Taškai: {0}</PointsCount>
+    <RegionNames>Regionų pavadinimai</RegionNames>
+    <RegionsCount>Regionai: {0}</RegionsCount>
+    <ShowValues>Rodyti reikšmes</ShowValues>
+    <WithValuesCount>Su reikšmėmis: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Abėcėlės</Alphabets>
@@ -3584,6 +3800,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <SchedulerCantRunItSelf>Planuoklis negali paleisti pats savęs!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Jūsų prenumerata naudoja daugiau kūrėjų vietų, nei į ją įeina. Atnaujinkite planą iki {0}, kad galėtumėte dirbti be pertrūkių.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Jūsų prenumerata naudoja daugiau kūrėjų vietų, nei į ją įeina. Norėdami tęsti, atnaujinkite planą. Uždarius šį langą, programa taip pat bus uždaryta.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Serveris šiuo metu nepasiekiamas. Patikrinkite ryšį ir bandykite vėliau.</ServerIsNotAvailableNow>
     <SessionTimeOut>Seanso laikas baigėsi</SessionTimeOut>
     <SnapshotAlreadyProcessed>Ataskaitos momentinė kopija jau apdorota!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Nurodytas elementas nėra "{0}"!</SpecifiedItemIsNot>
@@ -4961,6 +5178,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <CastToColumnType>Konvertuoti į stulpelio tipą</CastToColumnType>
     <Categories>Kategorijos</Categories>
     <Category>Kategorija</Category>
+    <CategoryAxis>Kategorijų ašis</CategoryAxis>
     <CategoryConnections>Prisijungimai</CategoryConnections>
     <CellAlignment>Langelio lygiavimas</CellAlignment>
     <CellBackColor>Langelio fono spalva</CellBackColor>
@@ -4973,6 +5191,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <CellWidth>Langelio plotis</CellWidth>
     <Center>Centras</Center>
     <CenterPoint>Centro taškas</CenterPoint>
+    <ChartArea>Grafiko sritis</ChartArea>
     <ChartAreaBorderColor>Grafiko srities krašto spalva</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Grafiko srities krašto storis</ChartAreaBorderThickness>
     <ChartAreaBrush>Grafiko srities teptukas</ChartAreaBrush>
@@ -5013,6 +5232,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <Colors>Spalvos</Colors>
     <ColorScaleCondition>Spalvų skalės sąlyga</ColorScaleCondition>
     <ColorScaleType>Spalvų skalės tipas</ColorScaleType>
+    <ColorScheme>Spalvų schema</ColorScheme>
     <Column>Stulpelis</Column>
     <ColumnCount>Stulpelių skaičius</ColumnCount>
     <ColumnDirection>Stulpelio kryptis</ColumnDirection>
@@ -5066,6 +5286,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <DataColumns>Duomenų stulpeliai</DataColumns>
     <DataField>Duomenų laukas</DataField>
     <DataForeground>Duomenų teksto spalva</DataForeground>
+    <DataRange>Duomenų intervalas</DataRange>
     <DataName>Duomenys</DataName>
     <DataRelation>Sąryšis</DataRelation>
     <DataRows>Duomenų eilutės</DataRows>
@@ -5099,6 +5320,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <Direction>Kryptis</Direction>
     <Disabled>Išjungtas</Disabled>
     <DisplayNameType>Rodomo pavadinimo tipas</DisplayNameType>
+    <DisplayUnit>Rodymo vienetas</DisplayUnit>
     <DisplayValue>Rodoma reikšmė</DisplayValue>
     <Distance>Atstumas</Distance>
     <DistanceBetweenTabs>Atstumas tarp tabuliacijos žymų</DistanceBetweenTabs>
@@ -5130,6 +5352,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <EmptyBorderBrush>Tuščios dalies krašto teptukas</EmptyBorderBrush>
     <EmptyBorderWidth>Tuščios dalies krašto plotis</EmptyBorderWidth>
     <EmptyBrush>Tuščios dalies teptukas</EmptyBrush>
+    <EmptyCells>Tušti langeliai</EmptyCells>
     <EmptyValue>Tuščia reikšmė</EmptyValue>
     <Enabled>Pasiekiamas</Enabled>
     <EnableLog>Įjungti žurnalą</EnableLog>
@@ -5150,6 +5373,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <ExcelSheet>Excel lapas</ExcelSheet>
     <ExcelValue>Excel reikšmė</ExcelValue>
     <Expand>Išskleisti</Expand>
+    <Explosion>Sektoriaus išstūmimas</Explosion>
     <Exponential>Eksponentinis</Exponential>
     <ExportAsImage>Eksportuoti kaip paveikslėlį</ExportAsImage>
     <ExportSettings>Eksporto nustatymai</ExportSettings>
@@ -5225,6 +5449,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <Function>Funkcija</Function>
     <Functions>Funkcijos</Functions>
     <GapAfterLastColumn>Tarpas po paskutinio stulpelio</GapAfterLastColumn>
+    <GapWidth>Tarpo plotis</GapWidth>
     <GisSettings>GIS nustatymai</GisSettings>
     <GlobalizationStrings>Globalizacijos eilutės</GlobalizationStrings>
     <GlobalizedName>Globalizuotas pavadinimas</GlobalizedName>
@@ -5232,6 +5457,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <GridColor>Tinklelio spalva</GridColor>
     <GridColumns>Tinklelio stulpeliai</GridColumns>
     <GridLineColor>Tinklelio linijų spalva</GridLineColor>
+    <GridLines>Tinklelio linijos</GridLines>
     <GridLinesHor>Horizontalios tinklelio linijos</GridLinesHor>
     <GridLinesHorColor>Horizontalių tinklelio linijų spalva</GridLinesHorColor>
     <GridLinesHorRight>Horizontalios tinklelio linijos dešinėje</GridLinesHorRight>
@@ -5275,6 +5501,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <High>Aukštas</High>
     <HighlightCondition>Paryškinimo sąlyga</HighlightCondition>
     <HighValues>Didžiausios reikšmės</HighValues>
+    <HoleSize>Skylės dydis</HoleSize>
     <HorAlignment>Horizontalus lygiavimas</HorAlignment>
     <HorSpacing>Horizontalus tarpas</HorSpacing>
     <HotBackColor>Fono spalva užvedus</HotBackColor>
@@ -5341,6 +5568,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <InterlacingVert>Vertikalios pakaitinės juostos</InterlacingVert>
     <InterlacingVertBrush>Vertikalių pakaitinių juostų teptukas</InterlacingVertBrush>
     <Interpolation>Interpoliacija</Interpolation>
+    <InvertIfNegative>Invertuoti, jei neigiama</InvertIfNegative>
     <IsReversed>Atvirkščias</IsReversed>
     <InsertColumnToTheLeft>Įterpti stulpelį kairėje</InsertColumnToTheLeft>
     <InsertColumnToTheRight>Įterpti stulpelį dešinėje</InsertColumnToTheRight>
@@ -5373,11 +5601,18 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <KeyMeters>Rakto matai</KeyMeters>
     <Keys>Raktai</Keys>
     <Label>Etiketė</Label>
+    <LabelBackColor>Etiketės fono spalva</LabelBackColor>
+    <LabelBorderColor>Etiketės krašto spalva</LabelBorderColor>
     <LabelColor>Etiketės spalva</LabelColor>
+    <LabelFont>Etiketės šriftas</LabelFont>
     <LabelForeground>Etiketės teksto spalva</LabelForeground>
+    <LabelFormat>Etiketės formatas</LabelFormat>
+    <LabelInterval>Etikečių intervalas</LabelInterval>
+    <LabelPosition>Etiketės pozicija</LabelPosition>
     <LabelRotationMode>Etiketės pasukimo režimas</LabelRotationMode>
     <Labels>Etiketės</Labels>
     <LabelsColor>Etikečių spalva</LabelsColor>
+    <LabelSeparator>Etiketės skirtukas</LabelSeparator>
     <LabelShadowForeground>Etiketės teksto šešėlio spalva</LabelShadowForeground>
     <LabelsOffset>Etikečių poslinkis</LabelsOffset>
     <Language>Kalba</Language>
@@ -5440,6 +5675,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <Low>Žemas</Low>
     <LowValues>Mažiausios reikšmės</LowValues>
     <MajorInterval>Pagrindinis intervalas</MajorInterval>
+    <MajorUnit>Pagrindinis vienetas</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Azija</MapAsia>
     <MapCustom>Pasirinktinis</MapCustom>
@@ -5458,6 +5694,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <MarkerAlignment>Žymeklio lygiavimas</MarkerAlignment>
     <MarkerAngle>Žymeklio kampas</MarkerAngle>
     <MarkerBorder>Žymeklio kraštas</MarkerBorder>
+    <MarkerBorderColor>Žymeklio krašto spalva</MarkerBorderColor>
     <MarkerBrush>Žymeklio teptukas</MarkerBrush>
     <MarkerColor>Žymeklio spalva</MarkerColor>
     <MarkerSize>Žymeklio dydis</MarkerSize>
@@ -5490,6 +5727,8 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <MinorInterval>Tarpinis intervalas</MinorInterval>
     <MinorLength>Tarpinių linijų ilgis</MinorLength>
     <MinorStyle>Tarpinių linijų stilius</MinorStyle>
+    <MinorTicks>Tarpinės padalos</MinorTicks>
+    <MinorUnit>Tarpinis vienetas</MinorUnit>
     <MinorVisible>Tarpinės linijos matomos</MinorVisible>
     <MinRowsInColumn>Minimalus skaičius eilučių stulpelyje</MinRowsInColumn>
     <MinSize>Minimalus dydis</MinSize>
@@ -5556,7 +5795,9 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <Outline>Kontūras</Outline>
     <OutlineColor>Kontūro spalva</OutlineColor>
     <OutlineSize>Kontūro dydis</OutlineSize>
+    <Overlap>Persidengimas</Overlap>
     <OverlappedColor>Persidengimo spalva</OverlappedColor>
+    <Overlay>Uždėti ant grafiko</Overlay>
     <Padding>Vidinė paraštė</Padding>
     <PageHeight>Puslapio aukštis</PageHeight>
     <PageNumbers>Puslapių numeriai</PageNumbers>
@@ -5583,12 +5824,16 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <PathData>Duomenų kelias</PathData>
     <PathSchema>Schemos kelias</PathSchema>
     <Pattern>Šablonas</Pattern>
+    <PatternColor>Rašto spalva</PatternColor>
     <PDFPreview>PDF peržiūra</PDFPreview>
     <PixelSnapping>Pritraukimas prie pikselių</PixelSnapping>
     <Placeholder>Įvesties užuomina</Placeholder>
     <Placement>Išdėstymas</Placement>
     <PlaceOnToolbox>Įdėti į įrankių rinkinį</PlaceOnToolbox>
     <Platform>Platforma</Platform>
+    <PlotArea>Braižymo sritis</PlotArea>
+    <PlotVisibleOnly>Braižyti tik matomus langelius</PlotVisibleOnly>
+    <Point>Taškas</Point>
     <PointAtCenter>Taškas centre</PointAtCenter>
     <Position>Pozicija</Position>
     <Positive>Teigiamas</Positive>
@@ -5701,6 +5946,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <ScriptTimeout>Scenarijaus laiko limitas</ScriptTimeout>
     <ScrollTime>Slinkimo laikas</ScrollTime>
     <Second>Antra</Second>
+    <SecondaryAxis>Antrinė ašis</SecondaryAxis>
     <Seconds>Sekundės</Seconds>
     <SegmentCount>Segmentų skaičius</SegmentCount>
     <SegmentIndex>Segmento indeksas</SegmentIndex>
@@ -5758,6 +6004,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <ShowBehind>Rodyti už</ShowBehind>
     <ShowBlanks>Rodyti tuščias</ShowBlanks>
     <ShowBubble>Rodyti burbulus</ShowBubble>
+    <ShowCategory>Rodyti kategoriją</ShowCategory>
     <ShowDialog>Rodyti dialogą</ShowDialog>
     <ShowEdgeValues>Rodyti kraštines reikšmes</ShowEdgeValues>
     <ShowHyperlink>Rodyti nuorodą</ShowHyperlink>
@@ -5781,6 +6028,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <ShowScrollBar>Rodyti slinkties juostą</ShowScrollBar>
     <ShowSelectAll>Rodyti „Pasirinkti viską“</ShowSelectAll>
     <ShowSeriesLabels>Rodyti serijų etiketes</ShowSeriesLabels>
+    <ShowSeriesName>Rodyti serijos pavadinimą</ShowSeriesName>
     <ShowShadow>Rodyti šešėlį</ShowShadow>
     <ShowTotal>Rodyti sumines reikšmes</ShowTotal>
     <ShowTotalSummary>Rodyti bendrą sumą</ShowTotalSummary>
@@ -5952,8 +6200,11 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <TransparentColor>Peršviečianti spalva</TransparentColor>
     <TrendLine>Tendencijos linija</TrendLine>
     <TrendLineColor>Tendencijos linijos spalva</TrendLineColor>
+    <TrendLineName>Tendencijos linijos pavadinimas</TrendLineName>
     <TrendLines>Tendencijos linijos</TrendLines>
     <TrendLineShowShadow>Rodyti tendencijos linijos šešėlį</TrendLineShowShadow>
+    <TrendLineStyle>Tendencijos linijos stilius</TrendLineStyle>
+    <TrendLineWidth>Tendencijos linijos plotis</TrendLineWidth>
     <TrimExcessData>Atmesti perteklinius duomenis</TrimExcessData>
     <Trimming>Nukirpimas</Trimming>
     <Type>Tipas</Type>
@@ -5983,6 +6234,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <UseValuesFromTheSpecifiedRange>Naudoti reikšmes iš nurodyto intervalo</UseValuesFromTheSpecifiedRange>
     <Validation>Tikrinimas</Validation>
     <Value>Reikšmė</Value>
+    <ValueAxis>Reikšmių ašis</ValueAxis>
     <ValueClose>Uždarymo reikšmė</ValueClose>
     <ValueDataColumn>Reikšmės duomenų stulpelis</ValueDataColumn>
     <ValueDataColumnClose>Uždarymo reikšmės duomenų stulpelis</ValueDataColumnClose>
@@ -6540,6 +6792,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <CheckQuery>Tikrinti užklausą</CheckQuery>
     <CheckWithStimulAI>Tikrinti su Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Spustelėkite peržiūrai</ClickToPreview>
+    <Connecting>Jungiamasi...</Connecting>
     <ConnectionStringExampleWithAI>Prisijungimo eilutės pavyzdys su Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Prisijungimo eilutės tikrinimas</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Aprašykite užduotį arba užduokite klausimą</DescribeTaskOrAskQuestion>
@@ -6547,12 +6800,18 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <FixWithAI>Taisyti su Stimul AI</FixWithAI>
     <GenerateNewQuery>Generuoti naują užklausą</GenerateNewQuery>
     <HidePreview>Slėpti peržiūrą</HidePreview>
+    <Listening>Klausomasi...</Listening>
+    <MicrophoneNotAvailable>Mikrofonas nepasiekiamas.</MicrophoneNotAvailable>
     <OpenInDesigner>Atidaryti dizaineryje</OpenInDesigner>
     <OptimizeQuery>Optimizuoti užklausą</OptimizeQuery>
     <QueryWithStimulAI>Užklausa su Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Kalba neatpažinta.</SpeechNotRecognized>
+    <StopVoiceInput>Sustabdyti įvestį balsu</StopVoiceInput>
+    <Transcribing>Kalba paverčiama tekstu...</Transcribing>
     <Translate>Versti naudojant Stimul AI</Translate>
     <Try>Bandyti su Stimul AI</Try>
     <TryConvertScriptToBlockly>Pabandykite konvertuoti ankstesnį {0} scenarijų į {1} scenarijų.</TryConvertScriptToBlockly>
+    <VoiceInput>Įvestis balsu</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Grąžina dabartinio stulpelio numerį (pradedant nuo 1).</Column>
@@ -6755,6 +7014,7 @@ El. laiškas išsiųstas adresu "{0}". Jame yra nuoroda registracijai patvirtint
     <BlankForm>Tuščia forma</BlankForm>
     <BlankReport>Tuščia ataskaita</BlankReport>
     <BlankScreen>Tuščias ekranas</BlankScreen>
+    <BlankSpreadsheet>Tuščia skaičiuoklė</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Atgal</ButtonBack>
     <ButtonCancel>Atšaukti</ButtonCancel>
     <ButtonFinish>&amp;Baigti</ButtonFinish>

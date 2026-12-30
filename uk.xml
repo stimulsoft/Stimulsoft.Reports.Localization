@@ -253,6 +253,8 @@
     <Area>Область</Area>
     <Axes>Осі</Axes>
     <AxisReverse>Реверс</AxisReverse>
+    <AxisTitle>Назва осі</AxisTitle>
+    <AxisTitles>Назви осей</AxisTitles>
     <AxisX>Вісь X</AxisX>
     <AxisY>Вісь Y</AxisY>
     <Bar>Лінійчата</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Умова</ChartConditionsCollectionForm>
     <ChartEditorForm>Редактор діаграм</ChartEditorForm>
     <ChartFiltersCollectionForm>Фільтри</ChartFiltersCollectionForm>
+    <ChartNoData>Виділіть клітинки з даними для діаграми.</ChartNoData>
+    <ChartStockOrder>Щоб створити біржову діаграму, розташуйте дані в такому порядку: найвища ціна, найнижча ціна, ціна закриття. Перед ними можна вказати ціну відкриття. Як підписи використовуйте дати або назви акцій.</ChartStockOrder>
+    <ChartTitle>Назва діаграми</ChartTitle>
     <ChartType>Тип діаграми</ChartType>
     <CheckBoxAutoRotation>Автоповорот</CheckBoxAutoRotation>
     <ClusteredBar>Лінійчата</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Постійна Лінія</ConstantLine>
     <ConstantLinesEditorForm>Редактор Постійних Ліній</ConstantLinesEditorForm>
     <DataColumns>Стовпчики даних</DataColumns>
+    <DataLabels>Підписи даних</DataLabels>
+    <Decrease>Зменшення</Decrease>
     <Doughnut>Кільцева</Doughnut>
     <Financial>Фінансова</Financial>
     <Flow>Потік</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Графік Гантта</Gantt>
     <GridInterlaced>Переплетена</GridInterlaced>
     <GridLines>Лінії сітки</GridLines>
+    <GridLinesMajorHorizontal>Основні горизонтальні</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Основні вертикальні</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Проміжні горизонтальні</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Проміжні вертикальні</GridLinesMinorVertical>
     <Heatmap>Теплова карта</Heatmap>
     <Histogram>Гістограма</Histogram>
+    <Increase>Збільшення</Increase>
     <LabelAlignment>Вирівнювання:</LabelAlignment>
     <LabelAlignmentHorizontal>Горизонтальне:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Вертикальне:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Кількість проміжних ліній:</LabelMinorCount>
     <LabelOpenValueDataColumn>Стовпчик відкриваючих значень:</LabelOpenValueDataColumn>
     <Labels>Написи</Labels>
+    <LabelsAbove>Зверху</LabelsAbove>
+    <LabelsBelow>Знизу</LabelsBelow>
     <LabelsCenter>По центру</LabelsCenter>
     <LabelSeriesName>Назва ряду:</LabelSeriesName>
     <LabelsInside>Всередині</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Мережа</Network>
     <NoConditions>Немає умов</NoConditions>
     <NoFilters>Немає фільтрів</NoFilters>
+    <PaletteColorful>Різнокольорова палітра {0}</PaletteColorful>
+    <PaletteMonochromatic>Монохромна палітра {0}</PaletteMonochromatic>
     <Pareto>Парето</Pareto>
     <Pictorial>Піктографічна</Pictorial>
     <PictorialStacked>Піктографічна з накопиченням</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Зго&amp;ртання</Outlining>
     <Paragraph>Абзац</Paragraph>
     <PromptOnReplace>Пі&amp;дтвердждення заміни</PromptOnReplace>
+    <PromptReplaceQuestion>Замінити це входження?</PromptReplaceQuestion>
     <Replace>За&amp;мінити</Replace>
     <ReplaceAll>Замінити &amp;все</ReplaceAll>
     <Replaced>Замінено: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Створити копію</CreateCopy>
     <DefaultWidth>Ширина за замовчуванням</DefaultWidth>
     <DeleteCells>Видалити клітинки</DeleteCells>
+    <DeleteEntireRowQuestion>Видалити рядок аркуша повністю?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Видалити стовпці з аркуша</DeleteSheetColumns>
     <DeleteSheetRows>Видалити рядки з аркуша</DeleteSheetRows>
     <HideAndUnhide>Приховати й показати</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Приховати рядки</HideRows>
     <HideSheet>Приховати аркуш</HideSheet>
     <InsertCells>Вставити клітинки</InsertCells>
+    <InsertRow>Вставити рядок</InsertRow>
     <InsertSheetColumns>Вставити стовпці на аркуш</InsertSheetColumns>
     <InsertSheetRows>Вставити рядки на аркуш</InsertSheetRows>
     <LockCell>Заблокувати клітинку</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>Від А до Я</AToZ>
+    <AddSelectionToFilter>Додати виділене до фільтра</AddSelectionToFilter>
+    <After>Після</After>
+    <AllDatesInPeriod>Усі дати за період</AllDatesInPeriod>
+    <AllLevels>На всіх рівнях</AllLevels>
     <AutoFill>Автозаповнення</AutoFill>
     <AutoSum>Автосума</AutoSum>
+    <Before>До</Before>
+    <BeginsWith>Починається з</BeginsWith>
     <ByColumns>За стовпцями</ByColumns>
     <ByRows>За рядками</ByRows>
     <CaseSensitive>З урахуванням регістру</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Знайдено клітинок: {0}</CellsFound>
     <ClearAll>Очистити все</ClearAll>
     <ClearCommentsAndNotes>Очистити примітки й нотатки</ClearCommentsAndNotes>
+    <ClearFilter>Очистити фільтр</ClearFilter>
     <ClearFormats>Очистити формати</ClearFormats>
     <ClearHyperlinks>Очистити гіперпосилання</ClearHyperlinks>
+    <ColumnDifferences>Відмінності за стовпцями</ColumnDifferences>
+    <ConditionalFormats>Умовні формати</ConditionalFormats>
     <ConditionalFormattingIcon>Значок умовного форматування</ConditionalFormattingIcon>
     <Constants>Константи</Constants>
+    <Contains>Містить</Contains>
     <ContinueWithCurrentSelection>Сортувати в межах виділеного діапазону</ContinueWithCurrentSelection>
     <CopyLevel>Копіювати рівень</CopyLevel>
+    <CurrentArray>Поточний масив</CurrentArray>
+    <CurrentRegion>Поточна область</CurrentRegion>
+    <CustomAutoFilter>Користувацький автофільтр</CustomAutoFilter>
     <CustomSort>Настроюване сортування</CustomSort>
     <DataValidation>Перевірка даних</DataValidation>
     <DateUnit>Одиниці</DateUnit>
     <DeleteLevel>Видалити рівень</DeleteLevel>
+    <Dependents>Залежні клітинки</Dependents>
+    <DirectOnly>Лише безпосередньо</DirectOnly>
+    <DoesNotBeginWith>Не починається з</DoesNotBeginWith>
+    <DoesNotContain>Не містить</DoesNotContain>
+    <DoesNotEndWith>Не закінчується на</DoesNotEndWith>
+    <DoesNotEqual>Не дорівнює</DoesNotEqual>
     <Editing>Редагування</Editing>
+    <EndsWith>Закінчується на</EndsWith>
+    <Equals>Дорівнює</Equals>
     <ExpandSelection>Автоматично розширити виділений діапазон</ExpandSelection>
+    <FilterByColor>Фільтр за кольором</FilterByColor>
+    <FilterBySelectedCellColor>Фільтр за кольором виділеної клітинки</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Фільтр за кольором шрифту виділеної клітинки</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Фільтр за значком виділеної клітинки</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Фільтр за значенням виділеної клітинки</FilterBySelectedCellValue>
+    <FilterCannotChange>Ця дія змінить відфільтрований діапазон на аркуші. Щоб виконати її, видаліть автофільтри.</FilterCannotChange>
+    <FilterNoData>Цю дію не можна застосувати до виділеного діапазону. Виділіть одну клітинку в діапазоні та повторіть спробу.</FilterNoData>
     <FindAll>Знайти все</FindAll>
     <FindAndReplace>Знайти й замінити</FindAndReplace>
     <FindAndSelect>Знайти й виділити</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Перейти</GoTo>
     <GoToLabel>Перейти до:</GoToLabel>
     <GoToSpecial>Виділення групи клітинок</GoToSpecial>
+    <GreaterThanOrEqualTo>Більше або дорівнює</GreaterThanOrEqualTo>
     <Growth>Геометрична</Growth>
     <LargestToSmallest>За спаданням</LargestToSmallest>
+    <LastCell>Остання клітинка</LastCell>
+    <LessThanOrEqualTo>Менше або дорівнює</LessThanOrEqualTo>
+    <Logicals>Логічні</Logicals>
     <LookIn>Область пошуку:</LookIn>
     <MatchCase>Враховувати регістр</MatchCase>
     <MatchEntireCell>Клітинка повністю</MatchEntireCell>
     <MoreFunctions>Інші функції</MoreFunctions>
+    <MultipleSelections>Цю дію не можна виконати для кількох виділених діапазонів.</MultipleSelections>
     <MyDataHasHeaders>Мої дані містять заголовки</MyDataHasHeaders>
     <NewestToOldest>Від нових до старих</NewestToOldest>
     <NoCellFill>Немає заливки клітинки</NoCellFill>
     <NoCellIcon>Немає значка клітинки</NoCellIcon>
+    <NoCellsFound>Клітинок не знайдено.</NoCellsFound>
     <NotFound>Не вдалося знайти потрібні дані.</NotFound>
     <Notes>Нотатки</Notes>
+    <Numbers>Числа</Numbers>
     <OldestToNewest>Від старих до нових</OldestToNewest>
     <OnBottom>Знизу</OnBottom>
     <OnTop>Зверху</OnTop>
+    <PasteAreaSize>Вставити дані сюди не можна, оскільки розміри області копіювання та області вставлення не збігаються. Виділіть одну клітинку в області вставлення або область такого самого розміру та повторіть вставлення.</PasteAreaSize>
+    <Precedents>Впливові клітинки</Precedents>
+    <PutSelectedCellColorOnTop>Розмістити виділений колір клітинок на початку списку</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Розмістити виділений колір шрифту на початку списку</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Розмістити виділений значок форматування на початку списку</PutSelectedFormattingIconOnTop>
     <Reapply>Застосувати повторно</Reapply>
     <Reference>Посилання:</Reference>
     <ReferenceNotValid>Неприпустиме посилання.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Замінити все</ReplaceAll>
     <Replacements>Готово. Виконано замін: {0}.</Replacements>
     <Row>Рядок</Row>
+    <RowDifferences>Відмінності за рядками</RowDifferences>
+    <Same>Такі самі</Same>
     <Search>Переглядати:</Search>
+    <SelectAllSearchResults>(Виділити всі результати пошуку)</SelectAllSearchResults>
     <SelectObjects>Вибір об'єктів</SelectObjects>
     <SelectionPane>Область виділення</SelectionPane>
     <Series>Прогресія</Series>
     <SeriesIn>Розташування</SeriesIn>
     <Sheet>Аркуш</Sheet>
+    <ShowRowsWhere>Показати рядки, у яких</ShowRowsWhere>
     <SmallestToLargest>За зростанням</SmallestToLargest>
     <SortAndFilter>Сортування й фільтр</SortAndFilter>
+    <SortByColor>Сортування за кольором</SortByColor>
     <SortLeftToRight>Сортувати зліва направо</SortLeftToRight>
     <SortMergedCells>Для цього всі об'єднані клітинки мають бути однакового розміру.</SortMergedCells>
     <SortOn>Сортування</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Поруч із виділеним діапазоном є дані. Їх не виділено, тому їх не буде відсортовано.</SortWarningText>
     <StepValue>Крок:</StepValue>
     <StopValue>Граничне значення:</StopValue>
+    <TextFilters>Текстові фільтри</TextFilters>
+    <Top10>Перші 10</Top10>
+    <Top10AutoFilter>Автофільтр «Перші 10»</Top10AutoFilter>
+    <VisibleCellsOnly>Лише видимі клітинки</VisibleCellsOnly>
     <Weekday>Робочий день</Weekday>
     <WhatDoYouWantToDo>Що потрібно зробити?</WhatDoYouWantToDo>
+    <WildcardSeries>Знак * позначає будь-яку послідовність символів</WildcardSeries>
+    <WildcardSingle>Знак ? позначає один будь-який символ</WildcardSingle>
     <Within>Шукати:</Within>
     <Workbook>Книга</Workbook>
     <ZToA>Від Я до А</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Вставлення функції</title>
     <TooFewArguments>Для цієї функції введено замало аргументів.</TooFewArguments>
     <TooManyArguments>Для цієї функції введено забагато аргументів.</TooManyArguments>
+    <WrongFormula>У цій формулі виявлено помилку.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Усі групи згорнуті. Властивість Згорнутий: {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Нові елементи</NewItems>
     <NewReportDescription>Що відбувається зі словником даних під час створення нового звіту.</NewReportDescription>
     <NugetPackages>Пакети NuGet</NugetPackages>
+    <RecentItems>Недавні елементи</RecentItems>
+    <RecentItemsDescription>Останні використані звіти, з'єднання, шрифти, кольори, посилання, файли та пошукові запити</RecentItemsDescription>
     <ReportCache>Кеш звітів</ReportCache>
     <ReportCacheDescription>Готові сторінки звітів, збережені на диск.</ReportCacheDescription>
     <RequestChangesDescription>Запитує, що було змінено, під час кожного збереження звіту в хмару.</RequestChangesDescription>
     <SamplePage>Зразок сторінки. Вибрано клітинку Unit Price бенда даних.</SamplePage>
+    <SavedSignatures>Збережені підписи</SavedSignatures>
+    <SavedSignaturesDescription>Підписи, збережені в редакторі підписів</SavedSignaturesDescription>
     <SaveReportEvery>Зберігати звіт кожні</SaveReportEvery>
     <ScaleMode>Режим масштабування</ScaleMode>
     <ScriptSecurityDescription>Безпечний режим обмежує те, до чого скрипт звіту має доступ на цьому комп'ютері.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Запуск і нові елементи</StartAndNewItems>
     <StartScreen>Початковий екран</StartScreen>
     <Storage>Сховище</Storage>
+    <StorageClearNote>«{0}» діє одразу. «{1}» цього не скасовує.</StorageClearNote>
     <StorageNote>«{0}» видаляє файли одразу. «{1}» їх не повертає.</StorageNote>
     <StorageTotal>зберігає дизайнер на цьому комп'ютері</StorageTotal>
     <Theme>Тема</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Прозорість</Transparency>
     <Width>Ширина:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Текст заміщення</AltText>
+    <BringForward>Перемістити вперед</BringForward>
+    <ChangePicture>Змінити зображення</ChangePicture>
+    <DistributeHorizontally>Розподілити по горизонталі</DistributeHorizontally>
+    <DistributeVertically>Розподілити по вертикалі</DistributeVertically>
+    <DontMoveOrSize>Не переміщувати й не змінювати розмір разом із клітинками</DontMoveOrSize>
+    <FromClipboard>З буфера обміну</FromClipboard>
+    <FromFile>З файлу</FromFile>
+    <InsertPicture>Вставлення зображення</InsertPicture>
+    <LockAspectRatio>Зберігати пропорції</LockAspectRatio>
+    <MoveAndSize>Переміщувати й змінювати розмір разом із клітинками</MoveAndSize>
+    <MoveButDontSize>Переміщувати, але не змінювати розмір разом із клітинками</MoveButDontSize>
+    <NotValid>Під час імпорту цього файлу сталася помилка.</NotValid>
+    <OriginalSize>Вихідний розмір</OriginalSize>
+    <PicturesHint>Вставити зображення з комп'ютера.</PicturesHint>
+    <PlaceInCell>Розмістити в клітинці</PlaceInCell>
+    <PlaceOverCells>Розмістити поверх клітинок</PlaceOverCells>
+    <ResetPictureAndSize>Скинути зображення й розмір</ResetPictureAndSize>
+    <Rotate>Повернути</Rotate>
+    <RotateLeft>Повернути вліво на 90°</RotateLeft>
+    <RotateRight>Повернути вправо на 90°</RotateRight>
+    <SaveAsPicture>Зберегти як зображення</SaveAsPicture>
+    <ScaleHeight>Масштаб за висотою</ScaleHeight>
+    <ScaleWidth>Масштаб за шириною</ScaleWidth>
+    <SendBackward>Перемістити назад</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Усі поля використовуються</AllFieldsInUse>
     <ColumnGrandTotals>Загальні підсумки за стовпцями</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Натисніть Ctrl+Tab, щоб вийти з тексту.</TabHint>
     <title>Редактор форматованого тексту</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>За зростанням (від А до Я)</AscendingAZ>
+    <Caption>Підпис</Caption>
+    <DescendingZA>За спаданням (від Я до А)</DescendingZA>
+    <DisplayHeader>Показувати заголовок</DisplayHeader>
+    <FormulaName>Ім'я для використання у формулах:</FormulaName>
+    <HideNoData>Приховувати елементи без даних</HideNoData>
+    <IndicateNoData>Візуально виділяти елементи без даних</IndicateNoData>
+    <InsertSlicer>Вставити роздільник</InsertSlicer>
+    <InsertSlicers>Вставлення роздільників</InsertSlicers>
+    <InsertSlicersHint>Виберіть стовпці, за якими потрібно фільтрувати таблицю.</InsertSlicersHint>
+    <ItemSorting>Сортування й фільтрування елементів</ItemSorting>
+    <MultiSelect>Множинний вибір</MultiSelect>
+    <NameExists>Ім'я елемента керування фільтром уже використовується. Введіть унікальне ім'я.</NameExists>
+    <NameNotValid>Неприпустиме ім'я елемента керування фільтром.</NameNotValid>
+    <NoDataLast>Показувати елементи без даних останніми</NoDataLast>
+    <OutOfDate>Застаріло</OutOfDate>
+    <RemoveSlicer>Видалити «{0}»</RemoveSlicer>
+    <Slicer>Роздільник</Slicer>
+    <SlicerCaption>Підпис роздільника</SlicerCaption>
+    <SlicerSettings>Параметри роздільника</SlicerSettings>
+    <SlicerStyles>Стилі роздільників</SlicerStyles>
+    <SourceName>Ім'я джерела:</SourceName>
+    <StyleDark>Стиль роздільника: темний {0}</StyleDark>
+    <StyleLight>Стиль роздільника: світлий {0}</StyleLight>
+    <StyleOther>Стиль роздільника: інший {0}</StyleOther>
+    <UseCustomLists>Використовувати настроювані списки під час сортування</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Додати новий стиль</Add>
     <AddCollectionName>Додати назву колекції</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Сторінка</SummaryRunningByPage>
     <SummaryRunningByReport>Звіт</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Перша клітинка рядка підсумків</FirstTotalCell>
+    <WholeTable>Уся таблиця</WholeTable>
+    <FirstRowStripe>Перша смуга рядків</FirstRowStripe>
+    <SetAsDefault>Використовувати за замовчуванням</SetAsDefault>
+    <ModifyTableStyle>Змінити стиль таблиці</ModifyTableStyle>
+    <TableElement>Елемент таблиці</TableElement>
+    <SetAsDefaultStyle>Використовувати як стиль таблиці за замовчуванням для цього документа</SetAsDefaultStyle>
+    <TableStyleNumber>Стиль таблиці {0}</TableStyleNumber>
+    <FirstHeaderCell>Перша клітинка рядка заголовків</FirstHeaderCell>
+    <LastTotalCell>Остання клітинка рядка підсумків</LastTotalCell>
+    <SecondColumnStripe>Друга смуга стовпців</SecondColumnStripe>
+    <StripeSize>Розмір смуги</StripeSize>
+    <FirstColumnStripe>Перша смуга стовпців</FirstColumnStripe>
+    <ElementFormatting>Форматування елемента</ElementFormatting>
+    <LastHeaderCell>Остання клітинка рядка заголовків</LastHeaderCell>
+    <SecondRowStripe>Друга смуга рядків</SecondRowStripe>
+    <NewTableStyle>Створити стиль таблиці</NewTableStyle>
+    <WrongReference>У цій формулі виявлено помилку. Формула посилається на таблицю або стовпець, яких не існує.</WrongReference>
+    <WhereIsData>Де розташовані дані таблиці?</WhereIsData>
+    <Variance>Дисперсія</Variance>
+    <TotalRow>Рядок підсумків</TotalRow>
+    <TableRowsBelow>Рядки таблиці нижче</TableRowsBelow>
+    <TableRowsAbove>Рядки таблиці вище</TableRowsAbove>
+    <TableRows>Рядки таблиці</TableRows>
+    <TableRow>Рядок таблиці</TableRow>
+    <TableName>Ім'я таблиці</TableName>
+    <TableHint>Створіть таблицю, щоб упорядкувати й проаналізувати пов'язані дані. У таблицях зручно сортувати, фільтрувати й форматувати дані на аркуші.</TableHint>
+    <TableDesign>Конструктор таблиць</TableDesign>
+    <TableColumnsRight>Стовпці таблиці праворуч</TableColumnsRight>
+    <TableColumnsLeft>Стовпці таблиці ліворуч</TableColumnsLeft>
+    <TableColumns>Стовпці таблиці</TableColumns>
+    <TableColumnData>Дані стовпця таблиці</TableColumnData>
+    <StyleOptions>Параметри стилів таблиць</StyleOptions>
+    <StandardDeviation>Стандартне відхилення</StandardDeviation>
+    <SelectNewRange>Виберіть новий діапазон даних для таблиці</SelectNewRange>
+    <ResizeTable>Змінити розмір таблиці</ResizeTable>
+    <ResizeHint>Заголовки мають залишатися в тому самому рядку, а новий діапазон таблиці має перекриватися з вихідним.</ResizeHint>
+    <RemoveDuplicates>Видалити дублікати</RemoveDuplicates>
+    <NoRoom>На аркуші недостатньо місця для цієї таблиці.</NoRoom>
+    <NoDuplicates>Повторюваних значень не знайдено.</NoDuplicates>
+    <NameNotValid>Неприпустиме ім'я таблиці. Ім'я має починатися з літери або знака підкреслення, не містити пробілів, не бути схожим на посилання на клітинку й не збігатися з іменем іншої таблиці.</NameNotValid>
+    <MyTableHasHeaders>Таблиця із заголовками</MyTableHasHeaders>
+    <LastColumn>Останній стовпець</LastColumn>
+    <InsertTableRowsBelow>Вставити рядки таблиці нижче</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Вставити рядки таблиці вище</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Вставити стовпці таблиці праворуч</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Вставити стовпці таблиці ліворуч</InsertTableColumnsLeft>
+    <HeaderRow>Рядок заголовків</HeaderRow>
+    <FormatAsTableHint>Перетворити діапазон клітинок на таблицю з власним стилем.</FormatAsTableHint>
+    <FormatAsTable>Форматувати як таблицю</FormatAsTable>
+    <FirstColumn>Перший стовпець</FirstColumn>
+    <FilterButton>Кнопка фільтра</FilterButton>
+    <EntireTableColumn>Стовпець таблиці повністю</EntireTableColumn>
+    <EntireSheetRow>Рядок аркуша повністю</EntireSheetRow>
+    <DuplicatesRemoved>Знайдено й видалено повторюваних значень: {0}. Залишилося унікальних значень: {1}. Під час підрахунку могли враховуватися порожні клітинки, пробіли тощо.</DuplicatesRemoved>
+    <DuplicatesHint>Щоб видалити повторювані значення, виберіть один або кілька стовпців, які їх містять.</DuplicatesHint>
+    <DeleteTableRows>Видалити рядки таблиці</DeleteTableRows>
+    <DeleteTableColumns>Видалити стовпці таблиці</DeleteTableColumns>
+    <CreateTable>Створення таблиці</CreateTable>
+    <ConvertToRange>Перетворити на діапазон</ConvertToRange>
+    <ConvertQuestion>Перетворити таблицю на звичайний діапазон?</ConvertQuestion>
+    <CannotResize>Цей діапазон не підходить, оскільки він не узгоджується з наявною таблицею. Заголовки мають залишатися в тому самому рядку, у таблиці має бути принаймні один рядок даних, а новий діапазон має перекриватися з наявною таблицею.</CannotResize>
+    <CannotOverlap>Таблиця не може перекривати іншу таблицю.</CannotOverlap>
+    <CannotMoveCells>Цю дію виконати не можна, оскільки вона змістить клітинки таблиці на аркуші.</CannotMoveCells>
+    <BandedRows>Чергування рядків</BandedRows>
+    <BandedColumns>Чергування стовпців</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Майстер діаграм</ChartWizardForm>
     <CodeEditorForm>Редактор коду</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Панелі &amp;інструментів</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Змінити карту</ChangeMap>
+    <ColorEachRegion>Колір для кожного регіону</ColorEachRegion>
+    <GroupLegendHint>Підсумки за групами</GroupLegendHint>
+    <GroupLegendShadesHint>Підсумки за групами. Що темніший відтінок усередині групи, то більше значення.</GroupLegendShadesHint>
+    <GroupsCount>Групи: {0}</GroupsCount>
+    <IndividualMapsOnly>Лише для індивідуальних карт</IndividualMapsOnly>
+    <KeyValuesMatchHint>Значення ключів мають точно збігатися з ключами карти, наприклад {0}.</KeyValuesMatchHint>
     <LinkDataForm>Зв'язати дані</LinkDataForm>
     <MapEditorForm>Редактор карт</MapEditorForm>
+    <MapTypeGroupDescription>Регіони однієї групи мають спільний колір і спільний підсумок.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Регіони зафарбовано відтінками від найменшого значення до найбільшого.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Регіони об'єднано в групи, а всередині кожної групи зафарбовано відтінками за значенням.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Кожен регіон є окремим об'єктом із власним значенням.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Кожен рядок даних стає точкою на карті. Координати вказуються в десяткових градусах, наприклад 55.676 і 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Точки: {0}</PointsCount>
+    <RegionNames>Назви регіонів</RegionNames>
+    <RegionsCount>Регіони: {0}</RegionsCount>
+    <ShowValues>Показувати значення</ShowValues>
+    <WithValuesCount>Зі значеннями: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Алфавіти</Alphabets>
@@ -3524,6 +3740,7 @@
     <SchedulerCantRunItSelf>Планувальник не може запустити сам себе!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Підписка використовується на більшій кількості місць розробників, ніж до неї входить. Розширте план до {0}, щоб працювати без перерв.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Підписка використовується на більшій кількості місць розробників, ніж до неї входить. Розширте план, щоб продовжити роботу. Разом із цим вікном закриється і програма.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Сервер зараз недоступний. Перевірте з'єднання та повторіть спробу пізніше.</ServerIsNotAvailableNow>
     <SessionTimeOut>Тайм-аут сесії</SessionTimeOut>
     <SnapshotAlreadyProcessed>Знімок звіту вже оброблено!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Указаний елемент не є "{0}"!</SpecifiedItemIsNot>
@@ -4891,6 +5108,7 @@
     <CastToColumnType>Привести до типу стовпця</CastToColumnType>
     <Categories>Категорії</Categories>
     <Category>Категорія</Category>
+    <CategoryAxis>Вісь категорій</CategoryAxis>
     <CategoryConnections>З'єднання</CategoryConnections>
     <CellAlignment>Вирівнювання комірки</CellAlignment>
     <CellBackColor>Колір фону комірки</CellBackColor>
@@ -4902,6 +5120,7 @@
     <CellWidth>Ширина клітинки</CellWidth>
     <Center>По центру</Center>
     <CenterPoint>Центральна точка</CenterPoint>
+    <ChartArea>Область діаграми</ChartArea>
     <ChartAreaBorderColor>Колір межі області діаграми</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Товщина межі області діаграми</ChartAreaBorderThickness>
     <ChartAreaBrush>Пензель області діаграми</ChartAreaBrush>
@@ -4941,6 +5160,7 @@
     <Colors>Кольори</Colors>
     <ColorScaleCondition>Кольорова шкала</ColorScaleCondition>
     <ColorScaleType>Тип кольорової шкали</ColorScaleType>
+    <ColorScheme>Кольорова схема</ColorScheme>
     <Column>Стовпчик</Column>
     <ColumnCount>Кількість колонок</ColumnCount>
     <ColumnDirection>Напрямок стовпчиків</ColumnDirection>
@@ -4994,6 +5214,7 @@
     <DataColumns>Стовпчики даних</DataColumns>
     <DataField>Поле даних</DataField>
     <DataForeground>Колір тексту даних</DataForeground>
+    <DataRange>Діапазон даних</DataRange>
     <DataRelation>Зв'язок</DataRelation>
     <DataRows>Рядки даних</DataRows>
     <DataSource>Джерело даних</DataSource>
@@ -5024,6 +5245,7 @@
     <Direction>Напрямок</Direction>
     <Disabled>Вимкнено</Disabled>
     <DisplayNameType>Тип відображуваного імені</DisplayNameType>
+    <DisplayUnit>Одиниці відображення</DisplayUnit>
     <DisplayValue>Відображуване значення</DisplayValue>
     <Distance>Дистанція</Distance>
     <DistanceBetweenTabs>Дистанція між</DistanceBetweenTabs>
@@ -5055,6 +5277,7 @@
     <EmptyBorderBrush>Пензель порожньої межі</EmptyBorderBrush>
     <EmptyBorderWidth>Ширина порожньої межі</EmptyBorderWidth>
     <EmptyBrush>Порожній пензель</EmptyBrush>
+    <EmptyCells>Порожні клітинки</EmptyCells>
     <EmptyValue>Порожнє значення</EmptyValue>
     <Enabled>Доступність</Enabled>
     <EnableLog>Включений</EnableLog>
@@ -5075,6 +5298,7 @@
     <ExcelSheet>Сторінка Excel</ExcelSheet>
     <ExcelValue>Excel значення</ExcelValue>
     <Expand>Розгорнути</Expand>
+    <Explosion>Висування секторів</Explosion>
     <Exponential>Експоненціальна</Exponential>
     <ExportAsImage>Експортувати як зображення</ExportAsImage>
     <ExportSettings>Налаштування експорту</ExportSettings>
@@ -5148,6 +5372,7 @@
     <Function>Функція</Function>
     <Functions>Функції</Functions>
     <GapAfterLastColumn>Проміжок після останнього стовпця</GapAfterLastColumn>
+    <GapWidth>Бічний проміжок</GapWidth>
     <GisSettings>Налаштування ГІС</GisSettings>
     <GlobalizationStrings>Рядки перекладу</GlobalizationStrings>
     <GlobalizedName>Глобалізація</GlobalizedName>
@@ -5155,6 +5380,7 @@
     <GridColor>Колір сітки</GridColor>
     <GridColumns>Стовпці сітки</GridColumns>
     <GridLineColor>Колір лінії сітки</GridLineColor>
+    <GridLines>Лінії сітки</GridLines>
     <GridLinesHor>Горизонтальні лінії сітки</GridLinesHor>
     <GridLinesHorColor>Колір горизонтальних ліній сітки</GridLinesHorColor>
     <GridLinesHorRight>Горизонтальні лінії сітки справа</GridLinesHorRight>
@@ -5198,6 +5424,7 @@
     <High>Високе</High>
     <HighlightCondition>Умовне виділення</HighlightCondition>
     <HighValues>Високі значення</HighValues>
+    <HoleSize>Діаметр отвору</HoleSize>
     <HorAlignment>Горизонтальне вирівнювання</HorAlignment>
     <HorSpacing>Відстань по горизонталі</HorSpacing>
     <HotBackColor>Колір тла при наведенні</HotBackColor>
@@ -5263,6 +5490,7 @@
     <InterlacingVert>Вертикальне чергування</InterlacingVert>
     <InterlacingVertBrush>Пензель вертикального чергування</InterlacingVertBrush>
     <Interpolation>Інтерполяція</Interpolation>
+    <InvertIfNegative>Інверсія для чисел, менших за 0</InvertIfNegative>
     <IsReversed>Обернений</IsReversed>
     <Italic>Похилий</Italic>
     <Item>Елемент</Item>
@@ -5287,11 +5515,18 @@
     <KeyMeters>Вимірювачі ключа</KeyMeters>
     <Keys>Ключі</Keys>
     <Label>Мітка</Label>
+    <LabelBackColor>Колір фону підписів</LabelBackColor>
+    <LabelBorderColor>Колір межі підписів</LabelBorderColor>
     <LabelColor>Колір заголовка</LabelColor>
+    <LabelFont>Шрифт підписів</LabelFont>
     <LabelForeground>Колір тексту мітки</LabelForeground>
+    <LabelFormat>Формат підписів</LabelFormat>
+    <LabelInterval>Інтервал між підписами</LabelInterval>
+    <LabelPosition>Розташування підписів</LabelPosition>
     <LabelRotationMode>Режим обертання міток</LabelRotationMode>
     <Labels>Заголовки</Labels>
     <LabelsColor>Колір заголовків</LabelsColor>
+    <LabelSeparator>Розділювач у підписах</LabelSeparator>
     <LabelShadowForeground>Колір тіні мітки</LabelShadowForeground>
     <LabelsOffset>Зміщення заголовка</LabelsOffset>
     <Language>Мова</Language>
@@ -5353,6 +5588,7 @@
     <Low>Низьке</Low>
     <LowValues>Низькі значення</LowValues>
     <MajorInterval>Основний інтервал</MajorInterval>
+    <MajorUnit>Ціна основних поділок</MajorUnit>
     <MapAfrica>Африка</MapAfrica>
     <MapAsia>Азія</MapAsia>
     <MapCustom>Власний</MapCustom>
@@ -5371,6 +5607,7 @@
     <MarkerAlignment>Вирівнювання маркера</MarkerAlignment>
     <MarkerAngle>Кут маркера</MarkerAngle>
     <MarkerBorder>Границя маркера</MarkerBorder>
+    <MarkerBorderColor>Колір межі маркера</MarkerBorderColor>
     <MarkerBrush>Пензель маркера</MarkerBrush>
     <MarkerColor>Колір маркера</MarkerColor>
     <MarkerSize>Розмір маркера</MarkerSize>
@@ -5403,6 +5640,8 @@
     <MinorInterval>Проміжний інтервал</MinorInterval>
     <MinorLength>Довжина проміжних ліній</MinorLength>
     <MinorStyle>Стиль проміжних ліній</MinorStyle>
+    <MinorTicks>Проміжні мітки</MinorTicks>
+    <MinorUnit>Ціна проміжних поділок</MinorUnit>
     <MinorVisible>Показувати проміжні лінії</MinorVisible>
     <MinRowsInColumn>Мінімальна кількість рядків у стовпчику</MinRowsInColumn>
     <MinSize>Мінімальний розмір</MinSize>
@@ -5469,7 +5708,9 @@
     <Outline>Контур</Outline>
     <OutlineColor>Колір контуру</OutlineColor>
     <OutlineSize>Розмір контуру</OutlineSize>
+    <Overlap>Перекриття</Overlap>
     <OverlappedColor>Колір перекриття</OverlappedColor>
+    <Overlay>Накладення</Overlay>
     <Padding>Внутрішні відступи</Padding>
     <PageHeight>Висота</PageHeight>
     <PageNumbers>Номери сторінок</PageNumbers>
@@ -5496,12 +5737,16 @@
     <PathData>Шлях до XML даних</PathData>
     <PathSchema>Шлях до XML схеми</PathSchema>
     <Pattern>Шаблон</Pattern>
+    <PatternColor>Колір візерунка</PatternColor>
     <PDFPreview>Попередній перегляд PDF</PDFPreview>
     <PixelSnapping>Прив'язка до пікселів</PixelSnapping>
     <Placeholder>Заповнювач</Placeholder>
     <Placement>Розміщення</Placement>
     <PlaceOnToolbox>Розміщувати в інструментарії</PlaceOnToolbox>
     <Platform>Платформа</Platform>
+    <PlotArea>Область побудови</PlotArea>
+    <PlotVisibleOnly>Лише видимі клітинки</PlotVisibleOnly>
+    <Point>Точка</Point>
     <PointAtCenter>Точка в центрі</PointAtCenter>
     <Position>Позиція</Position>
     <Positive>Позитивний</Positive>
@@ -5613,6 +5858,7 @@
     <ScriptTimeout>Тайм-аут скрипту</ScriptTimeout>
     <ScrollTime>Час прокручування</ScrollTime>
     <Second>Секунда</Second>
+    <SecondaryAxis>Допоміжна вісь</SecondaryAxis>
     <Seconds>Секунди</Seconds>
     <SegmentCount>Кількість сегментів</SegmentCount>
     <SegmentIndex>Індекс сегмента</SegmentIndex>
@@ -5668,6 +5914,7 @@
     <ShowBehind>Показувати позаду</ShowBehind>
     <ShowBlanks>Показувати порожні</ShowBlanks>
     <ShowBubble>Показувати бульбашку</ShowBubble>
+    <ShowCategory>Показувати категорію</ShowCategory>
     <ShowDialog>Показувати діалог</ShowDialog>
     <ShowEdgeValues>Показувати крайні значення</ShowEdgeValues>
     <ShowHyperlink>Показувати гіперпосилання</ShowHyperlink>
@@ -5691,6 +5938,7 @@
     <ShowScrollBar>Показувати смугу прокручування</ShowScrollBar>
     <ShowSelectAll>Показувати «Вибрати все»</ShowSelectAll>
     <ShowSeriesLabels>Показувати заголовки рядів</ShowSeriesLabels>
+    <ShowSeriesName>Показувати назву ряду</ShowSeriesName>
     <ShowShadow>Показувати тіні</ShowShadow>
     <ShowTotal>Показувати підсумки</ShowTotal>
     <ShowTotalSummary>Показувати загальний підсумок</ShowTotalSummary>
@@ -5861,8 +6109,11 @@
     <TransparentColor>Колір прозорості</TransparentColor>
     <TrendLine>Лінія тренду</TrendLine>
     <TrendLineColor>Колір лінії тренду</TrendLineColor>
+    <TrendLineName>Назва лінії тренду</TrendLineName>
     <TrendLines>Лінії тренду</TrendLines>
     <TrendLineShowShadow>Тінь лінії тренду</TrendLineShowShadow>
+    <TrendLineStyle>Стиль лінії тренду</TrendLineStyle>
+    <TrendLineWidth>Товщина лінії тренду</TrendLineWidth>
     <TrimExcessData>Обрізати зайві дані</TrimExcessData>
     <Trimming>Обрізка</Trimming>
     <Type>Тип</Type>
@@ -5892,6 +6143,7 @@
     <UseValuesFromTheSpecifiedRange>Використовувати значення із заданого діапазону</UseValuesFromTheSpecifiedRange>
     <Validation>Перевірка</Validation>
     <Value>Значення</Value>
+    <ValueAxis>Вісь значень</ValueAxis>
     <ValueClose>Значення закриття</ValueClose>
     <ValueDataColumn>Стовпчик даних значень</ValueDataColumn>
     <ValueDataColumnClose>Стовпчик даних значень закриття</ValueDataColumnClose>
@@ -6446,6 +6698,7 @@
     <CheckQuery>Перевірити запит</CheckQuery>
     <CheckWithStimulAI>Перевірити за допомогою Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Натисніть для перегляду</ClickToPreview>
+    <Connecting>Підключення...</Connecting>
     <ConnectionStringExampleWithAI>Приклад рядка з'єднання зі Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Тестування рядка з'єднання</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Опишіть завдання або поставте запитання</DescribeTaskOrAskQuestion>
@@ -6453,12 +6706,18 @@
     <FixWithAI>Виправити за допомогою Stimul AI</FixWithAI>
     <GenerateNewQuery>Згенерувати новий запит</GenerateNewQuery>
     <HidePreview>Сховати перегляд</HidePreview>
+    <Listening>Слухаю...</Listening>
+    <MicrophoneNotAvailable>Мікрофон недоступний.</MicrophoneNotAvailable>
     <OpenInDesigner>Відкрити в дизайнері</OpenInDesigner>
     <OptimizeQuery>Оптимізувати запит</OptimizeQuery>
     <QueryWithStimulAI>Запит за допомогою Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Мовлення не розпізнано.</SpeechNotRecognized>
+    <StopVoiceInput>Зупинити голосове введення</StopVoiceInput>
+    <Transcribing>Розпізнавання мовлення...</Transcribing>
     <Translate>Перекласти за допомогою Stimul AI</Translate>
     <Try>Спробувати зі Stimul AI</Try>
     <TryConvertScriptToBlockly>Спробуйте перетворити попередній скрипт {0} на скрипт {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Голосове введення</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Номер поточного стовпчику (Починається з 1).</Column>
@@ -6632,6 +6891,7 @@
     <BlankForm>Порожня форма</BlankForm>
     <BlankReport>Порожній звіт</BlankReport>
     <BlankScreen>Порожній екран</BlankScreen>
+    <BlankSpreadsheet>Порожня електронна таблиця</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Назад</ButtonBack>
     <ButtonCancel>Відмінити</ButtonCancel>
     <ButtonFinish>&amp;Готово</ButtonFinish>

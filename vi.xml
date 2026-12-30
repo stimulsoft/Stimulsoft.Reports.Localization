@@ -253,6 +253,8 @@
     <Area>Vùng</Area>
     <Axes>Trục</Axes>
     <AxisReverse>Đảo ngược</AxisReverse>
+    <AxisTitle>Tiêu đề trục</AxisTitle>
+    <AxisTitles>Tiêu đề trục</AxisTitles>
     <AxisX>Trục X</AxisX>
     <AxisY>Trục Y</AxisY>
     <Bar>Thanh</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Điều kiện</ChartConditionsCollectionForm>
     <ChartEditorForm>Trình chỉnh sửa biểu đồ</ChartEditorForm>
     <ChartFiltersCollectionForm>Bộ lọc</ChartFiltersCollectionForm>
+    <ChartNoData>Hãy chọn các ô chứa dữ liệu cho biểu đồ.</ChartNoData>
+    <ChartStockOrder>Để tạo biểu đồ chứng khoán, hãy sắp xếp dữ liệu theo thứ tự sau: giá cao nhất, giá thấp nhất, giá đóng cửa. Giá mở cửa có thể đứng trước các giá này. Hãy dùng ngày hoặc tên cổ phiếu làm nhãn.</ChartStockOrder>
+    <ChartTitle>Tiêu đề biểu đồ</ChartTitle>
     <ChartType>Loại biểu đồ</ChartType>
     <CheckBoxAutoRotation>Xoay tự động</CheckBoxAutoRotation>
     <ClusteredBar>Thanh</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Đường cố định</ConstantLine>
     <ConstantLinesEditorForm>Trình biên soạn đường cố định</ConstantLinesEditorForm>
     <DataColumns>Cột dữ liệu</DataColumns>
+    <DataLabels>Nhãn dữ liệu</DataLabels>
+    <Decrease>Giảm</Decrease>
     <Doughnut>Biểu đồ vành khuyên bị cắt</Doughnut>
     <Financial>Tài chính</Financial>
     <Flow>Luồng</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Chéo nhau</GridInterlaced>
     <GridLines>Đường lưới</GridLines>
+    <GridLinesMajorHorizontal>Đường lưới ngang chính</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Đường lưới dọc chính</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Đường lưới ngang phụ</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Đường lưới dọc phụ</GridLinesMinorVertical>
     <Heatmap>Biểu đồ nhiệt</Heatmap>
     <Histogram>Biểu đồ</Histogram>
+    <Increase>Tăng</Increase>
     <LabelAlignment>Căn chỉnh:</LabelAlignment>
     <LabelAlignmentHorizontal>Ngang:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Dọc:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Số lượng phụ:</LabelMinorCount>
     <LabelOpenValueDataColumn>Cột dữ liệu giá trị mở:</LabelOpenValueDataColumn>
     <Labels>Nhãn</Labels>
+    <LabelsAbove>Phía trên</LabelsAbove>
+    <LabelsBelow>Phía dưới</LabelsBelow>
     <LabelsCenter>Giữa</LabelsCenter>
     <LabelSeriesName>Tên dòng:</LabelSeriesName>
     <LabelsInside>Bên trong</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Mạng</Network>
     <NoConditions>Không điều kiện</NoConditions>
     <NoFilters>Không có bộ lọc</NoFilters>
+    <PaletteColorful>Bảng màu đa sắc {0}</PaletteColorful>
+    <PaletteMonochromatic>Bảng màu đơn sắc {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Hình ảnh</Pictorial>
     <PictorialStacked>Hình ảnh xếp chồng lên nhau</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Phác thảo</Outlining>
     <Paragraph>Đoạn văn</Paragraph>
     <PromptOnReplace>Nhắc khi thay thế</PromptOnReplace>
+    <PromptReplaceQuestion>Thay thế kết quả này?</PromptReplaceQuestion>
     <Replace>Thay thế</Replace>
     <ReplaceAll>Thay thế tất cả</ReplaceAll>
     <Replaced>Đã thay thế: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Tạo bản sao</CreateCopy>
     <DefaultWidth>Chiều rộng mặc định</DefaultWidth>
     <DeleteCells>Xóa ô</DeleteCells>
+    <DeleteEntireRowQuestion>Xóa toàn bộ hàng trang tính?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Xóa cột trang tính</DeleteSheetColumns>
     <DeleteSheetRows>Xóa hàng trang tính</DeleteSheetRows>
     <HideAndUnhide>Ẩn &amp; bỏ ẩn</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Ẩn hàng</HideRows>
     <HideSheet>Ẩn trang tính</HideSheet>
     <InsertCells>Chèn ô</InsertCells>
+    <InsertRow>Chèn hàng</InsertRow>
     <InsertSheetColumns>Chèn cột trang tính</InsertSheetColumns>
     <InsertSheetRows>Chèn hàng trang tính</InsertSheetRows>
     <LockCell>Khóa ô</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A đến Z</AToZ>
+    <AddSelectionToFilter>Thêm lựa chọn hiện tại vào bộ lọc</AddSelectionToFilter>
+    <After>Sau</After>
+    <AllDatesInPeriod>Tất cả các ngày trong kỳ</AllDatesInPeriod>
+    <AllLevels>Tất cả các mức</AllLevels>
     <AutoFill>Tự động điền</AutoFill>
     <AutoSum>Tự động tính tổng</AutoSum>
+    <Before>Trước</Before>
+    <BeginsWith>Bắt đầu bằng</BeginsWith>
     <ByColumns>Theo cột</ByColumns>
     <ByRows>Theo hàng</ByRows>
     <CaseSensitive>Phân biệt chữ hoa/thường</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>Đã tìm thấy {0} ô</CellsFound>
     <ClearAll>Xóa tất cả</ClearAll>
     <ClearCommentsAndNotes>Xóa chú thích và ghi chú</ClearCommentsAndNotes>
+    <ClearFilter>Xóa bộ lọc</ClearFilter>
     <ClearFormats>Xóa định dạng</ClearFormats>
     <ClearHyperlinks>Xóa siêu kết nối</ClearHyperlinks>
+    <ColumnDifferences>Khác biệt theo cột</ColumnDifferences>
+    <ConditionalFormats>Định dạng có điều kiện</ConditionalFormats>
     <ConditionalFormattingIcon>Biểu tượng định dạng có điều kiện</ConditionalFormattingIcon>
     <Constants>Hằng số</Constants>
+    <Contains>Có chứa</Contains>
     <ContinueWithCurrentSelection>Tiếp tục với vùng chọn hiện tại</ContinueWithCurrentSelection>
     <CopyLevel>Sao chép mức</CopyLevel>
+    <CurrentArray>Mảng hiện tại</CurrentArray>
+    <CurrentRegion>Vùng hiện tại</CurrentRegion>
+    <CustomAutoFilter>Bộ lọc tự động tùy chỉnh</CustomAutoFilter>
     <CustomSort>Sắp xếp tùy chỉnh</CustomSort>
     <DataValidation>Xác thực dữ liệu</DataValidation>
     <DateUnit>Đơn vị ngày</DateUnit>
     <DeleteLevel>Xóa mức</DeleteLevel>
+    <Dependents>Ô phụ thuộc</Dependents>
+    <DirectOnly>Chỉ trực tiếp</DirectOnly>
+    <DoesNotBeginWith>Không bắt đầu bằng</DoesNotBeginWith>
+    <DoesNotContain>Không chứa</DoesNotContain>
+    <DoesNotEndWith>Không kết thúc bằng</DoesNotEndWith>
+    <DoesNotEqual>Không bằng</DoesNotEqual>
     <Editing>Chỉnh sửa</Editing>
+    <EndsWith>Kết thúc bằng</EndsWith>
+    <Equals>Bằng</Equals>
     <ExpandSelection>Mở rộng vùng chọn</ExpandSelection>
+    <FilterByColor>Lọc theo màu</FilterByColor>
+    <FilterBySelectedCellColor>Lọc theo màu của ô đã chọn</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Lọc theo màu phông chữ của ô đã chọn</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Lọc theo biểu tượng của ô đã chọn</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Lọc theo giá trị của ô đã chọn</FilterBySelectedCellValue>
+    <FilterCannotChange>Thao tác này sẽ thay đổi một phạm vi đã lọc trên trang tính. Để hoàn tất tác vụ này, hãy loại bỏ bộ lọc tự động.</FilterCannotChange>
+    <FilterNoData>Không thể áp dụng thao tác này cho phạm vi đã chọn. Hãy chọn một ô trong phạm vi rồi thử lại.</FilterNoData>
     <FindAll>Tìm tất cả</FindAll>
     <FindAndReplace>Tìm và thay thế</FindAndReplace>
     <FindAndSelect>Tìm &amp; chọn</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Đi tới</GoTo>
     <GoToLabel>Đi tới:</GoToLabel>
     <GoToSpecial>Đi tới đặc biệt</GoToSpecial>
+    <GreaterThanOrEqualTo>Lớn hơn hoặc bằng</GreaterThanOrEqualTo>
     <Growth>Tăng trưởng</Growth>
     <LargestToSmallest>Lớn nhất đến nhỏ nhất</LargestToSmallest>
+    <LastCell>Ô cuối cùng</LastCell>
+    <LessThanOrEqualTo>Nhỏ hơn hoặc bằng</LessThanOrEqualTo>
+    <Logicals>Giá trị logic</Logicals>
     <LookIn>Tìm trong:</LookIn>
     <MatchCase>Khớp chữ hoa/thường</MatchCase>
     <MatchEntireCell>Khớp toàn bộ nội dung ô</MatchEntireCell>
     <MoreFunctions>Hàm khác</MoreFunctions>
+    <MultipleSelections>Không thể thực hiện thao tác này trên nhiều vùng chọn.</MultipleSelections>
     <MyDataHasHeaders>Dữ liệu của tôi có tiêu đề</MyDataHasHeaders>
     <NewestToOldest>Mới nhất đến cũ nhất</NewestToOldest>
     <NoCellFill>Không tô màu ô</NoCellFill>
     <NoCellIcon>Không có biểu tượng ô</NoCellIcon>
+    <NoCellsFound>Không tìm thấy ô nào.</NoCellsFound>
     <NotFound>Chúng tôi không tìm thấy nội dung bạn đang tìm.</NotFound>
     <Notes>Ghi chú</Notes>
+    <Numbers>Số</Numbers>
     <OldestToNewest>Cũ nhất đến mới nhất</OldestToNewest>
     <OnBottom>Ở dưới cùng</OnBottom>
     <OnTop>Ở trên cùng</OnTop>
+    <PasteAreaSize>Không thể dán vào đây vì vùng sao chép và vùng dán không có cùng kích thước. Hãy chỉ chọn một ô trong vùng dán hoặc chọn một vùng có cùng kích thước rồi thử dán lại.</PasteAreaSize>
+    <Precedents>Ô tham chiếu</Precedents>
+    <PutSelectedCellColorOnTop>Đặt màu ô đã chọn lên trên cùng</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Đặt màu phông chữ đã chọn lên trên cùng</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Đặt biểu tượng định dạng đã chọn lên trên cùng</PutSelectedFormattingIconOnTop>
     <Reapply>Áp dụng lại</Reapply>
     <Reference>Tham chiếu:</Reference>
     <ReferenceNotValid>Tham chiếu không hợp lệ.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Thay thế tất cả</ReplaceAll>
     <Replacements>Đã xong. Chúng tôi đã thực hiện {0} lần thay thế.</Replacements>
     <Row>Hàng</Row>
+    <RowDifferences>Khác biệt theo hàng</RowDifferences>
+    <Same>Giống nhau</Same>
     <Search>Tìm kiếm:</Search>
+    <SelectAllSearchResults>(Chọn tất cả kết quả tìm kiếm)</SelectAllSearchResults>
     <SelectObjects>Chọn đối tượng</SelectObjects>
     <SelectionPane>Ngăn lựa chọn</SelectionPane>
     <Series>Chuỗi</Series>
     <SeriesIn>Chuỗi theo</SeriesIn>
     <Sheet>Trang tính</Sheet>
+    <ShowRowsWhere>Hiển thị các hàng thỏa mãn điều kiện</ShowRowsWhere>
     <SmallestToLargest>Nhỏ nhất đến lớn nhất</SmallestToLargest>
     <SortAndFilter>Sắp xếp &amp; lọc</SortAndFilter>
+    <SortByColor>Sắp xếp theo màu</SortByColor>
     <SortLeftToRight>Sắp xếp từ trái sang phải</SortLeftToRight>
     <SortMergedCells>Để thực hiện việc này, tất cả các ô đã hợp nhất cần có cùng kích thước.</SortMergedCells>
     <SortOn>Sắp xếp theo</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Có dữ liệu bên cạnh vùng chọn của bạn. Vì bạn chưa chọn dữ liệu này nên dữ liệu đó sẽ không được sắp xếp.</SortWarningText>
     <StepValue>Giá trị bước:</StepValue>
     <StopValue>Giá trị dừng:</StopValue>
+    <TextFilters>Bộ lọc văn bản</TextFilters>
+    <Top10>10 mục trên cùng</Top10>
+    <Top10AutoFilter>Bộ lọc tự động 10 mục trên cùng</Top10AutoFilter>
+    <VisibleCellsOnly>Chỉ các ô hiển thị</VisibleCellsOnly>
     <Weekday>Ngày trong tuần</Weekday>
     <WhatDoYouWantToDo>Bạn muốn làm gì?</WhatDoYouWantToDo>
+    <WildcardSeries>Dùng * để biểu thị một chuỗi ký tự bất kỳ</WildcardSeries>
+    <WildcardSingle>Dùng ? để biểu thị một ký tự bất kỳ</WildcardSingle>
     <Within>Trong:</Within>
     <Workbook>Sổ làm việc</Workbook>
     <ZToA>Z đến A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Chèn hàm</title>
     <TooFewArguments>Bạn đã nhập quá ít đối số cho hàm này.</TooFewArguments>
     <TooManyArguments>Bạn đã nhập quá nhiều đối số cho hàm này.</TooManyArguments>
+    <WrongFormula>Có vấn đề với công thức này.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Mọi nhóm đều được thu gọn. Biểu thức Đã thu gọn là {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Mục mới</NewItems>
     <NewReportDescription>Điều gì xảy ra với từ điển dữ liệu khi tạo báo cáo mới.</NewReportDescription>
     <NugetPackages>Gói NuGet</NugetPackages>
+    <RecentItems>Các mục gần đây</RecentItems>
+    <RecentItemsDescription>Báo cáo, kết nối, phông chữ, màu, liên kết, tệp và nội dung tìm kiếm được dùng gần đây</RecentItemsDescription>
     <ReportCache>Bộ nhớ đệm báo cáo</ReportCache>
     <ReportCacheDescription>Các trang báo cáo đã kết xuất được lưu trên đĩa.</ReportCacheDescription>
     <RequestChangesDescription>Hỏi nội dung đã thay đổi mỗi lần lưu báo cáo lên đám mây.</RequestChangesDescription>
     <SamplePage>Trang mẫu. Ô Unit Price của dải dữ liệu đang được chọn.</SamplePage>
+    <SavedSignatures>Chữ ký đã lưu</SavedSignatures>
+    <SavedSignaturesDescription>Các chữ ký đã lưu trong trình chỉnh sửa chữ ký</SavedSignaturesDescription>
     <SaveReportEvery>Lưu báo cáo mỗi:</SaveReportEvery>
     <ScaleMode>Chế độ tỷ lệ</ScaleMode>
     <ScriptSecurityDescription>Chế độ an toàn giới hạn những gì tập lệnh trong báo cáo có thể truy cập trên máy tính này.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Bắt đầu và mục mới</StartAndNewItems>
     <StartScreen>Màn hình bắt đầu</StartScreen>
     <Storage>Lưu trữ</Storage>
+    <StorageClearNote>"{0}" có hiệu lực ngay lập tức. "{1}" không hoàn tác thao tác này.</StorageClearNote>
     <StorageNote>"{0}" xóa tệp ngay lập tức. "{1}" không khôi phục chúng.</StorageNote>
     <StorageTotal>được trình thiết kế lưu trên máy tính này</StorageTotal>
     <Theme>Chủ đề</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Độ trong suốt</Transparency>
     <Width>Chiều rộng:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Văn bản thay thế</AltText>
+    <BringForward>Đưa ra trước một lớp</BringForward>
+    <ChangePicture>Thay đổi hình ảnh</ChangePicture>
+    <DistributeHorizontally>Phân bố theo chiều ngang</DistributeHorizontally>
+    <DistributeVertically>Phân bố theo chiều dọc</DistributeVertically>
+    <DontMoveOrSize>Không di chuyển hoặc đổi kích thước theo ô</DontMoveOrSize>
+    <FromClipboard>Từ bộ nhớ tạm</FromClipboard>
+    <FromFile>Từ tệp</FromFile>
+    <InsertPicture>Chèn hình ảnh</InsertPicture>
+    <LockAspectRatio>Khóa tỷ lệ khung hình</LockAspectRatio>
+    <MoveAndSize>Di chuyển và đổi kích thước theo ô</MoveAndSize>
+    <MoveButDontSize>Di chuyển nhưng không đổi kích thước theo ô</MoveButDontSize>
+    <NotValid>Đã xảy ra lỗi khi nhập tệp này.</NotValid>
+    <OriginalSize>Kích thước gốc</OriginalSize>
+    <PicturesHint>Chèn hình ảnh từ máy tính của bạn.</PicturesHint>
+    <PlaceInCell>Đặt trong ô</PlaceInCell>
+    <PlaceOverCells>Đặt trên ô</PlaceOverCells>
+    <ResetPictureAndSize>Đặt lại hình ảnh và kích thước</ResetPictureAndSize>
+    <Rotate>Xoay</Rotate>
+    <RotateLeft>Xoay trái 90°</RotateLeft>
+    <RotateRight>Xoay phải 90°</RotateRight>
+    <SaveAsPicture>Lưu dưới dạng hình ảnh</SaveAsPicture>
+    <ScaleHeight>Tỷ lệ chiều cao</ScaleHeight>
+    <ScaleWidth>Tỷ lệ chiều rộng</ScaleWidth>
+    <SendBackward>Đưa ra sau một lớp</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Tất cả các trường đang được sử dụng</AllFieldsInUse>
     <ColumnGrandTotals>Tổng cuối cột</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Nhấn Ctrl+Tab để rời khỏi văn bản.</TabHint>
     <title>Trình soạn thảo văn bản</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Tăng dần (A đến Z)</AscendingAZ>
+    <Caption>Chú thích</Caption>
+    <DescendingZA>Giảm dần (Z đến A)</DescendingZA>
+    <DisplayHeader>Hiển thị tiêu đề</DisplayHeader>
+    <FormulaName>Tên dùng trong công thức:</FormulaName>
+    <HideNoData>Ẩn các mục không có dữ liệu</HideNoData>
+    <IndicateNoData>Đánh dấu trực quan các mục không có dữ liệu</IndicateNoData>
+    <InsertSlicer>Chèn slicer</InsertSlicer>
+    <InsertSlicers>Chèn slicer</InsertSlicers>
+    <InsertSlicersHint>Hãy chọn các cột dùng để lọc bảng.</InsertSlicersHint>
+    <ItemSorting>Sắp xếp và lọc mục</ItemSorting>
+    <MultiSelect>Chọn nhiều mục</MultiSelect>
+    <NameExists>Tên điều khiển bộ lọc đã được sử dụng. Hãy nhập một tên duy nhất.</NameExists>
+    <NameNotValid>Tên điều khiển bộ lọc không hợp lệ.</NameNotValid>
+    <NoDataLast>Hiển thị các mục không có dữ liệu ở cuối</NoDataLast>
+    <OutOfDate>Đã lỗi thời</OutOfDate>
+    <RemoveSlicer>Loại bỏ "{0}"</RemoveSlicer>
+    <Slicer>Slicer</Slicer>
+    <SlicerCaption>Chú thích slicer</SlicerCaption>
+    <SlicerSettings>Cài đặt slicer</SlicerSettings>
+    <SlicerStyles>Kiểu slicer</SlicerStyles>
+    <SourceName>Tên nguồn:</SourceName>
+    <StyleDark>Kiểu slicer tối {0}</StyleDark>
+    <StyleLight>Kiểu slicer sáng {0}</StyleLight>
+    <StyleOther>Kiểu slicer khác {0}</StyleOther>
+    <UseCustomLists>Dùng danh sách tùy chỉnh khi sắp xếp</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Thêm kiểu</Add>
     <AddCollectionName>Thêm tên bộ sưu tập</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Trang</SummaryRunningByPage>
     <SummaryRunningByReport>Báo cáo</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Ô tổng đầu tiên</FirstTotalCell>
+    <WholeTable>Toàn bộ bảng</WholeTable>
+    <FirstRowStripe>Dải hàng thứ nhất</FirstRowStripe>
+    <SetAsDefault>Đặt làm mặc định</SetAsDefault>
+    <ModifyTableStyle>Sửa đổi kiểu bảng</ModifyTableStyle>
+    <TableElement>Thành phần bảng</TableElement>
+    <SetAsDefaultStyle>Đặt làm kiểu bảng mặc định cho tài liệu này</SetAsDefaultStyle>
+    <TableStyleNumber>Kiểu bảng {0}</TableStyleNumber>
+    <FirstHeaderCell>Ô tiêu đề đầu tiên</FirstHeaderCell>
+    <LastTotalCell>Ô tổng cuối cùng</LastTotalCell>
+    <SecondColumnStripe>Dải cột thứ hai</SecondColumnStripe>
+    <StripeSize>Kích thước dải</StripeSize>
+    <FirstColumnStripe>Dải cột thứ nhất</FirstColumnStripe>
+    <ElementFormatting>Định dạng thành phần</ElementFormatting>
+    <LastHeaderCell>Ô tiêu đề cuối cùng</LastHeaderCell>
+    <SecondRowStripe>Dải hàng thứ hai</SecondRowStripe>
+    <NewTableStyle>Kiểu bảng mới</NewTableStyle>
+    <WrongReference>Có vấn đề với công thức này. Công thức tham chiếu đến một bảng hoặc cột không tồn tại.</WrongReference>
+    <WhereIsData>Dữ liệu cho bảng của bạn nằm ở đâu?</WhereIsData>
+    <Variance>Phương sai</Variance>
+    <TotalRow>Hàng tổng</TotalRow>
+    <TableRowsBelow>Hàng bảng ở dưới</TableRowsBelow>
+    <TableRowsAbove>Hàng bảng ở trên</TableRowsAbove>
+    <TableRows>Hàng bảng</TableRows>
+    <TableRow>Hàng bảng</TableRow>
+    <TableName>Tên bảng</TableName>
+    <TableHint>Tạo bảng để sắp xếp và phân tích dữ liệu liên quan. Bảng giúp bạn dễ dàng sắp xếp, lọc và định dạng dữ liệu trong trang tính.</TableHint>
+    <TableDesign>Thiết kế bảng</TableDesign>
+    <TableColumnsRight>Cột bảng ở bên phải</TableColumnsRight>
+    <TableColumnsLeft>Cột bảng ở bên trái</TableColumnsLeft>
+    <TableColumns>Cột bảng</TableColumns>
+    <TableColumnData>Dữ liệu cột bảng</TableColumnData>
+    <StyleOptions>Tùy chọn kiểu bảng</StyleOptions>
+    <StandardDeviation>Độ lệch chuẩn</StandardDeviation>
+    <SelectNewRange>Chọn phạm vi dữ liệu mới cho bảng của bạn</SelectNewRange>
+    <ResizeTable>Đổi kích thước bảng</ResizeTable>
+    <ResizeHint>Tiêu đề phải nằm trên cùng một hàng và phạm vi bảng mới phải chồng lấp với phạm vi bảng ban đầu.</ResizeHint>
+    <RemoveDuplicates>Loại bỏ giá trị trùng lặp</RemoveDuplicates>
+    <NoRoom>Không có đủ chỗ trên trang tính cho bảng này.</NoRoom>
+    <NoDuplicates>Không tìm thấy giá trị trùng lặp.</NoDuplicates>
+    <NameNotValid>Tên bảng này không hợp lệ. Tên phải bắt đầu bằng một chữ cái hoặc dấu gạch dưới, không chứa dấu cách, không giống tham chiếu ô và không trùng với tên của bảng khác.</NameNotValid>
+    <MyTableHasHeaders>Bảng của tôi có tiêu đề</MyTableHasHeaders>
+    <LastColumn>Cột cuối cùng</LastColumn>
+    <InsertTableRowsBelow>Chèn hàng bảng xuống dưới</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Chèn hàng bảng lên trên</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Chèn cột bảng sang phải</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Chèn cột bảng sang trái</InsertTableColumnsLeft>
+    <HeaderRow>Hàng tiêu đề</HeaderRow>
+    <FormatAsTableHint>Chuyển đổi một phạm vi ô thành bảng có kiểu riêng.</FormatAsTableHint>
+    <FormatAsTable>Định dạng dưới dạng bảng</FormatAsTable>
+    <FirstColumn>Cột đầu tiên</FirstColumn>
+    <FilterButton>Nút lọc</FilterButton>
+    <EntireTableColumn>Toàn bộ cột bảng</EntireTableColumn>
+    <EntireSheetRow>Toàn bộ hàng trang tính</EntireSheetRow>
+    <DuplicatesRemoved>Đã tìm thấy và loại bỏ {0} giá trị trùng lặp; còn lại {1} giá trị duy nhất. Lưu ý rằng số đếm có thể bao gồm ô trống, dấu cách, v.v.</DuplicatesRemoved>
+    <DuplicatesHint>Để xóa các giá trị trùng lặp, hãy chọn một hoặc nhiều cột có chứa giá trị trùng lặp.</DuplicatesHint>
+    <DeleteTableRows>Xóa hàng bảng</DeleteTableRows>
+    <DeleteTableColumns>Xóa cột bảng</DeleteTableColumns>
+    <CreateTable>Tạo bảng</CreateTable>
+    <ConvertToRange>Chuyển đổi thành phạm vi</ConvertToRange>
+    <ConvertQuestion>Bạn có muốn chuyển đổi bảng thành phạm vi thông thường không?</ConvertQuestion>
+    <CannotResize>Không thể dùng phạm vi này vì phạm vi không khớp với bảng hiện có. Tiêu đề của bảng phải nằm trên cùng một hàng, bảng phải có ít nhất một hàng dữ liệu và phạm vi mới phải chồng lấp với bảng hiện có.</CannotResize>
+    <CannotOverlap>Một bảng không thể chồng lấp với bảng khác.</CannotOverlap>
+    <CannotMoveCells>Không thể thực hiện thao tác này vì sẽ làm di chuyển các ô trong một bảng trên trang tính.</CannotMoveCells>
+    <BandedRows>Hàng có dải băng</BandedRows>
+    <BandedColumns>Cột có dải băng</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Thuật sĩ biểu đồ</ChartWizardForm>
     <CodeEditorForm>Trình soạn thảo mã</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Thanh công cụ</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Thay đổi bản đồ</ChangeMap>
+    <ColorEachRegion>Tô màu riêng từng khu vực</ColorEachRegion>
+    <GroupLegendHint>Tổng theo nhóm</GroupLegendHint>
+    <GroupLegendShadesHint>Tổng theo nhóm. Trong một nhóm, sắc độ đậm hơn nghĩa là giá trị cao hơn.</GroupLegendShadesHint>
+    <GroupsCount>{0} nhóm</GroupsCount>
+    <IndividualMapsOnly>Chỉ dành cho bản đồ loại "Cá nhân"</IndividualMapsOnly>
+    <KeyValuesMatchHint>Giá trị khóa phải khớp chính xác với khóa của bản đồ, ví dụ {0}.</KeyValuesMatchHint>
     <LinkDataForm>Liên kết dữ liệu</LinkDataForm>
     <MapEditorForm>Trình chỉnh sửa bản đồ</MapEditorForm>
+    <MapTypeGroupDescription>Các khu vực trong cùng một nhóm có chung một màu và một tổng.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Các khu vực được tô đậm dần từ giá trị thấp nhất đến giá trị cao nhất.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Các khu vực được chia thành nhóm, sau đó được tô đậm nhạt theo giá trị trong từng nhóm.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Mỗi khu vực là một đối tượng riêng biệt có giá trị riêng.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Mỗi hàng dữ liệu trở thành một điểm trên bản đồ. Tọa độ được tính bằng độ thập phân, ví dụ 55.676 và 12.568.</OnlineCoordinatesHint>
+    <PointsCount>{0} điểm</PointsCount>
+    <RegionNames>Tên khu vực</RegionNames>
+    <RegionsCount>{0} khu vực</RegionsCount>
+    <ShowValues>Hiển thị giá trị</ShowValues>
+    <WithValuesCount>{0} có giá trị</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Bảng chữ cái</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>Trình lên lịch không thể chạy chính nó!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Gói đăng ký của bạn đang dùng nhiều chỗ nhà phát triển hơn số chỗ được bao gồm. Hãy nâng cấp gói trước {0} để tiếp tục làm việc không gián đoạn.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Gói đăng ký của bạn đang dùng nhiều chỗ nhà phát triển hơn số chỗ được bao gồm. Hãy nâng cấp gói để tiếp tục. Đóng cửa sổ này cũng sẽ đóng ứng dụng.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Máy chủ hiện không khả dụng. Hãy kiểm tra kết nối và thử lại sau.</ServerIsNotAvailableNow>
     <SessionTimeOut>Hết thời gian chờ phiên</SessionTimeOut>
     <SnapshotAlreadyProcessed>Bản chụp báo cáo đã được xử lý!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Mục được chỉ định không "{0}"!</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Chuyển đổi sang kiểu cột</CastToColumnType>
     <Categories>Các thể loại</Categories>
     <Category>Danh mục</Category>
+    <CategoryAxis>Trục danh mục</CategoryAxis>
     <CategoryConnections>Các kết nối</CategoryConnections>
     <CellAlignment>Căn chỉnh ô</CellAlignment>
     <CellBackColor>Màu nền ô</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Chiều rộng ô</CellWidth>
     <Center>Giữa</Center>
     <CenterPoint>Điểm trung tâm</CenterPoint>
+    <ChartArea>Vùng biểu đồ</ChartArea>
     <ChartAreaBorderColor>Màu viền</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Độ dày đường viền của khu vực biểu đồ</ChartAreaBorderThickness>
     <ChartAreaBrush>Khung cọ</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Màu sắc</Colors>
     <ColorScaleCondition>Điều kiện tỉ lệ màu sắc</ColorScaleCondition>
     <ColorScaleType>Kiểu tỉ lệ màu sắc</ColorScaleType>
+    <ColorScheme>Bảng phối màu</ColorScheme>
     <Column>Cột</Column>
     <ColumnCount>Số lượng cột</ColumnCount>
     <ColumnDirection>Hướng cột</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Các cột dữ liệu</DataColumns>
     <DataField>Trường dữ liệu</DataField>
     <DataForeground>Dữ liệu tiền cảnh</DataForeground>
+    <DataRange>Phạm vi dữ liệu</DataRange>
     <DataRelation>Quan hệ dữ liệu</DataRelation>
     <DataRows>Hàng dữ liệu</DataRows>
     <DataSource>Nguồn dữ liệu</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Hướng</Direction>
     <Disabled>Vô hiệu hóa</Disabled>
     <DisplayNameType>Loại tên hiển thị</DisplayNameType>
+    <DisplayUnit>Đơn vị hiển thị</DisplayUnit>
     <DisplayValue>Giá trị hiển thị</DisplayValue>
     <Distance>Khoảng cách</Distance>
     <DistanceBetweenTabs>Khoảng cách giữa các tab</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Làm trống viền cọ</EmptyBorderBrush>
     <EmptyBorderWidth>Làm trống chiều rộng viền</EmptyBorderWidth>
     <EmptyBrush>Làm trống cọ</EmptyBrush>
+    <EmptyCells>Ô trống</EmptyCells>
     <EmptyValue>Làm trống giá trị</EmptyValue>
     <Enabled>Đã bật</Enabled>
     <EnableLog>Nhật ký được bật</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Bảng tính Excel</ExcelSheet>
     <ExcelValue>Giá trị Excel</ExcelValue>
     <Expand>Mở rộng</Expand>
+    <Explosion>Độ tách lát</Explosion>
     <Exponential>Hàm mũ</Exponential>
     <ExportAsImage>Xuất như hình ảnh</ExportAsImage>
     <ExportSettings>Cài đặt xuất</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Chức năng</Function>
     <Functions>Các chức năng</Functions>
     <GapAfterLastColumn>Khoảng trống sau cột cuối cùng</GapAfterLastColumn>
+    <GapWidth>Chiều rộng khoảng trống</GapWidth>
     <GisSettings>Cài đặt Gis</GisSettings>
     <GlobalizationStrings>Chuỗi ký tự toàn cầu hóa</GlobalizationStrings>
     <GlobalizedName>Tên toàn cầu hoá</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Màu lưới</GridColor>
     <GridColumns>Cột lưới</GridColumns>
     <GridLineColor>Màu đường lưới</GridLineColor>
+    <GridLines>Đường lưới</GridLines>
     <GridLinesHor>Đường lưới ngang</GridLinesHor>
     <GridLinesHorColor>Màu đường lưới ngang</GridLinesHorColor>
     <GridLinesHorRight>Đường lưới ngang phải</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>Cao</High>
     <HighlightCondition>Điều kiện nổi bật</HighlightCondition>
     <HighValues>Giá trị cao</HighValues>
+    <HoleSize>Kích thước lỗ</HoleSize>
     <HorAlignment>Căn chỉnh ngang</HorAlignment>
     <HorSpacing>Khoảng cách ngang</HorSpacing>
     <HotBackColor>Màu nền ấm</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert>Đan xen dọc</InterlacingVert>
     <InterlacingVertBrush>Cọ đan xen dọc</InterlacingVertBrush>
     <Interpolation>Nội suy</Interpolation>
+    <InvertIfNegative>Đảo ngược nếu âm</InvertIfNegative>
     <IsReversed>Đảo ngược</IsReversed>
     <Italic>Nghiêng</Italic>
     <Item>Mục</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Chìa khóa</KeyMeters>
     <Keys>Các khóa</Keys>
     <Label>Nhãn</Label>
+    <LabelBackColor>Màu nền nhãn</LabelBackColor>
+    <LabelBorderColor>Màu viền nhãn</LabelBorderColor>
     <LabelColor>Màu nhãn</LabelColor>
+    <LabelFont>Phông chữ nhãn</LabelFont>
     <LabelForeground>Nhãn tiền cảnh</LabelForeground>
+    <LabelFormat>Định dạng nhãn</LabelFormat>
+    <LabelInterval>Khoảng cách giữa các nhãn</LabelInterval>
+    <LabelPosition>Vị trí nhãn</LabelPosition>
     <LabelRotationMode>Chế độ xoay nhãn</LabelRotationMode>
     <Labels>Nhãn</Labels>
     <LabelsColor>Màu nhãn</LabelsColor>
+    <LabelSeparator>Dấu phân cách nhãn</LabelSeparator>
     <LabelShadowForeground>Bóng nhãn tiền cảnh</LabelShadowForeground>
     <LabelsOffset>Khoảng cách nhãn</LabelsOffset>
     <Language>Ngôn ngữ</Language>
@@ -5356,6 +5591,7 @@
     <Low>Thấp</Low>
     <LowValues>Giá trị thấp</LowValues>
     <MajorInterval>Khoảng cách chính</MajorInterval>
+    <MajorUnit>Đơn vị chính</MajorUnit>
     <MapAfrica>Châu Phi</MapAfrica>
     <MapAsia>Châu Á</MapAsia>
     <MapCustom>Tùy chỉnh</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>Căn chỉnh đánh dấu</MarkerAlignment>
     <MarkerAngle>Góc đánh dấu</MarkerAngle>
     <MarkerBorder>Viền đánh dấu</MarkerBorder>
+    <MarkerBorderColor>Màu viền đánh dấu</MarkerBorderColor>
     <MarkerBrush>Cọ đánh dấu</MarkerBrush>
     <MarkerColor>Màu đánh dấu</MarkerColor>
     <MarkerSize>Kích cỡ đánh dấu</MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>Khoảng thời gian phụ</MinorInterval>
     <MinorLength>Chiều dài phụ</MinorLength>
     <MinorStyle>Phong cách phụ</MinorStyle>
+    <MinorTicks>Vạch chia phụ</MinorTicks>
+    <MinorUnit>Đơn vị phụ</MinorUnit>
     <MinorVisible>Có thể nhìn thấy đường</MinorVisible>
     <MinRowsInColumn>Hàng nhỏ nhất trong cột</MinRowsInColumn>
     <MinSize>Kích cỡ nhỏ nhất</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Đường bao</Outline>
     <OutlineColor>Màu đường bao</OutlineColor>
     <OutlineSize>Kích cỡ đường bao</OutlineSize>
+    <Overlap>Chồng lấp</Overlap>
     <OverlappedColor>Chồng màu</OverlappedColor>
+    <Overlay>Phủ lên biểu đồ</Overlay>
     <Padding>Lề trong</Padding>
     <PageHeight>Chiều cao trang</PageHeight>
     <PageNumbers>Số trang</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Dữ liệu đường dẫn </PathData>
     <PathSchema>Lược đồ đường dẫn</PathSchema>
     <Pattern>Mẫu</Pattern>
+    <PatternColor>Màu mẫu hình</PatternColor>
     <PDFPreview>Xem trước PDF</PDFPreview>
     <PixelSnapping>Bám theo điểm ảnh</PixelSnapping>
     <Placeholder>Trình giữ chỗ</Placeholder>
     <Placement>Vị trí</Placement>
     <PlaceOnToolbox>Đặt trên hộp công cụ</PlaceOnToolbox>
     <Platform>Nền tảng</Platform>
+    <PlotArea>Vùng vẽ</PlotArea>
+    <PlotVisibleOnly>Chỉ vẽ các ô hiển thị</PlotVisibleOnly>
+    <Point>Điểm dữ liệu</Point>
     <PointAtCenter>Điểm tại trung tâm</PointAtCenter>
     <Position>Vị trí</Position>
     <Positive>Dương</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Thời gian chờ tập lệnh</ScriptTimeout>
     <ScrollTime>Thời gian cuộn</ScrollTime>
     <Second>Thứ hai</Second>
+    <SecondaryAxis>Trục phụ</SecondaryAxis>
     <Seconds>Giây</Seconds>
     <SegmentCount>Số lượng phân đoạn</SegmentCount>
     <SegmentIndex>Chỉ số phân đoạn</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Hiển thị đằng sau</ShowBehind>
     <ShowBlanks>Hiển thị Trống</ShowBlanks>
     <ShowBubble>Hiển thị bong bóng</ShowBubble>
+    <ShowCategory>Hiển thị danh mục</ShowCategory>
     <ShowDialog>Hiển thị hộp thoại</ShowDialog>
     <ShowEdgeValues>Hiển thị giá trị cạnh</ShowEdgeValues>
     <ShowHyperlink>Hiển thị siêu liên kết</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Hiển thị thanh cuộn</ShowScrollBar>
     <ShowSelectAll>Hiển thị Chọn tất cả</ShowSelectAll>
     <ShowSeriesLabels>Hiển thị dòng nhãn</ShowSeriesLabels>
+    <ShowSeriesName>Hiển thị tên chuỗi</ShowSeriesName>
     <ShowShadow>Hiển thị bóng</ShowShadow>
     <ShowTotal>Hiển thị tổng</ShowTotal>
     <ShowTotalSummary>Hiển thị Tổng số Tóm tắt</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Màu trong suốt</TransparentColor>
     <TrendLine>Đường xu thế</TrendLine>
     <TrendLineColor>Màu sắc</TrendLineColor>
+    <TrendLineName>Tên đường xu hướng</TrendLineName>
     <TrendLines>Đường xu hướng</TrendLines>
     <TrendLineShowShadow>Hiển thị bóng</TrendLineShowShadow>
+    <TrendLineStyle>Kiểu đường xu hướng</TrendLineStyle>
+    <TrendLineWidth>Chiều rộng đường xu hướng</TrendLineWidth>
     <TrimExcessData>Cắt dữ liệu dư thừa</TrimExcessData>
     <Trimming>Cắt</Trimming>
     <Type>Kiểu</Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Sử dụng các giá trị từ phạm vi xác định</UseValuesFromTheSpecifiedRange>
     <Validation>Xác thực</Validation>
     <Value>Giá trị</Value>
+    <ValueAxis>Trục giá trị</ValueAxis>
     <ValueClose>Giá trị đóng</ValueClose>
     <ValueDataColumn>Cột giá trị dữ liệu</ValueDataColumn>
     <ValueDataColumnClose>Cột giá trị dữ liệu đóng</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Kiểm tra truy vấn</CheckQuery>
     <CheckWithStimulAI>Kiểm tra với Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Nhấp để Xem trước</ClickToPreview>
+    <Connecting>Đang kết nối...</Connecting>
     <ConnectionStringExampleWithAI>Mẫu chuỗi kết nối với Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Kiểm tra chuỗi kết nối</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Mô tả một tác vụ hoặc đặt câu hỏi</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Sửa với Stimul AI</FixWithAI>
     <GenerateNewQuery>Tạo truy vấn mới</GenerateNewQuery>
     <HidePreview>Ẩn Xem trước</HidePreview>
+    <Listening>Đang nghe...</Listening>
+    <MicrophoneNotAvailable>Micrô không khả dụng.</MicrophoneNotAvailable>
     <OpenInDesigner>Mở trong trình thiết kế</OpenInDesigner>
     <OptimizeQuery>Tối ưu hóa truy vấn</OptimizeQuery>
     <QueryWithStimulAI>Truy vấn với Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Không nhận dạng được giọng nói.</SpeechNotRecognized>
+    <StopVoiceInput>Dừng nhập bằng giọng nói</StopVoiceInput>
+    <Transcribing>Đang chuyển thành văn bản...</Transcribing>
     <Translate>Dịch bằng Stimul AI</Translate>
     <Try>Thử với Stimul AI</Try>
     <TryConvertScriptToBlockly>Thử chuyển đổi script {0} trước đó thành script {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Nhập bằng giọng nói</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Trả về số cột hiện tại (bắt đầu từ 1).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Mẫu trống</BlankForm>
     <BlankReport>Báo cáo trống</BlankReport>
     <BlankScreen>Màn hình trống</BlankScreen>
+    <BlankSpreadsheet>Bảng tính trống</BlankSpreadsheet>
     <ButtonBack>Quay lại</ButtonBack>
     <ButtonCancel>Hủy</ButtonCancel>
     <ButtonFinish>Hoàn thành</ButtonFinish>

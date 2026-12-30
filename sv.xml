@@ -253,6 +253,8 @@
     <Area>Area</Area>
     <Axes>Axel</Axes>
     <AxisReverse>Omvänd axel</AxisReverse>
+    <AxisTitle>Axelrubrik</AxisTitle>
+    <AxisTitles>Axelrubriker</AxisTitles>
     <AxisX>X-axel</AxisX>
     <AxisY>Y-axel</AxisY>
     <Bar>Liggande stapel</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Villkor</ChartConditionsCollectionForm>
     <ChartEditorForm>Diagramredigering</ChartEditorForm>
     <ChartFiltersCollectionForm>Filter</ChartFiltersCollectionForm>
+    <ChartNoData>Markera cellerna med data för diagrammet.</ChartNoData>
+    <ChartStockOrder>Om du vill skapa ett börsdiagram ordnar du data i den här ordningen: högsta kurs, lägsta kurs, slutkurs. Öppningskursen kan stå före dem. Använd datum eller aktienamn som etiketter.</ChartStockOrder>
+    <ChartTitle>Diagramrubrik</ChartTitle>
     <ChartType>Graftyp</ChartType>
     <CheckBoxAutoRotation>Autorotation</CheckBoxAutoRotation>
     <ClusteredBar>Klustrad liggande stapel</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Konstant linje</ConstantLine>
     <ConstantLinesEditorForm>Konstant linjeeditor</ConstantLinesEditorForm>
     <DataColumns>Datakolumn</DataColumns>
+    <DataLabels>Dataetiketter</DataLabels>
+    <Decrease>Minskning</Decrease>
     <Doughnut>Ring</Doughnut>
     <Financial>Finansiell</Financial>
     <Flow>Flöde</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Sammanflätad</GridInterlaced>
     <GridLines>Stödlinjer</GridLines>
+    <GridLinesMajorHorizontal>Större horisontella</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Större vertikala</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Mindre horisontella</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Mindre vertikala</GridLinesMinorVertical>
     <Heatmap>Värmekarta</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Ökning</Increase>
     <LabelAlignment>Justering:</LabelAlignment>
     <LabelAlignmentHorizontal>Horisontell:</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertikal:</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Litet steg:</LabelMinorCount>
     <LabelOpenValueDataColumn>Öppet värde Datakolumn:</LabelOpenValueDataColumn>
     <Labels>Etikett</Labels>
+    <LabelsAbove>Ovanför</LabelsAbove>
+    <LabelsBelow>Under</LabelsBelow>
     <LabelsCenter>Mitten</LabelsCenter>
     <LabelSeriesName>Seriens namn:</LabelSeriesName>
     <LabelsInside>Insida</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Nätverk</Network>
     <NoConditions>Inga villkor</NoConditions>
     <NoFilters>Inga filter</NoFilters>
+    <PaletteColorful>Färgrik palett {0}</PaletteColorful>
+    <PaletteMonochromatic>Monokrom palett {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Bildmässig</Pictorial>
     <PictorialStacked>Bildmässig staplad</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>&amp;förhandsgranska</Outlining>
     <Paragraph>Stycke</Paragraph>
     <PromptOnReplace>Fråga vid ersätt</PromptOnReplace>
+    <PromptReplaceQuestion>Ersätta den här förekomsten?</PromptReplaceQuestion>
     <Replace>&amp;Ersätt</Replace>
     <ReplaceAll>Ersätt &amp;alla</ReplaceAll>
     <Replaced>Ersatt: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Skapa en kopia</CreateCopy>
     <DefaultWidth>Standardbredd</DefaultWidth>
     <DeleteCells>Ta bort celler</DeleteCells>
+    <DeleteEntireRowQuestion>Vill du ta bort hela bladraden?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Ta bort bladkolumner</DeleteSheetColumns>
     <DeleteSheetRows>Ta bort bladrader</DeleteSheetRows>
     <HideAndUnhide>Dölj och ta fram</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Dölj rader</HideRows>
     <HideSheet>Dölj blad</HideSheet>
     <InsertCells>Infoga celler</InsertCells>
+    <InsertRow>Infoga rad</InsertRow>
     <InsertSheetColumns>Infoga bladkolumner</InsertSheetColumns>
     <InsertSheetRows>Infoga bladrader</InsertSheetRows>
     <LockCell>Lås cell</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A till Ö</AToZ>
+    <AddSelectionToFilter>Lägg till aktuell markering i filtret</AddSelectionToFilter>
+    <After>Efter</After>
+    <AllDatesInPeriod>Alla datum i perioden</AllDatesInPeriod>
+    <AllLevels>Alla nivåer</AllLevels>
     <AutoFill>Autofyll</AutoFill>
     <AutoSum>Autosumma</AutoSum>
+    <Before>Före</Before>
+    <BeginsWith>Börjar med</BeginsWith>
     <ByColumns>Efter kolumner</ByColumns>
     <ByRows>Efter rader</ByRows>
     <CaseSensitive>Skiftlägeskänslig</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} cell(er) hittades</CellsFound>
     <ClearAll>Radera allt</ClearAll>
     <ClearCommentsAndNotes>Radera kommentarer och anteckningar</ClearCommentsAndNotes>
+    <ClearFilter>Rensa filter</ClearFilter>
     <ClearFormats>Radera format</ClearFormats>
     <ClearHyperlinks>Radera hyperlänkar</ClearHyperlinks>
+    <ColumnDifferences>Kolumnskillnader</ColumnDifferences>
+    <ConditionalFormats>Villkorsstyrda format</ConditionalFormats>
     <ConditionalFormattingIcon>Ikon för villkorsstyrd formatering</ConditionalFormattingIcon>
     <Constants>Konstanter</Constants>
+    <Contains>Innehåller</Contains>
     <ContinueWithCurrentSelection>Fortsätt med den aktuella markeringen</ContinueWithCurrentSelection>
     <CopyLevel>Kopiera nivå</CopyLevel>
+    <CurrentArray>Aktuell matris</CurrentArray>
+    <CurrentRegion>Aktuellt område</CurrentRegion>
+    <CustomAutoFilter>Anpassat autofilter</CustomAutoFilter>
     <CustomSort>Anpassad sortering</CustomSort>
     <DataValidation>Dataverifiering</DataValidation>
     <DateUnit>Datumenhet</DateUnit>
     <DeleteLevel>Ta bort nivå</DeleteLevel>
+    <Dependents>Underordnade</Dependents>
+    <DirectOnly>Endast direkta</DirectOnly>
+    <DoesNotBeginWith>Börjar inte med</DoesNotBeginWith>
+    <DoesNotContain>Innehåller inte</DoesNotContain>
+    <DoesNotEndWith>Slutar inte med</DoesNotEndWith>
+    <DoesNotEqual>Är inte lika med</DoesNotEqual>
     <Editing>Redigering</Editing>
+    <EndsWith>Slutar med</EndsWith>
+    <Equals>Är lika med</Equals>
     <ExpandSelection>Utöka markeringen</ExpandSelection>
+    <FilterByColor>Filtrera efter färg</FilterByColor>
+    <FilterBySelectedCellColor>Filtrera efter den markerade cellens färg</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrera efter den markerade cellens teckenfärg</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrera efter den markerade cellens ikon</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrera efter den markerade cellens värde</FilterBySelectedCellValue>
+    <FilterCannotChange>Detta ändrar ett filtrerat område i kalkylbladet. Ta bort autofilter för att slutföra åtgärden.</FilterCannotChange>
+    <FilterNoData>Detta kan inte tillämpas på det markerade området. Markera en enskild cell i ett område och försök igen.</FilterNoData>
     <FindAll>Sök alla</FindAll>
     <FindAndReplace>Sök och ersätt</FindAndReplace>
     <FindAndSelect>Sök och markera</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Gå till</GoTo>
     <GoToLabel>Gå till:</GoToLabel>
     <GoToSpecial>Gå till special</GoToSpecial>
+    <GreaterThanOrEqualTo>Större än eller lika med</GreaterThanOrEqualTo>
     <Growth>Tillväxt</Growth>
     <LargestToSmallest>Största till minsta</LargestToSmallest>
+    <LastCell>Sista cellen</LastCell>
+    <LessThanOrEqualTo>Mindre än eller lika med</LessThanOrEqualTo>
+    <Logicals>Logiska värden</Logicals>
     <LookIn>Leta i:</LookIn>
     <MatchCase>Matcha gemener/VERSALER</MatchCase>
     <MatchEntireCell>Matcha hela cellinnehållet</MatchEntireCell>
     <MoreFunctions>Fler funktioner</MoreFunctions>
+    <MultipleSelections>Den här åtgärden fungerar inte med flera markeringar.</MultipleSelections>
     <MyDataHasHeaders>Data har rubriker</MyDataHasHeaders>
     <NewestToOldest>Nyast till äldst</NewestToOldest>
     <NoCellFill>Ingen cellfyllning</NoCellFill>
     <NoCellIcon>Ingen cellikon</NoCellIcon>
+    <NoCellsFound>Inga celler hittades.</NoCellsFound>
     <NotFound>Det gick inte att hitta det du letade efter.</NotFound>
     <Notes>Anteckningar</Notes>
+    <Numbers>Tal</Numbers>
     <OldestToNewest>Äldst till nyast</OldestToNewest>
     <OnBottom>Nederst</OnBottom>
     <OnTop>Överst</OnTop>
+    <PasteAreaSize>Du kan inte klistra in det här eftersom kopieringsområdet och inklistringsområdet inte är lika stora. Markera bara en cell i inklistringsområdet eller ett område med samma storlek och försök klistra in igen.</PasteAreaSize>
+    <Precedents>Överordnade</Precedents>
+    <PutSelectedCellColorOnTop>Placera markerad cellfärg överst</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Placera markerad teckenfärg överst</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Placera markerad formateringsikon överst</PutSelectedFormattingIconOnTop>
     <Reapply>Använd igen</Reapply>
     <Reference>Referens:</Reference>
     <ReferenceNotValid>Referensen är inte giltig.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Ersätt alla</ReplaceAll>
     <Replacements>Klart. {0} ersättningar har gjorts.</Replacements>
     <Row>Rad</Row>
+    <RowDifferences>Radskillnader</RowDifferences>
+    <Same>Samma</Same>
     <Search>Sök:</Search>
+    <SelectAllSearchResults>(Markera alla sökresultat)</SelectAllSearchResults>
     <SelectObjects>Markera objekt</SelectObjects>
     <SelectionPane>Markeringsfönster</SelectionPane>
     <Series>Serie</Series>
     <SeriesIn>Serie i</SeriesIn>
     <Sheet>Blad</Sheet>
+    <ShowRowsWhere>Visa rader där</ShowRowsWhere>
     <SmallestToLargest>Minsta till största</SmallestToLargest>
     <SortAndFilter>Sortera och filtrera</SortAndFilter>
+    <SortByColor>Sortera efter färg</SortByColor>
     <SortLeftToRight>Sortera från vänster till höger</SortLeftToRight>
     <SortMergedCells>För att göra detta måste alla sammanfogade celler ha samma storlek.</SortMergedCells>
     <SortOn>Sortera på</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Det finns data bredvid markeringen. Eftersom du inte har markerat dessa data kommer de inte att sorteras.</SortWarningText>
     <StepValue>Stegvärde:</StepValue>
     <StopValue>Stoppvärde:</StopValue>
+    <TextFilters>Textfilter</TextFilters>
+    <Top10>Topp 10</Top10>
+    <Top10AutoFilter>Autofilter för topp 10</Top10AutoFilter>
+    <VisibleCellsOnly>Endast synliga celler</VisibleCellsOnly>
     <Weekday>Veckodag</Weekday>
     <WhatDoYouWantToDo>Vad vill du göra?</WhatDoYouWantToDo>
+    <WildcardSeries>Använd * för att representera en valfri teckenserie</WildcardSeries>
+    <WildcardSingle>Använd ? för att representera ett valfritt enskilt tecken</WildcardSingle>
     <Within>Inom:</Within>
     <Workbook>Arbetsbok</Workbook>
     <ZToA>Ö till A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Infoga funktion</title>
     <TooFewArguments>Du har angett för få argument för den här funktionen.</TooFewArguments>
     <TooManyArguments>Du har angett för många argument för den här funktionen.</TooManyArguments>
+    <WrongFormula>Det finns ett problem med den här formeln.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Alla grupper är kollapsade. Egenskapen Sammanslagen: {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Nya objekt</NewItems>
     <NewReportDescription>Vad som händer med dataordboken när en ny rapport skapas.</NewReportDescription>
     <NugetPackages>NuGet-paket</NugetPackages>
+    <RecentItems>Senaste objekt</RecentItems>
+    <RecentItemsDescription>Senast använda rapporter, kopplingar, teckensnitt, färger, länkar, filer och sökningar</RecentItemsDescription>
     <ReportCache>Rapportcache</ReportCache>
     <ReportCacheDescription>Renderade rapportsidor som sparats på disk.</ReportCacheDescription>
     <RequestChangesDescription>Frågar vad som har ändrats varje gång en rapport sparas i molnet.</RequestChangesDescription>
     <SamplePage>Exempelsida. Cellen Unit Price i databandet är markerad.</SamplePage>
+    <SavedSignatures>Sparade signaturer</SavedSignatures>
+    <SavedSignaturesDescription>Signaturer som har sparats i signaturredigeraren</SavedSignaturesDescription>
     <SaveReportEvery>Spara rapport varje</SaveReportEvery>
     <ScaleMode>Skalläge</ScaleMode>
     <ScriptSecurityDescription>Säkert läge begränsar vad ett skript i en rapport kan nå på den här datorn.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Start och nya objekt</StartAndNewItems>
     <StartScreen>Startskärm</StartScreen>
     <Storage>Lagring</Storage>
+    <StorageClearNote>"{0}" börjar gälla direkt. "{1}" ångrar det inte.</StorageClearNote>
     <StorageNote>"{0}" tar bort filerna direkt. "{1}" återställer dem inte.</StorageNote>
     <StorageTotal>sparat av designern på den här datorn</StorageTotal>
     <Theme>Tema</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Transparens</Transparency>
     <Width>Bredd:</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alternativtext</AltText>
+    <BringForward>Flytta framåt</BringForward>
+    <ChangePicture>Ändra bild</ChangePicture>
+    <DistributeHorizontally>Fördela horisontellt</DistributeHorizontally>
+    <DistributeVertically>Fördela vertikalt</DistributeVertically>
+    <DontMoveOrSize>Flytta inte eller ändra storlek med celler</DontMoveOrSize>
+    <FromClipboard>Från Urklipp</FromClipboard>
+    <FromFile>Från en fil</FromFile>
+    <InsertPicture>Infoga bild</InsertPicture>
+    <LockAspectRatio>Lås höjd-breddförhållande</LockAspectRatio>
+    <MoveAndSize>Flytta och ändra storlek med celler</MoveAndSize>
+    <MoveButDontSize>Flytta men ändra inte storlek med celler</MoveButDontSize>
+    <NotValid>Ett fel uppstod när filen importerades.</NotValid>
+    <OriginalSize>Ursprunglig storlek</OriginalSize>
+    <PicturesHint>Infoga bilder från datorn.</PicturesHint>
+    <PlaceInCell>Placera i cell</PlaceInCell>
+    <PlaceOverCells>Placera över celler</PlaceOverCells>
+    <ResetPictureAndSize>Återställ bild och storlek</ResetPictureAndSize>
+    <Rotate>Rotera</Rotate>
+    <RotateLeft>Rotera 90° åt vänster</RotateLeft>
+    <RotateRight>Rotera 90° åt höger</RotateRight>
+    <SaveAsPicture>Spara som bild</SaveAsPicture>
+    <ScaleHeight>Skala höjd</ScaleHeight>
+    <ScaleWidth>Skala bredd</ScaleWidth>
+    <SendBackward>Flytta bakåt</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Alla fält används</AllFieldsInUse>
     <ColumnGrandTotals>Totalsummor för kolumner</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Tryck på Ctrl+Tab för att lämna texten.</TabHint>
     <title>Redigera formatterad text</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Stigande (A till Ö)</AscendingAZ>
+    <Caption>Titel</Caption>
+    <DescendingZA>Fallande (Ö till A)</DescendingZA>
+    <DisplayHeader>Visa rubrik</DisplayHeader>
+    <FormulaName>Namn att använda i formler:</FormulaName>
+    <HideNoData>Dölj objekt utan data</HideNoData>
+    <IndicateNoData>Markera objekt utan data visuellt</IndicateNoData>
+    <InsertSlicer>Infoga utsnitt</InsertSlicer>
+    <InsertSlicers>Infoga utsnitt</InsertSlicers>
+    <InsertSlicersHint>Välj de kolumner som tabellen ska filtreras efter.</InsertSlicersHint>
+    <ItemSorting>Sortering och filtrering av objekt</ItemSorting>
+    <MultiSelect>Flerval</MultiSelect>
+    <NameExists>Filterkontrollens namn används redan. Ange ett unikt namn.</NameExists>
+    <NameNotValid>Filterkontrollens namn är inte giltigt.</NameNotValid>
+    <NoDataLast>Visa objekt utan data sist</NoDataLast>
+    <OutOfDate>Inaktuellt</OutOfDate>
+    <RemoveSlicer>Ta bort '{0}'</RemoveSlicer>
+    <Slicer>Utsnitt</Slicer>
+    <SlicerCaption>Utsnittstitel</SlicerCaption>
+    <SlicerSettings>Utsnittsinställningar</SlicerSettings>
+    <SlicerStyles>Utsnittsformat</SlicerStyles>
+    <SourceName>Källnamn:</SourceName>
+    <StyleDark>Utsnittsformat, mörkt {0}</StyleDark>
+    <StyleLight>Utsnittsformat, ljust {0}</StyleLight>
+    <StyleOther>Utsnittsformat, övrigt {0}</StyleOther>
+    <UseCustomLists>Använd anpassade listor vid sortering</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Lägg till stil</Add>
     <AddCollectionName>Lägg till samlingsnamn</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Sida</SummaryRunningByPage>
     <SummaryRunningByReport>Rapport</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Första summacellen</FirstTotalCell>
+    <WholeTable>Hela tabellen</WholeTable>
+    <FirstRowStripe>Första radranden</FirstRowStripe>
+    <SetAsDefault>Ange som standard</SetAsDefault>
+    <ModifyTableStyle>Ändra tabellformat</ModifyTableStyle>
+    <TableElement>Tabellelement</TableElement>
+    <SetAsDefaultStyle>Ange som standardtabellformat för det här dokumentet</SetAsDefaultStyle>
+    <TableStyleNumber>Tabellformat {0}</TableStyleNumber>
+    <FirstHeaderCell>Första rubrikcellen</FirstHeaderCell>
+    <LastTotalCell>Sista summacellen</LastTotalCell>
+    <SecondColumnStripe>Andra kolumnranden</SecondColumnStripe>
+    <StripeSize>Randstorlek</StripeSize>
+    <FirstColumnStripe>Första kolumnranden</FirstColumnStripe>
+    <ElementFormatting>Elementformatering</ElementFormatting>
+    <LastHeaderCell>Sista rubrikcellen</LastHeaderCell>
+    <SecondRowStripe>Andra radranden</SecondRowStripe>
+    <NewTableStyle>Nytt tabellformat</NewTableStyle>
+    <WrongReference>Det finns ett problem med den här formeln. Den refererar till en tabell eller kolumn som inte finns.</WrongReference>
+    <WhereIsData>Var finns data för tabellen?</WhereIsData>
+    <Variance>Varians</Variance>
+    <TotalRow>Summarad</TotalRow>
+    <TableRowsBelow>Tabellrader under</TableRowsBelow>
+    <TableRowsAbove>Tabellrader ovanför</TableRowsAbove>
+    <TableRows>Tabellrader</TableRows>
+    <TableRow>Tabellrad</TableRow>
+    <TableName>Tabellnamn</TableName>
+    <TableHint>Skapa en tabell för att ordna och analysera relaterade data. Tabeller gör det enkelt att sortera, filtrera och formatera data i ett blad.</TableHint>
+    <TableDesign>Tabelldesign</TableDesign>
+    <TableColumnsRight>Tabellkolumner till höger</TableColumnsRight>
+    <TableColumnsLeft>Tabellkolumner till vänster</TableColumnsLeft>
+    <TableColumns>Tabellkolumner</TableColumns>
+    <TableColumnData>Data i tabellkolumn</TableColumnData>
+    <StyleOptions>Alternativ för tabellformat</StyleOptions>
+    <StandardDeviation>Stdav</StandardDeviation>
+    <SelectNewRange>Markera det nya dataområdet för tabellen</SelectNewRange>
+    <ResizeTable>Ändra tabellstorlek</ResizeTable>
+    <ResizeHint>Rubrikerna måste vara kvar på samma rad och det nya tabellområdet måste överlappa det ursprungliga tabellområdet.</ResizeHint>
+    <RemoveDuplicates>Ta bort dubbletter</RemoveDuplicates>
+    <NoRoom>Det finns inte tillräckligt med plats på bladet för den här tabellen.</NoRoom>
+    <NoDuplicates>Inga dubblettvärden hittades.</NoDuplicates>
+    <NameNotValid>Det här tabellnamnet är inte giltigt. Ett namn börjar med en bokstav eller ett understreck, innehåller inga blanksteg, ser inte ut som en cellreferens och är inte namnet på en annan tabell.</NameNotValid>
+    <MyTableHasHeaders>Tabellen har rubriker</MyTableHasHeaders>
+    <LastColumn>Sista kolumnen</LastColumn>
+    <InsertTableRowsBelow>Infoga tabellrader under</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Infoga tabellrader ovanför</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Infoga tabellkolumner till höger</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Infoga tabellkolumner till vänster</InsertTableColumnsLeft>
+    <HeaderRow>Rubrikrad</HeaderRow>
+    <FormatAsTableHint>Konvertera ett cellområde till en tabell med ett eget format.</FormatAsTableHint>
+    <FormatAsTable>Formatera som tabell</FormatAsTable>
+    <FirstColumn>Första kolumnen</FirstColumn>
+    <FilterButton>Filterknapp</FilterButton>
+    <EntireTableColumn>Hela tabellkolumnen</EntireTableColumn>
+    <EntireSheetRow>Hela bladraden</EntireSheetRow>
+    <DuplicatesRemoved>{0} dubblettvärden hittades och togs bort; {1} unika värden finns kvar. Observera att antalet kan omfatta tomma celler, blanksteg osv.</DuplicatesRemoved>
+    <DuplicatesHint>Om du vill ta bort dubblettvärden markerar du en eller flera kolumner som innehåller dubbletter.</DuplicatesHint>
+    <DeleteTableRows>Ta bort tabellrader</DeleteTableRows>
+    <DeleteTableColumns>Ta bort tabellkolumner</DeleteTableColumns>
+    <CreateTable>Skapa tabell</CreateTable>
+    <ConvertToRange>Konvertera till område</ConvertToRange>
+    <ConvertQuestion>Vill du konvertera tabellen till ett normalt område?</ConvertQuestion>
+    <CannotResize>Det här området kan inte användas eftersom det inte stämmer överens med den befintliga tabellen. Tabellens rubriker måste vara kvar på samma rad, det måste finnas minst en rad med data och det nya området måste överlappa den befintliga tabellen.</CannotResize>
+    <CannotOverlap>En tabell får inte överlappa en annan tabell.</CannotOverlap>
+    <CannotMoveCells>Det här går inte eftersom det skulle flytta celler i en tabell i kalkylbladet.</CannotMoveCells>
+    <BandedRows>Randiga rader</BandedRows>
+    <BandedColumns>Randiga kolumner</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Guide för grafer</ChartWizardForm>
     <CodeEditorForm>Kodredigerare</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Verktygsfält</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Byt karta</ChangeMap>
+    <ColorEachRegion>Färga varje region</ColorEachRegion>
+    <GroupLegendHint>Gruppsummor</GroupLegendHint>
+    <GroupLegendShadesHint>Gruppsummor. Inom en grupp betyder en mörkare nyans ett högre värde.</GroupLegendShadesHint>
+    <GroupsCount>Grupper: {0}</GroupsCount>
+    <IndividualMapsOnly>Endast för individuella kartor</IndividualMapsOnly>
+    <KeyValuesMatchHint>Nyckelvärdena måste stämma exakt överens med kartans nycklar, till exempel {0}.</KeyValuesMatchHint>
     <LinkDataForm>Länka data</LinkDataForm>
     <MapEditorForm>Kartredigerare</MapEditorForm>
+    <MapTypeGroupDescription>Regioner i samma grupp har en gemensam färg och en summa.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Regionerna nyanseras från det lägsta värdet till det högsta.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Regionerna grupperas och nyanseras sedan efter värde inom varje grupp.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Varje region är ett separat objekt med ett eget värde.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Varje datarad blir en punkt på kartan. Koordinater anges i decimalgrader, till exempel 55.676 och 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Punkter: {0}</PointsCount>
+    <RegionNames>Regionnamn</RegionNames>
+    <RegionsCount>Regioner: {0}</RegionsCount>
+    <ShowValues>Visa värden</ShowValues>
+    <WithValuesCount>Med värden: {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alfabet</Alphabets>
@@ -3524,6 +3740,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <SchedulerCantRunItSelf>Schemaläggaren kan inte köra sig själv!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Din prenumeration används på fler utvecklarplatser än den omfattar. Uppgradera din plan före {0} för att fortsätta arbeta utan avbrott.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Din prenumeration används på fler utvecklarplatser än den omfattar. Uppgradera din plan för att fortsätta. När du stänger det här fönstret stängs även programmet.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Servern är inte tillgänglig just nu. Kontrollera anslutningen och försök igen senare.</ServerIsNotAvailableNow>
     <SessionTimeOut>Sessionstimeout</SessionTimeOut>
     <SnapshotAlreadyProcessed>Rapportögonblicksbilden har redan bearbetats!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Det angivna objektet är inte "{0}"!</SpecifiedItemIsNot>
@@ -4891,6 +5108,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <CastToColumnType>Konvertera till kolumntyp</CastToColumnType>
     <Categories>Kategorier</Categories>
     <Category>Kategori</Category>
+    <CategoryAxis>Kategoriaxel</CategoryAxis>
     <CategoryConnections>Kopplingar</CategoryConnections>
     <CellAlignment>Celljustering</CellAlignment>
     <CellBackColor>Cell bakgrundsfärg</CellBackColor>
@@ -4902,6 +5120,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <CellWidth>Cellbredd</CellWidth>
     <Center>Mitten</Center>
     <CenterPoint>Mittpunkt</CenterPoint>
+    <ChartArea>Diagramområde</ChartArea>
     <ChartAreaBorderColor>Kantfärg</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Diagramområde kanttjocklek</ChartAreaBorderThickness>
     <ChartAreaBrush>Area Borste</ChartAreaBrush>
@@ -4941,6 +5160,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Colors>Färger</Colors>
     <ColorScaleCondition>Villkor för färgskala</ColorScaleCondition>
     <ColorScaleType>Typ av färgskala</ColorScaleType>
+    <ColorScheme>Färgschema</ColorScheme>
     <Column>Kolumn</Column>
     <ColumnCount>Antal kolumner</ColumnCount>
     <ColumnDirection>Kolumnrikting</ColumnDirection>
@@ -4994,6 +5214,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <DataColumns>Datakolumn</DataColumns>
     <DataField>Datafält</DataField>
     <DataForeground>Data förgrund</DataForeground>
+    <DataRange>Dataområde</DataRange>
     <DataRelation>Datarelation</DataRelation>
     <DataRows>Datarad</DataRows>
     <DataSource>Datakälla</DataSource>
@@ -5024,6 +5245,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Direction>Riktning</Direction>
     <Disabled>Inaktiverad</Disabled>
     <DisplayNameType>Typ av visningsnamn</DisplayNameType>
+    <DisplayUnit>Visningsenhet</DisplayUnit>
     <DisplayValue>Visa värde</DisplayValue>
     <Distance>Avstånd</Distance>
     <DistanceBetweenTabs>Avstånd mellan tabbar</DistanceBetweenTabs>
@@ -5055,6 +5277,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <EmptyBorderBrush>Töm Kantborste</EmptyBorderBrush>
     <EmptyBorderWidth>Töm Kantbredd</EmptyBorderWidth>
     <EmptyBrush>Töm Borste</EmptyBrush>
+    <EmptyCells>Tomma celler</EmptyCells>
     <EmptyValue>Tomt värde</EmptyValue>
     <Enabled>Påslagen</Enabled>
     <EnableLog>Påslagen logg</EnableLog>
@@ -5075,6 +5298,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <ExcelSheet>Excelark</ExcelSheet>
     <ExcelValue>Excelvärde</ExcelValue>
     <Expand>Expandera</Expand>
+    <Explosion>Punktexplosion</Explosion>
     <Exponential>Exponentiell</Exponential>
     <ExportAsImage>Exportera som bild</ExportAsImage>
     <ExportSettings>Exportinställningar</ExportSettings>
@@ -5148,6 +5372,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Function>Funktion</Function>
     <Functions>Funktioner</Functions>
     <GapAfterLastColumn>Mellanrum efter sista kolumnen</GapAfterLastColumn>
+    <GapWidth>Mellanrumsbredd</GapWidth>
     <GisSettings>GIS-inställningar</GisSettings>
     <GlobalizationStrings>Globaliseringssträng</GlobalizationStrings>
     <GlobalizedName>Globaliserat namn</GlobalizedName>
@@ -5155,6 +5380,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <GridColor>Rutnätsfärg</GridColor>
     <GridColumns>Rutnätskolumner</GridColumns>
     <GridLineColor>Färg på stödlinje</GridLineColor>
+    <GridLines>Stödlinjer</GridLines>
     <GridLinesHor>Horisontella stödlinjer</GridLinesHor>
     <GridLinesHorColor>Färg på Horisontella rutnätslinjer</GridLinesHorColor>
     <GridLinesHorRight>Horisontell stödlinje höger</GridLinesHorRight>
@@ -5198,6 +5424,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <High>Hög</High>
     <HighlightCondition>Markera villkor</HighlightCondition>
     <HighValues>Höga värden</HighValues>
+    <HoleSize>Hålstorlek</HoleSize>
     <HorAlignment>Horisontell justering</HorAlignment>
     <HorSpacing>Horisontellt mellanrum</HorSpacing>
     <HotBackColor>Aktiv bakgrundsfärg</HotBackColor>
@@ -5263,6 +5490,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <InterlacingVert>Interlaca vertikalt</InterlacingVert>
     <InterlacingVertBrush>Borste för vertikal sammanflätning</InterlacingVertBrush>
     <Interpolation>Interpolering</Interpolation>
+    <InvertIfNegative>Invertera om negativt</InvertIfNegative>
     <IsReversed>Omvänd</IsReversed>
     <Italic>Kursivt</Italic>
     <Item>Objekt</Item>
@@ -5287,11 +5515,18 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <KeyMeters>Nyckelmätare</KeyMeters>
     <Keys>Nycklar</Keys>
     <Label>Etikett</Label>
+    <LabelBackColor>Bakgrundsfärg för etikett</LabelBackColor>
+    <LabelBorderColor>Ramfärg för etikett</LabelBorderColor>
     <LabelColor>Färg på etiketter</LabelColor>
+    <LabelFont>Teckensnitt för etikett</LabelFont>
     <LabelForeground>Förgrund för etikett</LabelForeground>
+    <LabelFormat>Format för etikett</LabelFormat>
+    <LabelInterval>Etikettintervall</LabelInterval>
+    <LabelPosition>Etikettplacering</LabelPosition>
     <LabelRotationMode>Rubrik rotationsläge</LabelRotationMode>
     <Labels>Etiketter</Labels>
     <LabelsColor>Färg på etiketter</LabelsColor>
+    <LabelSeparator>Avgränsare för etikett</LabelSeparator>
     <LabelShadowForeground>Förgrund för etikettskugga</LabelShadowForeground>
     <LabelsOffset>Etikettförskjutning</LabelsOffset>
     <Language>Språk</Language>
@@ -5353,6 +5588,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Low>Låg</Low>
     <LowValues>Låga värden</LowValues>
     <MajorInterval>Större Intervall</MajorInterval>
+    <MajorUnit>Större enhet</MajorUnit>
     <MapAfrica>Afrika</MapAfrica>
     <MapAsia>Asien</MapAsia>
     <MapCustom>Anpassad</MapCustom>
@@ -5371,6 +5607,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <MarkerAlignment>Markörjustering</MarkerAlignment>
     <MarkerAngle>Markörvinkel</MarkerAngle>
     <MarkerBorder>Markörgräns</MarkerBorder>
+    <MarkerBorderColor>Ramfärg för markör</MarkerBorderColor>
     <MarkerBrush>Markörpensel</MarkerBrush>
     <MarkerColor>Markörfärg</MarkerColor>
     <MarkerSize>Markörstorlek</MarkerSize>
@@ -5403,6 +5640,8 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <MinorInterval>Minimum Intervall</MinorInterval>
     <MinorLength>Sekundär längd</MinorLength>
     <MinorStyle>Sekundär stil</MinorStyle>
+    <MinorTicks>Mindre skalstreck</MinorTicks>
+    <MinorUnit>Mindre enhet</MinorUnit>
     <MinorVisible>Sekundär synlig</MinorVisible>
     <MinRowsInColumn>Sekundär rader i kolumn</MinRowsInColumn>
     <MinSize>Min storlek</MinSize>
@@ -5469,7 +5708,9 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Outline>Kontur</Outline>
     <OutlineColor>Konturfärg</OutlineColor>
     <OutlineSize>Konturstorlek</OutlineSize>
+    <Overlap>Överlappning</Overlap>
     <OverlappedColor>Överlappad färg</OverlappedColor>
+    <Overlay>Placera ovanpå diagrammet</Overlay>
     <Padding>Utfyllnad</Padding>
     <PageHeight>Sidohöjd</PageHeight>
     <PageNumbers>Sidnummer</PageNumbers>
@@ -5496,12 +5737,16 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <PathData>Dataväg</PathData>
     <PathSchema>Scheamväg</PathSchema>
     <Pattern>Mönster</Pattern>
+    <PatternColor>Mönsterfärg</PatternColor>
     <PDFPreview>PDF-förhandsgranskning</PDFPreview>
     <PixelSnapping>Fäst mot pixlar</PixelSnapping>
     <Placeholder>Platshållare</Placeholder>
     <Placement>Placering</Placement>
     <PlaceOnToolbox>Placering verktygslåda</PlaceOnToolbox>
     <Platform>Plattform</Platform>
+    <PlotArea>Rityta</PlotArea>
+    <PlotVisibleOnly>Rita endast synliga celler</PlotVisibleOnly>
+    <Point>Punkt</Point>
     <PointAtCenter>Peka på centrum</PointAtCenter>
     <Position>Position</Position>
     <Positive>Positiv</Positive>
@@ -5613,6 +5858,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <ScriptTimeout>Skript-timeout</ScriptTimeout>
     <ScrollTime>Rulltid</ScrollTime>
     <Second>Sekund</Second>
+    <SecondaryAxis>Sekundäraxel</SecondaryAxis>
     <Seconds>Sekunder</Seconds>
     <SegmentCount>Antal segment</SegmentCount>
     <SegmentIndex>Segmentindex</SegmentIndex>
@@ -5668,6 +5914,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <ShowBehind>Visa bakom</ShowBehind>
     <ShowBlanks>Visa tomma</ShowBlanks>
     <ShowBubble>Visa bubbla</ShowBubble>
+    <ShowCategory>Visa kategori</ShowCategory>
     <ShowDialog>Visa dialog</ShowDialog>
     <ShowEdgeValues>Visa Edge Values</ShowEdgeValues>
     <ShowHyperlink>Visa hyperlänk</ShowHyperlink>
@@ -5691,6 +5938,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <ShowScrollBar>Visa rullningslist</ShowScrollBar>
     <ShowSelectAll>Visa Markera alla</ShowSelectAll>
     <ShowSeriesLabels>Visa serieetiketter</ShowSeriesLabels>
+    <ShowSeriesName>Visa serienamn</ShowSeriesName>
     <ShowShadow>Visa skugga</ShowShadow>
     <ShowTotal>Visa total</ShowTotal>
     <ShowTotalSummary>Visa totalsammanfattning</ShowTotalSummary>
@@ -5861,8 +6109,11 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <TransparentColor>Genomskinlig färg</TransparentColor>
     <TrendLine>Trendlinje</TrendLine>
     <TrendLineColor>Färg för trendlinje</TrendLineColor>
+    <TrendLineName>Namn på trendlinje</TrendLineName>
     <TrendLines>Trendlinjer</TrendLines>
     <TrendLineShowShadow>Visa skugga för trendlinje</TrendLineShowShadow>
+    <TrendLineStyle>Stil för trendlinje</TrendLineStyle>
+    <TrendLineWidth>Bredd på trendlinje</TrendLineWidth>
     <TrimExcessData>Trimma överflödig data</TrimExcessData>
     <Trimming>Trimning</Trimming>
     <Type>Typ</Type>
@@ -5892,6 +6143,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <UseValuesFromTheSpecifiedRange>Använd värden från specifierad nivå</UseValuesFromTheSpecifiedRange>
     <Validation>Validering</Validation>
     <Value>Värde</Value>
+    <ValueAxis>Värdeaxel</ValueAxis>
     <ValueClose>Stängt värde</ValueClose>
     <ValueDataColumn>Värde datakolumn</ValueDataColumn>
     <ValueDataColumnClose>Värdedatakolumn slutet</ValueDataColumnClose>
@@ -6446,6 +6698,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <CheckQuery>Kontrollera fråga</CheckQuery>
     <CheckWithStimulAI>Kontrollera med Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Klicka för att förhandsgranska</ClickToPreview>
+    <Connecting>Ansluter...</Connecting>
     <ConnectionStringExampleWithAI>Exempel på anslutningssträng med Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Testning av anslutningssträng</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Beskriv en uppgift eller ställ en fråga</DescribeTaskOrAskQuestion>
@@ -6453,12 +6706,18 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <FixWithAI>Åtgärda med Stimul AI</FixWithAI>
     <GenerateNewQuery>Generera ny fråga</GenerateNewQuery>
     <HidePreview>Dölj förhandsgranskning</HidePreview>
+    <Listening>Lyssnar...</Listening>
+    <MicrophoneNotAvailable>Mikrofonen är inte tillgänglig.</MicrophoneNotAvailable>
     <OpenInDesigner>Öppna i designern</OpenInDesigner>
     <OptimizeQuery>Optimera fråga</OptimizeQuery>
     <QueryWithStimulAI>Fråga med Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>Talet kändes inte igen.</SpeechNotRecognized>
+    <StopVoiceInput>Stoppa röstinmatning</StopVoiceInput>
+    <Transcribing>Transkriberar...</Transcribing>
     <Translate>Översätt med Stimul AI</Translate>
     <Try>Prova med Stimul AI</Try>
     <TryConvertScriptToBlockly>Försök att konvertera det tidigare {0}-skriptet till ett {1}-skript.</TryConvertScriptToBlockly>
+    <VoiceInput>Röstinmatning</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Nuvarande kolumnnummer (startar med 1).</Column>
@@ -6632,6 +6891,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <BlankForm>Tomt formulär</BlankForm>
     <BlankReport>Tom rapport</BlankReport>
     <BlankScreen>Tom skärm</BlankScreen>
+    <BlankSpreadsheet>Tomt kalkylblad</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Åter</ButtonBack>
     <ButtonCancel>Avbryt</ButtonCancel>
     <ButtonFinish>&amp;Avsluta</ButtonFinish>

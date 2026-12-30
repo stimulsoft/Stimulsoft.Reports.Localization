@@ -253,6 +253,8 @@
     <Area>Area</Area>
     <Axes>Axes</Axes>
     <AxisReverse>Reverse</AxisReverse>
+    <AxisTitle>Axis title</AxisTitle>
+    <AxisTitles>Axis titles</AxisTitles>
     <AxisX>Axis X</AxisX>
     <AxisY>Axis Y</AxisY>
     <Bar>Bar</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Conditions</ChartConditionsCollectionForm>
     <ChartEditorForm>Chart editor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filters</ChartFiltersCollectionForm>
+    <ChartNoData>Select the cells with the data for the chart.</ChartNoData>
+    <ChartStockOrder>To create a stock chart, arrange the data in this order: high price, low price, closing price. The opening price can come before them. Use dates or stock names as labels.</ChartStockOrder>
+    <ChartTitle>Chart title</ChartTitle>
     <ChartType>Chart type</ChartType>
     <CheckBoxAutoRotation>Auto rotation</CheckBoxAutoRotation>
     <ClusteredBar>Clustered bar</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Constant line</ConstantLine>
     <ConstantLinesEditorForm>Constant lines editor</ConstantLinesEditorForm>
     <DataColumns>Data columns</DataColumns>
+    <DataLabels>Data labels</DataLabels>
+    <Decrease>Decrease</Decrease>
     <Doughnut>Doughnut</Doughnut>
     <Financial>Financial</Financial>
     <Flow>Flow</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Gantt</Gantt>
     <GridInterlaced>Interlaced</GridInterlaced>
     <GridLines>Grid lines</GridLines>
+    <GridLinesMajorHorizontal>Major horizontal</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Major vertical</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Minor horizontal</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Minor vertical</GridLinesMinorVertical>
     <Heatmap>Heatmap</Heatmap>
     <Histogram>Histogram</Histogram>
+    <Increase>Increase</Increase>
     <LabelAlignment>Alignment</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontal</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertical</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Minor count</LabelMinorCount>
     <LabelOpenValueDataColumn>Open value data column</LabelOpenValueDataColumn>
     <Labels>Labels</Labels>
+    <LabelsAbove>Above</LabelsAbove>
+    <LabelsBelow>Below</LabelsBelow>
     <LabelsCenter>Centre</LabelsCenter>
     <LabelSeriesName>Series name</LabelSeriesName>
     <LabelsInside>Inside</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Network</Network>
     <NoConditions>No conditions</NoConditions>
     <NoFilters>No filters</NoFilters>
+    <PaletteColorful>Colourful palette {0}</PaletteColorful>
+    <PaletteMonochromatic>Monochromatic palette {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Pictorial</Pictorial>
     <PictorialStacked>Pictorial stacked</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Out&amp;lining</Outlining>
     <Paragraph>Paragraph</Paragraph>
     <PromptOnReplace>Prompt on replace</PromptOnReplace>
+    <PromptReplaceQuestion>Replace this occurrence?</PromptReplaceQuestion>
     <Replace>&amp;Replace</Replace>
     <ReplaceAll>Replace &amp;all</ReplaceAll>
     <Replaced>Replaced: {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Create a copy</CreateCopy>
     <DefaultWidth>Default width</DefaultWidth>
     <DeleteCells>Delete cells</DeleteCells>
+    <DeleteEntireRowQuestion>Delete entire sheet row?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Delete sheet columns</DeleteSheetColumns>
     <DeleteSheetRows>Delete sheet rows</DeleteSheetRows>
     <HideAndUnhide>Hide &amp; unhide</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Hide rows</HideRows>
     <HideSheet>Hide sheet</HideSheet>
     <InsertCells>Insert cells</InsertCells>
+    <InsertRow>Insert row</InsertRow>
     <InsertSheetColumns>Insert sheet columns</InsertSheetColumns>
     <InsertSheetRows>Insert sheet rows</InsertSheetRows>
     <LockCell>Lock cell</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>A to Z</AToZ>
+    <AddSelectionToFilter>Add current selection to filter</AddSelectionToFilter>
+    <After>After</After>
+    <AllDatesInPeriod>All dates in the period</AllDatesInPeriod>
+    <AllLevels>All levels</AllLevels>
     <AutoFill>AutoFill</AutoFill>
     <AutoSum>AutoSum</AutoSum>
+    <Before>Before</Before>
+    <BeginsWith>Begins with</BeginsWith>
     <ByColumns>By columns</ByColumns>
     <ByRows>By rows</ByRows>
     <CaseSensitive>Case sensitive</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} cell(s) found</CellsFound>
     <ClearAll>Clear all</ClearAll>
     <ClearCommentsAndNotes>Clear comments and notes</ClearCommentsAndNotes>
+    <ClearFilter>Clear filter</ClearFilter>
     <ClearFormats>Clear formats</ClearFormats>
     <ClearHyperlinks>Clear hyperlinks</ClearHyperlinks>
+    <ColumnDifferences>Column differences</ColumnDifferences>
+    <ConditionalFormats>Conditional formats</ConditionalFormats>
     <ConditionalFormattingIcon>Conditional formatting icon</ConditionalFormattingIcon>
     <Constants>Constants</Constants>
+    <Contains>Contains</Contains>
     <ContinueWithCurrentSelection>Continue with the current selection</ContinueWithCurrentSelection>
     <CopyLevel>Copy level</CopyLevel>
+    <CurrentArray>Current array</CurrentArray>
+    <CurrentRegion>Current region</CurrentRegion>
+    <CustomAutoFilter>Custom AutoFilter</CustomAutoFilter>
     <CustomSort>Custom sort</CustomSort>
     <DataValidation>Data validation</DataValidation>
     <DateUnit>Date unit</DateUnit>
     <DeleteLevel>Delete level</DeleteLevel>
+    <Dependents>Dependents</Dependents>
+    <DirectOnly>Direct only</DirectOnly>
+    <DoesNotBeginWith>Does not begin with</DoesNotBeginWith>
+    <DoesNotContain>Does not contain</DoesNotContain>
+    <DoesNotEndWith>Does not end with</DoesNotEndWith>
+    <DoesNotEqual>Does not equal</DoesNotEqual>
     <Editing>Editing</Editing>
+    <EndsWith>Ends with</EndsWith>
+    <Equals>Equals</Equals>
     <ExpandSelection>Expand the selection</ExpandSelection>
+    <FilterByColor>Filter by colour</FilterByColor>
+    <FilterBySelectedCellColor>Filter by selected cell's colour</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filter by selected cell's font colour</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filter by selected cell's icon</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filter by selected cell's value</FilterBySelectedCellValue>
+    <FilterCannotChange>This will change a filtered range on your worksheet. To complete this task, remove AutoFilters.</FilterCannotChange>
+    <FilterNoData>This can't be applied to the selected range. Select a single cell in a range and try again.</FilterNoData>
     <FindAll>Find all</FindAll>
     <FindAndReplace>Find and replace</FindAndReplace>
     <FindAndSelect>Find &amp; select</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Go to</GoTo>
     <GoToLabel>Go to</GoToLabel>
     <GoToSpecial>Go to special</GoToSpecial>
+    <GreaterThanOrEqualTo>Greater than or equal to</GreaterThanOrEqualTo>
     <Growth>Growth</Growth>
     <LargestToSmallest>Largest to smallest</LargestToSmallest>
+    <LastCell>Last cell</LastCell>
+    <LessThanOrEqualTo>Less than or equal to</LessThanOrEqualTo>
+    <Logicals>Logicals</Logicals>
     <LookIn>Look in</LookIn>
     <MatchCase>Match case</MatchCase>
     <MatchEntireCell>Match entire cell contents</MatchEntireCell>
     <MoreFunctions>More functions</MoreFunctions>
+    <MultipleSelections>This action won't work on multiple selections.</MultipleSelections>
     <MyDataHasHeaders>My data has headers</MyDataHasHeaders>
     <NewestToOldest>Newest to oldest</NewestToOldest>
     <NoCellFill>No cell fill</NoCellFill>
     <NoCellIcon>No cell icon</NoCellIcon>
+    <NoCellsFound>No cells were found.</NoCellsFound>
     <NotFound>No matches found.</NotFound>
     <Notes>Notes</Notes>
+    <Numbers>Numbers</Numbers>
     <OldestToNewest>Oldest to newest</OldestToNewest>
     <OnBottom>On bottom</OnBottom>
     <OnTop>On top</OnTop>
+    <PasteAreaSize>You can't paste this here because the copy area and paste area aren't the same size. Select just one cell in the paste area or an area that's the same size, and try pasting again.</PasteAreaSize>
+    <Precedents>Precedents</Precedents>
+    <PutSelectedCellColorOnTop>Put selected cell colour on top</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Put selected font colour on top</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Put selected formatting icon on top</PutSelectedFormattingIconOnTop>
     <Reapply>Reapply</Reapply>
     <Reference>Reference</Reference>
     <ReferenceNotValid>Reference isn't valid.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Replace all</ReplaceAll>
     <Replacements>Done. {0} replacements made.</Replacements>
     <Row>Row</Row>
+    <RowDifferences>Row differences</RowDifferences>
+    <Same>Same</Same>
     <Search>Search</Search>
+    <SelectAllSearchResults>(Select all search results)</SelectAllSearchResults>
     <SelectObjects>Select objects</SelectObjects>
     <SelectionPane>Selection pane</SelectionPane>
     <Series>Series</Series>
     <SeriesIn>Series in</SeriesIn>
     <Sheet>Sheet</Sheet>
+    <ShowRowsWhere>Show rows where</ShowRowsWhere>
     <SmallestToLargest>Smallest to largest</SmallestToLargest>
     <SortAndFilter>Sort &amp; filter</SortAndFilter>
+    <SortByColor>Sort by colour</SortByColor>
     <SortLeftToRight>Sort left to right</SortLeftToRight>
     <SortMergedCells>To do this, all the merged cells need to be the same size.</SortMergedCells>
     <SortOn>Sort on</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>There is data next to your selection. Since you have not selected this data, it will not be sorted.</SortWarningText>
     <StepValue>Step value</StepValue>
     <StopValue>Stop value</StopValue>
+    <TextFilters>Text filters</TextFilters>
+    <Top10>Top 10</Top10>
+    <Top10AutoFilter>Top 10 AutoFilter</Top10AutoFilter>
+    <VisibleCellsOnly>Visible cells only</VisibleCellsOnly>
     <Weekday>Weekday</Weekday>
     <WhatDoYouWantToDo>What do you want to do?</WhatDoYouWantToDo>
+    <WildcardSeries>Use * to represent any series of characters</WildcardSeries>
+    <WildcardSingle>Use ? to represent any single character</WildcardSingle>
     <Within>Within</Within>
     <Workbook>Workbook</Workbook>
     <ZToA>Z to A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Insert function</title>
     <TooFewArguments>You've entered too few arguments for this function.</TooFewArguments>
     <TooManyArguments>You've entered too many arguments for this function.</TooManyArguments>
+    <WrongFormula>There's a problem with this formula.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Every group is collapsed. The Collapsed expression is {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>New items</NewItems>
     <NewReportDescription>What happens to the data dictionary when a new report is created</NewReportDescription>
     <NugetPackages>NuGet packages</NugetPackages>
+    <RecentItems>Recent items</RecentItems>
+    <RecentItemsDescription>Reports, connections, fonts, colours, links, files and searches used last</RecentItemsDescription>
     <ReportCache>Report cache</ReportCache>
     <ReportCacheDescription>Rendered pages of reports stored on disk</ReportCacheDescription>
     <RequestChangesDescription>Asks what was changed each time a report is saved to the cloud</RequestChangesDescription>
     <SamplePage>Sample page. The Unit Price cell of the data band is selected.</SamplePage>
+    <SavedSignatures>Saved signatures</SavedSignatures>
+    <SavedSignaturesDescription>Signatures saved in the signature editor</SavedSignaturesDescription>
     <SaveReportEvery>Save report every</SaveReportEvery>
     <ScaleMode>Scale mode</ScaleMode>
     <ScriptSecurityDescription>Safe mode limits what a script in a report can reach on this computer</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Start and new items</StartAndNewItems>
     <StartScreen>Start screen</StartScreen>
     <Storage>Storage</Storage>
+    <StorageClearNote>{0} takes effect at once. {1} does not undo it.</StorageClearNote>
     <StorageNote>{0} removes the files at once. {1} does not bring them back.</StorageNote>
     <StorageTotal>kept by the designer on this computer</StorageTotal>
     <Theme>Theme</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Transparency</Transparency>
     <Width>Width</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Alt text</AltText>
+    <BringForward>Bring forward</BringForward>
+    <ChangePicture>Change picture</ChangePicture>
+    <DistributeHorizontally>Distribute horizontally</DistributeHorizontally>
+    <DistributeVertically>Distribute vertically</DistributeVertically>
+    <DontMoveOrSize>Don't move or size with cells</DontMoveOrSize>
+    <FromClipboard>From clipboard</FromClipboard>
+    <FromFile>From a file</FromFile>
+    <InsertPicture>Insert picture</InsertPicture>
+    <LockAspectRatio>Lock aspect ratio</LockAspectRatio>
+    <MoveAndSize>Move and size with cells</MoveAndSize>
+    <MoveButDontSize>Move but don't size with cells</MoveButDontSize>
+    <NotValid>An error occurred while importing this file.</NotValid>
+    <OriginalSize>Original size</OriginalSize>
+    <PicturesHint>Insert images from your computer.</PicturesHint>
+    <PlaceInCell>Place in cell</PlaceInCell>
+    <PlaceOverCells>Place over cells</PlaceOverCells>
+    <ResetPictureAndSize>Reset picture &amp; size</ResetPictureAndSize>
+    <Rotate>Rotate</Rotate>
+    <RotateLeft>Rotate left 90°</RotateLeft>
+    <RotateRight>Rotate right 90°</RotateRight>
+    <SaveAsPicture>Save as picture</SaveAsPicture>
+    <ScaleHeight>Scale height</ScaleHeight>
+    <ScaleWidth>Scale width</ScaleWidth>
+    <SendBackward>Send backward</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>All fields are in use</AllFieldsInUse>
     <ColumnGrandTotals>Column grand totals</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Press Ctrl+Tab to leave the text.</TabHint>
     <title>Rich text editor</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Ascending (A to Z)</AscendingAZ>
+    <Caption>Caption</Caption>
+    <DescendingZA>Descending (Z to A)</DescendingZA>
+    <DisplayHeader>Display header</DisplayHeader>
+    <FormulaName>Name to use in formulas:</FormulaName>
+    <HideNoData>Hide items with no data</HideNoData>
+    <IndicateNoData>Visually indicate items with no data</IndicateNoData>
+    <InsertSlicer>Insert slicer</InsertSlicer>
+    <InsertSlicers>Insert slicers</InsertSlicers>
+    <InsertSlicersHint>Select the columns to filter the table by.</InsertSlicersHint>
+    <ItemSorting>Item sorting and filtering</ItemSorting>
+    <MultiSelect>Multi-select</MultiSelect>
+    <NameExists>Filter control name already in use. Enter a unique name.</NameExists>
+    <NameNotValid>Filter control name is not valid.</NameNotValid>
+    <NoDataLast>Show items with no data last</NoDataLast>
+    <OutOfDate>Out-of-date</OutOfDate>
+    <RemoveSlicer>Remove '{0}'</RemoveSlicer>
+    <Slicer>Slicer</Slicer>
+    <SlicerCaption>Slicer caption</SlicerCaption>
+    <SlicerSettings>Slicer settings</SlicerSettings>
+    <SlicerStyles>Slicer styles</SlicerStyles>
+    <SourceName>Source name:</SourceName>
+    <StyleDark>Slicer style dark {0}</StyleDark>
+    <StyleLight>Slicer style light {0}</StyleLight>
+    <StyleOther>Slicer style other {0}</StyleOther>
+    <UseCustomLists>Use custom lists when sorting</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Add style</Add>
     <AddCollectionName>Add collection name</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Page</SummaryRunningByPage>
     <SummaryRunningByReport>Report</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>First total cell</FirstTotalCell>
+    <WholeTable>Whole table</WholeTable>
+    <FirstRowStripe>First row stripe</FirstRowStripe>
+    <SetAsDefault>Set as default</SetAsDefault>
+    <ModifyTableStyle>Modify table style</ModifyTableStyle>
+    <TableElement>Table element</TableElement>
+    <SetAsDefaultStyle>Set as default table style for this document</SetAsDefaultStyle>
+    <TableStyleNumber>Table style {0}</TableStyleNumber>
+    <FirstHeaderCell>First header cell</FirstHeaderCell>
+    <LastTotalCell>Last total cell</LastTotalCell>
+    <SecondColumnStripe>Second column stripe</SecondColumnStripe>
+    <StripeSize>Stripe size</StripeSize>
+    <FirstColumnStripe>First column stripe</FirstColumnStripe>
+    <ElementFormatting>Element formatting</ElementFormatting>
+    <LastHeaderCell>Last header cell</LastHeaderCell>
+    <SecondRowStripe>Second row stripe</SecondRowStripe>
+    <NewTableStyle>New table style</NewTableStyle>
+    <WrongReference>There's a problem with this formula. It refers to a table or a column that doesn't exist.</WrongReference>
+    <WhereIsData>Where is the data for your table?</WhereIsData>
+    <Variance>Var</Variance>
+    <TotalRow>Total row</TotalRow>
+    <TableRowsBelow>Table rows below</TableRowsBelow>
+    <TableRowsAbove>Table rows above</TableRowsAbove>
+    <TableRows>Table rows</TableRows>
+    <TableRow>Table row</TableRow>
+    <TableName>Table name</TableName>
+    <TableHint>Create a table to organize and analyze related data. Tables make it easy to sort, filter, and format data within a sheet.</TableHint>
+    <TableDesign>Table design</TableDesign>
+    <TableColumnsRight>Table columns to the right</TableColumnsRight>
+    <TableColumnsLeft>Table columns to the left</TableColumnsLeft>
+    <TableColumns>Table columns</TableColumns>
+    <TableColumnData>Table column data</TableColumnData>
+    <StyleOptions>Table style options</StyleOptions>
+    <StandardDeviation>StdDev</StandardDeviation>
+    <SelectNewRange>Select the new data range for your table</SelectNewRange>
+    <ResizeTable>Resize table</ResizeTable>
+    <ResizeHint>The headers must remain in the same row, and the resulting table range must overlap the original table range.</ResizeHint>
+    <RemoveDuplicates>Remove duplicates</RemoveDuplicates>
+    <NoRoom>There isn't enough room on the sheet for this table.</NoRoom>
+    <NoDuplicates>No duplicate values found.</NoDuplicates>
+    <NameNotValid>This table name isn't valid. A name starts with a letter or an underscore, has no spaces, doesn't look like a cell reference, and isn't the name of another table.</NameNotValid>
+    <MyTableHasHeaders>My table has headers</MyTableHasHeaders>
+    <LastColumn>Last column</LastColumn>
+    <InsertTableRowsBelow>Insert table rows below</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Insert table rows above</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Insert table columns to the right</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Insert table columns to the left</InsertTableColumnsLeft>
+    <HeaderRow>Header row</HeaderRow>
+    <FormatAsTableHint>Convert a range of cells to a table with its own style.</FormatAsTableHint>
+    <FormatAsTable>Format as table</FormatAsTable>
+    <FirstColumn>First column</FirstColumn>
+    <FilterButton>Filter button</FilterButton>
+    <EntireTableColumn>Entire table column</EntireTableColumn>
+    <EntireSheetRow>Entire sheet row</EntireSheetRow>
+    <DuplicatesRemoved>{0} duplicate values found and removed; {1} unique values remain. Note that counts may include empty cells, spaces, etc.</DuplicatesRemoved>
+    <DuplicatesHint>To delete duplicate values, select one or more columns that contain duplicates.</DuplicatesHint>
+    <DeleteTableRows>Delete table rows</DeleteTableRows>
+    <DeleteTableColumns>Delete table columns</DeleteTableColumns>
+    <CreateTable>Create table</CreateTable>
+    <ConvertToRange>Convert to range</ConvertToRange>
+    <ConvertQuestion>Do you want to convert the table to a normal range?</ConvertQuestion>
+    <CannotResize>This range won't work because it doesn't align with the existing table. The table requires headers to remain in the same row and include at least one row of data, and the new range should overlap the existing table.</CannotResize>
+    <CannotOverlap>A table can't overlap another table.</CannotOverlap>
+    <CannotMoveCells>This won't work because it would move cells in a table on your worksheet.</CannotMoveCells>
+    <BandedRows>Banded rows</BandedRows>
+    <BandedColumns>Banded columns</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Chart wizard</ChartWizardForm>
     <CodeEditorForm>Code editor</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Toolbars</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Change map</ChangeMap>
+    <ColorEachRegion>Colour each region</ColorEachRegion>
+    <GroupLegendHint>Group totals</GroupLegendHint>
+    <GroupLegendShadesHint>Group totals. Inside a group, a darker shade means a higher value.</GroupLegendShadesHint>
+    <GroupsCount>{0} groups</GroupsCount>
+    <IndividualMapsOnly>Individual maps only</IndividualMapsOnly>
+    <KeyValuesMatchHint>Key values must match the map keys exactly, for example {0}.</KeyValuesMatchHint>
     <LinkDataForm>Link data</LinkDataForm>
     <MapEditorForm>Map editor</MapEditorForm>
+    <MapTypeGroupDescription>Regions with the same group share one colour and a total.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Regions are shaded from the lowest value to the highest.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Regions are grouped, then shaded by value inside each group.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Every region is a separate object with its own value.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Each data row becomes a point on the map. Coordinates are decimal degrees, for example 55.676 and 12.568.</OnlineCoordinatesHint>
+    <PointsCount>{0} points</PointsCount>
+    <RegionNames>Region names</RegionNames>
+    <RegionsCount>{0} regions</RegionsCount>
+    <ShowValues>Show values</ShowValues>
+    <WithValuesCount>{0} with values</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alphabets</Alphabets>
@@ -3527,6 +3743,7 @@
     <SchedulerCantRunItSelf>The scheduler cannot run itself.</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Your subscription uses more developer seats than it includes. Upgrade your plan before {0} to keep working without interruption.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Your subscription uses more developer seats than it includes. Upgrade your plan to continue. Closing this window also closes the application.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>The server is not available right now. Check your connection and try again later.</ServerIsNotAvailableNow>
     <SessionTimeOut>Session timeout</SessionTimeOut>
     <SnapshotAlreadyProcessed>The report snapshot is already processed.</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>The specified item is not "{0}".</SpecifiedItemIsNot>
@@ -4894,6 +5111,7 @@
     <CastToColumnType>Cast to column type</CastToColumnType>
     <Categories>Categories</Categories>
     <Category>Category</Category>
+    <CategoryAxis>Category axis</CategoryAxis>
     <CategoryConnections>Connections</CategoryConnections>
     <CellAlignment>Cell alignment</CellAlignment>
     <CellBackColor>Cell back colour</CellBackColor>
@@ -4905,6 +5123,7 @@
     <CellWidth>Cell width</CellWidth>
     <Center>Centre</Center>
     <CenterPoint>Centre point</CenterPoint>
+    <ChartArea>Chart area</ChartArea>
     <ChartAreaBorderColor>Border colour</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Chart area border thickness</ChartAreaBorderThickness>
     <ChartAreaBrush>Area brush</ChartAreaBrush>
@@ -4944,6 +5163,7 @@
     <Colors>Colours</Colors>
     <ColorScaleCondition>Colour scale condition</ColorScaleCondition>
     <ColorScaleType>Colour scale type</ColorScaleType>
+    <ColorScheme>Colour scheme</ColorScheme>
     <Column>Column</Column>
     <ColumnCount>Column count</ColumnCount>
     <ColumnDirection>Column direction</ColumnDirection>
@@ -4997,6 +5217,7 @@
     <DataColumns>Data columns</DataColumns>
     <DataField>Data field</DataField>
     <DataForeground>Data foreground</DataForeground>
+    <DataRange>Data range</DataRange>
     <DataRelation>Data relation</DataRelation>
     <DataRows>Data rows</DataRows>
     <DataSource>Data source</DataSource>
@@ -5027,6 +5248,7 @@
     <Direction>Direction</Direction>
     <Disabled>Disabled</Disabled>
     <DisplayNameType>Display name type</DisplayNameType>
+    <DisplayUnit>Display unit</DisplayUnit>
     <DisplayValue>Display value</DisplayValue>
     <Distance>Distance</Distance>
     <DistanceBetweenTabs>Distance between tabs</DistanceBetweenTabs>
@@ -5058,6 +5280,7 @@
     <EmptyBorderBrush>Empty border brush</EmptyBorderBrush>
     <EmptyBorderWidth>Empty border width</EmptyBorderWidth>
     <EmptyBrush>Empty brush</EmptyBrush>
+    <EmptyCells>Empty cells</EmptyCells>
     <EmptyValue>Empty value</EmptyValue>
     <Enabled>Enabled</Enabled>
     <EnableLog>Enabled log</EnableLog>
@@ -5078,6 +5301,7 @@
     <ExcelSheet>Excel sheet</ExcelSheet>
     <ExcelValue>Excel value</ExcelValue>
     <Expand>Expand</Expand>
+    <Explosion>Explosion</Explosion>
     <Exponential>Exponential</Exponential>
     <ExportAsImage>Export as image</ExportAsImage>
     <ExportSettings>Export settings</ExportSettings>
@@ -5151,6 +5375,7 @@
     <Function>Function</Function>
     <Functions>Functions</Functions>
     <GapAfterLastColumn>Gap after last column</GapAfterLastColumn>
+    <GapWidth>Gap width</GapWidth>
     <GisSettings>GIS settings</GisSettings>
     <GlobalizationStrings>Globalization strings</GlobalizationStrings>
     <GlobalizedName>Globalized name</GlobalizedName>
@@ -5158,6 +5383,7 @@
     <GridColor>Grid colour</GridColor>
     <GridColumns>Grid columns</GridColumns>
     <GridLineColor>Grid line colour</GridLineColor>
+    <GridLines>Grid lines</GridLines>
     <GridLinesHor>Grid lines horizontal</GridLinesHor>
     <GridLinesHorColor>Grid lines horizontal colour</GridLinesHorColor>
     <GridLinesHorRight>Grid lines horizontal right</GridLinesHorRight>
@@ -5201,6 +5427,7 @@
     <High>High</High>
     <HighlightCondition>Highlight condition</HighlightCondition>
     <HighValues>High values</HighValues>
+    <HoleSize>Hole size</HoleSize>
     <HorAlignment>Horizontal alignment</HorAlignment>
     <HorSpacing>Horizontal spacing</HorSpacing>
     <HotBackColor>Hot back colour</HotBackColor>
@@ -5266,6 +5493,7 @@
     <InterlacingVert>Interlacing vertical</InterlacingVert>
     <InterlacingVertBrush>Interlacing vertical brush</InterlacingVertBrush>
     <Interpolation>Interpolation</Interpolation>
+    <InvertIfNegative>Invert if negative</InvertIfNegative>
     <IsReversed>Is reversed</IsReversed>
     <Italic>Italic</Italic>
     <Item>Item</Item>
@@ -5290,11 +5518,18 @@
     <KeyMeters>Keys</KeyMeters>
     <Keys>Keys</Keys>
     <Label>Label</Label>
+    <LabelBackColor>Label back colour</LabelBackColor>
+    <LabelBorderColor>Label border colour</LabelBorderColor>
     <LabelColor>Label colour</LabelColor>
+    <LabelFont>Label font</LabelFont>
     <LabelForeground>Label foreground</LabelForeground>
+    <LabelFormat>Label format</LabelFormat>
+    <LabelInterval>Label interval</LabelInterval>
+    <LabelPosition>Label position</LabelPosition>
     <LabelRotationMode>Label rotation mode</LabelRotationMode>
     <Labels>Labels</Labels>
     <LabelsColor>Labels colour</LabelsColor>
+    <LabelSeparator>Label separator</LabelSeparator>
     <LabelShadowForeground>Label shadow foreground</LabelShadowForeground>
     <LabelsOffset>Labels offset</LabelsOffset>
     <Language>Language</Language>
@@ -5356,6 +5591,7 @@
     <Low>Low</Low>
     <LowValues>Low values</LowValues>
     <MajorInterval>Major interval</MajorInterval>
+    <MajorUnit>Major unit</MajorUnit>
     <MapAfrica>Africa</MapAfrica>
     <MapAsia>Asia</MapAsia>
     <MapCustom>Custom</MapCustom>
@@ -5374,6 +5610,7 @@
     <MarkerAlignment>Marker alignment</MarkerAlignment>
     <MarkerAngle>Marker angle</MarkerAngle>
     <MarkerBorder>Marker border</MarkerBorder>
+    <MarkerBorderColor>Marker border colour</MarkerBorderColor>
     <MarkerBrush>Marker brush</MarkerBrush>
     <MarkerColor>Marker colour</MarkerColor>
     <MarkerSize>Marker size</MarkerSize>
@@ -5406,6 +5643,8 @@
     <MinorInterval>Minor interval</MinorInterval>
     <MinorLength>Minor length</MinorLength>
     <MinorStyle>Minor style</MinorStyle>
+    <MinorTicks>Minor ticks</MinorTicks>
+    <MinorUnit>Minor unit</MinorUnit>
     <MinorVisible>Minor visible</MinorVisible>
     <MinRowsInColumn>Min rows in column</MinRowsInColumn>
     <MinSize>Min size</MinSize>
@@ -5472,7 +5711,9 @@
     <Outline>Outline</Outline>
     <OutlineColor>Outline colour</OutlineColor>
     <OutlineSize>Outline size</OutlineSize>
+    <Overlap>Overlap</Overlap>
     <OverlappedColor>Overlapped colour</OverlappedColor>
+    <Overlay>Overlay</Overlay>
     <Padding>Padding</Padding>
     <PageHeight>Page height</PageHeight>
     <PageNumbers>Page numbers</PageNumbers>
@@ -5499,12 +5740,16 @@
     <PathData>Path data</PathData>
     <PathSchema>Path schema</PathSchema>
     <Pattern>Pattern</Pattern>
+    <PatternColor>Pattern colour</PatternColor>
     <PDFPreview>PDF preview</PDFPreview>
     <PixelSnapping>Pixel snapping</PixelSnapping>
     <Placeholder>Placeholder</Placeholder>
     <Placement>Placement</Placement>
     <PlaceOnToolbox>Place on toolbox</PlaceOnToolbox>
     <Platform>Platform</Platform>
+    <PlotArea>Plot area</PlotArea>
+    <PlotVisibleOnly>Plot visible only</PlotVisibleOnly>
+    <Point>Point</Point>
     <PointAtCenter>Point at centre</PointAtCenter>
     <Position>Position</Position>
     <Positive>Positive</Positive>
@@ -5616,6 +5861,7 @@
     <ScriptTimeout>Script timeout</ScriptTimeout>
     <ScrollTime>Scroll time</ScrollTime>
     <Second>Second</Second>
+    <SecondaryAxis>Secondary axis</SecondaryAxis>
     <Seconds>Seconds</Seconds>
     <SegmentCount>Segment count</SegmentCount>
     <SegmentIndex>Segment index</SegmentIndex>
@@ -5671,6 +5917,7 @@
     <ShowBehind>Show behind</ShowBehind>
     <ShowBlanks>Show blanks</ShowBlanks>
     <ShowBubble>Show bubble</ShowBubble>
+    <ShowCategory>Show category</ShowCategory>
     <ShowDialog>Show dialogue</ShowDialog>
     <ShowEdgeValues>Show edge values</ShowEdgeValues>
     <ShowHyperlink>Show hyperlink</ShowHyperlink>
@@ -5694,6 +5941,7 @@
     <ShowScrollBar>Show scroll bar</ShowScrollBar>
     <ShowSelectAll>Show select all</ShowSelectAll>
     <ShowSeriesLabels>Show series labels</ShowSeriesLabels>
+    <ShowSeriesName>Show series name</ShowSeriesName>
     <ShowShadow>Show shadow</ShowShadow>
     <ShowTotal>Show total</ShowTotal>
     <ShowTotalSummary>Show total summary</ShowTotalSummary>
@@ -5864,8 +6112,11 @@
     <TransparentColor>Transparent colour</TransparentColor>
     <TrendLine>Trend line</TrendLine>
     <TrendLineColor>Colour</TrendLineColor>
+    <TrendLineName>Trend line name</TrendLineName>
     <TrendLines>Trend lines</TrendLines>
     <TrendLineShowShadow>Show shadow</TrendLineShowShadow>
+    <TrendLineStyle>Trend line style</TrendLineStyle>
+    <TrendLineWidth>Trend line width</TrendLineWidth>
     <TrimExcessData>Trim excess data</TrimExcessData>
     <Trimming>Trimming</Trimming>
     <Type>Type</Type>
@@ -5895,6 +6146,7 @@
     <UseValuesFromTheSpecifiedRange>Use values from the specified range</UseValuesFromTheSpecifiedRange>
     <Validation>Validation</Validation>
     <Value>Value</Value>
+    <ValueAxis>Value axis</ValueAxis>
     <ValueClose>Value close</ValueClose>
     <ValueDataColumn>Value data column</ValueDataColumn>
     <ValueDataColumnClose>Value data column close</ValueDataColumnClose>
@@ -6449,6 +6701,7 @@
     <CheckQuery>Check query</CheckQuery>
     <CheckWithStimulAI>Check with Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Click to preview</ClickToPreview>
+    <Connecting>Connecting ...</Connecting>
     <ConnectionStringExampleWithAI>Connection string sample with Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Connection string testing</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Describe a task or ask a question</DescribeTaskOrAskQuestion>
@@ -6456,12 +6709,18 @@
     <FixWithAI>Fix with Stimul AI</FixWithAI>
     <GenerateNewQuery>Generate new query</GenerateNewQuery>
     <HidePreview>Hide preview</HidePreview>
+    <Listening>Listening ...</Listening>
+    <MicrophoneNotAvailable>The microphone is not available.</MicrophoneNotAvailable>
     <OpenInDesigner>Open in designer</OpenInDesigner>
     <OptimizeQuery>Optimize query</OptimizeQuery>
     <QueryWithStimulAI>Query with Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>The speech was not recognized.</SpeechNotRecognized>
+    <StopVoiceInput>Stop voice input</StopVoiceInput>
+    <Transcribing>Transcribing ...</Transcribing>
     <Translate>Translate using Stimul AI</Translate>
     <Try>Try with Stimul AI</Try>
     <TryConvertScriptToBlockly>Try converting the previous {0} script into a {1} script.</TryConvertScriptToBlockly>
+    <VoiceInput>Voice input</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Returns the current column number (starts from 1).</Column>
@@ -6635,6 +6894,7 @@
     <BlankForm>Blank form</BlankForm>
     <BlankReport>Blank report</BlankReport>
     <BlankScreen>Blank screen</BlankScreen>
+    <BlankSpreadsheet>Blank spreadsheet</BlankSpreadsheet>
     <ButtonBack>&lt; &amp;Back</ButtonBack>
     <ButtonCancel>Cancel</ButtonCancel>
     <ButtonFinish>&amp;Finish</ButtonFinish>

@@ -253,6 +253,8 @@
     <Area>Surface</Area>
     <Axes>Axes</Axes>
     <AxisReverse>Inversé</AxisReverse>
+    <AxisTitle>Titre de l'axe</AxisTitle>
+    <AxisTitles>Titres des axes</AxisTitles>
     <AxisX>Axe X</AxisX>
     <AxisY>Axe Y</AxisY>
     <Bar>Barres</Bar>
@@ -262,6 +264,9 @@
     <ChartConditionsCollectionForm>Conditions</ChartConditionsCollectionForm>
     <ChartEditorForm>Editeur de graphique</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtres</ChartFiltersCollectionForm>
+    <ChartNoData>Sélectionnez les cellules contenant les données du graphique.</ChartNoData>
+    <ChartStockOrder>Pour créer un graphique boursier, organisez les données dans cet ordre : cours le plus élevé, cours le plus bas, cours de clôture. Le cours d'ouverture peut les précéder. Utilisez des dates ou des noms d'actions comme étiquettes.</ChartStockOrder>
+    <ChartTitle>Titre du graphique</ChartTitle>
     <ChartType>Type de diagramme</ChartType>
     <CheckBoxAutoRotation>Rotation Auto</CheckBoxAutoRotation>
     <ClusteredBar>Barres groupées</ClusteredBar>
@@ -271,6 +276,8 @@
     <ConstantLine>Ligne</ConstantLine>
     <ConstantLinesEditorForm>Editeur de ligne</ConstantLinesEditorForm>
     <DataColumns>Colonnes de données</DataColumns>
+    <DataLabels>Étiquettes de données</DataLabels>
+    <Decrease>Diminution</Decrease>
     <Doughnut>Anneau</Doughnut>
     <Financial>Financier</Financial>
     <Flow>Flux</Flow>
@@ -285,8 +292,13 @@
     <Gantt>Diagramme de Gantt</Gantt>
     <GridInterlaced>Entrelacées</GridInterlaced>
     <GridLines>Quadrillage</GridLines>
+    <GridLinesMajorHorizontal>Horizontal principal</GridLinesMajorHorizontal>
+    <GridLinesMajorVertical>Vertical principal</GridLinesMajorVertical>
+    <GridLinesMinorHorizontal>Horizontal secondaire</GridLinesMinorHorizontal>
+    <GridLinesMinorVertical>Vertical secondaire</GridLinesMinorVertical>
     <Heatmap>Carte thermique</Heatmap>
     <Histogram>Histogramme</Histogram>
+    <Increase>Augmentation</Increase>
     <LabelAlignment>Alignement :</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontal :</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>Vertical :</LabelAlignmentVertical>
@@ -301,6 +313,8 @@
     <LabelMinorCount>Nombre de graduations secondaires :</LabelMinorCount>
     <LabelOpenValueDataColumn>Colonne de données Valeur d'ouverture :</LabelOpenValueDataColumn>
     <Labels>Labels</Labels>
+    <LabelsAbove>Au-dessus</LabelsAbove>
+    <LabelsBelow>En dessous</LabelsBelow>
     <LabelsCenter>Centrés</LabelsCenter>
     <LabelSeriesName>Nom de série :</LabelSeriesName>
     <LabelsInside>Interne</LabelsInside>
@@ -340,6 +354,8 @@
     <Network>Réseau</Network>
     <NoConditions>Aucune conditions</NoConditions>
     <NoFilters>Aucun filtres</NoFilters>
+    <PaletteColorful>Palette en couleur {0}</PaletteColorful>
+    <PaletteMonochromatic>Palette monochrome {0}</PaletteMonochromatic>
     <Pareto>Pareto</Pareto>
     <Pictorial>Pictogramme</Pictorial>
     <PictorialStacked>Empilé pictural</PictorialStacked>
@@ -1078,6 +1094,7 @@
     <Outlining>Mode plan</Outlining>
     <Paragraph>Paragraphe</Paragraph>
     <PromptOnReplace>Confirmer le remplacement</PromptOnReplace>
+    <PromptReplaceQuestion>Remplacer cette occurrence ?</PromptReplaceQuestion>
     <Replace>Remplacer</Replace>
     <ReplaceAll>Remplacer tout</ReplaceAll>
     <Replaced>Remplacé : {0}</Replaced>
@@ -1455,6 +1472,7 @@
     <CreateCopy>Créer une copie</CreateCopy>
     <DefaultWidth>Largeur par défaut</DefaultWidth>
     <DeleteCells>Supprimer des cellules</DeleteCells>
+    <DeleteEntireRowQuestion>Supprimer la ligne entière de la feuille ?</DeleteEntireRowQuestion>
     <DeleteSheetColumns>Supprimer des colonnes dans la feuille</DeleteSheetColumns>
     <DeleteSheetRows>Supprimer des lignes dans la feuille</DeleteSheetRows>
     <HideAndUnhide>Masquer &amp; afficher</HideAndUnhide>
@@ -1462,6 +1480,7 @@
     <HideRows>Masquer les lignes</HideRows>
     <HideSheet>Masquer la feuille</HideSheet>
     <InsertCells>Insérer des cellules</InsertCells>
+    <InsertRow>Insérer une ligne</InsertRow>
     <InsertSheetColumns>Insérer des colonnes dans la feuille</InsertSheetColumns>
     <InsertSheetRows>Insérer des lignes dans la feuille</InsertSheetRows>
     <LockCell>Verrouiller la cellule</LockCell>
@@ -1968,8 +1987,14 @@
   </FormDictionaryDesigner>
   <FormEditing>
     <AToZ>De A à Z</AToZ>
+    <AddSelectionToFilter>Ajouter la sélection actuelle au filtre</AddSelectionToFilter>
+    <After>Après</After>
+    <AllDatesInPeriod>Toutes les dates de la période</AllDatesInPeriod>
+    <AllLevels>Tous les niveaux</AllLevels>
     <AutoFill>Recopie incrémentée</AutoFill>
     <AutoSum>Somme automatique</AutoSum>
+    <Before>Avant</Before>
+    <BeginsWith>Commence par</BeginsWith>
     <ByColumns>Par colonne</ByColumns>
     <ByRows>Par ligne</ByRows>
     <CaseSensitive>Respecter la casse</CaseSensitive>
@@ -1978,18 +2003,40 @@
     <CellsFound>{0} cellule(s) trouvée(s)</CellsFound>
     <ClearAll>Effacer tout</ClearAll>
     <ClearCommentsAndNotes>Effacer les commentaires et les notes</ClearCommentsAndNotes>
+    <ClearFilter>Effacer le filtre</ClearFilter>
     <ClearFormats>Effacer les formats</ClearFormats>
     <ClearHyperlinks>Effacer les liens hypertexte</ClearHyperlinks>
+    <ColumnDifferences>Différences par colonne</ColumnDifferences>
+    <ConditionalFormats>Formats conditionnels</ConditionalFormats>
     <ConditionalFormattingIcon>Icône de mise en forme conditionnelle</ConditionalFormattingIcon>
     <Constants>Constantes</Constants>
+    <Contains>Contient</Contains>
     <ContinueWithCurrentSelection>Continuer avec la sélection en cours</ContinueWithCurrentSelection>
     <CopyLevel>Copier le niveau</CopyLevel>
+    <CurrentArray>Matrice en cours</CurrentArray>
+    <CurrentRegion>Zone en cours</CurrentRegion>
+    <CustomAutoFilter>Filtre automatique personnalisé</CustomAutoFilter>
     <CustomSort>Tri personnalisé</CustomSort>
     <DataValidation>Validation des données</DataValidation>
     <DateUnit>Unité de temps</DateUnit>
     <DeleteLevel>Supprimer le niveau</DeleteLevel>
+    <Dependents>Dépendants</Dependents>
+    <DirectOnly>Directs uniquement</DirectOnly>
+    <DoesNotBeginWith>Ne commence pas par</DoesNotBeginWith>
+    <DoesNotContain>Ne contient pas</DoesNotContain>
+    <DoesNotEndWith>Ne se termine pas par</DoesNotEndWith>
+    <DoesNotEqual>Différent de</DoesNotEqual>
     <Editing>Édition</Editing>
+    <EndsWith>Se termine par</EndsWith>
+    <Equals>Égal à</Equals>
     <ExpandSelection>Étendre la sélection</ExpandSelection>
+    <FilterByColor>Filtrer par couleur</FilterByColor>
+    <FilterBySelectedCellColor>Filtrer par couleur de la cellule sélectionnée</FilterBySelectedCellColor>
+    <FilterBySelectedCellFontColor>Filtrer par couleur de police de la cellule sélectionnée</FilterBySelectedCellFontColor>
+    <FilterBySelectedCellIcon>Filtrer par icône de la cellule sélectionnée</FilterBySelectedCellIcon>
+    <FilterBySelectedCellValue>Filtrer par valeur de la cellule sélectionnée</FilterBySelectedCellValue>
+    <FilterCannotChange>Cette opération modifierait une plage filtrée de votre feuille de calcul. Pour l'effectuer, supprimez les filtres automatiques.</FilterCannotChange>
+    <FilterNoData>Impossible d'appliquer cette commande à la plage sélectionnée. Sélectionnez une seule cellule dans une plage et réessayez.</FilterNoData>
     <FindAll>Rechercher tout</FindAll>
     <FindAndReplace>Rechercher et remplacer</FindAndReplace>
     <FindAndSelect>Rechercher et sélectionner</FindAndSelect>
@@ -1997,21 +2044,33 @@
     <GoTo>Atteindre</GoTo>
     <GoToLabel>Atteindre :</GoToLabel>
     <GoToSpecial>Sélectionner les cellules</GoToSpecial>
+    <GreaterThanOrEqualTo>Supérieur ou égal à</GreaterThanOrEqualTo>
     <Growth>Géométrique</Growth>
     <LargestToSmallest>Du plus grand au plus petit</LargestToSmallest>
+    <LastCell>Dernière cellule</LastCell>
+    <LessThanOrEqualTo>Inférieur ou égal à</LessThanOrEqualTo>
+    <Logicals>Valeurs logiques</Logicals>
     <LookIn>Regarder dans :</LookIn>
     <MatchCase>Respecter la casse</MatchCase>
     <MatchEntireCell>Totalité du contenu de la cellule</MatchEntireCell>
     <MoreFunctions>Autres fonctions</MoreFunctions>
+    <MultipleSelections>Impossible d'effectuer cette action sur des sélections multiples.</MultipleSelections>
     <MyDataHasHeaders>Mes données ont des en-têtes</MyDataHasHeaders>
     <NewestToOldest>Du plus récent au plus ancien</NewestToOldest>
     <NoCellFill>Aucun remplissage de cellule</NoCellFill>
     <NoCellIcon>Aucune icône de cellule</NoCellIcon>
+    <NoCellsFound>Aucune cellule trouvée.</NoCellsFound>
     <NotFound>Nous n'avons pas trouvé ce que vous recherchez.</NotFound>
     <Notes>Notes</Notes>
+    <Numbers>Nombres</Numbers>
     <OldestToNewest>Du plus ancien au plus récent</OldestToNewest>
     <OnBottom>En bas</OnBottom>
     <OnTop>En haut</OnTop>
+    <PasteAreaSize>Impossible de coller ici, car la zone de copie et la zone de collage n'ont pas la même taille. Sélectionnez une seule cellule dans la zone de collage ou une zone de même taille, puis réessayez.</PasteAreaSize>
+    <Precedents>Antécédents</Precedents>
+    <PutSelectedCellColorOnTop>Placer la couleur de cellule sélectionnée en haut</PutSelectedCellColorOnTop>
+    <PutSelectedFontColorOnTop>Placer la couleur de police sélectionnée en haut</PutSelectedFontColorOnTop>
+    <PutSelectedFormattingIconOnTop>Placer l'icône de mise en forme sélectionnée en haut</PutSelectedFormattingIconOnTop>
     <Reapply>Réappliquer</Reapply>
     <Reference>Référence :</Reference>
     <ReferenceNotValid>Référence non valide.</ReferenceNotValid>
@@ -2019,14 +2078,19 @@
     <ReplaceAll>Remplacer tout</ReplaceAll>
     <Replacements>Terminé. Nous avons effectué {0} remplacements.</Replacements>
     <Row>Ligne</Row>
+    <RowDifferences>Différences par ligne</RowDifferences>
+    <Same>Identiques</Same>
     <Search>Sens :</Search>
+    <SelectAllSearchResults>(Sélectionner tous les résultats de la recherche)</SelectAllSearchResults>
     <SelectObjects>Sélectionner les objets</SelectObjects>
     <SelectionPane>Volet Sélection</SelectionPane>
     <Series>Série</Series>
     <SeriesIn>Série en</SeriesIn>
     <Sheet>Feuille</Sheet>
+    <ShowRowsWhere>Afficher les lignes dans lesquelles</ShowRowsWhere>
     <SmallestToLargest>Du plus petit au plus grand</SmallestToLargest>
     <SortAndFilter>Trier et filtrer</SortAndFilter>
+    <SortByColor>Trier par couleur</SortByColor>
     <SortLeftToRight>Trier de la gauche vers la droite</SortLeftToRight>
     <SortMergedCells>Pour cela, toutes les cellules fusionnées doivent être de même taille.</SortMergedCells>
     <SortOn>Trier sur</SortOn>
@@ -2036,8 +2100,14 @@
     <SortWarningText>Il existe des données à côté de votre sélection. Comme vous ne les avez pas sélectionnées, elles ne seront pas triées.</SortWarningText>
     <StepValue>Valeur du pas :</StepValue>
     <StopValue>Dernière valeur :</StopValue>
+    <TextFilters>Filtres textuels</TextFilters>
+    <Top10>10 premiers</Top10>
+    <Top10AutoFilter>Filtre automatique des 10 premiers</Top10AutoFilter>
+    <VisibleCellsOnly>Cellules visibles uniquement</VisibleCellsOnly>
     <Weekday>Jour ouvré</Weekday>
     <WhatDoYouWantToDo>Que voulez-vous faire ?</WhatDoYouWantToDo>
+    <WildcardSeries>Utilisez * pour représenter une série de caractères</WildcardSeries>
+    <WildcardSingle>Utilisez ? pour représenter un seul caractère</WildcardSingle>
     <Within>Dans :</Within>
     <Workbook>Classeur</Workbook>
     <ZToA>De Z à A</ZToA>
@@ -2190,6 +2260,7 @@
     <title>Insérer une fonction</title>
     <TooFewArguments>Vous avez entré un nombre insuffisant d'arguments pour cette fonction.</TooFewArguments>
     <TooManyArguments>Vous avez entré trop d'arguments pour cette fonction.</TooManyArguments>
+    <WrongFormula>Cette formule présente un problème.</WrongFormula>
   </FormInsertFunction>
   <FormInteraction>
     <CollapsedGroupHint>Tous les groupes sont réduits. L'expression Réduire vaut {0}.</CollapsedGroupHint>
@@ -2324,10 +2395,14 @@
     <NewItems>Nouveaux éléments</NewItems>
     <NewReportDescription>Ce qu'il advient du dictionnaire de données à la création d'un nouveau rapport.</NewReportDescription>
     <NugetPackages>Paquets NuGet</NugetPackages>
+    <RecentItems>Éléments récents</RecentItems>
+    <RecentItemsDescription>Rapports, connexions, polices, couleurs, liens, fichiers et recherches utilisés en dernier</RecentItemsDescription>
     <ReportCache>Cache des rapports</ReportCache>
     <ReportCacheDescription>Pages de rapports générées et stockées sur le disque.</ReportCacheDescription>
     <RequestChangesDescription>Demande ce qui a été modifié à chaque enregistrement d'un rapport dans le cloud.</RequestChangesDescription>
     <SamplePage>Page d'exemple. La cellule Unit Price de la bande de données est sélectionnée.</SamplePage>
+    <SavedSignatures>Signatures enregistrées</SavedSignatures>
+    <SavedSignaturesDescription>Signatures enregistrées dans l'éditeur de signatures</SavedSignaturesDescription>
     <SaveReportEvery>Enregistrer toutes les</SaveReportEvery>
     <ScaleMode>Mode d'échelle</ScaleMode>
     <ScriptSecurityDescription>Le mode sans échec limite ce qu'un script de rapport peut atteindre sur cet ordinateur.</ScriptSecurityDescription>
@@ -2349,6 +2424,7 @@
     <StartAndNewItems>Démarrage et nouveaux éléments</StartAndNewItems>
     <StartScreen>Écran d'accueil</StartScreen>
     <Storage>Stockage</Storage>
+    <StorageClearNote>« {0} » prend effet immédiatement. « {1} » ne l'annule pas.</StorageClearNote>
     <StorageNote>« {0} » supprime les fichiers immédiatement. « {1} » ne les rétablit pas.</StorageNote>
     <StorageTotal>conservés par le concepteur sur cet ordinateur</StorageTotal>
     <Theme>Thème</Theme>
@@ -2417,6 +2493,33 @@
     <Transparency>Transparence</Transparency>
     <Width>Largeur :</Width>
   </FormPageSetup>
+  <FormPictures>
+    <AltText>Texte de remplacement</AltText>
+    <BringForward>Avancer d'un plan</BringForward>
+    <ChangePicture>Modifier l'image</ChangePicture>
+    <DistributeHorizontally>Distribuer horizontalement</DistributeHorizontally>
+    <DistributeVertically>Distribuer verticalement</DistributeVertically>
+    <DontMoveOrSize>Ne pas déplacer ni dimensionner avec les cellules</DontMoveOrSize>
+    <FromClipboard>À partir du Presse-papiers</FromClipboard>
+    <FromFile>À partir d'un fichier</FromFile>
+    <InsertPicture>Insérer une image</InsertPicture>
+    <LockAspectRatio>Conserver les proportions</LockAspectRatio>
+    <MoveAndSize>Déplacer et dimensionner avec les cellules</MoveAndSize>
+    <MoveButDontSize>Déplacer sans dimensionner avec les cellules</MoveButDontSize>
+    <NotValid>Une erreur s'est produite lors de l'importation de ce fichier.</NotValid>
+    <OriginalSize>Taille d'origine</OriginalSize>
+    <PicturesHint>Insérez des images depuis votre ordinateur.</PicturesHint>
+    <PlaceInCell>Placer dans la cellule</PlaceInCell>
+    <PlaceOverCells>Placer sur les cellules</PlaceOverCells>
+    <ResetPictureAndSize>Rétablir l'image et la taille</ResetPictureAndSize>
+    <Rotate>Faire pivoter</Rotate>
+    <RotateLeft>Faire pivoter à gauche de 90°</RotateLeft>
+    <RotateRight>Faire pivoter à droite de 90°</RotateRight>
+    <SaveAsPicture>Enregistrer en tant qu'image</SaveAsPicture>
+    <ScaleHeight>Échelle de la hauteur</ScaleHeight>
+    <ScaleWidth>Échelle de la largeur</ScaleWidth>
+    <SendBackward>Reculer d'un plan</SendBackward>
+  </FormPictures>
   <FormPivotTable>
     <AllFieldsInUse>Tous les champs sont utilisés</AllFieldsInUse>
     <ColumnGrandTotals>Totaux généraux des colonnes</ColumnGrandTotals>
@@ -2494,6 +2597,34 @@
     <TabHint>Appuyez sur Ctrl+Tab pour quitter le texte.</TabHint>
     <title>Éditeur de texte enrichi</title>
   </FormRichTextEditor>
+  <FormSlicers>
+    <AscendingAZ>Croissant (de A à Z)</AscendingAZ>
+    <Caption>Légende</Caption>
+    <DescendingZA>Décroissant (de Z à A)</DescendingZA>
+    <DisplayHeader>Afficher l'en-tête</DisplayHeader>
+    <FormulaName>Nom à utiliser dans les formules :</FormulaName>
+    <HideNoData>Masquer les éléments sans données</HideNoData>
+    <IndicateNoData>Indiquer visuellement les éléments sans données</IndicateNoData>
+    <InsertSlicer>Insérer un segment</InsertSlicer>
+    <InsertSlicers>Insérer des segments</InsertSlicers>
+    <InsertSlicersHint>Sélectionnez les colonnes à utiliser pour filtrer le tableau.</InsertSlicersHint>
+    <ItemSorting>Tri et filtrage des éléments</ItemSorting>
+    <MultiSelect>Sélection multiple</MultiSelect>
+    <NameExists>Ce nom de segment est déjà utilisé. Entrez un nom unique.</NameExists>
+    <NameNotValid>Le nom de segment n'est pas valide.</NameNotValid>
+    <NoDataLast>Afficher en dernier les éléments sans données</NoDataLast>
+    <OutOfDate>Non à jour</OutOfDate>
+    <RemoveSlicer>Supprimer '{0}'</RemoveSlicer>
+    <Slicer>Segment</Slicer>
+    <SlicerCaption>Légende du segment</SlicerCaption>
+    <SlicerSettings>Paramètres du segment</SlicerSettings>
+    <SlicerStyles>Styles de segments</SlicerStyles>
+    <SourceName>Nom de la source :</SourceName>
+    <StyleDark>Style de segment foncé {0}</StyleDark>
+    <StyleLight>Style de segment clair {0}</StyleLight>
+    <StyleOther>Autre style de segment {0}</StyleOther>
+    <UseCustomLists>Utiliser les listes personnalisées lors du tri</UseCustomLists>
+  </FormSlicers>
   <FormStyleDesigner>
     <Add>Ajouter un style</Add>
     <AddCollectionName>Ajouter le nom de collection</AddCollectionName>
@@ -2539,6 +2670,74 @@
     <SummaryRunningByPage>Page</SummaryRunningByPage>
     <SummaryRunningByReport>Rapport</SummaryRunningByReport>
   </FormSystemTextEditor>
+  <FormTables>
+    <FirstTotalCell>Première cellule de total</FirstTotalCell>
+    <WholeTable>Tableau entier</WholeTable>
+    <FirstRowStripe>Première bande de lignes</FirstRowStripe>
+    <SetAsDefault>Définir par défaut</SetAsDefault>
+    <ModifyTableStyle>Modifier le style de tableau</ModifyTableStyle>
+    <TableElement>Élément de tableau</TableElement>
+    <SetAsDefaultStyle>Définir comme style de tableau par défaut pour ce document</SetAsDefaultStyle>
+    <TableStyleNumber>Style de tableau {0}</TableStyleNumber>
+    <FirstHeaderCell>Première cellule d'en-tête</FirstHeaderCell>
+    <LastTotalCell>Dernière cellule de total</LastTotalCell>
+    <SecondColumnStripe>Deuxième bande de colonnes</SecondColumnStripe>
+    <StripeSize>Taille de la bande</StripeSize>
+    <FirstColumnStripe>Première bande de colonnes</FirstColumnStripe>
+    <ElementFormatting>Mise en forme de l'élément</ElementFormatting>
+    <LastHeaderCell>Dernière cellule d'en-tête</LastHeaderCell>
+    <SecondRowStripe>Deuxième bande de lignes</SecondRowStripe>
+    <NewTableStyle>Nouveau style de tableau</NewTableStyle>
+    <WrongReference>Cette formule présente un problème. Elle fait référence à un tableau ou à une colonne qui n'existe pas.</WrongReference>
+    <WhereIsData>Où se trouvent les données de votre tableau ?</WhereIsData>
+    <Variance>Var</Variance>
+    <TotalRow>Ligne Total</TotalRow>
+    <TableRowsBelow>Lignes de tableau en dessous</TableRowsBelow>
+    <TableRowsAbove>Lignes de tableau au-dessus</TableRowsAbove>
+    <TableRows>Lignes de tableau</TableRows>
+    <TableRow>Ligne de tableau</TableRow>
+    <TableName>Nom du tableau</TableName>
+    <TableHint>Créez un tableau pour organiser et analyser des données associées. Les tableaux facilitent le tri, le filtrage et la mise en forme des données d'une feuille.</TableHint>
+    <TableDesign>Création de tableau</TableDesign>
+    <TableColumnsRight>Colonnes de tableau à droite</TableColumnsRight>
+    <TableColumnsLeft>Colonnes de tableau à gauche</TableColumnsLeft>
+    <TableColumns>Colonnes de tableau</TableColumns>
+    <TableColumnData>Données de la colonne de tableau</TableColumnData>
+    <StyleOptions>Options de style de tableau</StyleOptions>
+    <StandardDeviation>Écartype</StandardDeviation>
+    <SelectNewRange>Sélectionnez la nouvelle plage de données de votre tableau</SelectNewRange>
+    <ResizeTable>Redimensionner le tableau</ResizeTable>
+    <ResizeHint>Les en-têtes doivent rester sur la même ligne et la nouvelle plage du tableau doit chevaucher la plage d'origine.</ResizeHint>
+    <RemoveDuplicates>Supprimer les doublons</RemoveDuplicates>
+    <NoRoom>Il n'y a pas assez de place sur la feuille pour ce tableau.</NoRoom>
+    <NoDuplicates>Aucune valeur en double trouvée.</NoDuplicates>
+    <NameNotValid>Ce nom de tableau n'est pas valide. Un nom commence par une lettre ou un trait de soulignement, ne contient pas d'espaces, ne ressemble pas à une référence de cellule et n'est pas déjà celui d'un autre tableau.</NameNotValid>
+    <MyTableHasHeaders>Mon tableau comporte des en-têtes</MyTableHasHeaders>
+    <LastColumn>Dernière colonne</LastColumn>
+    <InsertTableRowsBelow>Insérer des lignes de tableau en dessous</InsertTableRowsBelow>
+    <InsertTableRowsAbove>Insérer des lignes de tableau au-dessus</InsertTableRowsAbove>
+    <InsertTableColumnsRight>Insérer des colonnes de tableau à droite</InsertTableColumnsRight>
+    <InsertTableColumnsLeft>Insérer des colonnes de tableau à gauche</InsertTableColumnsLeft>
+    <HeaderRow>Ligne d'en-tête</HeaderRow>
+    <FormatAsTableHint>Convertissez une plage de cellules en tableau doté de son propre style.</FormatAsTableHint>
+    <FormatAsTable>Mettre sous forme de tableau</FormatAsTable>
+    <FirstColumn>Première colonne</FirstColumn>
+    <FilterButton>Bouton de filtre</FilterButton>
+    <EntireTableColumn>Colonne de tableau entière</EntireTableColumn>
+    <EntireSheetRow>Ligne de feuille entière</EntireSheetRow>
+    <DuplicatesRemoved>{0} valeurs en double trouvées et supprimées ; {1} valeurs uniques restantes. Notez que ces nombres peuvent inclure des cellules vides, des espaces, etc.</DuplicatesRemoved>
+    <DuplicatesHint>Pour supprimer les valeurs en double, sélectionnez une ou plusieurs colonnes contenant des doublons.</DuplicatesHint>
+    <DeleteTableRows>Supprimer des lignes de tableau</DeleteTableRows>
+    <DeleteTableColumns>Supprimer des colonnes de tableau</DeleteTableColumns>
+    <CreateTable>Créer un tableau</CreateTable>
+    <ConvertToRange>Convertir en plage</ConvertToRange>
+    <ConvertQuestion>Voulez-vous convertir le tableau en plage normale ?</ConvertQuestion>
+    <CannotResize>Cette plage ne convient pas, car elle n'est pas alignée sur le tableau existant. Les en-têtes doivent rester sur la même ligne, la plage doit inclure au moins une ligne de données et chevaucher le tableau existant.</CannotResize>
+    <CannotOverlap>Un tableau ne peut pas chevaucher un autre tableau.</CannotOverlap>
+    <CannotMoveCells>Opération impossible, car elle déplacerait des cellules d'un tableau de votre feuille de calcul.</CannotMoveCells>
+    <BandedRows>Lignes à bandes</BandedRows>
+    <BandedColumns>Colonnes à bandes</BandedColumns>
+  </FormTables>
   <FormTitles>
     <ChartWizardForm>Assistant graphique</ChartWizardForm>
     <CodeEditorForm>Éditeur de code</CodeEditorForm>
@@ -3317,8 +3516,25 @@
     <menuViewToolbars>Barres d'outils</menuViewToolbars>
   </MainMenu>
   <Map>
+    <ChangeMap>Changer de carte</ChangeMap>
+    <ColorEachRegion>Colorer chaque région</ColorEachRegion>
+    <GroupLegendHint>Totaux des groupes</GroupLegendHint>
+    <GroupLegendShadesHint>Totaux des groupes. Au sein d'un groupe, une teinte plus foncée correspond à une valeur plus élevée.</GroupLegendShadesHint>
+    <GroupsCount>Groupes : {0}</GroupsCount>
+    <IndividualMapsOnly>Uniquement pour les cartes de type Individuel</IndividualMapsOnly>
+    <KeyValuesMatchHint>Les valeurs de clé doivent correspondre exactement aux clés de la carte, par exemple {0}.</KeyValuesMatchHint>
     <LinkDataForm>Lier les données</LinkDataForm>
     <MapEditorForm>Éditeur de carte</MapEditorForm>
+    <MapTypeGroupDescription>Les régions d'un même groupe partagent une couleur et un total.</MapTypeGroupDescription>
+    <MapTypeHeatmapDescription>Les régions sont nuancées de la valeur la plus faible à la plus élevée.</MapTypeHeatmapDescription>
+    <MapTypeHeatmapWithGroupDescription>Les régions sont regroupées, puis nuancées selon leur valeur au sein de chaque groupe.</MapTypeHeatmapWithGroupDescription>
+    <MapTypeIndividualDescription>Chaque région est un objet distinct avec sa propre valeur.</MapTypeIndividualDescription>
+    <OnlineCoordinatesHint>Chaque ligne de données devient un point sur la carte. Les coordonnées sont exprimées en degrés décimaux, par exemple 55.676 et 12.568.</OnlineCoordinatesHint>
+    <PointsCount>Points : {0}</PointsCount>
+    <RegionNames>Noms des régions</RegionNames>
+    <RegionsCount>Régions : {0}</RegionsCount>
+    <ShowValues>Afficher les valeurs</ShowValues>
+    <WithValuesCount>Avec valeur : {0}</WithValuesCount>
   </Map>
   <MathFormula>
     <Alphabets>Alphabets</Alphabets>
@@ -3525,6 +3741,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <SchedulerCantRunItSelf>Le planificateur ne peut pas s'exécuter lui-même!</SchedulerCantRunItSelf>
     <SeatLimitUpgradeBeforeDate>Votre abonnement utilise plus de postes de développeur qu'il n'en inclut. Mettez à niveau votre formule avant le {0} pour continuer à travailler sans interruption.</SeatLimitUpgradeBeforeDate>
     <SeatLimitUpgradeToContinue>Votre abonnement utilise plus de postes de développeur qu'il n'en inclut. Mettez à niveau votre formule pour continuer. La fermeture de cette fenêtre ferme aussi l'application.</SeatLimitUpgradeToContinue>
+    <ServerIsNotAvailableNow>Le serveur n'est pas disponible pour le moment. Vérifiez votre connexion et réessayez plus tard.</ServerIsNotAvailableNow>
     <SessionTimeOut>Session expirée</SessionTimeOut>
     <SnapshotAlreadyProcessed>L'aperçu du rapport a déjà été traité!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>L'élément spécifié n'est pas "{0}"!</SpecifiedItemIsNot>
@@ -4892,6 +5109,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <CastToColumnType>Convertir en type de colonne</CastToColumnType>
     <Categories>Catégories</Categories>
     <Category>Catégorie</Category>
+    <CategoryAxis>Axe des catégories</CategoryAxis>
     <CategoryConnections>Connexions</CategoryConnections>
     <CellAlignment>Alignement des cellules</CellAlignment>
     <CellBackColor>Couleur de fond de cellule</CellBackColor>
@@ -4903,6 +5121,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <CellWidth>Largeur de cellule</CellWidth>
     <Center>Centre</Center>
     <CenterPoint>Point central</CenterPoint>
+    <ChartArea>Zone de graphique</ChartArea>
     <ChartAreaBorderColor>Couleur de la bordure</ChartAreaBorderColor>
     <ChartAreaBorderThickness>Épaisseur de la bordure de la zone du graphique</ChartAreaBorderThickness>
     <ChartAreaBrush>Brosse de la surface</ChartAreaBrush>
@@ -4942,6 +5161,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Colors>Couleurs</Colors>
     <ColorScaleCondition>Condition sur l'échelle de couleurs</ColorScaleCondition>
     <ColorScaleType>Type d'échelle de couleurs</ColorScaleType>
+    <ColorScheme>Jeu de couleurs</ColorScheme>
     <Column>Colonne</Column>
     <ColumnCount>Nombre de colonnes</ColumnCount>
     <ColumnDirection>Direction de la colonne</ColumnDirection>
@@ -4995,6 +5215,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <DataColumns>Colonnes de données</DataColumns>
     <DataField>Champ de données</DataField>
     <DataForeground>Donnée de premier plan</DataForeground>
+    <DataRange>Plage de données</DataRange>
     <DataRelation>Relation de données</DataRelation>
     <DataRows>Lignes de données</DataRows>
     <DataSource>Source de données</DataSource>
@@ -5025,6 +5246,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Direction>Sens</Direction>
     <Disabled>Désactivé</Disabled>
     <DisplayNameType>Type de nom d'affichage</DisplayNameType>
+    <DisplayUnit>Unité d'affichage</DisplayUnit>
     <DisplayValue>Valeur d'affichage</DisplayValue>
     <Distance>Distance</Distance>
     <DistanceBetweenTabs>Distance entre les tabulations</DistanceBetweenTabs>
@@ -5056,6 +5278,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <EmptyBorderBrush>Pas de brosse de bordure</EmptyBorderBrush>
     <EmptyBorderWidth>Pas de largeur de bordure</EmptyBorderWidth>
     <EmptyBrush>Pas de brosse</EmptyBrush>
+    <EmptyCells>Cellules vides</EmptyCells>
     <EmptyValue>Valeur vide</EmptyValue>
     <Enabled>Activé</Enabled>
     <EnableLog>Activer le fichier journal</EnableLog>
@@ -5076,6 +5299,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ExcelSheet>Feuille Excel</ExcelSheet>
     <ExcelValue>Valeur Excel</ExcelValue>
     <Expand>Développer</Expand>
+    <Explosion>Éclatement</Explosion>
     <Exponential>Exponentiel</Exponential>
     <ExportAsImage>Exporter en tant qu'image</ExportAsImage>
     <ExportSettings>Paramètres d'exportation</ExportSettings>
@@ -5149,6 +5373,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Function>Fonction</Function>
     <Functions>Fonctions</Functions>
     <GapAfterLastColumn>Espacement après la dernière colonne</GapAfterLastColumn>
+    <GapWidth>Largeur de l'intervalle</GapWidth>
     <GisSettings>Paramètres Gis</GisSettings>
     <GlobalizationStrings>Chaines de localisation</GlobalizationStrings>
     <GlobalizedName>Nom localisé</GlobalizedName>
@@ -5156,6 +5381,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <GridColor>Couleur de grille</GridColor>
     <GridColumns>Colonnes de la grille</GridColumns>
     <GridLineColor>Couleur de trait de la grille</GridLineColor>
+    <GridLines>Quadrillage</GridLines>
     <GridLinesHor>Lignes de grille horizontales</GridLinesHor>
     <GridLinesHorColor>Couleur des lignes de grille horizontales</GridLinesHorColor>
     <GridLinesHorRight>Lignes horizontales à droite</GridLinesHorRight>
@@ -5199,6 +5425,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <High>Elevé</High>
     <HighlightCondition>Mise en forme conditionnelle</HighlightCondition>
     <HighValues>Valeurs hautes</HighValues>
+    <HoleSize>Taille du trou</HoleSize>
     <HorAlignment>Alignement horizontal</HorAlignment>
     <HorSpacing>Espacement Hor</HorSpacing>
     <HotBackColor>Couleur de fond des données chaudes</HotBackColor>
@@ -5264,6 +5491,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <InterlacingVert>Entrelacement vertical</InterlacingVert>
     <InterlacingVertBrush>Brosse d'entrelacement vertical</InterlacingVertBrush>
     <Interpolation>Interpolation</Interpolation>
+    <InvertIfNegative>Inverser si négatif</InvertIfNegative>
     <IsReversed>Inversé</IsReversed>
     <Italic>Italique</Italic>
     <Item>Elément</Item>
@@ -5288,11 +5516,18 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <KeyMeters>Clés</KeyMeters>
     <Keys>Clés</Keys>
     <Label>Label</Label>
+    <LabelBackColor>Couleur de fond de l'étiquette</LabelBackColor>
+    <LabelBorderColor>Couleur de la bordure de l'étiquette</LabelBorderColor>
     <LabelColor>Couleur du libellé</LabelColor>
+    <LabelFont>Police de l'étiquette</LabelFont>
     <LabelForeground>Couleur du Label</LabelForeground>
+    <LabelFormat>Format de l'étiquette</LabelFormat>
+    <LabelInterval>Intervalle entre les étiquettes</LabelInterval>
+    <LabelPosition>Position de l'étiquette</LabelPosition>
     <LabelRotationMode>Mode de rotation des étiquettes</LabelRotationMode>
     <Labels>Libellés</Labels>
     <LabelsColor>Couleur des libellés</LabelsColor>
+    <LabelSeparator>Séparateur de l'étiquette</LabelSeparator>
     <LabelShadowForeground>Couleur de l'ombre du label</LabelShadowForeground>
     <LabelsOffset>Décalage des labels</LabelsOffset>
     <Language>Langue</Language>
@@ -5354,6 +5589,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Low>Faible</Low>
     <LowValues>Valeurs basses</LowValues>
     <MajorInterval>Interval majeur</MajorInterval>
+    <MajorUnit>Unité principale</MajorUnit>
     <MapAfrica>Afrique</MapAfrica>
     <MapAsia>Asie</MapAsia>
     <MapCustom>Personnalisé</MapCustom>
@@ -5372,6 +5608,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <MarkerAlignment>Alignement des graduations</MarkerAlignment>
     <MarkerAngle>Angle du marqueur</MarkerAngle>
     <MarkerBorder>Bordure du marqueur</MarkerBorder>
+    <MarkerBorderColor>Couleur de la bordure du marqueur</MarkerBorderColor>
     <MarkerBrush>Brosse du marqueur</MarkerBrush>
     <MarkerColor>Couleur des graduations principales</MarkerColor>
     <MarkerSize>Taille des graduations principales</MarkerSize>
@@ -5404,6 +5641,8 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <MinorInterval>Interval mineur</MinorInterval>
     <MinorLength>Longueur des graduations secondaires</MinorLength>
     <MinorStyle>Style des graduations secondaires</MinorStyle>
+    <MinorTicks>Graduations secondaires</MinorTicks>
+    <MinorUnit>Unité secondaire</MinorUnit>
     <MinorVisible>Graduations secondaires visibles</MinorVisible>
     <MinRowsInColumn>Nombre minimum de lignes dans la colonne</MinRowsInColumn>
     <MinSize>Taille minimum</MinSize>
@@ -5470,7 +5709,9 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Outline>Contour</Outline>
     <OutlineColor>Couleur du contour</OutlineColor>
     <OutlineSize>Taille du contour</OutlineSize>
+    <Overlap>Chevauchement</Overlap>
     <OverlappedColor>Couleur superposée</OverlappedColor>
+    <Overlay>Superposer au graphique</Overlay>
     <Padding>Marge intérieure</Padding>
     <PageHeight>Hauteur de page </PageHeight>
     <PageNumbers>Nombre de page</PageNumbers>
@@ -5497,12 +5738,16 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <PathData>Chemin des données</PathData>
     <PathSchema>Chemin du schéma</PathSchema>
     <Pattern>Modèle</Pattern>
+    <PatternColor>Couleur du motif</PatternColor>
     <PDFPreview>Aperçu PDF</PDFPreview>
     <PixelSnapping>Alignement sur les pixels</PixelSnapping>
     <Placeholder>Texte indicatif</Placeholder>
     <Placement>Placement</Placement>
     <PlaceOnToolbox>Afficher dans la boîte à outils</PlaceOnToolbox>
     <Platform>Plateforme</Platform>
+    <PlotArea>Zone de traçage</PlotArea>
+    <PlotVisibleOnly>Tracer uniquement les cellules visibles</PlotVisibleOnly>
+    <Point>Point</Point>
     <PointAtCenter>Point au centre</PointAtCenter>
     <Position>Position</Position>
     <Positive>Positif</Positive>
@@ -5614,6 +5859,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ScriptTimeout>Délai d'expiration du script</ScriptTimeout>
     <ScrollTime>Temps de défilement</ScrollTime>
     <Second>Deuxième</Second>
+    <SecondaryAxis>Axe secondaire</SecondaryAxis>
     <Seconds>Secondes</Seconds>
     <SegmentCount>Nombre de segments</SegmentCount>
     <SegmentIndex>Index du segment</SegmentIndex>
@@ -5669,6 +5915,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ShowBehind>Afficher derrière</ShowBehind>
     <ShowBlanks>Afficher les vides</ShowBlanks>
     <ShowBubble>Afficher bulle</ShowBubble>
+    <ShowCategory>Afficher la catégorie</ShowCategory>
     <ShowDialog>Afficher la boîte de dialogue</ShowDialog>
     <ShowEdgeValues>Montrer les bords</ShowEdgeValues>
     <ShowHyperlink>Montrer le lien hypertexte</ShowHyperlink>
@@ -5692,6 +5939,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ShowScrollBar>Afficher la barre de défilement</ShowScrollBar>
     <ShowSelectAll>Afficher tous sélectionner</ShowSelectAll>
     <ShowSeriesLabels>Afficher étiquettes de séries</ShowSeriesLabels>
+    <ShowSeriesName>Afficher le nom de la série</ShowSeriesName>
     <ShowShadow>Afficher l'ombre</ShowShadow>
     <ShowTotal>Afficher le total</ShowTotal>
     <ShowTotalSummary>Afficher le total général</ShowTotalSummary>
@@ -5862,8 +6110,11 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <TransparentColor>Couleur transparente</TransparentColor>
     <TrendLine>Ligne de tendance</TrendLine>
     <TrendLineColor>Couleur</TrendLineColor>
+    <TrendLineName>Nom de la ligne de tendance</TrendLineName>
     <TrendLines>Lignes de tendance</TrendLines>
     <TrendLineShowShadow>Afficher l'ombre</TrendLineShowShadow>
+    <TrendLineStyle>Style de la ligne de tendance</TrendLineStyle>
+    <TrendLineWidth>Largeur de la ligne de tendance</TrendLineWidth>
     <TrimExcessData>Rogner les données excédentaire</TrimExcessData>
     <Trimming>Découpage</Trimming>
     <Type>Type</Type>
@@ -5893,6 +6144,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <UseValuesFromTheSpecifiedRange>Utiliser les valeurs de la gamme spécifiée</UseValuesFromTheSpecifiedRange>
     <Validation>Validation</Validation>
     <Value>Valeur</Value>
+    <ValueAxis>Axe des valeurs</ValueAxis>
     <ValueClose>Valeur de clôture</ValueClose>
     <ValueDataColumn>Colonne de données de valeur</ValueDataColumn>
     <ValueDataColumnClose>Colonne de données Valeur de clôture</ValueDataColumnClose>
@@ -6447,6 +6699,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <CheckQuery>Vérifier la requête</CheckQuery>
     <CheckWithStimulAI>Vérifier avec Stimul AI</CheckWithStimulAI>
     <ClickToPreview>Cliquer pour prévisualiser</ClickToPreview>
+    <Connecting>Connexion en cours...</Connecting>
     <ConnectionStringExampleWithAI>Exemple de chaîne de connexion avec Stimul AI</ConnectionStringExampleWithAI>
     <ConnectionStringTesting>Test de la chaîne de connexion</ConnectionStringTesting>
     <DescribeTaskOrAskQuestion>Décrivez une tâche ou posez une question</DescribeTaskOrAskQuestion>
@@ -6454,12 +6707,18 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <FixWithAI>Corriger avec Stimul AI</FixWithAI>
     <GenerateNewQuery>Générer une nouvelle requête</GenerateNewQuery>
     <HidePreview>Masquer l’aperçu</HidePreview>
+    <Listening>Écoute en cours...</Listening>
+    <MicrophoneNotAvailable>Le microphone n'est pas disponible.</MicrophoneNotAvailable>
     <OpenInDesigner>Ouvrir dans le concepteur</OpenInDesigner>
     <OptimizeQuery>Optimiser la requête</OptimizeQuery>
     <QueryWithStimulAI>Requête avec Stimul AI</QueryWithStimulAI>
+    <SpeechNotRecognized>La parole n'a pas été reconnue.</SpeechNotRecognized>
+    <StopVoiceInput>Arrêter la saisie vocale</StopVoiceInput>
+    <Transcribing>Transcription en cours...</Transcribing>
     <Translate>Traduire avec Stimul AI</Translate>
     <Try>Essayer avec Stimul AI</Try>
     <TryConvertScriptToBlockly>Essayez de convertir le script {0} précédent en script {1}.</TryConvertScriptToBlockly>
+    <VoiceInput>Saisie vocale</VoiceInput>
   </StimulAI>
   <SystemVariables>
     <Column>Le numéro de la colonne courante (commence à 1).</Column>
@@ -6633,6 +6892,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <BlankForm>Formulaire blanc</BlankForm>
     <BlankReport>Rapport vide</BlankReport>
     <BlankScreen>Ecran blanc</BlankScreen>
+    <BlankSpreadsheet>Feuille de calcul vierge</BlankSpreadsheet>
     <ButtonBack>&lt; Précédent</ButtonBack>
     <ButtonCancel>Annuler</ButtonCancel>
     <ButtonFinish>Terminer</ButtonFinish>
