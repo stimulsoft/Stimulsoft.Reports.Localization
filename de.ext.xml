@@ -71,8 +71,8 @@
     <Zero>Null</Zero>
   </CheckActions>
   <CheckComponent>
-    <StiAllowHtmlTagsInTextCheckLong>HTML-Tags werden im Text benutzt. Aber die Eigenschaft 'Html-Tags erlauben' ist auf falsch gesetzt. Der Inhalt der Komponente '{0}' wird fehlerhaft gedruckt.</StiAllowHtmlTagsInTextCheckLong>
-    <StiAllowHtmlTagsInTextCheckShort>Die Eigenschaft 'Html-Tags erlauben' ist nicht gesetzt</StiAllowHtmlTagsInTextCheckShort>
+    <StiAllowHtmlTagsInTextCheckLong>HTML-Tags werden im Text benutzt. Aber die Eigenschaft 'HTML-Tags erlauben' ist auf falsch gesetzt. Der Inhalt der Komponente '{0}' wird fehlerhaft gedruckt.</StiAllowHtmlTagsInTextCheckLong>
+    <StiAllowHtmlTagsInTextCheckShort>Die Eigenschaft 'HTML-Tags erlauben' ist nicht gesetzt</StiAllowHtmlTagsInTextCheckShort>
     <StiCanBreakComponentInContainerCheckLong>Die Eigenschaft 'Kann unterbrochen werden' des Containers '{0}' ist auf falsch gesetzt. Verschachtelte Komponenten haben die Eigenschaft 'Kann unterbrochen werden' auf wahr gesetzt.</StiCanBreakComponentInContainerCheckLong>
     <StiCanBreakComponentInContainerCheckShort>Die Eigenschaft 'Kann unterbrochen werden' des Containers ist auf falsch gesetzt</StiCanBreakComponentInContainerCheckShort>
     <StiCanGrowComponentInContainerCheckLong>Die Eigenschaft 'Kann wachsen' der Komponente '{0}' ist auf falsch gesetzt. Bei verschachtelten Komponenten ist die Eigenschaft 'Kann wachsen' auf wahr gesetzt. Dies kann zu einer fehlerhaften Ausführung des Reports führen.</StiCanGrowComponentInContainerCheckLong>
@@ -484,7 +484,7 @@
     <StiBusinessObjectDifferentColumnCompareComment>Zeigt Spalten von gleichen Geschäftsobjekten, welche nur in einem der Berichte vorhanden sind.</StiBusinessObjectDifferentColumnCompareComment>
     <StiBusinessObjectDifferentColumnCompareLong>Die Spalte '{0}' des Geschäftsobjekts '{1}' im Bericht '{2}' fehlt im Geschäftsobjekt '{3}' des Berichts '{4}'.</StiBusinessObjectDifferentColumnCompareLong>
     <StiBusinessObjectDifferentColumnCompareShort>Keine Spalte im Geschäftsobjekt.</StiBusinessObjectDifferentColumnCompareShort>
-    <StiBusinessObjectPropertiesCompareComment>Zeigt unteschiedliche Eigenschaften von gleichen Geschäftsobjekten.</StiBusinessObjectPropertiesCompareComment>
+    <StiBusinessObjectPropertiesCompareComment>Zeigt unterschiedliche Eigenschaften von gleichen Geschäftsobjekten.</StiBusinessObjectPropertiesCompareComment>
     <StiBusinessObjectPropertiesCompareLong>Die Eigenschaft '{2}' des Geschäftsobjekts '{1}' im Bericht '{0}' unterscheidet sich von der Eigenschaft '{5}' des Geschäftsobjekts '{4}' im Bericht '{3}'.</StiBusinessObjectPropertiesCompareLong>
     <StiBusinessObjectPropertiesCompareShort>Unterschiedliche Eigenschaften von Geschäftsobjekten.</StiBusinessObjectPropertiesCompareShort>
     <StiChangeInReportPropertyActionDescription>Beide Eigenschaften auf den Wert '{0}' ändern</StiChangeInReportPropertyActionDescription>
@@ -687,7 +687,7 @@
     <MaxHeight>Maximale Höhe des Bandes.</MaxHeight>
     <MinHeight>Minimale Höhe des Bandes.</MinHeight>
     <PrintOnEvenOddPages>Wert, der angibt, dass die Komponente auf geraden/ungeraden Seiten ausgegeben wird.</PrintOnEvenOddPages>
-    <ResetPageNumber>Erlaubt das Zurücksezten der Seitennummer bei diesem Band.</ResetPageNumber>
+    <ResetPageNumber>Erlaubt das Zurücksetzen der Seitennummer bei diesem Band.</ResetPageNumber>
     <StartNewPage>Wert, der anzeigt, dass es notwendig ist, jeden neuen String auf einer neuen Seite auszugeben.</StartNewPage>
     <StartNewPageIfLessThan>Wert, der anzeigt, wieviel Leerraum auf einer Seite (in Prozent) für den Aufbau einer neuen Seite zu reservieren ist. Dieser Wert ist zwischen 0 und 100 anzugeben. Wenn der Wert 100 beträgt, wird generell eine neue Seite aufgebaut. Diese Eigenschaft wird zusammen mit der Eigenschaft 'Neue Seite' benutzt.</StartNewPageIfLessThan>
   </StiBand>
@@ -863,7 +863,7 @@
     <InterlacingVert>Interlacing-Einrichtung auf der vertikalen Achse.</InterlacingVert>
     <ReverseHor>Wert, der angibt, dass alle Werte auf der horizontalen Achse umgedreht werden.</ReverseHor>
     <ReverseVert>Wert, der angibt, dass alle Werte auf der vertikalen Achse umgedreht werden.</ReverseVert>
-    <SideBySide>Legt den Anzeigemodus graphischer Elemente des Diagramms für jedes Argument - Nebeneinander oder auf der Z-Achse fest.</SideBySide>
+    <SideBySide>Legt den Anzeigemodus graphischer Elemente des Diagramms für jedes Argument - nebeneinander oder auf der Z-Achse fest.</SideBySide>
     <XAxis>Einrichtung der X-Achse.</XAxis>
     <XTopAxis>Einrichtung der oberen X-Achse.</XTopAxis>
     <YAxis>Einrichtung der Y-Achse.</YAxis>
@@ -1018,7 +1018,7 @@
     <ScaleHor>Wert, der angibt, dass die Inhalte des Containers zu- oder abnehmen.</ScaleHor>
   </StiClone>
   <StiClusteredColumnArea3D>
-    <SideBySide>Legt den Anzeigemodus graphischer Elemente des Diagramms für jedes Argument - Nebeneinander oder auf der Z-Achse fest.</SideBySide>
+    <SideBySide>Legt den Anzeigemodus graphischer Elemente des Diagramms für jedes Argument - nebeneinander oder auf der Z-Achse fest.</SideBySide>
   </StiClusteredColumnArea3D>
   <StiClusteredColumnSeries>
     <Width>Breitenfaktor einer Balkenreihe. Der Wert 1 entspricht 100%.</Width>
@@ -1397,8 +1397,8 @@
     <Diameter>Feste Größe des Durchmessers des Rings.</Diameter>
   </StiDoughnutSeries>
   <StiDrillDownParameter>
-    <Expression>Ausdruck, um einen Drill-down Parameter zu füllen.</Expression>
-    <Name>Name eines Drill-down Parameters.</Name>
+    <Expression>Ausdruck, um einen Drill-Down Parameter zu füllen.</Expression>
+    <Name>Name eines Drill-Down Parameters.</Name>
   </StiDrillDownParameter>
   <StiDutchKIXBarCodeType>
     <Height>Liest oder setzt den Höhenfaktor des Barcodes.</Height>
@@ -2047,7 +2047,7 @@
     <DataUrl>Der Ausdruck zum Ausfüllen des RTF-Textes der Komponente.</DataUrl>
     <DetectUrls>Erkennung von URLs.</DetectUrls>
     <FullConvertExpression>Wert, der die Notwendigkeit angibt, den Ausdruck vollständig ins RTF-Format zu konvertieren. Die vollständige Konvertierung der Ausdrücke verlangsamt die Reportaufbereitung.</FullConvertExpression>
-    <Margins>Textränder (Links, Rechts, Oben, Unten).</Margins>
+    <Margins>Textränder (links, rechts, oben, unten).</Margins>
     <WordWrap>Wortumbruch.</WordWrap>
     <Wysiwyg>Wert, der angibt, dass der WYSIWYG-Modus für das Rendern verwendet werden muss.</Wysiwyg>
   </StiRichText>
@@ -2300,7 +2300,7 @@
     <Font>Komponenten-Zeichensatz.</Font>
     <GetExcelValueEvent>Tritt auf, wenn der Excelwert berechnet wird.</GetExcelValueEvent>
     <HorAlignment>Horizontale Text-Ausrichtung.</HorAlignment>
-    <Margins>Textränder (Links, Rechts, Oben, Unten).</Margins>
+    <Margins>Textränder (links, rechts, oben, unten).</Margins>
     <RenderTo>In dieser Eigenschaft ist die Textkomponente anzugeben, in der der Text, der außerhalb der Grenzen der aktuellen Textkomponente liegt, weiter ausgegeben wird.</RenderTo>
     <ShrinkFontToFit>Wert, der anzeigt, in wie weit die Zeichengröße des Inhalts der Komponente verkleinert werden kann.</ShrinkFontToFit>
     <ShrinkFontToFitMinimumSize>Wert, der das Minimum der Schriftverkleinerung festlegt.</ShrinkFontToFitMinimumSize>
