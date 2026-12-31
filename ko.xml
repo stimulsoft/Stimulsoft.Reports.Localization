@@ -25,7 +25,7 @@
     <EmailOptions>메일 옵션</EmailOptions>
     <FirstPage>첫 페이지</FirstPage>
     <Hours>시간</Hours>
-    <LabelFrom>From :</LabelFrom>
+    <LabelFrom>시작 :</LabelFrom>
     <LabelSelectExportFormat>보고서를 저장할 형식을 선택합니다.</LabelSelectExportFormat>
     <LabelTo>의 To :</LabelTo>
     <LastPage>마지막 페이지</LastPage>
@@ -448,7 +448,7 @@
     <HorizontalMajor>&lt;b&gt; 주 &lt;/b&gt;</HorizontalMajor>
     <HorizontalMajorMinor>&lt;b&gt; 메이저 &amp;&amp; 마이너 그리드 라인 &lt;/b&gt;</HorizontalMajorMinor>
     <HorizontalMinor>&lt;b&gt; 부 &lt;/b&gt;</HorizontalMinor>
-    <HorizontalNone>&lt;b&gt; None &lt;/b&gt;</HorizontalNone>
+    <HorizontalNone>&lt;b&gt; 없음 &lt;/b&gt;</HorizontalNone>
     <InsideBaseLabels>기반의 내부</InsideBaseLabels>
     <InsideEndLabels>안쪽 가장자리</InsideEndLabels>
     <Labels>시리즈 라벨</Labels>
@@ -543,7 +543,7 @@
     <HyperlinkHavePassword>비밀번호를 잊어</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>무료 계정을 등록</HyperlinkRegisterAccount>
     <InstallSamples>샘플 설치</InstallSamples>
-    <Invitations>Invitations</Invitations>
+    <Invitations>초대</Invitations>
     <Invite>초대하기</Invite>
     <LabelAddCloudFolder>Stimulsoft Cloud 폴더를 보고서 및 대시보드와 연결하십시오.</LabelAddCloudFolder>
     <LabelAddFolder>보고서 및 대시보드가 있는 로컬 폴더를 추가하십시오.</LabelAddFolder>
@@ -887,7 +887,7 @@
     <NResult>{0}개 결과</NResult>
     <NResults>{0}개 결과</NResults>
     <NSelected>{0}이 선택되었습니다</NSelected>
-    <Nulls>(Nulls)</Nulls>
+    <Nulls>(Null 값)</Nulls>
     <NumberFilters>수치 필터</NumberFilters>
     <OpenInDesignerToViewDashboards>대시보드를 보려면 디자이너에서 보고서를 여십시오.</OpenInDesignerToViewDashboards>
     <ParentElement>부모 요소</ParentElement>
@@ -930,12 +930,12 @@
     <Database>{0} 연결</Database>
     <DatabaseDB2>IBM DB2 연결</DatabaseDB2>
     <DatabaseFirebird>Firebird 연결</DatabaseFirebird>
-    <DatabaseInformix>Informix Connection</DatabaseInformix>
+    <DatabaseInformix>Informix 연결</DatabaseInformix>
     <DatabaseJson>JSON 데이터</DatabaseJson>
     <DatabaseMySQL>MySQL 접속</DatabaseMySQL>
     <DatabaseOdbc>ODBC 연결</DatabaseOdbc>
     <DatabaseOleDb>OLE DB 연결</DatabaseOleDb>
-    <DatabaseOracle>Oracle Connection</DatabaseOracle>
+    <DatabaseOracle>Oracle 연결</DatabaseOracle>
     <DatabaseOracleODP>Oracle ODP.NET 연결</DatabaseOracleODP>
     <DatabasePostgreSQL>PostgreSQL 연결</DatabasePostgreSQL>
     <DatabaseSql>SQL 연결</DatabaseSql>
@@ -1308,7 +1308,7 @@
     <title>내보내기 설정</title>
     <TxtBorderType>테두리 유형</TxtBorderType>
     <TxtBorderTypeDouble>Unicode-더블</TxtBorderTypeDouble>
-    <TxtBorderTypeSimple>Simple</TxtBorderTypeSimple>
+    <TxtBorderTypeSimple>간단</TxtBorderTypeSimple>
     <TxtBorderTypeSingle>Unicode-싱글</TxtBorderTypeSingle>
     <TxtCutLongLines>긴 줄을 자르기</TxtCutLongLines>
     <TxtDrawBorder>테두리를 그리는</TxtDrawBorder>
@@ -1441,7 +1441,7 @@
     <AddGroup>그룹 추가(&amp;A)</AddGroup>
     <AddResult>결과 추가(&amp;A)</AddResult>
     <AddSort>정렬 추가(&amp;A)</AddSort>
-    <And>and</And>
+    <And>그리고</And>
     <Ascending>오름차순</Ascending>
     <Descending>내림차순</Descending>
     <NoFilters>필터 없음</NoFilters>
@@ -2161,12 +2161,12 @@
     <JustifyDistributed>양쪽 맞춤 균등 분할</JustifyDistributed>
     <Locale>로캘(위치)</Locale>
     <MobilePhoneNumber>휴대폰 번호</MobilePhoneNumber>
-    <nameFalse>False</nameFalse>
-    <nameNo>No</nameNo>
-    <nameOff>Off</nameOff>
-    <nameOn>On</nameOn>
-    <nameTrue>True</nameTrue>
-    <nameYes>Yes</nameYes>
+    <nameFalse>거짓</nameFalse>
+    <nameNo>아니오</nameNo>
+    <nameOff>오프</nameOff>
+    <nameOn>온</nameOn>
+    <nameTrue>참</nameTrue>
+    <nameYes>예</nameYes>
     <NegativeInRed>음수 빨간색</NegativeInRed>
     <NegativeNumbers>음수</NegativeNumbers>
     <NegativePattern>음수 패턴 :</NegativePattern>
@@ -3420,7 +3420,7 @@
     <menuEditImportRelations>관계를 가져 오기...</menuEditImportRelations>
     <menuEditPaste>붙여 넣기</menuEditPaste>
     <menuEditRedo>다시 실행(&amp;R)</menuEditRedo>
-    <menuEditRedoText>&amp;Redo {0}</menuEditRedoText>
+    <menuEditRedoText>다시 실행(&amp;R) {0}</menuEditRedoText>
     <menuEditRelationNew>새로운 관계...</menuEditRelationNew>
     <menuEditRemoveUnused>사용하지 않은 항목 삭제</menuEditRemoveUnused>
     <menuEditResourceNew>새로운 리소스...</menuEditResourceNew>
@@ -4139,8 +4139,8 @@
     <YellowGreen>옐로우 그린</YellowGreen>
   </PropertyColor>
   <PropertyEnum>
-    <boolFalse>False</boolFalse>
-    <boolTrue>True</boolTrue>
+    <boolFalse>거짓</boolFalse>
+    <boolTrue>참</boolTrue>
     <BorderStyleFixed3D>고정 3D</BorderStyleFixed3D>
     <BorderStyleFixedSingle>고정 싱글</BorderStyleFixedSingle>
     <BorderStyleNone>없음</BorderStyleNone>
@@ -4254,7 +4254,7 @@
     <StiButtonSendTypeHTML>HTML</StiButtonSendTypeHTML>
     <StiButtonSendTypePDF>PDF</StiButtonSendTypePDF>
     <StiButtonSendTypeXFDF>XFDF</StiButtonSendTypeXFDF>
-    <StiButtonUITypeAuto>Auto</StiButtonUITypeAuto>
+    <StiButtonUITypeAuto>자동</StiButtonUITypeAuto>
     <StiButtonUITypeDanger>위험</StiButtonUITypeDanger>
     <StiButtonUITypeGhost>고스트</StiButtonUITypeGhost>
     <StiButtonUITypeLink>링크</StiButtonUITypeLink>
@@ -4328,11 +4328,11 @@
     <StiDataBarShapeArrow>화살표</StiDataBarShapeArrow>
     <StiDataBarShapeBanner>배너</StiDataBarShapeBanner>
     <StiDataBarShapeRectangle>사각형</StiDataBarShapeRectangle>
-    <StiDataJoinTypeCross>Cross</StiDataJoinTypeCross>
-    <StiDataJoinTypeFull>Full</StiDataJoinTypeFull>
-    <StiDataJoinTypeInner>Inner</StiDataJoinTypeInner>
-    <StiDataJoinTypeLeft>Left</StiDataJoinTypeLeft>
-    <StiDataJoinTypeRight>Right</StiDataJoinTypeRight>
+    <StiDataJoinTypeCross>크로스</StiDataJoinTypeCross>
+    <StiDataJoinTypeFull>전체</StiDataJoinTypeFull>
+    <StiDataJoinTypeInner>내부</StiDataJoinTypeInner>
+    <StiDataJoinTypeLeft>왼쪽</StiDataJoinTypeLeft>
+    <StiDataJoinTypeRight>오른쪽</StiDataJoinTypeRight>
     <StiDateSelectionModeAutoRange>오토 레인지</StiDateSelectionModeAutoRange>
     <StiDateSelectionModeRange>범위</StiDateSelectionModeRange>
     <StiDateSelectionModeSingle>싱글</StiDateSelectionModeSingle>
@@ -4369,8 +4369,8 @@
     <StiEanSupplementTypeNone>없음</StiEanSupplementTypeNone>
     <StiEanSupplementTypeTwoDigit>TwoDigit</StiEanSupplementTypeTwoDigit>
     <StiEmptyCellsAsConnectPointsWithLine>선으로 포인트 연결</StiEmptyCellsAsConnectPointsWithLine>
-    <StiEmptyCellsAsGap>Gap</StiEmptyCellsAsGap>
-    <StiEmptyCellsAsZero>Zero</StiEmptyCellsAsZero>
+    <StiEmptyCellsAsGap>간격</StiEmptyCellsAsGap>
+    <StiEmptyCellsAsZero>제로</StiEmptyCellsAsZero>
     <StiEmptySizeModeAlignFooterToBottom>바닥 글을 바닥에 맞추기</StiEmptySizeModeAlignFooterToBottom>
     <StiEmptySizeModeAlignFooterToTop>바닥 글을 위에 가지런히</StiEmptySizeModeAlignFooterToTop>
     <StiEmptySizeModeDecreaseLastRow>마지막 행을 줄이기</StiEmptySizeModeDecreaseLastRow>
@@ -4379,9 +4379,9 @@
     <StiEnumeratorTypeArabic>아랍어</StiEnumeratorTypeArabic>
     <StiEnumeratorTypeNone>없음</StiEnumeratorTypeNone>
     <StiEnumeratorTypeRoman>로마</StiEnumeratorTypeRoman>
-    <StiExtendedStyleBoolFalse>False</StiExtendedStyleBoolFalse>
+    <StiExtendedStyleBoolFalse>거짓</StiExtendedStyleBoolFalse>
     <StiExtendedStyleBoolFromStyle>스타일에서</StiExtendedStyleBoolFromStyle>
-    <StiExtendedStyleBoolTrue>True</StiExtendedStyleBoolTrue>
+    <StiExtendedStyleBoolTrue>참</StiExtendedStyleBoolTrue>
     <StiFilterConditionBeginningWith>로 시작</StiFilterConditionBeginningWith>
     <StiFilterConditionBetween>사이에</StiFilterConditionBetween>
     <StiFilterConditionContaining>포함</StiFilterConditionContaining>
@@ -4441,7 +4441,7 @@
     <StiGaugeRangeModePercentage>퍼센트</StiGaugeRangeModePercentage>
     <StiGaugeRangeModeValue>값</StiGaugeRangeModeValue>
     <StiGaugeRangeTypeColor>색상</StiGaugeRangeTypeColor>
-    <StiGaugeRangeTypeNone>None</StiGaugeRangeTypeNone>
+    <StiGaugeRangeTypeNone>없음</StiGaugeRangeTypeNone>
     <StiGaugeTypeBullet>Bullet</StiGaugeTypeBullet>
     <StiGaugeTypeFullCircular>전체 원형</StiGaugeTypeFullCircular>
     <StiGaugeTypeHalfCircular>반원형</StiGaugeTypeHalfCircular>
@@ -4458,7 +4458,7 @@
     <StiHtmlEmbeddedFontsModeNone>없음</StiHtmlEmbeddedFontsModeNone>
     <StiIconAlignmentBottom>아래쪽</StiIconAlignmentBottom>
     <StiIconAlignmentLeft>왼쪽</StiIconAlignmentLeft>
-    <StiIconAlignmentNone>None</StiIconAlignmentNone>
+    <StiIconAlignmentNone>없음</StiIconAlignmentNone>
     <StiIconAlignmentRight>오른쪽</StiIconAlignmentRight>
     <StiIconAlignmentTop>위쪽</StiIconAlignmentTop>
     <StiIconSetArrowsColored3>3방향 화살표(컬러)</StiIconSetArrowsColored3>
@@ -4686,8 +4686,8 @@
     <StiRangeSelectorSnapModeStep>단계</StiRangeSelectorSnapModeStep>
     <StiRangeSelectorSnapModeTick>틱</StiRangeSelectorSnapModeTick>
     <StiReportCacheModeAuto>자동</StiReportCacheModeAuto>
-    <StiReportCacheModeOff>Off</StiReportCacheModeOff>
-    <StiReportCacheModeOn>On</StiReportCacheModeOn>
+    <StiReportCacheModeOff>오프</StiReportCacheModeOff>
+    <StiReportCacheModeOn>온</StiReportCacheModeOn>
     <StiReportUnitTypeCentimeters>센티미터</StiReportUnitTypeCentimeters>
     <StiReportUnitTypeHundredthsOfInch>인치의 100 분의 1</StiReportUnitTypeHundredthsOfInch>
     <StiReportUnitTypeInches>인치</StiReportUnitTypeInches>
@@ -4752,7 +4752,7 @@
     <StiSignatureTypeSelectStyle>스타일 선택</StiSignatureTypeSelectStyle>
     <StiSignatureTypeType>타입</StiSignatureTypeType>
     <StiSizeModeAutoSize>자동 크기</StiSizeModeAutoSize>
-    <StiSizeModeFit>Fit</StiSizeModeFit>
+    <StiSizeModeFit>맞춤</StiSizeModeFit>
     <StiSortDirectionAsc>오름차순</StiSortDirectionAsc>
     <StiSortDirectionDesc>내림차순</StiSortDirectionDesc>
     <StiSortDirectionNone>없음</StiSortDirectionNone>
@@ -4773,7 +4773,7 @@
     <StiSummaryValuesAllValues>모든 값</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>빈값 건너 뛰기</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>0과 빈값 건너 뛰기</StiSummaryValuesSkipZerosAndNulls>
-    <StiTablceCellTypeCheckBox>CheckBox</StiTablceCellTypeCheckBox>
+    <StiTablceCellTypeCheckBox>체크박스</StiTablceCellTypeCheckBox>
     <StiTablceCellTypeImage>사진</StiTablceCellTypeImage>
     <StiTablceCellTypeRichText>서식있는 텍스트</StiTablceCellTypeRichText>
     <StiTablceCellTypeText>텍스트</StiTablceCellTypeText>
@@ -4804,30 +4804,30 @@
     <StiTextSizeModeFitAndWordWrap>맞춤 및 자동 줄바꿈</StiTextSizeModeFitAndWordWrap>
     <StiTextSizeModeTrimming>자르기</StiTextSizeModeTrimming>
     <StiTextSizeModeWordWrap>줄바꿈</StiTextSizeModeWordWrap>
-    <StiThemeAppearanceAuto>Auto</StiThemeAppearanceAuto>
-    <StiThemeAppearanceDark>Dark</StiThemeAppearanceDark>
-    <StiThemeAppearanceLight>Light</StiThemeAppearanceLight>
-    <StiThemeAppearanceLightGray>Light Gray</StiThemeAppearanceLightGray>
+    <StiThemeAppearanceAuto>자동</StiThemeAppearanceAuto>
+    <StiThemeAppearanceDark>어둡게</StiThemeAppearanceDark>
+    <StiThemeAppearanceLight>밝게</StiThemeAppearanceLight>
+    <StiThemeAppearanceLightGray>밝은 회색</StiThemeAppearanceLightGray>
     <StiTimeDateStepDay>일</StiTimeDateStepDay>
     <StiTimeDateStepHour>시</StiTimeDateStepHour>
     <StiTimeDateStepMinute>분</StiTimeDateStepMinute>
     <StiTimeDateStepMonth>월</StiTimeDateStepMonth>
-    <StiTimeDateStepNone>None</StiTimeDateStepNone>
+    <StiTimeDateStepNone>없음</StiTimeDateStepNone>
     <StiTimeDateStepSecond>초</StiTimeDateStepSecond>
     <StiTimeDateStepYear>년</StiTimeDateStepYear>
     <StiTitlePositionInside>내부</StiTitlePositionInside>
     <StiTitlePositionOutside>외부</StiTitlePositionOutside>
     <StiTopNModeBottom>아래</StiTopNModeBottom>
-    <StiTopNModeNone>None</StiTopNModeNone>
+    <StiTopNModeNone>없음</StiTopNModeNone>
     <StiTopNModeTop>위</StiTopNModeTop>
     <StiTypeModeList>목록</StiTypeModeList>
-    <StiTypeModeNullableValue>Nullable Value</StiTypeModeNullableValue>
+    <StiTypeModeNullableValue>Null 허용 값</StiTypeModeNullableValue>
     <StiTypeModeRange>범위</StiTypeModeRange>
     <StiTypeModeValue>값</StiTypeModeValue>
-    <StiUnitAlignmentPrefix>Prefix</StiUnitAlignmentPrefix>
+    <StiUnitAlignmentPrefix>접두사</StiUnitAlignmentPrefix>
     <StiUnitAlignmentPrefixInside>Prefix 안쪽</StiUnitAlignmentPrefixInside>
     <StiUnitAlignmentPrefixInsideWithSpace>Prefix 공백을 포한 안쪽</StiUnitAlignmentPrefixInsideWithSpace>
-    <StiUnitAlignmentSuffix>Suffix</StiUnitAlignmentSuffix>
+    <StiUnitAlignmentSuffix>접미사</StiUnitAlignmentSuffix>
     <StiUnitAlignmentSuffixInside>Suffix 안쪽</StiUnitAlignmentSuffixInside>
     <StiUnitAlignmentSuffixInsideWithSpace>Suffix 공백을 포한 안쪽</StiUnitAlignmentSuffixInsideWithSpace>
     <StiVertAlignmentBottom>하단</StiVertAlignmentBottom>
@@ -5396,7 +5396,7 @@
     <GridVerticalStep>Grid 수직간격</GridVerticalStep>
     <Group>그룹</Group>
     <GroupDataColumn>그룹 데이터 열</GroupDataColumn>
-    <GroupMeter>Group</GroupMeter>
+    <GroupMeter>그룹</GroupMeter>
     <GrowToHeight>높이로 늘리기</GrowToHeight>
     <HandleBorderColor>핸들 테두리 색상</HandleBorderColor>
     <HandleFillColor>핸들 채우기 색상</HandleFillColor>
@@ -6548,9 +6548,9 @@
     <DayAll>전체</DayAll>
     <DayDayX>{0} 일</DayDayX>
     <DayLast>지난</DayLast>
-    <DayNone>None</DayNone>
+    <DayNone>없음</DayNone>
     <DaysOfWeekAll>전체</DaysOfWeekAll>
-    <DaysOfWeekNone>None</DaysOfWeekNone>
+    <DaysOfWeekNone>없음</DaysOfWeekNone>
     <DelayTaskForUpToRandomDelay>최대 (임의 지연)에 대한 작업 지연</DelayTaskForUpToRandomDelay>
     <EditScheduler>스케줄러 편집</EditScheduler>
     <EnableSSL>SSL 활성화</EnableSSL>
@@ -6569,28 +6569,28 @@
     <LabelRunAtTime>매시간 실행</LabelRunAtTime>
     <LabelRunEvery>항상 실행</LabelRunEvery>
     <LabelSubject>제목</LabelSubject>
-    <LabelTo>To</LabelTo>
+    <LabelTo>대상</LabelTo>
     <Logs>로그</Logs>
     <MessageInvalidName>작업 이름에는 파일 이름에 유효하지 않은 문자가 포함될 수 없습니다.</MessageInvalidName>
     <MessageInvalidTaskName>마침표로 끝나는 작업 이름과 3자 이하의 문자는 기본 라이브러리의 버그로 인해 검색할 수 없습니다.</MessageInvalidTaskName>
     <MessagePropertyNotSet>'{0}' 설정되지 않았습니다!</MessagePropertyNotSet>
     <MonthAll>전체</MonthAll>
-    <MonthNone>None</MonthNone>
+    <MonthNone>없음</MonthNone>
     <NewAction>새로운 액션</NewAction>
     <NewScheduler>새로운 스케쥴러</NewScheduler>
     <NoLogs>로그가 없습니다.</NoLogs>
     <NoSchedulers>일정이 없습니다.</NoSchedulers>
-    <NumberOfDayAll>All</NumberOfDayAll>
+    <NumberOfDayAll>전체</NumberOfDayAll>
     <NumberOfDayFirst>처음</NumberOfDayFirst>
     <NumberOfDayFourth>네번째</NumberOfDayFourth>
     <NumberOfDayLast>마지막</NumberOfDayLast>
-    <NumberOfDayNone>None</NumberOfDayNone>
+    <NumberOfDayNone>없음</NumberOfDayNone>
     <NumberOfDaySecond>두번째</NumberOfDaySecond>
     <NumberOfDayThird>세번째</NumberOfDayThird>
     <OpenWindowsTaskScheduler>Windows 작업 스케줄러를 열기</OpenWindowsTaskScheduler>
     <PleaseSelectSchedulerType>스케줄러 유형을 선택하세요.</PleaseSelectSchedulerType>
     <RadioButtonDay>일</RadioButtonDay>
-    <RadioButtonOn>On</RadioButtonOn>
+    <RadioButtonOn>지정 요일</RadioButtonOn>
     <RepeatTaskEvery>작업 반복</RepeatTaskEvery>
     <Schedule>일정</Schedule>
     <Scheduler>스케줄러</Scheduler>
@@ -6884,7 +6884,7 @@
     <GetStarted>시작합니다</GetStarted>
     <GetStartedWithDashboards>대시보드를 시작합니다</GetStartedWithDashboards>
     <GetStartedWithReports>보고서를 시작합니다</GetStartedWithReports>
-    <MoreReports>More Reports</MoreReports>
+    <MoreReports>보고서 더 보기</MoreReports>
     <ShowNextTime>다음에 '{0}' 표시</ShowNextTime>
     <Title>Stimulsoft Demo에 오신 것을 환영합니다.</Title>
   </WelcomeScreen>
@@ -6899,7 +6899,7 @@
     <BlankReport>빈 보고서</BlankReport>
     <BlankScreen>빈 화면</BlankScreen>
     <BlankSpreadsheet>빈 스프레드시트</BlankSpreadsheet>
-    <ButtonBack>&lt; &amp; Back</ButtonBack>
+    <ButtonBack>&lt; 뒤로(&amp;B)</ButtonBack>
     <ButtonCancel>취소</ButtonCancel>
     <ButtonFinish>마무리(&amp;F)</ButtonFinish>
     <ButtonNext>다음 &gt;</ButtonNext>
