@@ -689,7 +689,7 @@
     <PrintOnEvenOddPages>Wert, der angibt, dass die Komponente auf geraden/ungeraden Seiten ausgegeben wird.</PrintOnEvenOddPages>
     <ResetPageNumber>Erlaubt das Zurücksetzen der Seitennummer bei diesem Band.</ResetPageNumber>
     <StartNewPage>Wert, der anzeigt, dass es notwendig ist, jeden neuen String auf einer neuen Seite auszugeben.</StartNewPage>
-    <StartNewPageIfLessThan>Wert, der anzeigt, wieviel Leerraum auf einer Seite (in Prozent) für den Aufbau einer neuen Seite zu reservieren ist. Dieser Wert ist zwischen 0 und 100 anzugeben. Wenn der Wert 100 beträgt, wird generell eine neue Seite aufgebaut. Diese Eigenschaft wird zusammen mit der Eigenschaft 'Neue Seite' benutzt.</StartNewPageIfLessThan>
+    <StartNewPageIfLessThan>Wert, der anzeigt, wie viel Leerraum auf einer Seite (in Prozent) für den Aufbau einer neuen Seite zu reservieren ist. Dieser Wert ist zwischen 0 und 100 anzugeben. Wenn der Wert 100 beträgt, wird generell eine neue Seite aufgebaut. Diese Eigenschaft wird zusammen mit der Eigenschaft 'Neue Seite' benutzt.</StartNewPageIfLessThan>
   </StiBand>
   <StiBandInteraction>
     <Collapsed>Boolescher Ausdruck, der angibt, ob eine Gruppe abgeschnitten werden kann bei der Report-Ausführung.</Collapsed>
@@ -822,7 +822,7 @@
     <ValueClose>Ein Ausdruck des Schlusswertes. Beispiel: {Order.Value}</ValueClose>
     <ValueDataColumnClose>Der Name der Spalte, die den Schlusswert enthält.</ValueDataColumnClose>
     <ValueDataColumnHigh>Der Name der Spalte, die den Höchstwert enthält.</ValueDataColumnHigh>
-    <ValueDataColumnLow>Der Name der Spalte, die den Tiefstswert enthält.</ValueDataColumnLow>
+    <ValueDataColumnLow>Der Name der Spalte, die den Tiefstwert enthält.</ValueDataColumnLow>
     <ValueDataColumnOpen>Der Name der Spalte, die den Eröffnungswert enthält.</ValueDataColumnOpen>
     <ValueHigh>Ein Ausdruck des Höchstwertes. Beispiel: {Order.Value}</ValueHigh>
     <ValueLow>Ein Ausdruck des Tiefstwertes. Beispiel: {Order.Value}</ValueLow>
@@ -1405,7 +1405,7 @@
     <Module>Liest oder setzt die Breite des feinsten Elementes des Barcodes.</Module>
   </StiDutchKIXBarCodeType>
   <StiDynamicBand>
-    <BreakIfLessThan>Wert, der anzeigt, wieviel Leerraum auf einer Seite (in Prozent) für den Aufbau einer neuen Seite oder einer neuen Spalte zu reservieren ist. Dieser Wert ist zwischen 0 und 100 anzugeben. Wenn der Wert 100 beträgt, wird generell eine neue Seite oder eine neue Spalte aufgebaut. Diese Eigenschaft wird gemeinsam verwendet mit den Eigenschaften 'Vor der neuen Seite', 'Nach der neuen Seite', 'Vor der neuen Spalte', 'Nach der neuen Spalte'.</BreakIfLessThan>
+    <BreakIfLessThan>Wert, der anzeigt, wie viel Leerraum auf einer Seite (in Prozent) für den Aufbau einer neuen Seite oder einer neuen Spalte zu reservieren ist. Dieser Wert ist zwischen 0 und 100 anzugeben. Wenn der Wert 100 beträgt, wird generell eine neue Seite oder eine neue Spalte aufgebaut. Diese Eigenschaft wird gemeinsam verwendet mit den Eigenschaften 'Vor der neuen Seite', 'Nach der neuen Seite', 'Vor der neuen Spalte', 'Nach der neuen Spalte'.</BreakIfLessThan>
     <NewColumnAfter>Wenn der Wert dieser Eigenschaft wahr ist, wird nach der Ausgabe des Bandes eine neue Spalte erzeugt.</NewColumnAfter>
     <NewColumnBefore>Wenn der Wert dieser Eigenschaft auf True gesetzt ist, dann wird eine neue Spalte vor der Ausgabe vom Band generiert.</NewColumnBefore>
     <NewPageAfter>Wenn der Wert dieser Eigenschaft wahr ist, wird nach der Ausgabe des Bandes eine neue Seite erzeugt.</NewPageAfter>
