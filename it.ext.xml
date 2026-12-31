@@ -100,7 +100,7 @@
     <StiComponentStyleIsNotFoundCheckShort>Lo stile specificato non esiste</StiComponentStyleIsNotFoundCheckShort>
     <StiConditionEnabledIgnoredCheckLong>Una condizione del componente '{0}' disattiva la proprietà Enabled, ma la condizione non è autorizzata a modificare Enabled, quindi il componente non viene mai nascosto.</StiConditionEnabledIgnoredCheckLong>
     <StiConditionEnabledIgnoredCheckShort>Una condizione non può nascondere il componente</StiConditionEnabledIgnoredCheckShort>
-    <StiContainerInEngineV2CheckLong>Il contenitore '{0}' è stato trovato nel report in cui viene utilizzato l'EngineV2. Nell'EngineV2 viene utilizzato il componente Panel al posto del componente Container. Il componente Panel ha più funzionalità rispetto al Container.</StiContainerInEngineV2CheckLong>
+    <StiContainerInEngineV2CheckLong>Il contenitore '{0}' è stato trovato nel report in cui viene utilizzato l'EngineV2. Nell'EngineV2 viene utilizzato il componente Panel al posto del componente Container. Il componente Panel ha più funzionalità rispetto al container.</StiContainerInEngineV2CheckLong>
     <StiContainerInEngineV2CheckShort>Il contenitore in EngineV2</StiContainerInEngineV2CheckShort>
     <StiContourTextObsoleteCheckLong>Il componente '{0}' è di tipo StiContourText. Il componente StiContourText è obsoleto e non più supportato, quindi non è consigliabile utilizzarlo.</StiContourTextObsoleteCheckLong>
     <StiContourTextObsoleteCheckShort>Il componente è obsoleto</StiContourTextObsoleteCheckShort>
@@ -141,7 +141,7 @@
     <StiGroupHeaderSummaryExpressionCheckShort>Funzione non valida nell'espressione</StiGroupHeaderSummaryExpressionCheckShort>
     <StiGrowToHeightOverlappingLong>La proprietà GrowToHeight del componente '{0}' è impostata su true. Durante l'elaborazione del report, questo componente può sovrapporsi a uno o più componenti sottostanti.</StiGrowToHeightOverlappingLong>
     <StiGrowToHeightOverlappingShort>È possibile la sovrapposizione dei componenti</StiGrowToHeightOverlappingShort>
-    <StiInsufficientTextHeightForOneLineCheckLong>L'altezza del componente di testo '{0}' è troppo piccola, anche per una sola riga di testo. Ciò può causare problemi durante l'esportazione in alcuni formati, così come con la stampa sul Web. Si consiglia di aumentare l'altezza o impostare la proprietà CanGrow su true.</StiInsufficientTextHeightForOneLineCheckLong>
+    <StiInsufficientTextHeightForOneLineCheckLong>L'altezza del componente di testo '{0}' è troppo piccola, anche per una sola riga di testo. Ciò può causare problemi durante l'esportazione in alcuni formati, così come con la stampa sul web. Si consiglia di aumentare l'altezza o impostare la proprietà CanGrow su true.</StiInsufficientTextHeightForOneLineCheckLong>
     <StiInsufficientTextHeightForOneLineCheckShort>Altezza insufficiente per una riga</StiInsufficientTextHeightForOneLineCheckShort>
     <StiIsFirstPageIsLastPageDoublePassCheckLong>Le variabili di sistema IsFirstPage, IsFirstPageThrough, IsLastPage, IsLastPageThrough forniscono risultati errati con un solo passaggio. È necessario impostare la proprietà NumberOfPass su DoublePass.</StiIsFirstPageIsLastPageDoublePassCheckLong>
     <StiIsFirstPageIsLastPageDoublePassCheckShort>Nel report vengono utilizzate variabili di sistema che richiedono il doppio passaggio</StiIsFirstPageIsLastPageDoublePassCheckShort>
@@ -167,7 +167,7 @@
     <StiPageFooterOnlyLastPageCheckShort>Probabilità di comparsa di spazi vuoti</StiPageFooterOnlyLastPageCheckShort>
     <StiPageLineAndDoublePassCheckLong>La variabile di sistema PageLine richiede il doppio passaggio del motore di report.</StiPageLineAndDoublePassCheckLong>
     <StiPageLineAndDoublePassCheckShort>PageLine richiede il doppio passaggio</StiPageLineAndDoublePassCheckShort>
-    <StiPanelInEngineV1CheckLong>Il pannello '{0}' è stato trovato nel report in cui viene utilizzato l'EngineV1. Questo componente non è disponibile nell'EngineV1, quindi il generatore di report tenta di elaborarlo come componente Container. Tuttavia il componente Panel ha più funzionalità rispetto al Container e ciò può causare un'elaborazione errata del report.</StiPanelInEngineV1CheckLong>
+    <StiPanelInEngineV1CheckLong>Il pannello '{0}' è stato trovato nel report in cui viene utilizzato l'EngineV1. Questo componente non è disponibile nell'EngineV1, quindi il generatore di report tenta di elaborarlo come componente Container. Tuttavia il componente Panel ha più funzionalità rispetto al container e ciò può causare un'elaborazione errata del report.</StiPanelInEngineV1CheckLong>
     <StiPanelInEngineV1CheckShort>Il pannello in EngineV1</StiPanelInEngineV1CheckShort>
     <StiPrintHeadersAndFootersFromPreviousPageLong>La proprietà PrintHeadersAndFootersFromPreviousPage della pagina '{0}' è impostata su true, ma per la prima e unica pagina non ha senso.</StiPrintHeadersAndFootersFromPreviousPageLong>
     <StiPrintHeadersAndFootersFromPreviousPageShort>Forse la proprietà PrintHeadersAndFootersFromPreviousPage è impostata in modo errato</StiPrintHeadersAndFootersFromPreviousPageShort>
@@ -282,7 +282,7 @@
     <StiCompilationErrorCheckShort>Errore di compilazione</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>È stato trovato un avviso di compilazione nel report '{0}':</StiCompilationWarningCheckLong>
     <StiCompilationWarningCheckShort>Avviso di compilazione</StiCompilationWarningCheckShort>
-    <StiContainerGuidCheckLong>{0} bande e pannelli del report hanno un identificatore interno (Guid) salvato nel modello. Il motore di report non ne ha bisogno, ma a causa sua nel report generato rimangono contenitori vuoti e il report occupa più memoria. Si consiglia di rimuovere questi identificatori se non vengono usati per cercare i componenti.</StiContainerGuidCheckLong>
+    <StiContainerGuidCheckLong>{0} bande e pannelli del report hanno un identificatore interno (GUID) salvato nel modello. Il motore di report non ne ha bisogno, ma a causa sua nel report generato rimangono contenitori vuoti e il report occupa più memoria. Si consiglia di rimuovere questi identificatori se non vengono usati per cercare i componenti.</StiContainerGuidCheckLong>
     <StiContainerGuidCheckShort>Alcuni contenitori hanno un identificatore non utilizzato</StiContainerGuidCheckShort>
     <StiDataSourceLoopingCheckLong>La banda dati '{0}' e la banda dati figlio '{1}' utilizzano la stessa sorgente dati '{2}'. Per evitare cicli, la banda dati figlio non verrà visualizzata.</StiDataSourceLoopingCheckLong>
     <StiDataSourceLoopingCheckShort>È possibile un ciclo nei dati</StiDataSourceLoopingCheckShort>
@@ -323,12 +323,12 @@
     <StiVariableTypeCheckShort>I tipi delle variabili non corrispondono</StiVariableTypeCheckShort>
   </CheckVariable>
   <Font>
-    <Bold>Un valore che indica se questo Font è in grassetto.</Bold>
-    <Italic>Un valore che indica se questo Font è in corsivo.</Italic>
-    <Name>Il nome del tipo di carattere di questo Font.</Name>
-    <Size>La dimensione di questo Font.</Size>
-    <Strikeout>Un valore che indica se questo Font specifica una linea orizzontale attraverso il carattere.</Strikeout>
-    <Underline>Un valore che indica se questo Font è sottolineato.</Underline>
+    <Bold>Un valore che indica se questo font è in grassetto.</Bold>
+    <Italic>Un valore che indica se questo font è in corsivo.</Italic>
+    <Name>Il nome del tipo di carattere di questo font.</Name>
+    <Size>La dimensione di questo font.</Size>
+    <Strikeout>Un valore che indica se questo font specifica una linea orizzontale attraverso il carattere.</Strikeout>
+    <Underline>Un valore che indica se questo font è sottolineato.</Underline>
   </Font>
   <Parser>
     <DivisionByZero>Divisione per zero.</DivisionByZero>
@@ -356,149 +356,149 @@
     <ActionDesign>Progetta</ActionDesign>
     <ActionExport>Esporta</ActionExport>
     <ActionShow>Mostra</ActionShow>
-    <AddNewConnection>Aggiungi Nuova Connessione</AddNewConnection>
+    <AddNewConnection>Aggiungi nuova connessione</AddNewConnection>
     <Cancel>Annulla</Cancel>
     <ChangeExportSettings>Modifica le impostazioni di esportazione</ChangeExportSettings>
     <ChangeExportSettingsToolTip>Verrà aggiunto il codice per la creazione della classe delle impostazioni del formato di esportazione selezionato. Nel progetto è possibile modificare le impostazioni di esportazione.</ChangeExportSettingsToolTip>
     <Close>Chiudi</Close>
-    <ConnectionsFromReport>Usa Connessione dal Report</ConnectionsFromReport>
+    <ConnectionsFromReport>Usa connessione dal report</ConnectionsFromReport>
     <ConnectionsFromReportToolTip>Le connessioni salvate nel modello del report verranno usate senza alcuna modifica.</ConnectionsFromReportToolTip>
-    <ConnectionsRegData>Registra Dati dal Codice</ConnectionsRegData>
+    <ConnectionsRegData>Registra dati dal codice</ConnectionsRegData>
     <ConnectionsRegDataToolTip>Verrà proposto di collegare i dati dal codice sotto forma di dati XML o JSON oppure, se possibile, sotto forma di business objects.</ConnectionsRegDataToolTip>
-    <ConnectionsReplace>Sostituisci Stringa di Connessione</ConnectionsReplace>
+    <ConnectionsReplace>Sostituisci stringa di connessione</ConnectionsReplace>
     <ConnectionsReplaceToolTip>Verrà proposto di modificare la connessione dal codice, a seconda del suo tipo: percorso del file, stringa di connessione al database.</ConnectionsReplaceToolTip>
     <Copy>Copia</Copy>
     <CopyingLibraries>Copia dei file di progetto...</CopyingLibraries>
-    <DataAdapterPlatform>Piattaforma Adattatore Dati</DataAdapterPlatform>
-    <DeployFormPlatform>Distribuisci il Modulo sulla Piattaforma:</DeployFormPlatform>
-    <DeployReportPlatform>Distribuisci il Report sulla Piattaforma:</DeployReportPlatform>
+    <DataAdapterPlatform>Piattaforma adattatore dati</DataAdapterPlatform>
+    <DeployFormPlatform>Distribuisci il modulo sulla piattaforma:</DeployFormPlatform>
+    <DeployReportPlatform>Distribuisci il report sulla piattaforma:</DeployReportPlatform>
     <DownloadingLibraries>Download delle librerie...</DownloadingLibraries>
     <EmbedAllDataToResources>Il report contiene connessioni dati non supportate nella piattaforma selezionata. Vuoi incorporare i dati disponibili nel report come risorse? In questo caso, tutte le connessioni verranno sostituite con risorse XML.</EmbedAllDataToResources>
     <EmbedAllDataToResourcesToolTip>Tutti i dati verranno caricati e aggiunti al modello del report come risorse. Questo consente di visualizzare il report senza dover interrogare il database.</EmbedAllDataToResourcesToolTip>
-    <ExportFormat>Esporta Report in:</ExportFormat>
+    <ExportFormat>Esporta report in:</ExportFormat>
     <ExportFormatData>Dati</ExportFormatData>
-    <ExportFormatDataType>Tipo di Dati:</ExportFormatDataType>
+    <ExportFormatDataType>Tipo di dati:</ExportFormatDataType>
     <ExportFormatImage>Immagine</ExportFormatImage>
-    <ExportFormatImageType>Tipo di Immagine:</ExportFormatImageType>
-    <FormAction>Cosa fare con il Modulo:</FormAction>
-    <FrameworkType>Tipo di Framework</FrameworkType>
-    <FrameworkVersion>Versione del Framework</FrameworkVersion>
-    <FullScreenViewer>Mostra il Visualizzatore nell'Intera Finestra del Browser</FullScreenViewer>
+    <ExportFormatImageType>Tipo di immagine:</ExportFormatImageType>
+    <FormAction>Cosa fare con il modulo:</FormAction>
+    <FrameworkType>Tipo di framework</FrameworkType>
+    <FrameworkVersion>Versione del framework</FrameworkVersion>
+    <FullScreenViewer>Mostra il visualizzatore nell'intera finestra del browser</FullScreenViewer>
     <FullScreenViewerToolTip>Il visualizzatore con il report verrà mostrato in tutto lo spazio disponibile della finestra del browser.</FullScreenViewerToolTip>
-    <GetLibrariesFrom>Ottieni le Librerie Stimulsoft da {0}</GetLibrariesFrom>
+    <GetLibrariesFrom>Ottieni le librerie Stimulsoft da {0}</GetLibrariesFrom>
     <GetLibrariesFromToolTip>Tutte le librerie e gli script necessari verranno collegati dal repository. In caso contrario, verranno copiati nel progetto e collegati direttamente.</GetLibrariesFromToolTip>
-    <GroupAddons>Componenti Aggiuntivi</GroupAddons>
-    <GroupConnections>Connessioni Dati</GroupConnections>
-    <GroupParameters>Parametri del Report</GroupParameters>
-    <HideOptions>Nascondi Opzioni</HideOptions>
-    <IncludeFonts>Includi Caratteri</IncludeFonts>
+    <GroupAddons>Componenti aggiuntivi</GroupAddons>
+    <GroupConnections>Connessioni dati</GroupConnections>
+    <GroupParameters>Parametri del report</GroupParameters>
+    <HideOptions>Nascondi opzioni</HideOptions>
+    <IncludeFonts>Includi caratteri</IncludeFonts>
     <IncludeFontsToolTip>I caratteri necessari per il calcolo corretto delle dimensioni dei componenti del report verranno copiati e collegati al progetto.</IncludeFontsToolTip>
-    <IncludeFormPackedStringToCode>Includi il Modulo come Stringa Compressa nel Codice</IncludeFormPackedStringToCode>
+    <IncludeFormPackedStringToCode>Includi il modulo come stringa compressa nel codice</IncludeFormPackedStringToCode>
     <IncludeFormPackedStringToCodeToolTip>Il modulo verrà salvato come stringa Base64 direttamente nel codice del progetto. Questo consente di eliminare i file aggiuntivi.</IncludeFormPackedStringToCodeToolTip>
-    <IncludeLibrariesToStandalone>Includi le Librerie Stimulsoft nel File Eseguibile</IncludeLibrariesToStandalone>
+    <IncludeLibrariesToStandalone>Includi le librerie Stimulsoft nel file eseguibile</IncludeLibrariesToStandalone>
     <IncludeLibrariesToStandaloneToolTip>Tutte le librerie e i file necessari verranno inclusi nel file eseguibile. In caso contrario, verrà creato un archivio ZIP.</IncludeLibrariesToStandaloneToolTip>
-    <IncludeLicenseKey>Includi Chiave di Licenza</IncludeLicenseKey>
+    <IncludeLicenseKey>Includi chiave di licenza</IncludeLicenseKey>
     <IncludeLicenseKeyToolTip>La chiave di licenza dell'account dell'utente attualmente autorizzato verrà integrata nel progetto.</IncludeLicenseKeyToolTip>
-    <IncludeLocalization>Includi Localizzazione</IncludeLocalization>
+    <IncludeLocalization>Includi localizzazione</IncludeLocalization>
     <IncludeLocalizationToolTip>La localizzazione selezionata verrà copiata e collegata al progetto.</IncludeLocalizationToolTip>
-    <IncludeReportPackedStringToCode>Includi il Report come Stringa Compressa nel Codice</IncludeReportPackedStringToCode>
+    <IncludeReportPackedStringToCode>Includi il report come stringa compressa nel codice</IncludeReportPackedStringToCode>
     <IncludeReportPackedStringToCodeToolTip>Il report verrà salvato come stringa Base64 direttamente nel codice del progetto. Questo consente di eliminare i file aggiuntivi.</IncludeReportPackedStringToCodeToolTip>
-    <IncludeUITheme>Includi Tema UI</IncludeUITheme>
+    <IncludeUITheme>Includi tema UI</IncludeUITheme>
     <IncludeUIThemeToolTip>Il tema dell'interfaccia utente selezionato verrà impostato nelle impostazioni del componente.</IncludeUIThemeToolTip>
-    <JavaScriptFramework>Tipo di Framework:</JavaScriptFramework>
+    <JavaScriptFramework>Tipo di framework:</JavaScriptFramework>
     <LicenseKeyTypeFile>File</LicenseKeyTypeFile>
     <LicenseKeyTypeString>Stringa</LicenseKeyTypeString>
-    <LoadForm>Carica il Modulo da:</LoadForm>
-    <LoadReport>Carica il Report da:</LoadReport>
+    <LoadForm>Carica il modulo da:</LoadForm>
+    <LoadReport>Carica il report da:</LoadReport>
     <LoadReportAssembly>Assembly</LoadReportAssembly>
-    <LoadReportByteArray>Array di Byte</LoadReportByteArray>
+    <LoadReportByteArray>Array di byte</LoadReportByteArray>
     <LoadReportClass>Classe</LoadReportClass>
     <LoadReportFile>File</LoadReportFile>
-    <LoadReportHyperlink>Collegamento Ipertestuale</LoadReportHyperlink>
-    <LoadReportOnServerSide>Carica il Report sul Lato Server</LoadReportOnServerSide>
+    <LoadReportHyperlink>Collegamento ipertestuale</LoadReportHyperlink>
+    <LoadReportOnServerSide>Carica il report sul lato server</LoadReportOnServerSide>
     <LoadReportOnServerSideToolTip>Il file del report verrà caricato sul lato server e trasferito al componente come stringa Base64. Questo evita richieste non necessarie al server.</LoadReportOnServerSideToolTip>
     <LoadReportResource>Risorsa</LoadReportResource>
     <LoadReportStream>Stream</LoadReportStream>
     <LoadReportString>Stringa</LoadReportString>
-    <ParametersFromReport>Usa Valore dal Report</ParametersFromReport>
+    <ParametersFromReport>Usa valore dal report</ParametersFromReport>
     <ParametersFromReportToolTip>Verranno usati i valori dei parametri impostati nel modello del report.</ParametersFromReportToolTip>
-    <ParametersReplace>Sostituisci Valore dal Codice {0}</ParametersReplace>
+    <ParametersReplace>Sostituisci valore dal codice {0}</ParametersReplace>
     <ParametersReplacePhpInfo>Il parametro verrà rimosso dal dizionario del report e potrà essere usato solo nella query SQL.</ParametersReplacePhpInfo>
     <ParametersReplaceToolTip>Verrà proposto di modificare i valori dei parametri del report dal codice.</ParametersReplaceToolTip>
-    <ParametersRequestFromUser>Richiedi all'Utente</ParametersRequestFromUser>
+    <ParametersRequestFromUser>Richiedi all'utente</ParametersRequestFromUser>
     <ParametersRequestFromUserToolTip>Il parametro del report verrà richiesto all'utente durante la visualizzazione del report nella finestra del visualizzatore.</ParametersRequestFromUserToolTip>
-    <ProjectType>Tipo di Progetto:</ProjectType>
+    <ProjectType>Tipo di progetto:</ProjectType>
     <Publish>Pubblica</Publish>
-    <PublishType>Tipo di Pubblicazione del Report:</PublishType>
-    <PublishTypeForm>Tipo di Pubblicazione del Modulo:</PublishTypeForm>
+    <PublishType>Tipo di pubblicazione del report:</PublishType>
+    <PublishTypeForm>Tipo di pubblicazione del modulo:</PublishTypeForm>
     <PublishTypeProject>Progetto</PublishTypeProject>
     <PublishTypeProjectToolTip>Verrà creato un archivio ZIP con il progetto pronto e tutti i file necessari per la successiva compilazione e avvio.</PublishTypeProjectToolTip>
     <PublishTypeStandalone>Standalone</PublishTypeStandalone>
     <PublishTypeStandaloneToolTip>Verrà creata un'applicazione già compilata per la visualizzazione del report.</PublishTypeStandaloneToolTip>
-    <ReadMore>Leggi di Più</ReadMore>
-    <RegDataOnlyForPreview>Usa Solo per l'Anteprima del Report</RegDataOnlyForPreview>
+    <ReadMore>Leggi di più</ReadMore>
+    <RegDataOnlyForPreview>Usa solo per l'anteprima del report</RegDataOnlyForPreview>
     <RegDataOnlyForPreviewToolTip>I dati verranno collegati al report solo al momento dell'anteprima.</RegDataOnlyForPreviewToolTip>
-    <RegDataSynchronize>Sincronizza Dizionario del Report</RegDataSynchronize>
+    <RegDataSynchronize>Sincronizza dizionario del report</RegDataSynchronize>
     <RegDataSynchronizeToolTip>Dopo il collegamento dei dati al report, il dizionario dei dati verrà sincronizzato: origini dati, colonne e relativi tipi, relazioni dati.</RegDataSynchronizeToolTip>
-    <ReplaceConnectionString>Sostituisci Stringa di Connessione</ReplaceConnectionString>
-    <ReplacePathToData>Sostituisci Percorso dei Dati</ReplacePathToData>
-    <ReportAction>Cosa fare con il Report:</ReportAction>
+    <ReplaceConnectionString>Sostituisci stringa di connessione</ReplaceConnectionString>
+    <ReplacePathToData>Sostituisci percorso dei dati</ReplacePathToData>
+    <ReportAction>Cosa fare con il report:</ReportAction>
     <ReportErrors>Purtroppo, a causa di errori, questo report non può essere pubblicato!</ReportErrors>
     <SaveExportedPagesToArchive>Salva tutte le pagine in un unico archivio ZIP</SaveExportedPagesToArchive>
     <SaveExportedPagesToArchiveToolTip>Ogni pagina del report verrà esportata nel formato immagine selezionato e tutte le pagine verranno aggiunte in un unico archivio ZIP.</SaveExportedPagesToArchiveToolTip>
     <SaveExportedReportToFile>Salva il report esportato in un file</SaveExportedReportToFile>
     <SaveExportedReportToFileToolTip>Salvataggio del report esportato sul lato server nel file specificato. La funzione di esportazione restituirà un risultato booleano.</SaveExportedReportToFileToolTip>
-    <SaveProjectPackage>Salva Pacchetto del Progetto</SaveProjectPackage>
+    <SaveProjectPackage>Salva pacchetto del progetto</SaveProjectPackage>
     <SaveStandalone>Salva Standalone</SaveStandalone>
-    <SaveStandalonePackage>Salva Pacchetto Standalone</SaveStandalonePackage>
+    <SaveStandalonePackage>Salva pacchetto Standalone</SaveStandalonePackage>
     <SearchLibraries>Ricerca delle librerie...</SearchLibraries>
-    <ServerSideReportProcessing>Elaborazione del Report sul Lato Server</ServerSideReportProcessing>
+    <ServerSideReportProcessing>Elaborazione del report sul lato server</ServerSideReportProcessing>
     <ServerSideReportProcessingToolTip>Il caricamento, la costruzione e l'esportazione del report verranno eseguiti sul lato server usando la piattaforma Node.js.</ServerSideReportProcessingToolTip>
-    <ShowMore>Mostra di Più</ShowMore>
-    <ShowOptions>Mostra Opzioni</ShowOptions>
+    <ShowMore>Mostra di più</ShowMore>
+    <ShowOptions>Mostra opzioni</ShowOptions>
     <ThemeBackground>Sfondo:</ThemeBackground>
-    <ThemeStyle>Stile del Tema:</ThemeStyle>
-    <TrialVersion>Versione di Prova</TrialVersion>
-    <TrialVersionHasExpired>Versione di Prova. Il tuo abbonamento è scaduto e deve essere rinnovato.</TrialVersionHasExpired>
-    <TrialVersionNotIncluded>Versione di Prova. Questo prodotto non è incluso nel tuo abbonamento.</TrialVersionNotIncluded>
+    <ThemeStyle>Stile del tema:</ThemeStyle>
+    <TrialVersion>Versione di prova</TrialVersion>
+    <TrialVersionHasExpired>Versione di prova. Il tuo abbonamento è scaduto e deve essere rinnovato.</TrialVersionHasExpired>
+    <TrialVersionNotIncluded>Versione di prova. Questo prodotto non è incluso nel tuo abbonamento.</TrialVersionNotIncluded>
     <Use>Usa</Use>
-    <UseCompilationCache>Usa Cache di Compilazione</UseCompilationCache>
+    <UseCompilationCache>Usa cache di compilazione</UseCompilationCache>
     <UseCompilationCacheToolTip>Il report renderizzato verrà salvato in una directory temporanea, il che consente di velocizzarne il rendering e ridurre l'uso della memoria.</UseCompilationCacheToolTip>
-    <UseCompressedScripts>Usa Script Compressi</UseCompressedScripts>
+    <UseCompressedScripts>Usa script compressi</UseCompressedScripts>
     <UseCompressedScriptsToolTip>Verranno usati script compressi invece di quelli normali. Questo consente di ridurne le dimensioni, ma richiede un po' di tempo per la decompressione all'avvio.</UseCompressedScriptsToolTip>
     <UseHtmlTemplate>Usa un modello HTML</UseHtmlTemplate>
     <UseHtmlTemplateToolTip>Usa un modello HTML per visualizzare il componente. Questo consente di posizionare altri elementi nella pagina e usare gli eventi JavaScript.</UseHtmlTemplateToolTip>
     <UseLatestVersion>Usa l'ultima versione delle librerie</UseLatestVersion>
     <UseLatestVersionToolTip>Durante il collegamento di librerie e script, verrà usata l'ultima versione ufficiale disponibile del prodotto invece della versione attualmente installata.</UseLatestVersionToolTip>
-    <UseRenderedReport>Usa Report Renderizzato</UseRenderedReport>
+    <UseRenderedReport>Usa report renderizzato</UseRenderedReport>
     <UseRenderedReportToolTip>Il report verrà costruito e salvato in formato documento. Non sarà più necessaria una connessione dati per visualizzare il report, ma l'interattività e i parametri del report non saranno disponibili.</UseRenderedReportToolTip>
-    <UseWpfDesignerV2>Usa il Designer V2</UseWpfDesignerV2>
+    <UseWpfDesignerV2>Usa il designer V2</UseWpfDesignerV2>
     <UseWpfDesignerV2ToolTip>Verrà usato il designer di report WPF aggiornato. Ha una nuova UI, velocità aumentata e altre ottimizzazioni.</UseWpfDesignerV2ToolTip>
   </Publish>
   <ReportComparer>
     <Change>Modifica</Change>
     <Copy>Copia</Copy>
-    <CopyAll>Copia Tutto</CopyAll>
+    <CopyAll>Copia tutto</CopyAll>
     <Delete>Elimina</Delete>
     <SaveChangesInReports>Vuoi salvare le modifiche nei report?</SaveChangesInReports>
-    <StiBusinessObjectDifferentColumnCompareComment>Mostra quali colonne di Business Objects identici sono presenti solo in un report.</StiBusinessObjectDifferentColumnCompareComment>
-    <StiBusinessObjectDifferentColumnCompareLong>La colonna '{0}' del Business Object '{1}' del report '{2}' non è presente nel Business Object '{3}' del report '{4}'.</StiBusinessObjectDifferentColumnCompareLong>
+    <StiBusinessObjectDifferentColumnCompareComment>Mostra quali colonne di business objects identici sono presenti solo in un report.</StiBusinessObjectDifferentColumnCompareComment>
+    <StiBusinessObjectDifferentColumnCompareLong>La colonna '{0}' del business object '{1}' del report '{2}' non è presente nel business object '{3}' del report '{4}'.</StiBusinessObjectDifferentColumnCompareLong>
     <StiBusinessObjectDifferentColumnCompareShort>Nessuna colonna nel business object.</StiBusinessObjectDifferentColumnCompareShort>
-    <StiBusinessObjectPropertiesCompareComment>Mostra i valori diversi delle proprietà di Business Objects identici.</StiBusinessObjectPropertiesCompareComment>
-    <StiBusinessObjectPropertiesCompareLong>Nel report '{0}' la proprietà '{2}' del Business Object '{1}' differisce dai valori della proprietà '{5}' del Business Object '{4}' del report '{3}'.</StiBusinessObjectPropertiesCompareLong>
-    <StiBusinessObjectPropertiesCompareShort>Valori diversi delle proprietà dei Business Objects.</StiBusinessObjectPropertiesCompareShort>
+    <StiBusinessObjectPropertiesCompareComment>Mostra i valori diversi delle proprietà di business objects identici.</StiBusinessObjectPropertiesCompareComment>
+    <StiBusinessObjectPropertiesCompareLong>Nel report '{0}' la proprietà '{2}' del business object '{1}' differisce dai valori della proprietà '{5}' del business object '{4}' del report '{3}'.</StiBusinessObjectPropertiesCompareLong>
+    <StiBusinessObjectPropertiesCompareShort>Valori diversi delle proprietà dei business objects.</StiBusinessObjectPropertiesCompareShort>
     <StiChangeInReportPropertyActionDescription>Imposta entrambi i valori delle proprietà su '{0}'</StiChangeInReportPropertyActionDescription>
     <StiComponentPropertiesCompareComment>Mostra i valori diversi delle proprietà di componenti identici.</StiComponentPropertiesCompareComment>
     <StiComponentPropertiesCompareLong>La proprietà '{2}' del componente '{1}' nel report '{0}' differisce dal valore della proprietà '{5}' del componente '{4}' nel report '{3}'.</StiComponentPropertiesCompareLong>
     <StiComponentPropertiesCompareShort>Valori diversi delle proprietà dei componenti.</StiComponentPropertiesCompareShort>
     <StiCopyAllActionDescription>Copia tutto nel report '{0}'</StiCopyAllActionDescription>
-    <StiCopyBusinessDataColumnActionsDescription>Copia la colonna nel Business Object</StiCopyBusinessDataColumnActionsDescription>
-    <StiCopyBusinessObjectActionDescription>Copia Business Object</StiCopyBusinessObjectActionDescription>
+    <StiCopyBusinessDataColumnActionsDescription>Copia la colonna nel business object</StiCopyBusinessDataColumnActionsDescription>
+    <StiCopyBusinessObjectActionDescription>Copia business object</StiCopyBusinessObjectActionDescription>
     <StiCopyComponentActionDescription>Copia il componente</StiCopyComponentActionDescription>
     <StiCopyDataColumnActionDescription>Copia la colonna nell'origine dati</StiCopyDataColumnActionDescription>
-    <StiCopyDataRelationActionDescription>Copia Relazione Dati</StiCopyDataRelationActionDescription>
+    <StiCopyDataRelationActionDescription>Copia relazione dati</StiCopyDataRelationActionDescription>
     <StiCopyDataSourceActionDescription>Copia origine dati</StiCopyDataSourceActionDescription>
-    <StiCopyStyleActionDescription>Copia Stile</StiCopyStyleActionDescription>
+    <StiCopyStyleActionDescription>Copia stile</StiCopyStyleActionDescription>
     <StiCopyVariableActionDescription>Copia variabile</StiCopyVariableActionDescription>
     <StiDataRelationPropertiesCompareComment>Mostra i valori diversi delle proprietà di relazioni identiche.</StiDataRelationPropertiesCompareComment>
     <StiDataRelationPropertiesCompareLong>La proprietà '{2}' della relazione '{1}' del report '{0}' differisce dal valore della proprietà '{5}' della relazione '{4}' del report '{3}'.</StiDataRelationPropertiesCompareLong>
@@ -509,17 +509,17 @@
     <StiDataSourcePropertiesCompareComment>Mostra i valori diversi delle proprietà di origini dati identiche.</StiDataSourcePropertiesCompareComment>
     <StiDataSourcePropertiesCompareLong>La proprietà '{2}' dell'origine dati '{1}' del report '{0}' differisce dal valore della proprietà '{5}' dell'origine dati '{4}' del report '{3}'.</StiDataSourcePropertiesCompareLong>
     <StiDataSourcePropertiesCompareShort>Valori diversi delle proprietà delle origini dati.</StiDataSourcePropertiesCompareShort>
-    <StiDeleteBusinessDataColumnActionsDescription>Elimina la colonna dai Business Objects</StiDeleteBusinessDataColumnActionsDescription>
-    <StiDeleteBusinessObjectActionDescription>Elimina Business Object</StiDeleteBusinessObjectActionDescription>
+    <StiDeleteBusinessDataColumnActionsDescription>Elimina la colonna dai business objects</StiDeleteBusinessDataColumnActionsDescription>
+    <StiDeleteBusinessObjectActionDescription>Elimina business object</StiDeleteBusinessObjectActionDescription>
     <StiDeleteComponentActionDescription>Elimina il componente dal report</StiDeleteComponentActionDescription>
     <StiDeleteDataColumnActionDescription>Elimina la colonna dall'origine dati</StiDeleteDataColumnActionDescription>
     <StiDeleteDataRelationActionDescription>Elimina la relazione tra le origini dati</StiDeleteDataRelationActionDescription>
     <StiDeleteDataSourceActionDescription>Elimina origine dati</StiDeleteDataSourceActionDescription>
-    <StiDeleteStyleActionDescription>Elimina Stile</StiDeleteStyleActionDescription>
-    <StiDeleteVariableActionDescription>Elimina la variabile dal Report </StiDeleteVariableActionDescription>
-    <StiReportDifferentBusinessObjectCompareComment>Mostra quale Business Object è presente solo in un report.</StiReportDifferentBusinessObjectCompareComment>
-    <StiReportDifferentBusinessObjectCompareLong>Il Business Object '{0}' non è presente nel report '{1}'.</StiReportDifferentBusinessObjectCompareLong>
-    <StiReportDifferentBusinessObjectCompareShort>Nessun Business Object.</StiReportDifferentBusinessObjectCompareShort>
+    <StiDeleteStyleActionDescription>Elimina stile</StiDeleteStyleActionDescription>
+    <StiDeleteVariableActionDescription>Elimina la variabile dal report </StiDeleteVariableActionDescription>
+    <StiReportDifferentBusinessObjectCompareComment>Mostra quale business object è presente solo in un report.</StiReportDifferentBusinessObjectCompareComment>
+    <StiReportDifferentBusinessObjectCompareLong>Il business object '{0}' non è presente nel report '{1}'.</StiReportDifferentBusinessObjectCompareLong>
+    <StiReportDifferentBusinessObjectCompareShort>Nessun business object.</StiReportDifferentBusinessObjectCompareShort>
     <StiReportDifferentComponentsCompareComment>Mostra quale componente è presente solo in un report.</StiReportDifferentComponentsCompareComment>
     <StiReportDifferentComponentsCompareLong>Il componente '{0}' non è presente nel report '{1}'.</StiReportDifferentComponentsCompareLong>
     <StiReportDifferentComponentsCompareMessag1>Non esiste alcun componente '{1}' per la proprietà Container dello StiClone '{0}'.</StiReportDifferentComponentsCompareMessag1>
@@ -549,38 +549,38 @@
   </ReportComparer>
   <ReportComparerViewer>
     <Browse>Sfoglia...</Browse>
-    <BusinessObjects>Business Objects</BusinessObjects>
-    <BusinessObjectsDataColumns>Colonne Dati dei Business Objects</BusinessObjectsDataColumns>
+    <BusinessObjects>Business objects</BusinessObjects>
+    <BusinessObjectsDataColumns>Colonne dati dei business objects</BusinessObjectsDataColumns>
     <Cancel>Annulla</Cancel>
     <Compare>Confronta</Compare>
-    <CompareList>Elenco dei Confronti</CompareList>
-    <CompareReports>Confronta Report</CompareReports>
+    <CompareList>Elenco dei confronti</CompareList>
+    <CompareReports>Confronta report</CompareReports>
     <Compares>Confronti</Compares>
     <Components>Componenti</Components>
-    <DataRelations>Relazioni Dati</DataRelations>
-    <DataSources>Origini Dati</DataSources>
-    <DataSourcesDataColumns>Colonne Dati delle Origini Dati</DataSourcesDataColumns>
+    <DataRelations>Relazioni dati</DataRelations>
+    <DataSources>Origini dati</DataSources>
+    <DataSourcesDataColumns>Colonne dati delle origini dati</DataSourcesDataColumns>
     <EnterPassword>Inserisci la password per aprire il file</EnterPassword>
-    <FirstReport>Primo Report</FirstReport>
-    <LongMessage>Messaggio Lungo</LongMessage>
+    <FirstReport>Primo report</FirstReport>
+    <LongMessage>Messaggio lungo</LongMessage>
     <Next>Avanti</Next>
     <OK>OK</OK>
-    <OpenReports>Apri Report</OpenReports>
+    <OpenReports>Apri report</OpenReports>
     <Previous>Indietro</Previous>
     <Report>Report</Report>
-    <ReportToCompare>Report da Confrontare</ReportToCompare>
-    <SaveReports>Salva Report</SaveReports>
-    <SecondReport>Secondo Report</SecondReport>
-    <SelectReports>Seleziona Report</SelectReports>
+    <ReportToCompare>Report da confrontare</ReportToCompare>
+    <SaveReports>Salva report</SaveReports>
+    <SecondReport>Secondo report</SecondReport>
+    <SelectReports>Seleziona report</SelectReports>
     <StatusHigh>Alto</StatusHigh>
     <StatusLow>Basso</StatusLow>
     <StatusMiddle>Medio</StatusMiddle>
     <Styles>Stili</Styles>
     <Variables>Variabili</Variables>
-    <WarningFile1EqualFile2>Attenzione! Il file 'Primo Report' è uguale al 'Secondo Report'.</WarningFile1EqualFile2>
-    <WarningFirstAndSecondReportNotFound>Attenzione! I file 'Primo Report' e 'Secondo Report' non sono stati trovati.</WarningFirstAndSecondReportNotFound>
-    <WarningFirstReportNotFound>Attenzione! Il file 'Primo Report' non è stato trovato.</WarningFirstReportNotFound>
-    <WarningSecondReportNotFound>Attenzione! Il file 'Secondo Report' non è stato trovato.</WarningSecondReportNotFound>
+    <WarningFile1EqualFile2>Attenzione! Il file 'Primo report' è uguale al 'Secondo report'.</WarningFile1EqualFile2>
+    <WarningFirstAndSecondReportNotFound>Attenzione! I file 'Primo report' e 'Secondo report' non sono stati trovati.</WarningFirstAndSecondReportNotFound>
+    <WarningFirstReportNotFound>Attenzione! Il file 'Primo report' non è stato trovato.</WarningFirstReportNotFound>
+    <WarningSecondReportNotFound>Attenzione! Il file 'Secondo report' non è stato trovato.</WarningSecondReportNotFound>
   </ReportComparerViewer>
   <StiAdvancedBorder>
     <BottomSide>La cornice del lato inferiore.</BottomSide>
@@ -706,7 +706,7 @@
     <Font>Il carattere del codice a barre.</Font>
     <ForeColor>Il colore del codice a barre.</ForeColor>
     <GetBarCodeEvent>Si verifica quando viene richiesto il codice del codice a barre.</GetBarCodeEvent>
-    <PixelSnapping>Allinea le barre del codice a barre ai punti del dispositivo, in modo che ogni barra della stessa larghezza venga stampata con lo stesso numero di punti. 'In Stampa' allinea il codice a barre quando il report viene stampato, 'Sempre' anche sullo schermo e nelle immagini esportate.</PixelSnapping>
+    <PixelSnapping>Allinea le barre del codice a barre ai punti del dispositivo, in modo che ogni barra della stessa larghezza venga stampata con lo stesso numero di punti. 'In stampa' allinea il codice a barre quando il report viene stampato, 'Sempre' anche sullo schermo e nelle immagini esportate.</PixelSnapping>
     <ShowLabelText>Un valore che indica se questo codice a barre mostrerà o meno il testo dell'etichetta.</ShowLabelText>
     <ShowQuietZones>Un valore che indica se questo codice a barre mostrerà o meno le zone di rispetto.</ShowQuietZones>
     <Zoom>Un valore per il quale moltiplicare le dimensioni del codice a barre.</Zoom>
@@ -1104,7 +1104,7 @@
     <Bookmark>Espressione per compilare il segnalibro del componente.</Bookmark>
     <Border>Aspetto e comportamento del bordo del componente.</Border>
     <Brush>Pennello utilizzato per disegnare lo sfondo.</Brush>
-    <BusinessObject>Business Object utilizzato per ottenere i dati.</BusinessObject>
+    <BusinessObject>Business object utilizzato per ottenere i dati.</BusinessObject>
     <CanBreak>Valore che indica se il componente può o meno suddividere il proprio contenuto su più pagine.</CanBreak>
     <CanGrow>Valore che indica che questo oggetto può espandersi.</CanGrow>
     <CanShrink>Valore che indica che questo oggetto può ridursi.</CanShrink>
@@ -1137,7 +1137,7 @@
     <Font>Carattere utilizzato per visualizzare il testo nel controllo.</Font>
     <ForeColor>Colore di primo piano di questo componente, utilizzato per visualizzare il testo.</ForeColor>
     <GetBookmarkEvent>Si verifica quando viene richiesto il segnalibro per il componente.</GetBookmarkEvent>
-    <GetDrillDownReportEvent>Si verifica quando è necessario ottenere un report per l'operazione di Drill-Down.</GetDrillDownReportEvent>
+    <GetDrillDownReportEvent>Si verifica quando è necessario ottenere un report per l'operazione di drill-down.</GetDrillDownReportEvent>
     <GetHyperlinkEvent>Si verifica quando viene richiesto il collegamento ipertestuale per il componente.</GetHyperlinkEvent>
     <GetTagEvent>Si verifica quando viene richiesto il tag per un componente.</GetTagEvent>
     <GetToolTipEvent>Si verifica quando viene richiesto il suggerimento per il componente.</GetToolTipEvent>
@@ -1432,14 +1432,14 @@
   <StiEAN13BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare l'indicatore Quiet Zone oppure no.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare l'indicatore quiet zone oppure no.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo di codice supplementare.</SupplementType>
   </StiEAN13BarCodeType>
   <StiEAN8BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare l'indicatore Quiet Zone oppure no.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare l'indicatore quiet zone oppure no.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo di codice supplementare.</SupplementType>
   </StiEAN8BarCodeType>
@@ -1452,7 +1452,7 @@
     <SizeMode>Questa proprietà consente di indicare come modificare la dimensione dell'ultima riga di una pagina.</SizeMode>
   </StiEmptyBand>
   <StiFIMBarCodeType>
-    <AddClearZone>Ottiene o imposta un valore che indica se mostrare la Clear Zone oppure no.</AddClearZone>
+    <AddClearZone>Ottiene o imposta un valore che indica se mostrare la clear zone oppure no.</AddClearZone>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
   </StiFIMBarCodeType>
@@ -1640,7 +1640,7 @@
     <File>Il percorso del file che contiene un'immagine.</File>
     <GetImageDataEvent>Si verifica quando viene ottenuta l'immagine per il componente.</GetImageDataEvent>
     <GetImageURLEvent>Si verifica quando viene ottenuto l'URL dell'immagine per il componente.</GetImageURLEvent>
-    <GlobalizedName>Un valore utilizzato come chiave per il Gestore di Globalizzazione.</GlobalizedName>
+    <GlobalizedName>Un valore utilizzato come chiave per il gestore di globalizzazione.</GlobalizedName>
     <Image>L'immagine.</Image>
     <ImageData>L'espressione per riempire la proprietà immagine del componente.</ImageData>
     <ImageRotation>Un valore che indica come ruotare un'immagine prima dell'output.</ImageRotation>
@@ -1654,18 +1654,18 @@
     <PositiveColor>La proprietà definisce il colore che verrà utilizzato per il valore di variazione quando è maggiore di zero.</PositiveColor>
   </StiIndicatorStyle>
   <StiInteraction>
-    <AllowSeries>Un valore che indica se l'operazione di Drill-Down può essere eseguita per le serie.</AllowSeries>
-    <AllowSeriesElements>Un valore che indica se l'operazione di Drill-Down può essere eseguita per gli elementi delle serie.</AllowSeriesElements>
+    <AllowSeries>Un valore che indica se l'operazione di drill-down può essere eseguita per le serie.</AllowSeries>
+    <AllowSeriesElements>Un valore che indica se l'operazione di drill-down può essere eseguita per gli elementi delle serie.</AllowSeriesElements>
     <Bookmark>Un'espressione per riempire il segnalibro del componente.</Bookmark>
-    <DrillDownEnabled>Un valore che indica se l'operazione di Drill-Down può essere eseguita.</DrillDownEnabled>
-    <DrillDownMode>Modalità di apertura della pagina di Drill-Down.</DrillDownMode>
-    <DrillDownPage>La pagina per l'operazione di Drill-Down.</DrillDownPage>
-    <DrillDownParameter1>Il primo parametro di Drill-Down.</DrillDownParameter1>
-    <DrillDownParameter2>Il secondo parametro di Drill-Down.</DrillDownParameter2>
-    <DrillDownParameter3>Il terzo parametro di Drill-Down.</DrillDownParameter3>
-    <DrillDownParameter4>Il quarto parametro di Drill-Down.</DrillDownParameter4>
-    <DrillDownParameter5>Il quinto parametro di Drill-Down.</DrillDownParameter5>
-    <DrillDownReport>Il percorso di un report per l'operazione di Drill-Down.</DrillDownReport>
+    <DrillDownEnabled>Un valore che indica se l'operazione di drill-down può essere eseguita.</DrillDownEnabled>
+    <DrillDownMode>Modalità di apertura della pagina di drill-down.</DrillDownMode>
+    <DrillDownPage>La pagina per l'operazione di drill-down.</DrillDownPage>
+    <DrillDownParameter1>Il primo parametro di drill-down.</DrillDownParameter1>
+    <DrillDownParameter2>Il secondo parametro di drill-down.</DrillDownParameter2>
+    <DrillDownParameter3>Il terzo parametro di drill-down.</DrillDownParameter3>
+    <DrillDownParameter4>Il quarto parametro di drill-down.</DrillDownParameter4>
+    <DrillDownParameter5>Il quinto parametro di drill-down.</DrillDownParameter5>
+    <DrillDownReport>Il percorso di un report per l'operazione di drill-down.</DrillDownReport>
     <Hyperlink>Un'espressione per riempire il collegamento ipertestuale del componente.</Hyperlink>
     <SortingColumn>La colonna in base alla quale i dati devono essere riordinati nel visualizzatore di report.</SortingColumn>
     <SortingEnabled>Un valore che indica se è consentito o meno il riordinamento dei dati nel visualizzatore di report tramite il componente specificato.</SortingEnabled>
@@ -1684,14 +1684,14 @@
   <StiIsbn10BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della Quiet Zone.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della quiet zone.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo di codice supplementare.</SupplementType>
   </StiIsbn10BarCodeType>
   <StiIsbn13BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della Quiet Zone.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della quiet zone.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo di codice supplementare.</SupplementType>
   </StiIsbn13BarCodeType>
@@ -1704,14 +1704,14 @@
   <StiJan13BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della Quiet Zone.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della quiet zone.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo di codice supplementare.</SupplementType>
   </StiJan13BarCodeType>
   <StiJan8BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più fine del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della Quiet Zone.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno l'indicatore della quiet zone.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo di codice supplementare.</SupplementType>
   </StiJan8BarCodeType>
@@ -1978,14 +1978,14 @@
     <EngineVersion>Il motore corrente del report.</EngineVersion>
     <ExportedEvent>Si verifica quando il report termina l'esportazione.</ExportedEvent>
     <ExportingEvent>Si verifica quando il report inizia l'esportazione.</ExportingEvent>
-    <ExportSettings>Impostazioni di Esportazione</ExportSettings>
+    <ExportSettings>Impostazioni di esportazione</ExportSettings>
     <GlobalizationStrings>Una collezione composta da stringhe di globalizzazione.</GlobalizationStrings>
     <NumberOfPass>Numero di passaggi che il generatore di report esegue durante il rendering del report.</NumberOfPass>
     <ParametersDisplayMode>La modalità di visualizzazione del pannello dei parametri: Panel - mostra i parametri in un pannello nel visualizzatore, Dialog - mostra i parametri in una finestra di dialogo.</ParametersDisplayMode>
     <ParametersOrientation>Un valore che indica l'orientamento del pannello dei parametri.</ParametersOrientation>
     <ParameterWidth>Ottiene o imposta la larghezza in pixel di un parametro nel visualizzatore. Se viene specificato un valore zero, viene utilizzato il valore predefinito.</ParameterWidth>
     <PreviewMode>La modalità di anteprima di un report.</PreviewMode>
-    <PreviewSettings>Controlli che verranno visualizzati nella Finestra di Anteprima.</PreviewSettings>
+    <PreviewSettings>Controlli che verranno visualizzati nella finestra di anteprima.</PreviewSettings>
     <PrintedEvent>Si verifica quando il report termina la stampa.</PrintedEvent>
     <PrinterSettings>Impostazioni della stampante.</PrinterSettings>
     <PrintingEvent>Si verifica quando il report inizia la stampa.</PrintingEvent>
@@ -2014,7 +2014,7 @@
     <EnterEvent>Si verifica quando si entra nel controllo.</EnterEvent>
     <Font>Un carattere del testo visualizzato dal controllo.</Font>
     <ForeColor>Un colore di primo piano del controllo.</ForeColor>
-    <GetTagEvent>Si verifica quando si ottiene un Tag per il controllo.</GetTagEvent>
+    <GetTagEvent>Si verifica quando si ottiene un tag per il controllo.</GetTagEvent>
     <GetToolTipEvent>Si verifica quando si ottiene il ToolTip per il controllo.</GetToolTipEvent>
     <LeaveEvent>Si verifica quando il focus di input lascia il controllo.</LeaveEvent>
     <Location>Le coordinate dell'angolo superiore sinistro del controllo rispetto all'angolo superiore sinistro del suo contenitore.</Location>
@@ -2043,7 +2043,7 @@
     <FullConvertExpression>Un valore che indica che è necessario convertire completamente l'espressione nel formato RTF. La conversione completa delle espressioni rallenta il rendering del report.</FullConvertExpression>
     <Margins>Margini del testo (Left, Right, Top, Bottom).</Margins>
     <WordWrap>Ritorno a capo automatico.</WordWrap>
-    <Wysiwyg>Un valore che indica che è necessario utilizzare la modalità Wysiwyg del rendering.</Wysiwyg>
+    <Wysiwyg>Un valore che indica che è necessario utilizzare la modalità WYSIWYG del rendering.</Wysiwyg>
   </StiRichText>
   <StiRichTextBoxControl>
     <Text>Un testo corrente nella casella rich text.</Text>
@@ -2075,14 +2075,14 @@
     <Filters>I filtri utilizzati per filtrare i valori della serie.</Filters>
     <Format>Stringa utilizzata per formattare i valori della serie.</Format>
     <GetArgumentEvent>Si verifica quando si ottiene la proprietà Argument.</GetArgumentEvent>
-    <GetHyperlinkEvent>Si verifica quando si ottiene l'Hyperlink per la serie.</GetHyperlinkEvent>
+    <GetHyperlinkEvent>Si verifica quando si ottiene l'hyperlink per la serie.</GetHyperlinkEvent>
     <GetListOfArgumentsEvent>Si verifica quando si ottiene l'elenco degli argomenti.</GetListOfArgumentsEvent>
     <GetListOfHyperlinksEvent>Si verifica quando si ottiene l'elenco dei collegamenti ipertestuali.</GetListOfHyperlinksEvent>
     <GetListOfTagsEvent>Si verifica quando si ottiene l'elenco dei tag.</GetListOfTagsEvent>
     <GetListOfToolTipsEvent>Si verifica quando si ottiene l'elenco dei suggerimenti.</GetListOfToolTipsEvent>
     <GetListOfValuesEvent>Si verifica quando si ottiene l'elenco dei valori.</GetListOfValuesEvent>
     <GetListOfWeightsEvent>Si verifica quando si ottiene l'elenco dei pesi.</GetListOfWeightsEvent>
-    <GetTagEvent>Si verifica quando si ottiene il Tag per una serie.</GetTagEvent>
+    <GetTagEvent>Si verifica quando si ottiene il tag per una serie.</GetTagEvent>
     <GetTitleEvent>Si verifica quando si ottiene la proprietà Title.</GetTitleEvent>
     <GetToolTipEvent>Si verifica quando si ottiene il ToolTip per la serie.</GetToolTipEvent>
     <GetValueEvent>Si verifica quando si ottiene la proprietà Value.</GetValueEvent>
@@ -2121,11 +2121,11 @@
     <YAxis>Asse Y per la serie sul quale verrà visualizzata la rappresentazione in stringa degli argomenti.</YAxis>
   </StiSeries>
   <StiSeriesInteraction>
-    <AllowSeries>Un valore che indica che l'operazione Drill-Down può essere eseguita per la Serie.</AllowSeries>
-    <AllowSeriesElements>Un valore che indica che l'operazione Drill-Down può essere eseguita per gli Elementi della Serie.</AllowSeriesElements>
-    <DrillDownEnabled>Un valore che indica se l'operazione Drill-Down può essere eseguita.</DrillDownEnabled>
-    <DrillDownPage>Una pagina per l'operazione Drill-Down.</DrillDownPage>
-    <DrillDownReport>Un percorso di un report per l'operazione Drill-Down.</DrillDownReport>
+    <AllowSeries>Un valore che indica che l'operazione drill-down può essere eseguita per la serie.</AllowSeries>
+    <AllowSeriesElements>Un valore che indica che l'operazione drill-down può essere eseguita per gli elementi della serie.</AllowSeriesElements>
+    <DrillDownEnabled>Un valore che indica se l'operazione drill-down può essere eseguita.</DrillDownEnabled>
+    <DrillDownPage>Una pagina per l'operazione drill-down.</DrillDownPage>
+    <DrillDownReport>Un percorso di un report per l'operazione drill-down.</DrillDownReport>
     <Hyperlink>Un'espressione per riempire un collegamento ipertestuale della serie.</Hyperlink>
     <HyperlinkDataColumn>Un nome della colonna che contiene il valore del collegamento ipertestuale.</HyperlinkDataColumn>
     <ListOfHyperlinks>Un'espressione per riempire un elenco di collegamenti ipertestuali. Esempio: 1;2;3</ListOfHyperlinks>
@@ -2355,7 +2355,7 @@
   <StiUpcABarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più sottile del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno il Quiet Zone Indicator.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno il quiet zone indicator.</ShowQuietZoneIndicator>
     <SupplementCode>Ottiene o imposta il codice a barre supplementare del componente.</SupplementCode>
     <SupplementType>Ottiene o imposta il tipo del codice supplementare.</SupplementType>
   </StiUpcABarCodeType>
@@ -2368,12 +2368,12 @@
   <StiUpcSup2BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più sottile del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno il Quiet Zone Indicator.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno il quiet zone indicator.</ShowQuietZoneIndicator>
   </StiUpcSup2BarCodeType>
   <StiUpcSup5BarCodeType>
     <Height>Ottiene o imposta il fattore di altezza del codice a barre.</Height>
     <Module>Ottiene o imposta la larghezza dell'elemento più sottile del codice a barre.</Module>
-    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno il Quiet Zone Indicator.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ottiene o imposta un valore che indica se mostrare o meno il quiet zone indicator.</ShowQuietZoneIndicator>
   </StiUpcSup5BarCodeType>
   <StiUserFunction>
     <InterpretationModeSwitchToBlocks>Questo report utilizza la modalità di interpretazione. Le funzioni con codice non funzioneranno. Si consiglia di passare a ScriptMode su Blocks.</InterpretationModeSwitchToBlocks>
