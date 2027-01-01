@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>すべてのコンポーネント</AllComponents>
     <AllComponentsFrom>すべてのコンポーネントのソース</AllComponentsFrom>
+    <ChangeBrush>塗りつぶしを変更</ChangeBrush>
     <ColorHex>カラー（16進数）</ColorHex>
     <ColumnName>列名</ColumnName>
     <DateTime>日付と時刻</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>プロパティを設定</SetProperty>
     <SetSqlCommand>SQL コマンドを設定</SetSqlCommand>
     <SetVariable>変数を設定</SetVariable>
+    <ShowMessage>メッセージを表示</ShowMessage>
     <Strings>文字列</Strings>
     <ThisComponent>このコンポーネント</ThisComponent>
     <ThisReport>このレポート</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>ディスクから "{0}"レポートを削除してもよろしいですか？</AreYouSureYouWantDeleteReport>
     <Authorize>認証</Authorize>
     <AuthorizeWithLicenseKey>ライセンスキーで認証する</AuthorizeWithLicenseKey>
+    <BasicLicense>基本ライセンス</BasicLicense>
     <ButtonChangePassword>パスワードを変更</ButtonChangePassword>
     <ButtonDeleteAll>すべて削除</ButtonDeleteAll>
     <ButtonDesign>デザインレポート</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>ビュー</ButtonView>
     <ButtonWhereUsed>それはどこで使われますか？</ButtonWhereUsed>
     <Cancel>キャンセル</Cancel>
+    <Chat>チャット</Chat>
+    <ChatMessage>メッセージを入力...</ChatMessage>
+    <ChatYou>あなた</ChatYou>
     <CheckBoxMoveToRecycleBin>ごみ箱に移動</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>私を覚えてますか</CheckBoxRememberMe>
     <CheckForUpdate>更新確認</CheckForUpdate>
     <Cloud>雲</Cloud>
     <Collection>コレクション</Collection>
     <ConfirmEmailAddress>メール アドレスを確認してください</ConfirmEmailAddress>
+    <ContactUs>お問い合わせ</ContactUs>
     <ContinueAcceptTerms>続行すると、{0}と{1}に同意したものとみなされます。</ContinueAcceptTerms>
     <Create>作成</Create>
     <CreateError>レポートの作成中にエラーが発生しました。</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>パスワードをお忘れですか</HyperlinkForgotPassword>
     <HyperlinkHavePassword>パスワードを忘れた</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>無料アカウントを登録</HyperlinkRegisterAccount>
+    <InstallDesigner>デザイナーアプリをインストール</InstallDesigner>
     <InstallSamples>サンプルをインストール</InstallSamples>
     <Invitations>招待状</Invitations>
     <Invite>招待する</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>'{0}'から '{1}'に名前を変更します</OperationRename>
     <OperationUpload>サーバーに「{0}」をアップロード</OperationUpload>
     <page>ページ</page>
+    <PlanCreators>クリエーター</PlanCreators>
+    <PlanCreatorsInfo>クリエーターとは、サーバーにアカウントを持ち、製品を使用してレポートテンプレートやダッシュボードを作成、編集、表示、削除するユーザーのことです。</PlanCreatorsInfo>
+    <PlanItemsInfo>アイテムとは、アカウントのワークスペースでアップロードまたは作成されたすべてのファイルのことです。レポートやダッシュボードのテンプレート、レンダリングされたドキュメント、データファイル、エクスポートされたドキュメント、画像などが含まれます。</PlanItemsInfo>
+    <PlanMaxDataRows>最大データ行数</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>1つのテーブル、1つのデータキャッシュ、または1つのレポートやダッシュボードの全データに含まれるデータ行の最大数。列の数に制限はありません。</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>最大ファイルサイズ</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>クラウドストレージ内の1つのファイルの最大サイズ。テンプレート、データファイル、レンダリングまたはエクスポートされたドキュメントなど、すべてのファイルに適用されます。</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>最大レポートページ数</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>レンダリングされた1つのレポートの最大ページ数。上限に達すると、レンダリングは利用可能な最後のページで停止します。</PlanMaxReportPagesInfo>
+    <PlanMaxResources>最大リソース数</PlanMaxResources>
+    <PlanMaxResourcesInfo>1つのテンプレートに含まれるリソースの最大数。リソースには、データファイル、画像、その他の利用可能な形式のファイルを使用できます。</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>最大リソースサイズ</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>1つのテンプレートに含まれるリソースの最大合計サイズ。リソースには、データファイル、画像、その他の利用可能な形式のファイルを使用できます。</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>更新回数</PlanRefreshes>
+    <PlanRefreshesInfo>すべてのダッシュボード、レポート、データの更新回数。ダッシュボードの表示、レポートのレンダリング、データの更新は、それぞれ1回の更新として数えられます。</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloudのリソース</PlanResources>
+    <PlanUnlimited>無制限</PlanUnlimited>
+    <PlanUpgradeInfo>{0}がさらに必要な場合は、サブスクリプションプランをアップグレードしてください。上限が引き上げられ、より多くの機能を利用できます。</PlanUpgradeInfo>
     <Platforms>プラットフォーム</Platforms>
     <Port>ポート</Port>
     <PrivacyPolicy>プライバシー</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>サムネイル表示</ToolTipThumbnailMode>
     <ToolTipViewFile>選択したファイルを表示します。</ToolTipViewFile>
     <ToolTipViewReport>選択したレポートをビューアに表示します。</ToolTipViewReport>
+    <TrialLicense>試用ライセンス</TrialLicense>
     <TwoFactorAttemptsExceeded>誤ったコードが多すぎます。もう一度サインインしてください。</TwoFactorAttemptsExceeded>
     <TwoFactorCode>確認コード</TwoFactorCode>
     <TwoFactorEnterTheCode>認証アプリに表示される 6 桁のコードを入力してください。</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>セル内テキスト</StiTextInCells>
     <StiTreeView>ツリー表示</StiTreeView>
     <StiTreeViewBox>ツリービューボックス</StiTreeViewBox>
+    <StiUndefinedComponent>未定義のコンポーネント</StiUndefinedComponent>
     <StiVerticalLinePrimitive>垂直線</StiVerticalLinePrimitive>
     <StiWebContent>ウェブコンテンツ</StiWebContent>
     <StiWinControl>勝利のコントロール</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>すべてチェック済</CheckedAll>
+    <EnglishName>英語名</EnglishName>
     <HideText>テキストを非表示</HideText>
+    <IsoCode>ISOコード</IsoCode>
     <KeysChangePosition>キー（左、上、右、下）はテキストの位置を変更</KeysChangePosition>
     <KeysChangeSize>Shift + キー（左、上、右、下）は、テキスト領域のサイズを変更</KeysChangeSize>
     <UncheckedAll>すべての未チェック</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>'{0}'のフィルタをクリア</ClearFilterFrom>
     <ColorScale>カラースケール</ColorScale>
     <ColumnInteractions>カラム相互作用</ColumnInteractions>
+    <CountDistinct>カウント (重複なし)</CountDistinct>
     <CreateDataBinding>データバインディングを作成</CreateDataBinding>
     <CustomFilter>カスタムフィルタ...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>ダッシュボードはWPFデザイナーではサポートされていません。</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>行をスキップして制限</LimitRows>
     <Measure>測定</Measure>
     <Measures>措置</Measures>
+    <Median>中央値</Median>
     <Metrics>指標</Metrics>
     <NewDimension>新規次元</NewDimension>
     <NewField>新しいフィールド</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0}が選択されました</NSelected>
     <Nulls>（nulls）</Nulls>
     <NumberFilters>数値フィルタ</NumberFilters>
+    <OnlineMapAdminDivision1Hint>国または地域内の第1レベルの行政区画（州や県など）。</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>国または地域内の第2レベルの行政区画（郡など）。</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>国の行政階層における区域のレベル（州や市町村など）。異なる国のレベルは、おおよそしか対応しません。</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>居住地の一部で、よく知られていても明確な境界がないことが多い区域。</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>'{0}' の区域をまとめて作成される、次に大きい郵便番号の区分。</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>都市、町、村など、人が集まって住んでいる区域。</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>最も小さい郵便番号の区分（個々の郵便番号など）。</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>ダッシュボードを表示するには、デザイナーでレポートを開いてください。</OpenInDesignerToViewDashboards>
     <ParentElement>親要素</ParentElement>
     <Priority>優先順位</Priority>
     <RangeMode>範囲指定モード</RangeMode>
     <RangeType>範囲指定タイプ</RangeType>
+    <Rank>順位</Rank>
     <RemoveActions>アクションの削除</RemoveActions>
     <RemoveAllFields>すべてのフィールドを削除</RemoveAllFields>
     <RemoveExpression>式を削除</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>値を置き換える</ReplaceValues>
     <ReportContainsDashboards>このレポートにはダッシュボードが含まれています</ReportContainsDashboards>
     <ReportSnapshot>レポートスナップショット</ReportSnapshot>
+    <RowNumber>行番号</RowNumber>
     <RowsCount>行数</RowsCount>
     <RunFieldsEditor>フィールドエディタ実行</RunFieldsEditor>
     <RunFieldsEditorInfo>各テーブル列の相互作用を変更するには、フィールドエディタを実行します。</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Z→Aにソート</SortZA>
     <Sparklines>スパークライン</Sparklines>
     <StringFilters>文字列フィルタ</StringFilters>
+    <Subtotal>小計</Subtotal>
     <TransformationHint>テーブルヘッダをクリックすると、ソート、フィルタリング、またはデータの変更が適用されます。 この変換はこのアイテムのデータにのみ適用されます。</TransformationHint>
     <Trend>傾向</Trend>
     <ViewEditCompilationNotice>「Report.CalculationMode」プロパティが 「Compilation」値と等しいレポートは編集できません。 そのプロパティを「Interpretation」値に設定してください。</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>編集は利用できません</ViewEditCompilationTitle>
     <ViewModeDesktop>デスクトップ</ViewModeDesktop>
     <ViewModeMobile>モバイル</ViewModeMobile>
+    <WeightedAverage>加重平均</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>接続</Connection>
@@ -1157,8 +1200,10 @@
     <ErrorsList>エラーリスト</ErrorsList>
     <FieldRequire>フィールド "{0}"は記入が必要です。</FieldRequire>
     <FileNotFound>ファイル "{0}"が見つかりません。</FileNotFound>
+    <FormsNotSupported>フォームを含むレポートはサポートされていません。</FormsNotSupported>
     <IdentifierIsNotValid>識別子 '{0}'は無効です。</IdentifierIsNotValid>
     <ImpossibleFindDataSource>データソースを見つけることができません。</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>パスが無効です。ローカルリソースへのパスは使用できません。</LocalPathNotAllowed>
     <NameExists>'{0}'という名前のオブジェクトが既に存在します。 オブジェクトには一意の名前が必要です。</NameExists>
     <NoServices>サービスは '{0}'に見つかりません</NoServices>
     <NotAssign>データソースが指定されていません。</NotAssign>
@@ -1166,11 +1211,18 @@
     <OneTableOfContentsAllowed>レポートで同時に使用できる「目次」コンポーネントは1つだけです。</OneTableOfContentsAllowed>
     <PrimaryColumnAction>このアクションを '{0}'のプライマリ列に適用できません。</PrimaryColumnAction>
     <RelationsNotFound>リレーションが見つかりません。</RelationsNotFound>
+    <ReportCannotBeRendered>レポートをレンダリングできません。</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>エラーのためレポートを保存できません。</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>サーバーから空の応答が返されました。</ServerResponseEmpty>
+    <ServerResponseNotRead>サーバーからの応答を読み取れません。</ServerResponseNotRead>
     <ServiceNotFound>'{0}'サービスが見つかりません。</ServiceNotFound>
     <SpreadsheetsNotSupported>スプレッドシートは使用できません: アセンブリ "Stimulsoft.Spreadsheet" が読み込まれていません。</SpreadsheetsNotSupported>
+    <UnexpectedError>予期しないエラーが発生しました。もう一度お試しください。</UnexpectedError>
+    <WebsiteUnavailable>Webサイトは一時的に利用できません。</WebsiteUnavailable>
+    <WebsiteUpdating>更新を実行しています...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0}による分析</Analysis>
     <Assemblies>アセンブリ</Assemblies>
     <BackupsKeptFor30Days>今回復元しないバックアップは30日間保存されます。</BackupsKeptFor30Days>
     <ClickIgnore>自動保存されたファイルをすべて削除するには、[無視]をクリックします。</ClickIgnore>
@@ -1806,10 +1858,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>アクセストークン</AccessToken>
+    <AccessTokenError>アクセストークンを取得できませんでした。</AccessTokenError>
     <AccountKey>アカウントキー</AccountKey>
     <AccountName>アカウント名</AccountName>
     <AnyoneWithTheLink>リンクを知っている全員</AnyoneWithTheLink>
+    <AttachDatabaseFile>データベースファイルをアタッチ</AttachDatabaseFile>
     <AuthorizationCode>認証コード</AuthorizationCode>
+    <AuthorizationCodeError>認証コードを取得できませんでした。</AuthorizationCodeError>
     <BlankAppsDatabase>空の Apps データベース</BlankAppsDatabase>
     <BlobContentType>BLOBコンテンツタイプ</BlobContentType>
     <BlobName>BLOB名</BlobName>
@@ -1824,10 +1879,12 @@
     <DB2Edit>IBM DB2接続の編集</DB2Edit>
     <DB2New>新規IBM DB2接続</DB2New>
     <EditConnection>{0}接続の編集</EditConnection>
+    <ExpiresInMinutes>あと{0}分で期限切れ</ExpiresInMinutes>
     <Favorites>お気に入り</Favorites>
     <FirebirdEdit>Firebird接続を編集</FirebirdEdit>
     <FirebirdNew>新規Firebird接続</FirebirdNew>
     <FirstRowIsHeader>最初の行をヘッダとする</FirstRowIsHeader>
+    <FreeTables>フリーテーブル</FreeTables>
     <GeneralAccess>一般アクセス</GeneralAccess>
     <GetAuthorizationCode>認証コードを取得</GetAuthorizationCode>
     <GetTokens>トークンを取得</GetTokens>
@@ -1840,6 +1897,7 @@
     <InsertSampleConnectionString>サンプル接続文字列を挿入</InsertSampleConnectionString>
     <JsonEdit>JSONデータの編集</JsonEdit>
     <JsonNew>新規JSONデータ</JsonNew>
+    <LogicalName>論理名</LogicalName>
     <MySQLEdit>MySQL接続の編集</MySQLEdit>
     <MySQLNew>新規MySQL接続</MySQLNew>
     <NewConnection>新規{0}接続</NewConnection>
@@ -1865,12 +1923,16 @@
     <RecentConnections>最近</RecentConnections>
     <RedirectUrl>リダイレクトURL</RedirectUrl>
     <RefreshAccessToken>R更新アクセストークン</RefreshAccessToken>
+    <RefreshAccessTokenError>アクセストークンを更新できませんでした。</RefreshAccessTokenError>
     <RefreshToken>更新トークン</RefreshToken>
     <RelationDirection>リレーションの方向</RelationDirection>
     <ReportConnections>レポート接続</ReportConnections>
     <Restricted>制限付き</Restricted>
     <RetrievingListOfDatabases>データベースのリストを取得中...</RetrievingListOfDatabases>
+    <SaveMyPassword>パスワードを保存</SaveMyPassword>
     <SelectData>データの選択</SelectData>
+    <SelectOrEnterDatabaseName>データベース名を選択または入力</SelectOrEnterDatabaseName>
+    <Server>サーバー</Server>
     <ServiceAccountKeyFile>サービスアカウントキーファイル</ServiceAccountKeyFile>
     <SpreadsheetId>スプレッドシートID</SpreadsheetId>
     <SqlCeEdit>SQLServerCE接続を編集</SqlCeEdit>
@@ -1887,7 +1949,9 @@
     <Unpin>固定解除</Unpin>
     <UseBearerAuthentication>ベアラ認証を使用</UseBearerAuthentication>
     <UseOwnClientID>独自の「クライアントID」と「クライアントシークレット」を使用</UseOwnClientID>
+    <UseSqlAuthentication>SQL認証を使用</UseSqlAuthentication>
     <UseToken>トークンを使用</UseToken>
+    <UseWindowsAuthentication>Windows認証を使用</UseWindowsAuthentication>
     <VistaDBEdit>VistaDB接続を編集</VistaDBEdit>
     <VistaDBNew>新規VistaDB接続</VistaDBNew>
     <XmlEdit>XMLデータの編集</XmlEdit>
@@ -1989,10 +2053,32 @@
     <QueryNew>新規クエリ</QueryNew>
     <QueryText>テキストの照会</QueryText>
     <QueryTimeout>クエリのタイムアウト</QueryTimeout>
+    <RelationDifferentCounts>親列の数が子列の数と一致しません。</RelationDifferentCounts>
+    <RelationDifferentDataSets>親データソース '{0}' と子データソース '{1}' は同じDataSetにないため、このリレーションでは使用できません。1つのDataSetにまとめるには、レポートの「すべてのデータのキャッシュ」プロパティをオンにしてください。</RelationDifferentDataSets>
+    <RelationDifferentTypes>列 '{1}' の型 '{0}' が列 '{3}' の型 '{2}' と一致しません。</RelationDifferentTypes>
     <RelationEdit>リレーションを編集</RelationEdit>
     <RelationNew>新規リレーション</RelationNew>
+    <ResourceAddAlias>エイリアスを追加：データ辞書に表示される名前</ResourceAddAlias>
+    <ResourceAliasHint>データ辞書に表示されます</ResourceAliasHint>
+    <ResourceChooseSource>または取得元を選択してください</ResourceChooseSource>
+    <ResourceCreateDataSource>このファイルからデータソースを作成</ResourceCreateDataSource>
     <ResourceEdit>リソースの編集</ResourceEdit>
+    <ResourceFontError>無効なフォントファイル</ResourceFontError>
+    <ResourceFormats>データファイル、画像、フォント、レポート、PDFおよびWordドキュメント、リッチテキスト</ResourceFormats>
+    <ResourceImageError>画像を表示できません</ResourceImageError>
+    <ResourceLargeFile>大きなファイル：レポートテンプレートのサイズが{0}増えます。</ResourceLargeFile>
+    <ResourceNameFromFile>ファイル名が名前として入力されます</ResourceNameFromFile>
+    <ResourceNameInUse>その名前はすでに存在しています。</ResourceNameInUse>
     <ResourceNew>新規リソース</ResourceNew>
+    <ResourceUseData>これはプレビューです。データを変更するには、ファイルを置き換えてください。</ResourceUseData>
+    <ResourceUseDocument>「ビューアで利用可能」をオンにすると、閲覧者がドキュメントを開いて保存できます。</ResourceUseDocument>
+    <ResourceUseEditableData>これはプレビューです。データを変更するには、「編集」をクリックしてください。</ResourceUseEditableData>
+    <ResourceUseFont>テキスト部品のフォント一覧に{0}を追加します。</ResourceUseFont>
+    <ResourceUseGis>データはレポートに保存され、レポートのレンダリング時に読み込まれます。</ResourceUseGis>
+    <ResourceUseImage>「画像」部品で使用するか、ページの透かしとして使用します。</ResourceUseImage>
+    <ResourceUseMap>「地図」部品で使用します。</ResourceUseMap>
+    <ResourceUseReport>「サブレポート」部品で使用します。パラメータは.mrtと.mrzでのみ機能します。</ResourceUseReport>
+    <ResourceUseRichText>「リッチテキスト」部品で使用します。テキストはそこで引き続き編集できます。</ResourceUseRichText>
     <RetrieveColumns>列の取得</RetrieveColumns>
     <RetrieveColumnsAllowRun>Run StoredProcを許可</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>列とパラメータの取得</RetrieveColumnsAndParameters>
@@ -2145,6 +2231,7 @@
     <ZToA>Z から A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>大きな数値を短縮して表示：1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>会計</Accounting>
     <AccountingDescription>会計表示形式では、列内の通貨記号と小数点が揃えられます。</AccountingDescription>
     <AlignCenterAcrossSelection>選択範囲内で中央</AlignCenterAcrossSelection>
@@ -2162,6 +2249,7 @@
     <CurrencySymbol>通貨記号</CurrencySymbol>
     <Custom>カスタム</Custom>
     <CustomDescription>既存の表示形式を基にして、新しい表示形式を入力してください。</CustomDescription>
+    <CustomMaskHint>マスクを入力するか、一覧から選択してください。</CustomMaskHint>
     <Date>日付</Date>
     <DateDescription>日付表示形式では、日付と時刻のシリアル値が日付として表示されます。アスタリスク (*) で始まる日付表示形式は、オペレーティング システムで指定した地域の日付と時刻の設定の変更に対応します。</DateDescription>
     <DateTimeFormat>日付時刻形式</DateTimeFormat>
@@ -2191,6 +2279,8 @@
     <JapaneseNumerals>漢数字</JapaneseNumerals>
     <JustifyDistributed>前後にスペースを入れる</JustifyDistributed>
     <Locale>ロケール (国または地域)</Locale>
+    <LocalFormatsDescription>「ローカル」と表示された形式は、レポートを表示するコンピューターのローカル設定に従います。</LocalFormatsDescription>
+    <LocalMark>ローカル</LocalMark>
     <MobilePhoneNumber>携帯電話番号</MobilePhoneNumber>
     <nameFalse>偽</nameFalse>
     <nameNo>いいえ</nameNo>
@@ -2201,6 +2291,7 @@
     <NegativeInRed>赤で反転</NegativeInRed>
     <NegativeNumbers>負の数の表示形式</NegativeNumbers>
     <NegativePattern>ネガティブパターン</NegativePattern>
+    <NoFormatDescription>値は書式設定なしでそのまま表示されます。設定する項目はありません。</NoFormatDescription>
     <Number>数</Number>
     <NumberDescription>数値の一般的な表示には、数値表示形式を使用します。金額の表示には、通貨表示形式と会計表示形式を使用します。</NumberDescription>
     <Percentage>パーセンテージ</Percentage>
@@ -2217,6 +2308,9 @@
     <Properties>プロパティ</Properties>
     <ResidentRegistrationNumber>住民登録番号</ResidentRegistrationNumber>
     <Sample>サンプル</Sample>
+    <SampleLarge>大きい数</SampleLarge>
+    <SampleNegative>負の数</SampleNegative>
+    <SamplePositive>正の数</SamplePositive>
     <SampleText>サンプルテキスト</SampleText>
     <Scientific>指数</Scientific>
     <SocialSecurityNumber>社会保障番号</SocialSecurityNumber>
@@ -2684,6 +2778,7 @@
     <Save>スタイルを保存</Save>
     <Style>スタイル</Style>
     <StyleCollectionsNotFound>スタイルコレクションが見つかりません。</StyleCollectionsNotFound>
+    <StyleFromComponent>部品 '{0}' の書式に基づくスタイル</StyleFromComponent>
     <title>スタイルデザイナ</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2795,6 +2890,8 @@
     <ReportWizard>レポートウィザード</ReportWizard>
     <ServiceSelectForm>サービスを選択</ServiceSelectForm>
     <SqlExpressionsForm>SQL式</SqlExpressionsForm>
+    <StringCollectionEditor>文字列コレクションエディタ</StringCollectionEditor>
+    <StringCollectionInfo>コレクションの文字列を入力してください（1行に1つ）</StringCollectionInfo>
     <SubReportPageSelectForm>サブレポートページを選択</SubReportPageSelectForm>
     <TextEditorForm>テキストエディタ</TextEditorForm>
     <ViewDataForm>データを表示</ViewDataForm>
@@ -3372,6 +3469,7 @@
     <PdfACompliance>文書の長期保存のためのPDF/A規格に準拠します。</PdfACompliance>
     <PdfUniversalAccessibility>誰でも利用できる文書のためのPDF/UA規格に準拠します。</PdfUniversalAccessibility>
     <Print>レポートを印刷します。</Print>
+    <ProtectionPassword>ドキュメントのページを編集するために必要なパスワード。</ProtectionPassword>
     <PutFeedPageCode>改ページ文字を使って、各ページを新しい用紙から始めます。</PutFeedPageCode>
     <RangePages>ページ範囲：1ページ、カンマ区切りのリスト、またはハイフンで指定した範囲。例：1,3,5-12。</RangePages>
     <RangePagesField>エクスポートするページ：すべてのページの場合はフィールドを空のままにし、それ以外はページと範囲をカンマで区切って入力します（例：1, 3, 5-12）。「現在」ボタンで現在のページを入力します。</RangePagesField>
@@ -3577,6 +3675,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQLクエリの要求タイムアウトが、レポートデザイナの要求タイムアウトを超えています。 デザイナー部品の要求タイムアウトを{0}秒以上に設定します。</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>列 '{0}' に入力された値の形式が無効です。</ColumnValueInvalidFormat>
     <Copied>コピーしました</Copied>
     <DatabaseAlreadyExists>データベースは既に存在します</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>この名前のデータベースは既に存在します。テーブルを追加しますか？</DatabaseAlreadyExistsAddTables>
@@ -3593,6 +3692,7 @@
     <RenderingWillOccurInTheInterpretationMode>共有レポートを表示すると、解釈モードでレンダリングが行われます。</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>リソース "{0}"はレポートで使用されているため、削除できません。</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>リンクを開く前に、レポートへのアクセスを保存してください。</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>レポートのサーバー接続は無効になっています。レポートを開き直すか、「名前を付けて保存」を使用してください。</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>アイテムの共有URLが更新されました。</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>レポートを共有するには、レポートをStimulsoft Cloudに保存する必要があります。</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>モードを切り替えると、変更が失われます。 続行しますか？</SwitchingBetweenModes>
@@ -3631,6 +3731,7 @@
     <ActivationWrongAccountType>あなたのアカウントタイプはStimulsoft Serverを有効にすることができません。</ActivationWrongAccountType>
     <AITokensExhausted>トークンが使い果たされました。営業部門(sales@stimulsoft.com)にお問い合わせください。</AITokensExhausted>
     <Alert>アラート</Alert>
+    <AllRightsReserved>無断複写・転載を禁じます</AllRightsReserved>
     <AuthAccountAlreadyExists>このユーザー名（Eメール）のアカウントはすでに存在します。{0}アカウントと関連付けるには、Stimulsoftアカウントのパスワードを使用してください。</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>アカウントは今使用できません。</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>アカウントはまだ有効になっていません。 登録時にEメールに送られた指示に従ってください。</AuthAccountIsNotActivated>
@@ -3756,6 +3857,7 @@
     <OutOfRange>範囲外です（ "{0}"）</OutOfRange>
     <ParsingCommandException>指定されたXML：{0}でコマンドを処理する例外は、</ParsingCommandException>
     <PleaseLogin>レポートを公開する前に、Stimulsoftアカウントの資格情報を使用してログインするか、新しいアカウントを登録してください。</PleaseLogin>
+    <PleaseLoginBeforeOpening>レポートを開く前に、Stimulsoftアカウントの資格情報を使用してログインするか、新しいアカウントを登録してください。</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>プロパティ値が無効です</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>試用期間の終了後も Stimulsoft 製品を使用するには、サブスクリプションを購入するか、ライセンスキーをアプリケーションに追加してください。</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>試用期間の終了後も Stimulsoft 製品を使用するには、サブスクリプションを購入してください。</PurchaseSubscriptionDesignerTrialEnds>
@@ -4802,6 +4904,8 @@
     <StiStyleConditionTypeComponentType>部品タイプ</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>ロケーション</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>配置</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>算術平均</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>式</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>すべての値</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Nullをスキップ</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>ゼロとnullをスキップ</StiSummaryValuesSkipZerosAndNulls>
@@ -5236,6 +5340,7 @@
     <CustomFonts>カスタムフォント</CustomFonts>
     <CustomFormat>カスタムフォーマット</CustomFormat>
     <CutPieList>カットパイリスト</CutPieList>
+    <DashboardFunctions>ダッシュボード関数</DashboardFunctions>
     <Data>データ</Data>
     <DataAdapter>データアダプタ</DataAdapter>
     <DataAdapters>データアダプタ</DataAdapters>
@@ -6055,6 +6160,7 @@
     <Summaries>集計</Summaries>
     <Summary>集計</Summary>
     <SummaryAlignment>サマリーアラインメント</SummaryAlignment>
+    <SummaryCalculationMode>集計の計算モード</SummaryCalculationMode>
     <SummaryExpression>集計式</SummaryExpression>
     <SummarySortDirection>集計並べ替え方向</SummarySortDirection>
     <SummaryType>集計タイプ</SummaryType>
@@ -6287,6 +6393,7 @@
     <CriteriaSortOrder>ソート順</CriteriaSortOrder>
     <CriteriaSortType>ソートタイプ</CriteriaSortType>
     <Database>データベース</Database>
+    <DataSourceNotSupported>この種類のデータソースはクエリビルダをサポートしていません。</DataSourceNotSupported>
     <DataSourceProperties>データソースのプロパティ</DataSourceProperties>
     <DialectDontSupportDatabases>サーバーは、異なるデータベースのオブジェクトを使用した照会をサポートしていません。</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>サーバーはスキーマをサポートしていません。</DialectDontSupportSchemas>
@@ -6345,6 +6452,7 @@
     <qnDataWritingResponsibility>書き込まれる内容については、お客様が責任を負います。書き込みを許可しますか？</qnDataWritingResponsibility>
     <qnDeleteAll>すべての項目を削除しますか？</qnDeleteAll>
     <qnDeleteAllSchedulers>すべてのスケジューラーを削除しますか？</qnDeleteAllSchedulers>
+    <qnDeleteColumn>選択した列 '{0}' を削除してもよろしいですか？</qnDeleteColumn>
     <qnDeleteInvitation>{0} への招待状を削除しますか？</qnDeleteInvitation>
     <qnDeleteInvitationDescription>招待メールのリンクは使用できなくなります。新しい招待状はいつでも送信できます。</qnDeleteInvitationDescription>
     <qnDeleteScheduler>スケジューラー "{0}" を削除しますか？</qnDeleteScheduler>
@@ -6379,6 +6487,7 @@
     <DoYouWantTo>する事</DoYouWantTo>
     <LastWeek>先週</LastWeek>
     <LocalDisk>ローカルディスク ({0})</LocalDisk>
+    <MessageFolderNotAvailable>現在、このフォルダーにアクセスできません。フォルダーに接続されていないか、フォルダーが存在しなくなった可能性があります。</MessageFolderNotAvailable>
     <MessageInvalidFolderName>フォルダ名が無効です。</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>その名前はすでに存在しています。別の名前を使用してください。</MessageThatNameAlreadyExists>
     <MoreLocations>その他の拠点 →</MoreLocations>
@@ -6581,7 +6690,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>ブラウズ</Browse>
+    <DatabasesAndDocuments>データベースとドキュメント</DatabasesAndDocuments>
     <Import>インポート</Import>
+    <ReportTools>レポートツール</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>レポートの実行</ActionRunReport>
@@ -6913,11 +7024,14 @@
     <CustomCategory>カスタム・カテゴリー</CustomCategory>
     <EditCode>コードを編集</EditCode>
     <EditWithBlockly>Blocklyで編集</EditWithBlockly>
+    <FunctionExecuted>メソッドを実行しました</FunctionExecuted>
+    <InterpretationModeInfo>このレポートは解釈モードを使用しています。このモードでは、コードを含む関数は動作しません。スクリプトモードを「ブロック」に切り替えてください。</InterpretationModeInfo>
     <LanguageBlockly>Blockly: すべてのプラットフォームのレポートジェネレーター。</LanguageBlockly>
     <LanguageCSharp>C#: .NET Framework、.NET、JavaScript のレポートジェネレーター。</LanguageCSharp>
     <LanguageJS>JS: JavaScript、PHP、Python のレポートジェネレーター。</LanguageJS>
     <LanguagesIntroduction>関数の本体はレポートのスクリプト言語に従って実行されます。このレポートでは {0} を使用しています。</LanguagesIntroduction>
     <LanguageVB>VB: .NET Framework のレポートジェネレーターのみ、計算モードはコンパイル。</LanguageVB>
+    <Result>結果：{0}</Result>
     <ReturnType>リターン・タイプ</ReturnType>
     <Script>スクリプト</Script>
     <ScriptMode>スクリプトモード</ScriptMode>
@@ -6941,6 +7055,24 @@
     <AIGeneratedReport>AI 生成レポート</AIGeneratedReport>
     <AIWizard>AI ウィザード</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>新しいデータベースの作成方法を選択してください</AppsChooseOption>
+    <AppsCompleted>データベースとテーブルが作成されました。「終了」をクリックすると、接続済みのデータベースを使用するレポートが作成されます。</AppsCompleted>
+    <AppsCompletedWithoutExamples>データベースとテーブルは作成されましたが、サンプルデータをインポートできませんでした。「終了」をクリックすると、接続済みのデータベースを使用するレポートが作成されます。</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>テーブル、フィールド、構造を自分で定義します</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>データベース '{0}' を作成しています...</AppsCreatingDatabase>
+    <AppsCreatingTable>テーブル '{0}' を作成しています...</AppsCreatingTable>
+    <AppsDatabase>Apps データベース</AppsDatabase>
+    <AppsDescribeActivity>事業内容を入力すると、適したデータベース構造が自動的に選択されます：</AppsDescribeActivity>
+    <AppsExampleDataError>次のテーブルのサンプルデータはインポートされませんでした：{0}。{1}</AppsExampleDataError>
+    <AppsGenerateTablesError>リクエストからテーブルを生成できませんでした。別の言い方でタスクを説明してください。</AppsGenerateTablesError>
+    <AppsGeneratingStructure>データベース構造を生成しています...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>データをアップロードすると、テーブルが自動作成されます</AppsImportFilesDescription>
+    <AppsImportingExampleData>テーブル '{0}' にサンプルデータをインポートしています...</AppsImportingExampleData>
+    <AppsImportingTable>テーブル '{0}' をインポートしています：{1}%</AppsImportingTable>
+    <AppsImportTableCompleted>テーブル '{0}' がインポートされました。</AppsImportTableCompleted>
+    <AppsImportTableError>テーブル '{0}' をインポートできませんでした。</AppsImportTableError>
+    <AppsTablesAlreadyExist>次のテーブルは既にデータベースに存在します：{0}。続行するには、テーブルの名前を変更してください。</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>データベースの内容を普段の言葉で説明します</AppsUseAIDescription>
     <BlankDashboard>ブランクダッシュボード</BlankDashboard>
     <BlankForm>空白のフォーム</BlankForm>
     <BlankReport>空白レポート</BlankReport>
@@ -6952,6 +7084,7 @@
     <ButtonNext>次へ&gt;</ButtonNext>
     <ColumnsOrder>列の順序</ColumnsOrder>
     <Company>会社</Company>
+    <ContactName>担当者名</ContactName>
     <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>データを手動で作成</CreateDataManually>
     <Custom>カスタム</Custom>
@@ -7070,7 +7203,7 @@
     <Reset>リセット</Reset>
     <Results>計算結果</Results>
     <RunWizard>ウィザードを実行</RunWizard>
-    <SampleData>サンプル データ。</SampleData>
+    <SampleData>サンプル データ</SampleData>
     <SearchAllTypes>すべての種類を検索</SearchAllTypes>
     <SearchTryOtherWords>別のキーワードを試すか、スペルを確認してください。</SearchTryOtherWords>
     <SelectColumns>列の選択</SelectColumns>
@@ -7091,11 +7224,13 @@
     <SuggestionFailed>AI は列を提案できませんでした。</SuggestionFailed>
     <SuggestWithAI>AI による提案</SuggestWithAI>
     <TablesLinked>テーブルのリンク方法</TablesLinked>
+    <ThankYouNote>お礼のメッセージ</ThankYouNote>
     <Themes>テーマ</Themes>
     <title>新規レポート</title>
     <Totals>合計</Totals>
     <UseDemoData>デモデータを使用</UseDemoData>
     <UsingReportWizard>レポートウィザードの使用</UsingReportWizard>
+    <Website>Webサイト</Website>
     <Where>条件</Where>
     <Wizard>ウィザード</Wizard>
     <YouHaveNotOpenedAnyReportRecently>最近レポートを開いていません。 レポートを閲覧するには、まず「既存のファイルを開く」をクリックしてください。.</YouHaveNotOpenedAnyReportRecently>

@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>सभी घटक</AllComponents>
     <AllComponentsFrom>से सभी घटक</AllComponentsFrom>
+    <ChangeBrush>ब्रश बदलें</ChangeBrush>
     <ColorHex>रंग हेक्स</ColorHex>
     <ColumnName>कॉलम नाम</ColumnName>
     <DateTime>दिनांक समय</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>गुण सेट करें</SetProperty>
     <SetSqlCommand>SQL कमांड सेट करें</SetSqlCommand>
     <SetVariable>वेरिएबल सेट करें</SetVariable>
+    <ShowMessage>संदेश दिखाएँ</ShowMessage>
     <Strings>स्ट्रिंग्स</Strings>
     <ThisComponent>यह घटक</ThisComponent>
     <ThisReport>यह रिपोर्ट</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>क्या आप वाकई डिस्क से "{0}" रिपोर्ट हटाना चाहते हैं?</AreYouSureYouWantDeleteReport>
     <Authorize>अधिकृत करें</Authorize>
     <AuthorizeWithLicenseKey>लाइसेंस कुंजी से अधिकृत करें</AuthorizeWithLicenseKey>
+    <BasicLicense>बेसिक लाइसेंस</BasicLicense>
     <ButtonChangePassword>पासवर्ड बदलें</ButtonChangePassword>
     <ButtonDeleteAll>सभी हटाएँ</ButtonDeleteAll>
     <ButtonDesign>रिपोर्ट डिज़ाइन करें</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>देखें</ButtonView>
     <ButtonWhereUsed>यह कहाँ उपयोग होता है?</ButtonWhereUsed>
     <Cancel>रद्द करें</Cancel>
+    <Chat>चैट</Chat>
+    <ChatMessage>संदेश टाइप करें...</ChatMessage>
+    <ChatYou>आप</ChatYou>
     <CheckBoxMoveToRecycleBin>रीसायकल बिन में ले जाएँ</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>मुझे याद रखें</CheckBoxRememberMe>
     <CheckForUpdate>अपडेट के लिए जाँचें</CheckForUpdate>
     <Cloud>क्लाउड</Cloud>
     <Collection>संग्रह</Collection>
     <ConfirmEmailAddress>अपने ईमेल पते की पुष्टि करें</ConfirmEmailAddress>
+    <ContactUs>हमसे संपर्क करें</ContactUs>
     <ContinueAcceptTerms>जारी रखकर, आप {0} और {1} से सहमत होते हैं।</ContinueAcceptTerms>
     <Create>बनाएँ</Create>
     <CreateError>रिपोर्ट बनाते समय त्रुटि।</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>पासवर्ड भूल गए</HyperlinkForgotPassword>
     <HyperlinkHavePassword>पासवर्ड है</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>निःशुल्क खाता पंजीकृत करें</HyperlinkRegisterAccount>
+    <InstallDesigner>डिज़ाइनर ऐप इंस्टॉल करें</InstallDesigner>
     <InstallSamples>नमूने इंस्टॉल करें</InstallSamples>
     <Invitations>निमंत्रण</Invitations>
     <Invite>आमंत्रित करें</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>'{0}' का नाम बदलकर '{1}' करें</OperationRename>
     <OperationUpload>'{0}' को सर्वर पर अपलोड करें</OperationUpload>
     <page>पेज</page>
+    <PlanCreators>क्रिएटर</PlanCreators>
+    <PlanCreatorsInfo>क्रिएटर वह व्यक्ति है जिसका सर्वर पर खाता है और जो इस उत्पाद से रिपोर्ट टेम्पलेट और डैशबोर्ड बनाता, संपादित करता, देखता और हटाता है।</PlanCreatorsInfo>
+    <PlanItemsInfo>आइटम आपके खाते के किसी कार्यक्षेत्र में अपलोड की गई या बनाई गई कोई भी फ़ाइल है: रिपोर्ट या डैशबोर्ड टेम्पलेट, रेंडर किया गया दस्तावेज़, डेटा फ़ाइल, निर्यात किया गया दस्तावेज़, छवि आदि।</PlanItemsInfo>
+    <PlanMaxDataRows>अधिकतम डेटा पंक्तियाँ</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>एक तालिका में, एक डेटा कैश में या एक रिपोर्ट या डैशबोर्ड के पूरे डेटा में डेटा पंक्तियों की अधिकतम संख्या। कॉलम की संख्या सीमित नहीं है।</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>अधिकतम फ़ाइल आकार</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>क्लाउड स्टोरेज में एक फ़ाइल का अधिकतम आकार। यह सभी फ़ाइलों पर लागू होता है: टेम्पलेट, डेटा फ़ाइलें, रेंडर किए गए और निर्यात किए गए दस्तावेज़।</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>अधिकतम रिपोर्ट पेज</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>रेंडर की गई एक रिपोर्ट में पेजों की अधिकतम संख्या। सीमा पूरी होने पर रेंडरिंग अंतिम उपलब्ध पेज पर रुक जाती है।</PlanMaxReportPagesInfo>
+    <PlanMaxResources>अधिकतम संसाधन</PlanMaxResources>
+    <PlanMaxResourcesInfo>एक टेम्पलेट में संसाधनों की अधिकतम संख्या। संसाधन डेटा फ़ाइलें, छवियाँ और अन्य उपलब्ध प्रारूपों की फ़ाइलें हो सकते हैं।</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>अधिकतम संसाधन आकार</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>एक टेम्पलेट में संसाधनों का अधिकतम कुल आकार। संसाधन डेटा फ़ाइलें, छवियाँ और अन्य उपलब्ध प्रारूपों की फ़ाइलें हो सकते हैं।</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>रीफ़्रेश</PlanRefreshes>
+    <PlanRefreshesInfo>सभी डैशबोर्ड, रिपोर्ट और डेटा के रीफ़्रेश की संख्या। डैशबोर्ड देखना, रिपोर्ट रेंडर करना या डेटा अपडेट करना एक रीफ़्रेश माना जाता है।</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloud संसाधन</PlanResources>
+    <PlanUnlimited>असीमित</PlanUnlimited>
+    <PlanUpgradeInfo>यदि आपको अधिक {0} चाहिए, तो अपनी सदस्यता योजना अपग्रेड करें। इससे आपको ऊँची सीमाएँ और अधिक सुविधाएँ मिलेंगी।</PlanUpgradeInfo>
     <Platforms>प्लेटफ़ॉर्म</Platforms>
     <Port>पोर्ट</Port>
     <PrivacyPolicy>गोपनीयता</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>थंबनेल दृश्य</ToolTipThumbnailMode>
     <ToolTipViewFile>चयनित फ़ाइल दिखाएँ।</ToolTipViewFile>
     <ToolTipViewReport>चयनित रिपोर्ट को व्यूअर में दिखाएँ।</ToolTipViewReport>
+    <TrialLicense>परीक्षण लाइसेंस</TrialLicense>
     <TwoFactorAttemptsExceeded>बहुत अधिक गलत कोड। कृपया फिर से साइन इन करें।</TwoFactorAttemptsExceeded>
     <TwoFactorCode>सत्यापन कोड</TwoFactorCode>
     <TwoFactorEnterTheCode>अपने ऑथेंटिकेटर ऐप से छह अंकों का कोड दर्ज करें।</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>सेल में टेक्स्ट</StiTextInCells>
     <StiTreeView>ट्री व्यू</StiTreeView>
     <StiTreeViewBox>ट्री व्यू बॉक्स</StiTreeViewBox>
+    <StiUndefinedComponent>अपरिभाषित घटक</StiUndefinedComponent>
     <StiVerticalLinePrimitive>लंबवत रेखा</StiVerticalLinePrimitive>
     <StiWebContent>वेब सामग्री</StiWebContent>
     <StiWinControl>विन कंट्रोल</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>सभी चेक करें</CheckedAll>
+    <EnglishName>अंग्रेज़ी नाम</EnglishName>
     <HideText>टेक्स्ट छिपाएँ</HideText>
+    <IsoCode>ISO कोड</IsoCode>
     <KeysChangePosition>कुंजियाँ (बाएँ, ऊपर, दाएँ, नीचे) टेक्स्ट की स्थिति बदलती हैं</KeysChangePosition>
     <KeysChangeSize>Shift + कुंजियाँ (बाएँ, ऊपर, दाएँ, नीचे) टेक्स्ट क्षेत्र का आकार बदलती हैं</KeysChangeSize>
     <UncheckedAll>सभी अनचेक करें</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>'{0}' से फ़िल्टर साफ़ करें</ClearFilterFrom>
     <ColorScale>रंग स्केल</ColorScale>
     <ColumnInteractions>कॉलम इंटरैक्शन</ColumnInteractions>
+    <CountDistinct>गणना (अद्वितीय)</CountDistinct>
     <CreateDataBinding>डेटा बाइंडिंग बनाएँ</CreateDataBinding>
     <CustomFilter>कस्टम &amp;फ़िल्टर...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>WPF डिज़ाइनर में डैशबोर्ड समर्थित नहीं हैं।</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>पंक्तियाँ छोड़ें और सीमित करें</LimitRows>
     <Measure>माप</Measure>
     <Measures>माप</Measures>
+    <Median>माध्यिका</Median>
     <Metrics>मेट्रिक्स</Metrics>
     <NewDimension>नया आयाम</NewDimension>
     <NewField>नया फ़ील्ड</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} चयनित</NSelected>
     <Nulls>(नल)</Nulls>
     <NumberFilters>संख्या फ़िल्टर</NumberFilters>
+    <OnlineMapAdminDivision1Hint>देश/क्षेत्र के भीतर पहला प्रशासनिक स्तर, जैसे राज्य या प्रांत।</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>देश/क्षेत्र के भीतर दूसरा प्रशासनिक स्तर, जैसे ज़िला।</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>देश के पदानुक्रम में क्षेत्र का प्रशासनिक स्तर, जैसे राज्य या नगरपालिका। अलग-अलग देशों के स्तर केवल लगभग मेल खाते हैं।</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>आबादी वाले स्थान का ऐसा हिस्सा जो जाना-पहचाना है, लेकिन अक्सर जिसकी स्पष्ट सीमाएँ नहीं होतीं।</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>पोस्टकोड की अगली बड़ी श्रेणी, जो '{0}' क्षेत्रों को मिलाकर बनती है।</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>घनी मानव बस्ती वाला क्षेत्र, जैसे शहर, कस्बा या गाँव।</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>पोस्टकोड की सबसे छोटी श्रेणी, जैसे एक पिन कोड।</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>इसके डैशबोर्ड देखने के लिए रिपोर्ट को डिज़ाइनर में खोलें।</OpenInDesignerToViewDashboards>
     <ParentElement>मूल तत्व</ParentElement>
     <Priority>प्राथमिकता</Priority>
     <RangeMode>रेंज मोड</RangeMode>
     <RangeType>रेंज प्रकार</RangeType>
+    <Rank>रैंक</Rank>
     <RemoveActions>क्रियाएँ ह&amp;टाएँ</RemoveActions>
     <RemoveAllFields>सभी फ़ील्ड हटाएँ</RemoveAllFields>
     <RemoveExpression>अभिव्यक्ति हटाएँ</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>मान बदलें</ReplaceValues>
     <ReportContainsDashboards>इस रिपोर्ट में डैशबोर्ड हैं</ReportContainsDashboards>
     <ReportSnapshot>रिपोर्ट स्नैपशॉट</ReportSnapshot>
+    <RowNumber>पंक्ति संख्या</RowNumber>
     <RowsCount>पंक्ति गणना</RowsCount>
     <RunFieldsEditor>फ़ील्ड संपादक चलाएँ</RunFieldsEditor>
     <RunFieldsEditorInfo>प्रत्येक तालिका कॉलम के इंटरैक्शन को बदलने के लिए फ़ील्ड संपादक चलाएँ।</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Z से A क्रमबद्ध करें</SortZA>
     <Sparklines>स्पार्कलाइन</Sparklines>
     <StringFilters>स्ट्रिंग फ़िल्टर</StringFilters>
+    <Subtotal>उप-योग</Subtotal>
     <TransformationHint>क्रमबद्धता या फ़िल्टरिंग लागू करने, या डेटा बदलने के लिए तालिका हेडर पर क्लिक करें। यह रूपांतरण केवल इस आइटम के डेटा पर लागू होगा।</TransformationHint>
     <Trend>रुझान</Trend>
     <ViewEditCompilationNotice>आप ऐसी रिपोर्ट संपादित नहीं कर सकते जिसका 'Report.CalculationMode' गुण 'Compilation' पर सेट है। कृपया उस गुण को 'Interpretation' पर सेट करें।</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>संपादन उपलब्ध नहीं है</ViewEditCompilationTitle>
     <ViewModeDesktop>डेस्कटॉप</ViewModeDesktop>
     <ViewModeMobile>मोबाइल</ViewModeMobile>
+    <WeightedAverage>भारित औसत</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>कनेक्शन</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>त्रुटि सूची</ErrorsList>
     <FieldRequire>फ़ील्ड "{0}" आवश्यक है।</FieldRequire>
     <FileNotFound>फ़ाइल "{0}" नहीं मिली।</FileNotFound>
+    <FormsNotSupported>फ़ॉर्म वाली रिपोर्ट समर्थित नहीं हैं।</FormsNotSupported>
     <IdentifierIsNotValid>पहचानकर्ता '{0}' मान्य नहीं है।</IdentifierIsNotValid>
     <ImpossibleFindDataSource>डेटा स्रोत नहीं मिल सका।</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>पथ मान्य नहीं है। स्थानीय संसाधनों के पथ की अनुमति नहीं है।</LocalPathNotAllowed>
     <NameExists>'{0}' नाम का एक ऑब्जेक्ट पहले से मौजूद है। ऑब्जेक्ट के नाम अद्वितीय होने चाहिए।</NameExists>
     <NoServices>'{0}' में सेवाएँ नहीं मिलीं</NoServices>
     <NotAssign>डेटा स्रोत निर्दिष्ट नहीं है।</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>एक रिपोर्ट में एक साथ केवल एक 'विषय-सूची' घटक का उपयोग किया जा सकता है।</OneTableOfContentsAllowed>
     <PrimaryColumnAction>'{0}' के प्राथमिक कॉलम पर यह क्रिया लागू नहीं की जा सकती।</PrimaryColumnAction>
     <RelationsNotFound>संबंध नहीं मिले।</RelationsNotFound>
+    <ReportCannotBeRendered>रिपोर्ट रेंडर नहीं की जा सकती।</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>त्रुटियों के कारण रिपोर्ट सहेजी नहीं जा सकती।</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>सर्वर ने खाली प्रतिक्रिया लौटाई।</ServerResponseEmpty>
+    <ServerResponseNotRead>सर्वर की प्रतिक्रिया पढ़ी नहीं जा सकती।</ServerResponseNotRead>
     <ServiceNotFound>'{0}' सेवा नहीं मिली।</ServiceNotFound>
     <SpreadsheetsNotSupported>स्प्रेडशीट उपलब्ध नहीं हैं: असेंबली "Stimulsoft.Spreadsheet" लोड नहीं हुई है।</SpreadsheetsNotSupported>
+    <UnexpectedError>एक अनपेक्षित त्रुटि हुई। कृपया पुनः प्रयास करें।</UnexpectedError>
+    <WebsiteUnavailable>वेबसाइट अस्थायी रूप से उपलब्ध नहीं है।</WebsiteUnavailable>
+    <WebsiteUpdating>अपडेट हो रहा है...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0} विश्लेषण</Analysis>
     <Assemblies>असेंबलियाँ</Assemblies>
     <BackupsKeptFor30Days>जिन बैकअप को आप अभी पुनर्प्राप्त नहीं करते, वे 30 दिनों तक रखे जाते हैं।</BackupsKeptFor30Days>
     <ClickIgnore>सभी स्वतः-सहेजी गई फ़ाइलें हटाने के लिए 'अनदेखा करें' पर क्लिक करें।</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>एक्सेस टोकन</AccessToken>
+    <AccessTokenError>एक्सेस टोकन प्राप्त नहीं हो सका।</AccessTokenError>
     <AccountKey>अकाउंट कुंजी</AccountKey>
     <AccountName>अकाउंट नाम</AccountName>
     <AnyoneWithTheLink>लिंक वाला कोई भी</AnyoneWithTheLink>
+    <AttachDatabaseFile>डेटाबेस फ़ाइल संलग्न करें</AttachDatabaseFile>
     <AuthorizationCode>प्राधिकरण कोड</AuthorizationCode>
+    <AuthorizationCodeError>प्राधिकरण कोड प्राप्त नहीं हो सका।</AuthorizationCodeError>
     <BlankAppsDatabase>रिक्त Apps डेटाबेस</BlankAppsDatabase>
     <BlobContentType>Blob सामग्री प्रकार</BlobContentType>
     <BlobName>Blob नाम</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>IBM DB2 कनेक्शन संपादित करें</DB2Edit>
     <DB2New>नया IBM DB2 कनेक्शन</DB2New>
     <EditConnection>{0} कनेक्शन संपादित करें</EditConnection>
+    <ExpiresInMinutes>{0} मिनट में समाप्त होगा</ExpiresInMinutes>
     <Favorites>पसंदीदा</Favorites>
     <FirebirdEdit>Firebird कनेक्शन संपादित करें</FirebirdEdit>
     <FirebirdNew>नया Firebird कनेक्शन</FirebirdNew>
     <FirstRowIsHeader>पहली पंक्ति हेडर है</FirstRowIsHeader>
+    <FreeTables>मुक्त तालिकाएँ</FreeTables>
     <GeneralAccess>सामान्य एक्सेस</GeneralAccess>
     <GetAuthorizationCode>प्राधिकरण कोड प्राप्त करें</GetAuthorizationCode>
     <GetTokens>टोकन प्राप्त करें</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>नमूना कनेक्शन स्ट्रिंग डालें</InsertSampleConnectionString>
     <JsonEdit>JSON डेटा संपादित करें</JsonEdit>
     <JsonNew>नया JSON डेटा</JsonNew>
+    <LogicalName>लॉजिकल नाम</LogicalName>
     <MySQLEdit>MySQL कनेक्शन संपादित करें</MySQLEdit>
     <MySQLNew>नया MySQL कनेक्शन</MySQLNew>
     <NewConnection>नया {0} कनेक्शन</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>हाल के</RecentConnections>
     <RedirectUrl>रीडायरेक्ट URL</RedirectUrl>
     <RefreshAccessToken>एक्सेस टोकन रीफ़्रेश करें</RefreshAccessToken>
+    <RefreshAccessTokenError>एक्सेस टोकन रीफ़्रेश नहीं हो सका।</RefreshAccessTokenError>
     <RefreshToken>टोकन रीफ़्रेश करें</RefreshToken>
     <RelationDirection>संबंध दिशा</RelationDirection>
     <ReportConnections>रिपोर्ट कनेक्शन</ReportConnections>
     <Restricted>प्रतिबंधित</Restricted>
     <RetrievingListOfDatabases>डेटाबेस की सूची प्राप्त की जा रही है...</RetrievingListOfDatabases>
+    <SaveMyPassword>मेरा पासवर्ड सहेजें</SaveMyPassword>
     <SelectData>डेटा चुनें</SelectData>
+    <SelectOrEnterDatabaseName>डेटाबेस नाम चुनें या दर्ज करें</SelectOrEnterDatabaseName>
+    <Server>सर्वर</Server>
     <ServiceAccountKeyFile>सेवा अकाउंट कुंजी फ़ाइल</ServiceAccountKeyFile>
     <SpreadsheetId>स्प्रेडशीट ID</SpreadsheetId>
     <SqlCeEdit>SQLServerCE कनेक्शन संपादित करें</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>अनपिन करें</Unpin>
     <UseBearerAuthentication>Bearer प्रमाणीकरण उपयोग करें</UseBearerAuthentication>
     <UseOwnClientID>अपना खुद का "Client ID" और "Client secret" उपयोग करें</UseOwnClientID>
+    <UseSqlAuthentication>SQL प्रमाणीकरण उपयोग करें</UseSqlAuthentication>
     <UseToken>टोकन उपयोग करें</UseToken>
+    <UseWindowsAuthentication>Windows प्रमाणीकरण उपयोग करें</UseWindowsAuthentication>
     <VistaDBEdit>VistaDB कनेक्शन संपादित करें</VistaDBEdit>
     <VistaDBNew>नया VistaDB कनेक्शन</VistaDBNew>
     <XmlEdit>XML डेटा संपादित करें</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>नई क्वेरी</QueryNew>
     <QueryText>क्वेरी टेक्स्ट</QueryText>
     <QueryTimeout>क्वेरी टाइमआउट</QueryTimeout>
+    <RelationDifferentCounts>पैरेंट कॉलम की संख्या चाइल्ड कॉलम की संख्या से मेल नहीं खाती।</RelationDifferentCounts>
+    <RelationDifferentDataSets>पैरेंट डेटा स्रोत '{0}' और चाइल्ड डेटा स्रोत '{1}' एक ही DataSet में नहीं हैं, इसलिए इस संबंध में उनका उपयोग नहीं किया जा सकता। उन्हें एक DataSet में रखने के लिए रिपोर्ट का "सभी डेटा कैश करें" गुण चालू करें।</RelationDifferentDataSets>
+    <RelationDifferentTypes>कॉलम '{1}' का प्रकार '{0}' कॉलम '{3}' के प्रकार '{2}' से मेल नहीं खाता।</RelationDifferentTypes>
     <RelationEdit>संबंध संपादित करें</RelationEdit>
     <RelationNew>नया संबंध</RelationNew>
+    <ResourceAddAlias>उपनाम जोड़ें: डेटा शब्दकोश में दिखने वाला नाम</ResourceAddAlias>
+    <ResourceAliasHint>डेटा शब्दकोश में दिखता है</ResourceAliasHint>
+    <ResourceChooseSource>या चुनें कि इसे कहाँ से लेना है</ResourceChooseSource>
+    <ResourceCreateDataSource>इस फ़ाइल से डेटा स्रोत बनाएँ</ResourceCreateDataSource>
     <ResourceEdit>संसाधन संपादित करें</ResourceEdit>
+    <ResourceFontError>अमान्य फ़ॉन्ट फ़ाइल</ResourceFontError>
+    <ResourceFormats>डेटा फ़ाइलें, छवियाँ, फ़ॉन्ट, रिपोर्ट, PDF और Word दस्तावेज़, रिच टेक्स्ट</ResourceFormats>
+    <ResourceImageError>छवि दिखाई नहीं जा सकती</ResourceImageError>
+    <ResourceLargeFile>बड़ी फ़ाइल: रिपोर्ट टेम्पलेट में {0} जोड़ती है।</ResourceLargeFile>
+    <ResourceNameFromFile>नाम फ़ाइल के नाम से लिया जाएगा</ResourceNameFromFile>
+    <ResourceNameInUse>यह नाम पहले से मौजूद है।</ResourceNameInUse>
     <ResourceNew>नया संसाधन</ResourceNew>
+    <ResourceUseData>यह पूर्वावलोकन है। डेटा बदलने के लिए फ़ाइल बदलें।</ResourceUseData>
+    <ResourceUseDocument>"व्यूअर में उपलब्ध" चालू होने पर पाठक दस्तावेज़ को खोल और सहेज सकते हैं।</ResourceUseDocument>
+    <ResourceUseEditableData>यह पूर्वावलोकन है। डेटा बदलने के लिए "संपादित करें" पर क्लिक करें।</ResourceUseEditableData>
+    <ResourceUseFont>टेक्स्ट घटकों की फ़ॉन्ट सूची में {0} जोड़ता है।</ResourceUseFont>
+    <ResourceUseGis>डेटा रिपोर्ट में संग्रहीत होता है और रिपोर्ट रेंडर होने पर पढ़ा जाता है।</ResourceUseGis>
+    <ResourceUseImage>इसे छवि घटकों में या पेज के वॉटरमार्क के रूप में उपयोग करें।</ResourceUseImage>
+    <ResourceUseMap>इसे मानचित्र घटकों में उपयोग करें।</ResourceUseMap>
+    <ResourceUseReport>इसे उप-रिपोर्ट घटक में उपयोग करें। पैरामीटर केवल .mrt और .mrz के लिए काम करते हैं।</ResourceUseReport>
+    <ResourceUseRichText>इसे रिच टेक्स्ट घटक में उपयोग करें। टेक्स्ट को वहाँ फिर भी संपादित किया जा सकता है।</ResourceUseRichText>
     <RetrieveColumns>कॉलम पुनर्प्राप्त करें</RetrieveColumns>
     <RetrieveColumnsAllowRun>संग्रहीत प्रक्रिया चलाने की अनुमति दें</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>कॉलम और पैरामीटर पुनर्प्राप्त करें</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Z से A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>बड़ी संख्याएँ छोटी करें: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>लेखांकन</Accounting>
     <AccountingDescription>लेखांकन प्रारूप किसी कॉलम में मुद्रा चिह्नों और दशमलव बिंदुओं को एक सीध में रखते हैं।</AccountingDescription>
     <AlignCenterAcrossSelection>चयन के पार केंद्रित करें</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>मुद्रा चिह्न</CurrencySymbol>
     <Custom>कस्टम</Custom>
     <CustomDescription>मौजूदा कोडों में से किसी एक को आरंभ बिंदु के रूप में उपयोग करते हुए संख्या प्रारूप कोड लिखें।</CustomDescription>
+    <CustomMaskHint>मास्क टाइप करें या सूची से चुनें।</CustomMaskHint>
     <Date>दिनांक</Date>
     <DateDescription>दिनांक प्रारूप दिनांक और समय की क्रमिक संख्याओं को दिनांक मानों के रूप में प्रदर्शित करते हैं। तारांकन (*) से शुरू होने वाले दिनांक प्रारूप ऑपरेटिंग सिस्टम के लिए निर्दिष्ट क्षेत्रीय दिनांक और समय सेटिंग्स में होने वाले परिवर्तनों के अनुसार बदलते हैं।</DateDescription>
     <DateTimeFormat>दिनांक समय प्रारूप</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>जापानी अंक</JapaneseNumerals>
     <JustifyDistributed>वितरित रूप में दोनों ओर संरेखित</JustifyDistributed>
     <Locale>लोकेल (स्थान)</Locale>
+    <LocalFormatsDescription>"स्थानीय" चिह्न वाले प्रारूप उस कंप्यूटर की स्थानीय सेटिंग्स का पालन करते हैं जिस पर रिपोर्ट दिखाई जाती है।</LocalFormatsDescription>
+    <LocalMark>स्थानीय</LocalMark>
     <MobilePhoneNumber>मोबाइल फ़ोन नंबर</MobilePhoneNumber>
     <nameFalse>असत्य</nameFalse>
     <nameNo>नहीं</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>ऋणात्मक लाल रंग में</NegativeInRed>
     <NegativeNumbers>ऋणात्मक संख्याएँ</NegativeNumbers>
     <NegativePattern>ऋणात्मक पैटर्न</NegativePattern>
+    <NoFormatDescription>मान बिना स्वरूपण के ज्यों के त्यों दिखाए जाते हैं। यहाँ सेट करने के लिए कुछ नहीं है।</NoFormatDescription>
     <Number>संख्या</Number>
     <NumberDescription>संख्या प्रारूप का उपयोग संख्याओं के सामान्य प्रदर्शन के लिए किया जाता है। मुद्रा और लेखांकन प्रारूप मौद्रिक मानों के लिए विशेष स्वरूपण प्रदान करते हैं।</NumberDescription>
     <Percentage>प्रतिशत</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>गुण</Properties>
     <ResidentRegistrationNumber>निवासी पंजीकरण संख्या</ResidentRegistrationNumber>
     <Sample>नमूना</Sample>
+    <SampleLarge>बड़ी</SampleLarge>
+    <SampleNegative>ऋणात्मक</SampleNegative>
+    <SamplePositive>धनात्मक</SamplePositive>
     <SampleText>नमूना टेक्स्ट</SampleText>
     <Scientific>वैज्ञानिक</Scientific>
     <SocialSecurityNumber>सामाजिक सुरक्षा संख्या</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>शैली सहेजें</Save>
     <Style>शैली</Style>
     <StyleCollectionsNotFound>शैली संग्रह नहीं मिले।</StyleCollectionsNotFound>
+    <StyleFromComponent>घटक '{0}' के स्वरूपण पर आधारित शैली</StyleFromComponent>
     <title>शैली डिज़ाइनर</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>रिपोर्ट विज़ार्ड</ReportWizard>
     <ServiceSelectForm>सेवा चुनें</ServiceSelectForm>
     <SqlExpressionsForm>SQL एक्सप्रेशन</SqlExpressionsForm>
+    <StringCollectionEditor>स्ट्रिंग संग्रह संपादक</StringCollectionEditor>
+    <StringCollectionInfo>संग्रह की स्ट्रिंग्स दर्ज करें (प्रति पंक्ति एक)</StringCollectionInfo>
     <SubReportPageSelectForm>उप-रिपोर्ट पेज चुनें</SubReportPageSelectForm>
     <TextEditorForm>टेक्स्ट संपादक</TextEditorForm>
     <ViewDataForm>डेटा देखें</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>दस्तावेज़ों के दीर्घकालिक संग्रहण के लिए PDF/A मानक का पालन करें।</PdfACompliance>
     <PdfUniversalAccessibility>सभी के लिए सुलभ दस्तावेज़ों हेतु PDF/UA मानक का पालन करें।</PdfUniversalAccessibility>
     <Print>रिपोर्ट प्रिंट करें।</Print>
+    <ProtectionPassword>दस्तावेज़ के पृष्ठ संपादित करने के लिए आवश्यक पासवर्ड।</ProtectionPassword>
     <PutFeedPageCode>प्रत्येक पेज को फ़ॉर्म फ़ीड वर्ण के साथ नई शीट पर शुरू करें।</PutFeedPageCode>
     <RangePages>पेज श्रेणी: एक पेज, अल्पविराम से अलग की गई सूची, या हाइफ़न से दी गई श्रेणी, उदाहरण के लिए 1,3,5-12।</RangePages>
     <RangePagesField>निर्यात किए जाने वाले पेज: सभी पेजों के लिए फ़ील्ड खाली छोड़ें, या पेज और श्रेणियाँ अल्पविराम से अलग करके लिखें, उदाहरण के लिए 1, 3, 5-12। «वर्तमान» बटन वर्तमान पेज डालता है।</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL क्वेरी के लिए अनुरोध टाइमआउट रिपोर्ट डिज़ाइनर के अनुरोध टाइमआउट से अधिक है। डिज़ाइनर घटक के लिए अनुरोध टाइमआउट को कम से कम {0} सेकंड पर सेट करें।</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>कॉलम '{0}' में दर्ज मान का प्रारूप अमान्य है।</ColumnValueInvalidFormat>
     <Copied>कॉपी किया गया</Copied>
     <DatabaseAlreadyExists>डेटाबेस पहले से मौजूद है</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>इस नाम का डेटाबेस पहले से मौजूद है। क्या आप इसमें तालिकाएँ जोड़ना चाहते हैं?</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>साझा रिपोर्ट देखते समय, रेंडरिंग व्याख्या मोड में होगी।</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>संसाधन "{0}" को हटाया नहीं जा सकता, क्योंकि इसका उपयोग रिपोर्ट में किया जाता है।</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>लिंक खोलने से पहले रिपोर्ट की पहुँच सहेजें।</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>रिपोर्ट का सर्वर कनेक्शन अब सक्रिय नहीं है। रिपोर्ट फिर से खोलें या "इस रूप में सहेजें" का उपयोग करें।</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>आइटम का शेयर URL अपडेट कर दिया गया है।</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>अपनी रिपोर्ट साझा करने के लिए आपको रिपोर्ट को Stimulsoft Cloud में सहेजना चाहिए।</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>मोड के बीच स्विच करने से परिवर्तन खो जाएँगे। क्या आप आगे बढ़ना चाहते हैं?</SwitchingBetweenModes>
@@ -3630,6 +3730,7 @@
     <ActivationWrongAccountType>आपका खाता प्रकार आपको Stimulsoft Server सक्रिय करने की अनुमति नहीं देता।</ActivationWrongAccountType>
     <AITokensExhausted>आपके टोकन समाप्त हो गए हैं। कृपया हमारे बिक्री विभाग से sales@stimulsoft.com पर संपर्क करें।</AITokensExhausted>
     <Alert>अलर्ट</Alert>
+    <AllRightsReserved>सर्वाधिकार सुरक्षित</AllRightsReserved>
     <AuthAccountAlreadyExists>इस उपयोगकर्ता नाम (ईमेल) वाला खाता पहले से मौजूद है। इसे अपने {0} खाते के साथ संबद्ध करने के लिए, कृपया अपने Stimulsoft खाते के पासवर्ड का उपयोग करें।</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>खाता अभी उपयोग नहीं किया जा सकता।</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>खाता अभी तक सक्रिय नहीं है। कृपया पंजीकरण के दौरान ईमेल पर भेजे गए निर्देशों का पालन करें।</AuthAccountIsNotActivated>
@@ -3755,6 +3856,7 @@
     <OutOfRange>सीमा से बाहर ("{0}")</OutOfRange>
     <ParsingCommandException>निर्दिष्ट XML में कमांड को संसाधित करने का एक अपवाद: {0}</ParsingCommandException>
     <PleaseLogin>रिपोर्ट प्रकाशित करने से पहले कृपया अपने Stimulsoft खाते की क्रेडेंशियल का उपयोग करके लॉगिन करें या एक नया खाता पंजीकृत करें।</PleaseLogin>
+    <PleaseLoginBeforeOpening>रिपोर्ट खोलने से पहले अपने Stimulsoft खाते से लॉग इन करें या नया खाता पंजीकृत करें।</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>गुण का मान मान्य नहीं है</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>परीक्षण अवधि के बाद भी Stimulsoft उत्पादों का उपयोग जारी रखने के लिए सदस्यता खरीदें या अपनी लाइसेंस कुंजी एप्लिकेशन में जोड़ें।</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>परीक्षण अवधि के बाद भी Stimulsoft उत्पादों का उपयोग जारी रखने के लिए सदस्यता खरीदें।</PurchaseSubscriptionDesignerTrialEnds>
@@ -4800,6 +4902,8 @@
     <StiStyleConditionTypeComponentType>घटक प्रकार</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>स्थान</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>प्लेसमेंट</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>अंकगणितीय माध्य</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>एक्सप्रेशन</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>सभी मान</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Null छोड़ें</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>शून्य और null छोड़ें</StiSummaryValuesSkipZerosAndNulls>
@@ -5234,6 +5338,7 @@
     <CustomFonts>कस्टम फ़ॉन्ट</CustomFonts>
     <CustomFormat>कस्टम प्रारूप</CustomFormat>
     <CutPieList>कट पाई सूची</CutPieList>
+    <DashboardFunctions>डैशबोर्ड फ़ंक्शन</DashboardFunctions>
     <Data>डेटा</Data>
     <DataAdapter>डेटा एडाप्टर</DataAdapter>
     <DataAdapters>डेटा एडाप्टर</DataAdapters>
@@ -6053,6 +6158,7 @@
     <Summaries>सारांश</Summaries>
     <Summary>सारांश</Summary>
     <SummaryAlignment>सारांश संरेखण</SummaryAlignment>
+    <SummaryCalculationMode>सारांश गणना मोड</SummaryCalculationMode>
     <SummaryExpression>सारांश अभिव्यक्ति</SummaryExpression>
     <SummarySortDirection>सारांश क्रम दिशा</SummarySortDirection>
     <SummaryType>सारांश प्रकार</SummaryType>
@@ -6285,6 +6391,7 @@
     <CriteriaSortOrder>क्रमबद्ध क्रम</CriteriaSortOrder>
     <CriteriaSortType>क्रम प्रकार</CriteriaSortType>
     <Database>डेटाबेस</Database>
+    <DataSourceNotSupported>यह डेटा स्रोत प्रकार क्वेरी बिल्डर का समर्थन नहीं करता।</DataSourceNotSupported>
     <DataSourceProperties>डेटा स्रोत गुण</DataSourceProperties>
     <DialectDontSupportDatabases>सर्वर विभिन्न डेटाबेस के ऑब्जेक्ट वाली क्वेरी का समर्थन नहीं करता है।</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>सर्वर स्कीमा का समर्थन नहीं करता है।</DialectDontSupportSchemas>
@@ -6343,6 +6450,7 @@
     <qnDataWritingResponsibility>जो लिखा जाएगा उसकी जिम्मेदारी आपकी है। क्या लिखने की अनुमति दें?</qnDataWritingResponsibility>
     <qnDeleteAll>क्या आप सभी आइटम हटाना चाहते हैं?</qnDeleteAll>
     <qnDeleteAllSchedulers>क्या आप सभी शेड्यूलर हटाना चाहते हैं?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>क्या आप वाकई चयनित कॉलम '{0}' हटाना चाहते हैं?</qnDeleteColumn>
     <qnDeleteInvitation>क्या आप {0} को भेजा गया निमंत्रण हटाना चाहते हैं?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>निमंत्रण ईमेल का लिंक काम करना बंद कर देगा। आप किसी भी समय नया निमंत्रण भेज सकते हैं।</qnDeleteInvitationDescription>
     <qnDeleteScheduler>क्या आप शेड्यूलर "{0}" को हटाना चाहते हैं?</qnDeleteScheduler>
@@ -6377,6 +6485,7 @@
     <DoYouWantTo>क्या आप चाहते हैं</DoYouWantTo>
     <LastWeek>पिछला सप्ताह</LastWeek>
     <LocalDisk>स्थानीय डिस्क ({0})</LocalDisk>
+    <MessageFolderNotAvailable>अभी इस फ़ोल्डर तक नहीं पहुँचा जा सकता। हो सकता है कि आप इससे कनेक्ट न हों या फ़ोल्डर अब मौजूद न हो।</MessageFolderNotAvailable>
     <MessageInvalidFolderName>अमान्य फ़ोल्डर नाम।</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>वह नाम पहले से मौजूद है। कृपया कोई भिन्न नाम उपयोग करें।</MessageThatNameAlreadyExists>
     <MoreLocations>अधिक स्थान →</MoreLocations>
@@ -6578,7 +6687,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>ब्राउज़ करें</Browse>
+    <DatabasesAndDocuments>डेटाबेस और दस्तावेज़</DatabasesAndDocuments>
     <Import>आयात</Import>
+    <ReportTools>रिपोर्टिंग उपकरण</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>रिपोर्ट चलाएँ</ActionRunReport>
@@ -6907,11 +7018,14 @@
     <CustomCategory>कस्टम श्रेणी</CustomCategory>
     <EditCode>कोड संपादित करें</EditCode>
     <EditWithBlockly>blockly के साथ संपादित करें</EditWithBlockly>
+    <FunctionExecuted>मेथड निष्पादित हुआ</FunctionExecuted>
+    <InterpretationModeInfo>यह रिपोर्ट व्याख्या मोड का उपयोग करती है, जिसमें कोड वाले फ़ंक्शन काम नहीं करते। स्क्रिप्ट मोड को "ब्लॉक" पर बदलें।</InterpretationModeInfo>
     <LanguageBlockly>Blockly: सभी प्लेटफ़ॉर्म के रिपोर्ट जनरेटर।</LanguageBlockly>
     <LanguageCSharp>C#: .NET Framework, .NET और JavaScript के रिपोर्ट जनरेटर।</LanguageCSharp>
     <LanguageJS>JS: JavaScript, PHP और Python के रिपोर्ट जनरेटर।</LanguageJS>
     <LanguagesIntroduction>फ़ंक्शन का मुख्य भाग रिपोर्ट की स्क्रिप्ट भाषा के अनुसार चलता है। यह रिपोर्ट {0} का उपयोग करती है।</LanguagesIntroduction>
     <LanguageVB>VB: केवल .NET Framework का रिपोर्ट जनरेटर, संकलन गणना मोड में।</LanguageVB>
+    <Result>परिणाम: {0}</Result>
     <ReturnType>वापसी प्रकार</ReturnType>
     <Script>स्क्रिप्ट</Script>
     <ScriptMode>स्क्रिप्ट मोड</ScriptMode>
@@ -6935,6 +7049,24 @@
     <AIGeneratedReport>AI द्वारा उत्पन्न रिपोर्ट</AIGeneratedReport>
     <AIWizard>AI विज़ार्ड</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>चुनें कि नया डेटाबेस कैसे बनाना है</AppsChooseOption>
+    <AppsCompleted>डेटाबेस और तालिकाएँ बन गई हैं। कनेक्ट किए गए डेटाबेस के साथ रिपोर्ट बनाने के लिए "समाप्त" पर क्लिक करें।</AppsCompleted>
+    <AppsCompletedWithoutExamples>डेटाबेस और तालिकाएँ बन गई हैं, लेकिन नमूना डेटा आयात नहीं हो सका। कनेक्ट किए गए डेटाबेस के साथ रिपोर्ट बनाने के लिए "समाप्त" पर क्लिक करें।</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>अपनी तालिकाएँ, फ़ील्ड और संरचना स्वयं तय करें</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>डेटाबेस '{0}' बनाया जा रहा है...</AppsCreatingDatabase>
+    <AppsCreatingTable>तालिका '{0}' बनाई जा रही है...</AppsCreatingTable>
+    <AppsDatabase>Apps डेटाबेस</AppsDatabase>
+    <AppsDescribeActivity>अपनी गतिविधि के क्षेत्र का वर्णन करें, और आपके लिए डेटाबेस संरचना चुन ली जाएगी:</AppsDescribeActivity>
+    <AppsExampleDataError>इन तालिकाओं का नमूना डेटा आयात नहीं हुआ: {0}। {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>आपके अनुरोध से तालिकाएँ नहीं बनाई जा सकीं। अपना कार्य दूसरे शब्दों में बताएँ।</AppsGenerateTablesError>
+    <AppsGeneratingStructure>डेटाबेस संरचना बनाई जा रही है...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>डेटा अपलोड करें, तालिकाएँ हम बना देंगे</AppsImportFilesDescription>
+    <AppsImportingExampleData>तालिका '{0}' में नमूना डेटा आयात किया जा रहा है...</AppsImportingExampleData>
+    <AppsImportingTable>तालिका '{0}' आयात की जा रही है: {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>तालिका '{0}' आयात की गई।</AppsImportTableCompleted>
+    <AppsImportTableError>तालिका '{0}' आयात नहीं की जा सकी।</AppsImportTableError>
+    <AppsTablesAlreadyExist>ये तालिकाएँ डेटाबेस में पहले से मौजूद हैं: {0}। जारी रखने के लिए इनका नाम बदलें।</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>अपने डेटाबेस का वर्णन सामान्य भाषा में करें</AppsUseAIDescription>
     <BlankDashboard>रिक्त डैशबोर्ड</BlankDashboard>
     <BlankForm>रिक्त फ़ॉर्म</BlankForm>
     <BlankReport>रिक्त रिपोर्ट</BlankReport>
@@ -6946,6 +7078,7 @@
     <ButtonNext>&amp;अगला &gt;</ButtonNext>
     <ColumnsOrder>कॉलम क्रम</ColumnsOrder>
     <Company>कंपनी</Company>
+    <ContactName>संपर्क व्यक्ति</ContactName>
     <CountOf>{1} में से {0}</CountOf>
     <CreateDataManually>डेटा मैन्युअल रूप से बनाएँ</CreateDataManually>
     <Custom>कस्टम</Custom>
@@ -7064,7 +7197,7 @@
     <Reset>&amp;रीसेट करें</Reset>
     <Results>परिणाम</Results>
     <RunWizard>विज़ार्ड चलाएँ</RunWizard>
-    <SampleData>नमूना डेटा।</SampleData>
+    <SampleData>नमूना डेटा</SampleData>
     <SearchAllTypes>सभी प्रकारों में खोजें</SearchAllTypes>
     <SearchTryOtherWords>अन्य शब्द आज़माएँ या वर्तनी जाँचें।</SearchTryOtherWords>
     <SelectColumns>कॉलम चुनें</SelectColumns>
@@ -7085,11 +7218,13 @@
     <SuggestionFailed>AI कॉलम नहीं सुझा सका।</SuggestionFailed>
     <SuggestWithAI>AI के साथ सुझाव दें</SuggestWithAI>
     <TablesLinked>तालिकाएँ कैसे जुड़ी हैं</TablesLinked>
+    <ThankYouNote>धन्यवाद संदेश</ThankYouNote>
     <Themes>थीम</Themes>
     <title>नई रिपोर्ट</title>
     <Totals>कुल योग</Totals>
     <UseDemoData>डेमो डेटा का उपयोग करें</UseDemoData>
     <UsingReportWizard>रिपोर्ट विज़ार्ड का उपयोग करते हुए</UsingReportWizard>
+    <Website>वेबसाइट</Website>
     <Where>जहाँ</Where>
     <Wizard>विज़ार्ड</Wizard>
     <YouHaveNotOpenedAnyReportRecently>आपने हाल ही में कोई रिपोर्ट नहीं खोली है। किसी रिपोर्ट को ब्राउज़ करने के लिए, मौजूदा फ़ाइल खोलें पर क्लिक करके शुरू करें।</YouHaveNotOpenedAnyReportRecently>

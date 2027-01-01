@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>모든 구성 요소</AllComponents>
     <AllComponentsFrom>다음에서 모든 구성 요소</AllComponentsFrom>
+    <ChangeBrush>브러쉬 변경</ChangeBrush>
     <ColorHex>색상 헥스 코드</ColorHex>
     <ColumnName>열 이름</ColumnName>
     <DateTime>날짜 및 시간</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>속성 설정</SetProperty>
     <SetSqlCommand>SQL 명령 설정</SetSqlCommand>
     <SetVariable>변수 설정</SetVariable>
+    <ShowMessage>메시지 표시</ShowMessage>
     <Strings>문자열</Strings>
     <ThisComponent>이 구성 요소</ThisComponent>
     <ThisReport>이 보고서</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>디스크에서 "{0}" 보고서를 삭제하시겠습니까?</AreYouSureYouWantDeleteReport>
     <Authorize>인증</Authorize>
     <AuthorizeWithLicenseKey>라이센스키로 인증</AuthorizeWithLicenseKey>
+    <BasicLicense>기본 라이센스</BasicLicense>
     <ButtonChangePassword>비밀번호 변경</ButtonChangePassword>
     <ButtonDeleteAll>삭제</ButtonDeleteAll>
     <ButtonDesign>디자인 보고서</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>보기</ButtonView>
     <ButtonWhereUsed>그것은 어디에 사용됩니까?</ButtonWhereUsed>
     <Cancel>취소</Cancel>
+    <Chat>채팅</Chat>
+    <ChatMessage>메시지를 입력하세요...</ChatMessage>
+    <ChatYou>나</ChatYou>
     <CheckBoxMoveToRecycleBin>휴지통으로 이동</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>로그인정보 저장</CheckBoxRememberMe>
     <CheckForUpdate>업데이트 확인</CheckForUpdate>
     <Cloud>클라우드</Cloud>
     <Collection>컬렉션</Collection>
     <ConfirmEmailAddress>이메일 주소를 확인하세요</ConfirmEmailAddress>
+    <ContactUs>문의하기</ContactUs>
     <ContinueAcceptTerms>계속하면 {0} 및 {1}에 동의하는 것으로 간주됩니다.</ContinueAcceptTerms>
     <Create>만들기</Create>
     <CreateError>보고서 작성 중 오류가 발생했습니다.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>암호를 잊으셨습니까</HyperlinkForgotPassword>
     <HyperlinkHavePassword>비밀번호를 잊어</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>무료 계정을 등록</HyperlinkRegisterAccount>
+    <InstallDesigner>디자이너 앱 설치</InstallDesigner>
     <InstallSamples>샘플 설치</InstallSamples>
     <Invitations>초대</Invitations>
     <Invite>초대하기</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>'{0}'에서 '{1}'로 이름을 변경합니다</OperationRename>
     <OperationUpload>서버에 "{0}"을 업로드</OperationUpload>
     <page>페이지</page>
+    <PlanCreators>생성자</PlanCreators>
+    <PlanCreatorsInfo>생성자는 서버에 계정이 있으며 제품을 사용하여 보고서 템플릿과 대시보드를 만들고, 편집하고, 보고, 삭제하는 사용자입니다.</PlanCreatorsInfo>
+    <PlanItemsInfo>항목은 계정의 작업 공간에 업로드하거나 만든 모든 파일입니다. 보고서 또는 대시보드 템플릿, 렌더링된 문서, 데이터 파일, 내보낸 문서, 이미지 등이 여기에 해당합니다.</PlanItemsInfo>
+    <PlanMaxDataRows>최대 데이터 행 수</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>하나의 테이블, 하나의 데이터 캐시 또는 하나의 보고서나 대시보드의 전체 데이터에 포함되는 최대 데이터 행 수입니다. 열 수에는 제한이 없습니다.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>최대 파일 크기</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>클라우드 스토리지에 있는 파일 하나의 최대 크기입니다. 템플릿, 데이터 파일, 렌더링된 문서와 내보낸 문서 등 모든 파일에 적용됩니다.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>최대 보고서 페이지 수</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>렌더링된 보고서 하나의 최대 페이지 수입니다. 한도에 도달하면 사용 가능한 마지막 페이지에서 렌더링이 중지됩니다.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>최대 리소스 수</PlanMaxResources>
+    <PlanMaxResourcesInfo>템플릿 하나에 포함된 리소스의 최대 개수입니다. 리소스는 데이터 파일, 이미지 및 기타 사용 가능한 형식의 파일일 수 있습니다.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>최대 리소스 크기</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>템플릿 하나에 포함된 리소스의 최대 총 크기입니다. 리소스는 데이터 파일, 이미지 및 기타 사용 가능한 형식의 파일일 수 있습니다.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>새로 고침</PlanRefreshes>
+    <PlanRefreshesInfo>모든 대시보드, 보고서, 데이터의 새로 고침 횟수입니다. 대시보드 보기, 보고서 렌더링, 데이터 업데이트가 각각 한 번의 새로 고침으로 계산됩니다.</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloud 리소스</PlanResources>
+    <PlanUnlimited>무제한</PlanUnlimited>
+    <PlanUpgradeInfo>{0}가 더 필요하면 구독 플랜을 업그레이드하세요. 한도가 늘어나고 더 많은 기능을 사용할 수 있습니다.</PlanUpgradeInfo>
     <Platforms>플랫폼</Platforms>
     <Port>포트</Port>
     <PrivacyPolicy>개인 정보 보호</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>미리보기</ToolTipThumbnailMode>
     <ToolTipViewFile>선택한 파일을 표시합니다.</ToolTipViewFile>
     <ToolTipViewReport>선택한 보고서 뷰어에 표시합니다.</ToolTipViewReport>
+    <TrialLicense>평가판 라이센스</TrialLicense>
     <TwoFactorAttemptsExceeded>잘못된 코드를 너무 많이 입력했습니다. 다시 로그인하세요.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>확인 코드</TwoFactorCode>
     <TwoFactorEnterTheCode>인증 앱의 6자리 코드를 입력하세요.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>셀의 텍스트</StiTextInCells>
     <StiTreeView>트리보기</StiTreeView>
     <StiTreeViewBox>트리 뷰 상자</StiTreeViewBox>
+    <StiUndefinedComponent>정의되지 않은 구성 요소</StiUndefinedComponent>
     <StiVerticalLinePrimitive>수직선</StiVerticalLinePrimitive>
     <StiWebContent>웹 콘텐츠</StiWebContent>
     <StiWinControl>윈도우컨트롤</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>모두 선택</CheckedAll>
+    <EnglishName>영문 이름</EnglishName>
     <HideText>문자 숨기기</HideText>
+    <IsoCode>ISO 코드</IsoCode>
     <KeysChangePosition>방향키 (←,↑,→,↓)는 텍스트의 위치를 변경</KeysChangePosition>
     <KeysChangeSize>Shift + 방향키 (←,↑,→,↓)는 텍스트 영역의 크기를 변경</KeysChangeSize>
     <UncheckedAll>선택 취소</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>'{0}'의 필터를 지우려면</ClearFilterFrom>
     <ColorScale>컬러 스케일</ColorScale>
     <ColumnInteractions>컬럼 상호작용</ColumnInteractions>
+    <CountDistinct>개수(고유)</CountDistinct>
     <CreateDataBinding>데이터 바인딩 생성</CreateDataBinding>
     <CustomFilter>사용자 &amp; 필터...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>WPF designer에서는 대시 보드가 지원되지 않습니다.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>줄을 건너 뛰고 제한</LimitRows>
     <Measure>측정</Measure>
     <Measures>조치</Measures>
+    <Median>중앙값</Median>
     <Metrics>메트릭스</Metrics>
     <NewDimension>새로운 차원</NewDimension>
     <NewField>새로운 필드</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0}이 선택되었습니다</NSelected>
     <Nulls>(Null 값)</Nulls>
     <NumberFilters>수치 필터</NumberFilters>
+    <OnlineMapAdminDivision1Hint>국가/지역 내의 첫 번째 행정 단위입니다(예: 주 또는 도).</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>국가/지역 내의 두 번째 행정 단위입니다(예: 군).</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>국가의 행정 체계에서 해당 지역이 속한 수준입니다(예: 주 또는 시). 국가별 수준은 대략적으로만 일치합니다.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>인구가 많은 장소의 일부로, 잘 알려져 있지만 경계가 명확하지 않은 경우가 많은 구역입니다.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>'{0}' 구역을 합쳐 만든, 다음으로 큰 우편번호 범주입니다.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>도시, 읍, 마을과 같이 사람들이 모여 사는 지역입니다.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>가장 작은 우편번호 범주입니다(예: 개별 우편번호).</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>대시보드를 보려면 디자이너에서 보고서를 여십시오.</OpenInDesignerToViewDashboards>
     <ParentElement>부모 요소</ParentElement>
     <Priority>우선 순위</Priority>
     <RangeMode>범위 모드</RangeMode>
     <RangeType>범위 타입</RangeType>
+    <Rank>순위</Rank>
     <RemoveActions>액션의 삭제</RemoveActions>
     <RemoveAllFields>모든 필드를 삭제</RemoveAllFields>
     <RemoveExpression>표현 삭제</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>값을 대체</ReplaceValues>
     <ReportContainsDashboards>이 보고서에는 대시보드가 포함되어 있습니다</ReportContainsDashboards>
     <ReportSnapshot>리포트 스냅샷</ReportSnapshot>
+    <RowNumber>행 번호</RowNumber>
     <RowsCount>행수</RowsCount>
     <RunFieldsEditor>필드 에디터 실행</RunFieldsEditor>
     <RunFieldsEditorInfo>필드 에디터를 실행하여 각 테이블 컬럼의 상호 작용을 변경하십시오.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Z를 A로 정렬</SortZA>
     <Sparklines>스파크 라인</Sparklines>
     <StringFilters>문자열 필터</StringFilters>
+    <Subtotal>소계</Subtotal>
     <TransformationHint>테이블 헤더를 클릭하면 정렬, 필터링, 또는 데이터의 변경 내용이 적용됩니다. 이 변환은이 항목의 데이터에만 적용됩니다.</TransformationHint>
     <Trend>경향</Trend>
     <ViewEditCompilationNotice>'Report.CalculationMode'속성이 '편집'값과 동일한 보고서는 편집 할 수 없습니다. 해당 속성을 '편집'값으로 설정하십시오.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>편집할 수 없습니다</ViewEditCompilationTitle>
     <ViewModeDesktop>데스크탑</ViewModeDesktop>
     <ViewModeMobile>모바일</ViewModeMobile>
+    <WeightedAverage>가중 평균</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>연결</Connection>
@@ -1157,8 +1200,10 @@
     <ErrorsList>오류 목록</ErrorsList>
     <FieldRequire>필드 "{0}"은 기입이 필요합니다.</FieldRequire>
     <FileNotFound>파일 "{0}"이 없습니다.</FileNotFound>
+    <FormsNotSupported>폼이 포함된 보고서는 지원되지 않습니다.</FormsNotSupported>
     <IdentifierIsNotValid>식별자 '{0}'은 무효입니다.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>데이터 소스를 찾을 수 없습니다.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>경로가 잘못되었습니다. 로컬 리소스 경로는 허용되지 않습니다.</LocalPathNotAllowed>
     <NameExists>'{0}'라는 개체가 이미 존재합니다. 개체는 고유 한 이름이 필요합니다.</NameExists>
     <NoServices>서비스는 '{0}'에서 찾을 수 없습니다</NoServices>
     <NotAssign>데이터 소스가 지정되어 있지 않습니다.</NotAssign>
@@ -1166,11 +1211,18 @@
     <OneTableOfContentsAllowed>보고서에서 '목차' 구성요소는 동시에 한 개만 사용할 수 있습니다.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>이 작업을 '{0}'의 기본 라인에 적용 할 수 없습니다.</PrimaryColumnAction>
     <RelationsNotFound>관계가 없습니다.</RelationsNotFound>
+    <ReportCannotBeRendered>보고서를 렌더링할 수 없습니다.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>오류에 대한 보고서를 저장할 수 없습니다.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>서버에서 빈 응답을 반환했습니다.</ServerResponseEmpty>
+    <ServerResponseNotRead>서버의 응답을 읽을 수 없습니다.</ServerResponseNotRead>
     <ServiceNotFound>'{0}'서비스를 찾을 수 없습니다.</ServiceNotFound>
     <SpreadsheetsNotSupported>스프레드시트를 사용할 수 없습니다: "Stimulsoft.Spreadsheet" 어셈블리가 로드되지 않았습니다.</SpreadsheetsNotSupported>
+    <UnexpectedError>예기치 않은 오류가 발생했습니다. 다시 시도하세요.</UnexpectedError>
+    <WebsiteUnavailable>웹사이트를 일시적으로 사용할 수 없습니다.</WebsiteUnavailable>
+    <WebsiteUpdating>업데이트 진행 중...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0} 분석</Analysis>
     <Assemblies>어셈블리</Assemblies>
     <BackupsKeptFor30Days>지금 복구하지 않은 백업은 30일 동안 보관됩니다.</BackupsKeptFor30Days>
     <ClickIgnore>자동 저장된 모든 파일을 삭제하려면 '무시'를 클릭하십시오.</ClickIgnore>
@@ -1806,10 +1858,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>액세스 토큰</AccessToken>
+    <AccessTokenError>액세스 토큰을 가져올 수 없습니다.</AccessTokenError>
     <AccountKey>계정 키</AccountKey>
     <AccountName>계정 이름</AccountName>
     <AnyoneWithTheLink>링크가 있는 모든 사용자</AnyoneWithTheLink>
+    <AttachDatabaseFile>데이터베이스 파일 연결</AttachDatabaseFile>
     <AuthorizationCode>인증 코드</AuthorizationCode>
+    <AuthorizationCodeError>인증 코드를 가져올 수 없습니다.</AuthorizationCodeError>
     <BlankAppsDatabase>빈 Apps 데이터베이스</BlankAppsDatabase>
     <BlobContentType>Blob 콘텐츠 유형</BlobContentType>
     <BlobName>Blob 이름</BlobName>
@@ -1824,10 +1879,12 @@
     <DB2Edit>IBM DB2 연결 편집</DB2Edit>
     <DB2New>새로운 IBM DB2 연결</DB2New>
     <EditConnection>{0} 연결 편집</EditConnection>
+    <ExpiresInMinutes>{0}분 후 만료</ExpiresInMinutes>
     <Favorites>즐겨 찾기</Favorites>
     <FirebirdEdit>Firebird 연결 편집</FirebirdEdit>
     <FirebirdNew>새로운 Firebird 연결</FirebirdNew>
     <FirstRowIsHeader>첫 줄은 헤더입니다</FirstRowIsHeader>
+    <FreeTables>자유 테이블</FreeTables>
     <GeneralAccess>일반 액세스</GeneralAccess>
     <GetAuthorizationCode>인증코드 받기</GetAuthorizationCode>
     <GetTokens>토큰 받기</GetTokens>
@@ -1840,6 +1897,7 @@
     <InsertSampleConnectionString>샘플 연결 문자열 삽입</InsertSampleConnectionString>
     <JsonEdit>JSON 데이터 편집</JsonEdit>
     <JsonNew>새로운 JSON 데이터</JsonNew>
+    <LogicalName>논리적 이름</LogicalName>
     <MySQLEdit>MySQL 연결 편집</MySQLEdit>
     <MySQLNew>새로운 MySQL 연결</MySQLNew>
     <NewConnection>새로운 {0} 연결</NewConnection>
@@ -1865,12 +1923,16 @@
     <RecentConnections>최근</RecentConnections>
     <RedirectUrl>리다이렉트 URL</RedirectUrl>
     <RefreshAccessToken>액세스 토큰 새로고침</RefreshAccessToken>
+    <RefreshAccessTokenError>액세스 토큰을 새로 고칠 수 없습니다.</RefreshAccessTokenError>
     <RefreshToken>토큰 새로고침</RefreshToken>
     <RelationDirection>관계의 방향</RelationDirection>
     <ReportConnections>보고서 연결</ReportConnections>
     <Restricted>제한됨</Restricted>
     <RetrievingListOfDatabases>데이터베이스 목록 가져오는 중...</RetrievingListOfDatabases>
+    <SaveMyPassword>암호 저장</SaveMyPassword>
     <SelectData>데이터 선택</SelectData>
+    <SelectOrEnterDatabaseName>데이터베이스 이름 선택 또는 입력</SelectOrEnterDatabaseName>
+    <Server>서버</Server>
     <ServiceAccountKeyFile>서비스 계정 키 파일</ServiceAccountKeyFile>
     <SpreadsheetId>스프레드쉬트 아이디</SpreadsheetId>
     <SqlCeEdit>SQLServerCE 연결 편집</SqlCeEdit>
@@ -1887,7 +1949,9 @@
     <Unpin>고정 해제</Unpin>
     <UseBearerAuthentication>무기명 인증을 사용</UseBearerAuthentication>
     <UseOwnClientID>"클라이언트ID" 와 "클라이언트비번" 사용</UseOwnClientID>
+    <UseSqlAuthentication>SQL 인증 사용</UseSqlAuthentication>
     <UseToken>토큰 사용</UseToken>
+    <UseWindowsAuthentication>Windows 인증 사용</UseWindowsAuthentication>
     <VistaDBEdit>VistaDB 연결 편집</VistaDBEdit>
     <VistaDBNew>새로운 VistaDB 연결</VistaDBNew>
     <XmlEdit>XML 데이터의 편집</XmlEdit>
@@ -1989,10 +2053,32 @@
     <QueryNew>새 쿼리</QueryNew>
     <QueryText>텍스트 조회</QueryText>
     <QueryTimeout>쿼리 제한 시간</QueryTimeout>
+    <RelationDifferentCounts>부모 열 수가 자식 열 수와 일치하지 않습니다.</RelationDifferentCounts>
+    <RelationDifferentDataSets>부모 데이터 소스 '{0}'와(과) 자식 데이터 소스 '{1}'이(가) 같은 DataSet에 없으므로 이 관계에서 사용할 수 없습니다. 하나의 DataSet에 넣으려면 보고서의 "모든 데이터를 캐시" 속성을 켜세요.</RelationDifferentDataSets>
+    <RelationDifferentTypes>'{1}' 열의 '{0}' 형식이 '{3}' 열의 '{2}' 형식과 일치하지 않습니다.</RelationDifferentTypes>
     <RelationEdit>관계 편집</RelationEdit>
     <RelationNew>새로운 관계</RelationNew>
+    <ResourceAddAlias>별칭 추가: 데이터 사전에 표시되는 이름</ResourceAddAlias>
+    <ResourceAliasHint>데이터 사전에 표시됩니다</ResourceAliasHint>
+    <ResourceChooseSource>또는 파일을 가져올 위치를 선택하세요</ResourceChooseSource>
+    <ResourceCreateDataSource>이 파일로 데이터 소스 만들기</ResourceCreateDataSource>
     <ResourceEdit>리소스 편집</ResourceEdit>
+    <ResourceFontError>잘못된 글꼴 파일</ResourceFontError>
+    <ResourceFormats>데이터 파일, 이미지, 글꼴, 보고서, PDF 및 Word 문서, 서식있는 텍스트</ResourceFormats>
+    <ResourceImageError>이미지를 표시할 수 없습니다</ResourceImageError>
+    <ResourceLargeFile>큰 파일: 보고서 템플릿의 크기가 {0} 늘어납니다.</ResourceLargeFile>
+    <ResourceNameFromFile>이름은 파일 이름에서 자동으로 입력됩니다</ResourceNameFromFile>
+    <ResourceNameInUse>해당 이름이 이미 있습니다.</ResourceNameInUse>
     <ResourceNew>새로운 리소스</ResourceNew>
+    <ResourceUseData>미리보기입니다. 데이터를 변경하려면 파일을 교체하세요.</ResourceUseData>
+    <ResourceUseDocument>"뷰어에서 이용 가능"을 켜면 보고서를 보는 사람이 문서를 열고 저장할 수 있습니다.</ResourceUseDocument>
+    <ResourceUseEditableData>미리보기입니다. 데이터를 변경하려면 "편집"을 클릭하세요.</ResourceUseEditableData>
+    <ResourceUseFont>텍스트 구성 요소의 글꼴 목록에 {0}을(를) 추가합니다.</ResourceUseFont>
+    <ResourceUseGis>데이터는 보고서에 저장되며 보고서를 렌더링할 때 읽습니다.</ResourceUseGis>
+    <ResourceUseImage>"사진" 구성 요소에서 사용하거나 페이지 워터 마크로 사용하세요.</ResourceUseImage>
+    <ResourceUseMap>"지도" 구성 요소에서 사용하세요.</ResourceUseMap>
+    <ResourceUseReport>"하위 보고서" 구성 요소에서 사용하세요. 매개 변수는 .mrt 및 .mrz에서만 작동합니다.</ResourceUseReport>
+    <ResourceUseRichText>"서식있는 텍스트" 구성 요소에서 사용하세요. 텍스트는 그곳에서 계속 편집할 수 있습니다.</ResourceUseRichText>
     <RetrieveColumns>열 취득</RetrieveColumns>
     <RetrieveColumnsAllowRun>Run StoredProc 허용</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>열 및 매개 변수의 취득</RetrieveColumnsAndParameters>
@@ -2145,6 +2231,7 @@
     <ZToA>Z에서 A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>큰 숫자를 줄여서 표시: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>회계</Accounting>
     <AccountingDescription>회계 형식은 열에 있는 통화 기호와 소수점을 맞춥니다.</AccountingDescription>
     <AlignCenterAcrossSelection>선택 영역의 가운데로</AlignCenterAcrossSelection>
@@ -2162,6 +2249,7 @@
     <CurrencySymbol>통화 기호</CurrencySymbol>
     <Custom>사용자</Custom>
     <CustomDescription>기존 형식 중 하나를 시작점으로 사용하여 숫자 서식 코드를 입력하십시오.</CustomDescription>
+    <CustomMaskHint>마스크를 입력하거나 목록에서 선택하세요.</CustomMaskHint>
     <Date>날짜</Date>
     <DateDescription>날짜 형식은 날짜 및 시간 일련 번호를 날짜 값으로 표시합니다. 별표(*)로 시작하는 날짜 형식은 운영 체제에 지정된 국가별 날짜 및 시간 설정의 변경 내용을 따릅니다.</DateDescription>
     <DateTimeFormat>날짜 시간 형식</DateTimeFormat>
@@ -2191,6 +2279,8 @@
     <JapaneseNumerals>일본어 숫자</JapaneseNumerals>
     <JustifyDistributed>양쪽 맞춤 균등 분할</JustifyDistributed>
     <Locale>로캘(위치)</Locale>
+    <LocalFormatsDescription>"로컬"로 표시된 형식은 보고서를 표시하는 컴퓨터의 로컬 설정을 따릅니다.</LocalFormatsDescription>
+    <LocalMark>로컬</LocalMark>
     <MobilePhoneNumber>휴대폰 번호</MobilePhoneNumber>
     <nameFalse>거짓</nameFalse>
     <nameNo>아니오</nameNo>
@@ -2201,6 +2291,7 @@
     <NegativeInRed>음수 빨간색</NegativeInRed>
     <NegativeNumbers>음수</NegativeNumbers>
     <NegativePattern>음수 패턴</NegativePattern>
+    <NoFormatDescription>값이 서식 없이 그대로 표시됩니다. 설정할 항목이 없습니다.</NoFormatDescription>
     <Number>숫자</Number>
     <NumberDescription>숫자 형식은 일반적인 숫자를 나타내는 데 사용됩니다. 통화 및 회계 형식은 금액 값에 대한 특수 서식을 제공합니다.</NumberDescription>
     <Percentage>백분율</Percentage>
@@ -2217,6 +2308,9 @@
     <Properties>속성</Properties>
     <ResidentRegistrationNumber>주민 등록 번호</ResidentRegistrationNumber>
     <Sample>샘플</Sample>
+    <SampleLarge>큰 수</SampleLarge>
+    <SampleNegative>음수</SampleNegative>
+    <SamplePositive>양수</SamplePositive>
     <SampleText>샘플 텍스트</SampleText>
     <Scientific>지수</Scientific>
     <SocialSecurityNumber>사회 보장 번호</SocialSecurityNumber>
@@ -2684,6 +2778,7 @@
     <Save>스타일을 저장</Save>
     <Style>스타일</Style>
     <StyleCollectionsNotFound>스타일 컬렉션을 찾을 수 없습니다.</StyleCollectionsNotFound>
+    <StyleFromComponent>'{0}' 구성 요소의 서식을 기반으로 한 스타일</StyleFromComponent>
     <title>스타일 디자이너</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2795,6 +2890,8 @@
     <ReportWizard>보고서 마법사</ReportWizard>
     <ServiceSelectForm>서비스를 선택</ServiceSelectForm>
     <SqlExpressionsForm>SQL 표현식</SqlExpressionsForm>
+    <StringCollectionEditor>문자열 컬렉션 편집기</StringCollectionEditor>
+    <StringCollectionInfo>컬렉션의 문자열을 입력하세요(한 줄에 하나씩)</StringCollectionInfo>
     <SubReportPageSelectForm>하위 보고서 페이지를 선택</SubReportPageSelectForm>
     <TextEditorForm>텍스트 편집기</TextEditorForm>
     <ViewDataForm>데이터를 표시</ViewDataForm>
@@ -3372,6 +3469,7 @@
     <PdfACompliance>문서의 장기 보관을 위한 PDF/A 표준을 따릅니다.</PdfACompliance>
     <PdfUniversalAccessibility>누구나 접근할 수 있는 문서를 위한 PDF/UA 표준을 따릅니다.</PdfUniversalAccessibility>
     <Print>보고서를 인쇄합니다.</Print>
+    <ProtectionPassword>문서 페이지를 편집하는 데 필요한 암호입니다.</ProtectionPassword>
     <PutFeedPageCode>폼 피드 문자로 각 페이지를 새 용지에서 시작합니다.</PutFeedPageCode>
     <RangePages>페이지 범위: 한 페이지, 쉼표로 구분한 목록 또는 하이픈으로 지정한 범위(예: 1,3,5-12).</RangePages>
     <RangePagesField>내보낼 페이지: 모든 페이지를 내보내려면 필드를 비워 두고, 아니면 페이지와 범위를 쉼표로 구분해 입력합니다(예: 1, 3, 5-12). [현재] 단추는 현재 페이지를 넣습니다.</RangePagesField>
@@ -3577,6 +3675,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL 쿼리 요청 제한 시간이 보고서 디자이너의 요구 타임 아웃을 초과합니다. 디자이너 구성 요소의 요구 타임 아웃을 {0} 초 이상으로 설정합니다.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>'{0}' 열에 입력한 값의 형식이 잘못되었습니다.</ColumnValueInvalidFormat>
     <Copied>복사됨</Copied>
     <DatabaseAlreadyExists>데이터베이스가 이미 있습니다</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>이 이름의 데이터베이스가 이미 있습니다. 테이블을 추가하시겠습니까?</DatabaseAlreadyExistsAddTables>
@@ -3593,6 +3692,7 @@
     <RenderingWillOccurInTheInterpretationMode>공유 보고서를 보면 해석 모드에서 렌더링이 이루어집니다.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>리소스 "{0}"은 보고서에서 사용되고 있기 때문에 삭제할 수 없습니다.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>링크를 열기 전에 보고서 액세스를 저장하십시오.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>보고서의 서버 연결이 더 이상 활성 상태가 아닙니다. 보고서를 다시 열거나 "다른 이름으로 저장"을 사용하세요.</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>아이템 공유 URL이 업데이트되었습니다.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>보고서를 공유하려면 보고서를 Stimulsoft Cloud에 저장해야합니다.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>모드를 전환하면 변경 사항이 손실됩니다. 진행 하시겠습니까?</SwitchingBetweenModes>
@@ -3631,6 +3731,7 @@
     <ActivationWrongAccountType>당신의 계정 유형은 Stimulsoft Server을 활성화 할 수 없습니다.</ActivationWrongAccountType>
     <AITokensExhausted>토큰이 모두 소진되었습니다. 판매 부서에 연락하십시오: sales@stimulsoft.com.</AITokensExhausted>
     <Alert>알림</Alert>
+    <AllRightsReserved>모든 권리 보유</AllRightsReserved>
     <AuthAccountAlreadyExists>이 사용자 이름(전자 메일)을 가진 계정이 이미 있습니다. 계정을 {0} 계정과 연결하려면 Stimulsoft 계정 암호를 사용하십시오.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>계정은 지금 사용할 수 없습니다.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>계정은 아직 활성화되어 있지 않습니다. 등록시 E 메일에 보낸 지침을 따르십시오.</AuthAccountIsNotActivated>
@@ -3756,6 +3857,7 @@
     <OutOfRange>범위를 벗어났습니다 ("{0}")</OutOfRange>
     <ParsingCommandException>지정된 XML : {0} 명령을 처리하는 예외는</ParsingCommandException>
     <PleaseLogin>보고서를 게시하기 전에 Stimulsoft 계정을 사용하여 로그인하거나 새 계정을 등록하십시오.</PleaseLogin>
+    <PleaseLoginBeforeOpening>보고서를 열기 전에 Stimulsoft 계정을 사용하여 로그인하거나 새 계정을 등록하세요.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>속성 값이 잘못되었습니다</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>평가판 기간이 끝난 후에도 Stimulsoft 제품을 계속 사용하려면 구독을 구매하거나 라이센스 키를 애플리케이션에 추가하세요.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>평가판 기간이 끝난 후에도 Stimulsoft 제품을 계속 사용하려면 구독을 구매하세요.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4802,6 +4904,8 @@
     <StiStyleConditionTypeComponentType>구성 요소 유형</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>위치</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>위치</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>산술 평균</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>식</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>모든 값</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>빈값 건너 뛰기</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>0과 빈값 건너 뛰기</StiSummaryValuesSkipZerosAndNulls>
@@ -5236,6 +5340,7 @@
     <CustomFonts>사용자 정의 글꼴</CustomFonts>
     <CustomFormat>사용자 정의 형식</CustomFormat>
     <CutPieList>컷 파이 목록</CutPieList>
+    <DashboardFunctions>대시보드 함수</DashboardFunctions>
     <Data>데이터</Data>
     <DataAdapter>데이터 어댑터</DataAdapter>
     <DataAdapters>데이터 어댑터</DataAdapters>
@@ -6055,6 +6160,7 @@
     <Summaries>요약</Summaries>
     <Summary>요약</Summary>
     <SummaryAlignment>요약 정렬</SummaryAlignment>
+    <SummaryCalculationMode>요약 계산 모드</SummaryCalculationMode>
     <SummaryExpression>요약 식</SummaryExpression>
     <SummarySortDirection>요약 정렬 방향</SummarySortDirection>
     <SummaryType>요약 유형</SummaryType>
@@ -6287,6 +6393,7 @@
     <CriteriaSortOrder>정렬 순서</CriteriaSortOrder>
     <CriteriaSortType>정렬 유형</CriteriaSortType>
     <Database>데이터베이스</Database>
+    <DataSourceNotSupported>이 데이터 소스 유형은 쿼리 빌더를 지원하지 않습니다.</DataSourceNotSupported>
     <DataSourceProperties>데이터 소스의 속성</DataSourceProperties>
     <DialectDontSupportDatabases>서버는 다른 데이터베이스 오브젝트를 사용하여 조회를 지원하지 않습니다.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>서버는 스키마를 지원하지 않습니다.</DialectDontSupportSchemas>
@@ -6345,6 +6452,7 @@
     <qnDataWritingResponsibility>기록되는 내용에 대한 책임은 사용자에게 있습니다. 쓰기를 허용하시겠습니까?</qnDataWritingResponsibility>
     <qnDeleteAll>모든 항목을 삭제하시겠습니까?</qnDeleteAll>
     <qnDeleteAllSchedulers>모든 스케줄러를 삭제하시겠습니까?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>선택한 열 '{0}'을(를) 삭제하시겠습니까?</qnDeleteColumn>
     <qnDeleteInvitation>{0}(으)로 보낸 초대를 삭제하시겠습니까?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>초대 이메일의 링크가 더 이상 작동하지 않습니다. 언제든지 새 초대를 보낼 수 있습니다.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>스케줄러 "{0}"을(를) 삭제하시겠습니까?</qnDeleteScheduler>
@@ -6379,6 +6487,7 @@
     <DoYouWantTo>하고 싶습니까</DoYouWantTo>
     <LastWeek>지난 주</LastWeek>
     <LocalDisk>로칼 디스크 ({0})</LocalDisk>
+    <MessageFolderNotAvailable>지금은 이 폴더에 접근할 수 없습니다. 폴더에 연결되어 있지 않거나 폴더가 더 이상 존재하지 않을 수 있습니다.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>잘못된 폴더 이름.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>해당 이름이 이미 있습니다. 다른 이름을 사용하십시오.</MessageThatNameAlreadyExists>
     <MoreLocations>기타 위치 →</MoreLocations>
@@ -6580,7 +6689,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>찾아보기</Browse>
+    <DatabasesAndDocuments>데이터베이스 및 문서</DatabasesAndDocuments>
     <Import>가져 오기</Import>
+    <ReportTools>보고서 도구</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>리포트 실행</ActionRunReport>
@@ -6911,11 +7022,14 @@
     <CustomCategory>사용자 카테고리</CustomCategory>
     <EditCode>코드 편집</EditCode>
     <EditWithBlockly>Blockly로 편집</EditWithBlockly>
+    <FunctionExecuted>메서드 실행됨</FunctionExecuted>
+    <InterpretationModeInfo>이 보고서는 해석 모드를 사용하며, 이 모드에서는 코드가 포함된 함수가 작동하지 않습니다. 스크립트 모드를 "블록"으로 전환하세요.</InterpretationModeInfo>
     <LanguageBlockly>Blockly: 모든 플랫폼의 보고서 생성기.</LanguageBlockly>
     <LanguageCSharp>C#: .NET Framework, .NET 및 JavaScript 보고서 생성기.</LanguageCSharp>
     <LanguageJS>JS: JavaScript, PHP 및 Python 보고서 생성기.</LanguageJS>
     <LanguagesIntroduction>함수 본문은 보고서의 스크립트 언어에 따라 실행됩니다. 이 보고서는 {0}을(를) 사용합니다.</LanguagesIntroduction>
     <LanguageVB>VB: .NET Framework 보고서 생성기만, 컴파일 계산 모드에서.</LanguageVB>
+    <Result>결과: {0}</Result>
     <ReturnType>리턴 타입</ReturnType>
     <Script>스크립트</Script>
     <ScriptMode>스크립트 노드</ScriptMode>
@@ -6939,6 +7053,24 @@
     <AIGeneratedReport>AI 생성 보고서</AIGeneratedReport>
     <AIWizard>AI 마법사</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>새 데이터베이스를 만드는 방법을 선택하세요</AppsChooseOption>
+    <AppsCompleted>데이터베이스와 테이블이 생성되었습니다. 연결된 데이터베이스로 보고서를 만들려면 "마무리"를 클릭하세요.</AppsCompleted>
+    <AppsCompletedWithoutExamples>데이터베이스와 테이블은 생성되었지만 샘플 데이터를 가져올 수 없었습니다. 연결된 데이터베이스로 보고서를 만들려면 "마무리"를 클릭하세요.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>테이블, 필드, 구조를 직접 정의합니다</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>'{0}' 데이터베이스를 생성하는 중...</AppsCreatingDatabase>
+    <AppsCreatingTable>'{0}' 테이블을 생성하는 중...</AppsCreatingTable>
+    <AppsDatabase>Apps 데이터베이스</AppsDatabase>
+    <AppsDescribeActivity>활동 분야를 설명하면 적합한 데이터베이스 구조가 자동으로 선택됩니다:</AppsDescribeActivity>
+    <AppsExampleDataError>다음 테이블의 샘플 데이터를 가져오지 못했습니다: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>요청에서 테이블을 생성할 수 없습니다. 작업을 다르게 설명해 보세요.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>데이터베이스 구조를 생성하는 중...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>데이터를 업로드하면 테이블을 자동으로 만들어 드립니다</AppsImportFilesDescription>
+    <AppsImportingExampleData>'{0}' 테이블로 샘플 데이터를 가져오는 중...</AppsImportingExampleData>
+    <AppsImportingTable>'{0}' 테이블을 가져오는 중: {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>'{0}' 테이블을 가져왔습니다.</AppsImportTableCompleted>
+    <AppsImportTableError>'{0}' 테이블을 가져올 수 없습니다.</AppsImportTableError>
+    <AppsTablesAlreadyExist>다음 테이블이 데이터베이스에 이미 있습니다: {0}. 계속하려면 이름을 바꾸세요.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>일상 언어로 데이터베이스를 설명하세요</AppsUseAIDescription>
     <BlankDashboard>빈 대시보드</BlankDashboard>
     <BlankForm>비어있는 폼</BlankForm>
     <BlankReport>빈 보고서</BlankReport>
@@ -6950,6 +7082,7 @@
     <ButtonNext>다음 &gt;</ButtonNext>
     <ColumnsOrder>열 순서</ColumnsOrder>
     <Company>회사</Company>
+    <ContactName>담당자 이름</ContactName>
     <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>데이터 수동 생성</CreateDataManually>
     <Custom>사용자</Custom>
@@ -7068,7 +7201,7 @@
     <Reset>재설정(&amp;R)</Reset>
     <Results>및 결과</Results>
     <RunWizard>위자드 실행</RunWizard>
-    <SampleData>샘플 데이터.</SampleData>
+    <SampleData>샘플 데이터</SampleData>
     <SearchAllTypes>모든 유형 검색</SearchAllTypes>
     <SearchTryOtherWords>다른 단어로 검색하거나 철자를 확인하세요.</SearchTryOtherWords>
     <SelectColumns>열 선택</SelectColumns>
@@ -7089,11 +7222,13 @@
     <SuggestionFailed>AI가 열을 제안하지 못했습니다.</SuggestionFailed>
     <SuggestWithAI>AI로 제안</SuggestWithAI>
     <TablesLinked>테이블 연결 방법</TablesLinked>
+    <ThankYouNote>감사 인사</ThankYouNote>
     <Themes>테마</Themes>
     <title>새 보고서</title>
     <Totals>요약</Totals>
     <UseDemoData>데모 데이타 사용</UseDemoData>
     <UsingReportWizard>보고서 마법사의 사용</UsingReportWizard>
+    <Website>웹사이트</Website>
     <Where>조건</Where>
     <Wizard>마법사</Wizard>
     <YouHaveNotOpenedAnyReportRecently>최근에 어떤 보고서도 열지 않았습니다. 리포트를 찾아보려면 먼저 기존 파일 열기를 누르십시오.</YouHaveNotOpenedAnyReportRecently>

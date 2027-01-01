@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>جميع المكونات</AllComponents>
     <AllComponentsFrom>جميع المكونات من</AllComponentsFrom>
+    <ChangeBrush>تغيير الفرشاة</ChangeBrush>
     <ColorHex>اللون بصيغة hex</ColorHex>
     <ColumnName>اسم العمود</ColumnName>
     <DateTime>التاريخ والوقت</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>تعيين الخاصية</SetProperty>
     <SetSqlCommand>تعيين أمر SQL</SetSqlCommand>
     <SetVariable>تعيين المتغير</SetVariable>
+    <ShowMessage>عرض رسالة</ShowMessage>
     <Strings>السلاسل النصية</Strings>
     <ThisComponent>هذا المكون</ThisComponent>
     <ThisReport>هذا التقرير</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>هل أنت متأكد أنك تريد حذف التقرير "{0}" من القرص؟</AreYouSureYouWantDeleteReport>
     <Authorize>تفويض</Authorize>
     <AuthorizeWithLicenseKey>التفويض باستخدام مفتاح الترخيص</AuthorizeWithLicenseKey>
+    <BasicLicense>ترخيص أساسي</BasicLicense>
     <ButtonChangePassword>تغيير كلمة المرور</ButtonChangePassword>
     <ButtonDeleteAll>حذف الكل</ButtonDeleteAll>
     <ButtonDesign>تصميم التقرير</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>عرض</ButtonView>
     <ButtonWhereUsed>أين يتم استخدامه؟</ButtonWhereUsed>
     <Cancel>إلغاء</Cancel>
+    <Chat>الدردشة</Chat>
+    <ChatMessage>اكتب رسالة...</ChatMessage>
+    <ChatYou>أنت</ChatYou>
     <CheckBoxMoveToRecycleBin>نقل إلى سلة المحذوفات</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>تذكرني</CheckBoxRememberMe>
     <CheckForUpdate>التحقق من وجود تحديث</CheckForUpdate>
     <Cloud>سحابة</Cloud>
     <Collection>مجموعة</Collection>
     <ConfirmEmailAddress>أكّد عنوان بريدك الإلكتروني</ConfirmEmailAddress>
+    <ContactUs>اتصل بنا</ContactUs>
     <ContinueAcceptTerms>بالمتابعة، فإنك توافق على {0} وتقر بالاطلاع على {1}.</ContinueAcceptTerms>
     <Create>إنشاء</Create>
     <CreateError>خطأ أثناء إنشاء التقرير.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>نسيت كلمة المرور</HyperlinkForgotPassword>
     <HyperlinkHavePassword>لديك كلمة مرور</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>تسجيل حساب مجاني</HyperlinkRegisterAccount>
+    <InstallDesigner>تثبيت تطبيق المصمم</InstallDesigner>
     <InstallSamples>تثبيت الأمثلة</InstallSamples>
     <Invitations>الدعوات</Invitations>
     <Invite>دعوة</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>إعادة تسمية '{0}' إلى '{1}'</OperationRename>
     <OperationUpload>رفع '{0}' إلى الخادم</OperationUpload>
     <page>صفحة</page>
+    <PlanCreators>المنشئون</PlanCreators>
+    <PlanCreatorsInfo>المنشئ هو شخص لديه حساب على الخادم ويستخدم المنتج لإنشاء قوالب التقارير ولوحات المعلومات وتحريرها وعرضها وحذفها.</PlanCreatorsInfo>
+    <PlanItemsInfo>العنصر هو أي ملف تم رفعه أو إنشاؤه في إحدى مساحات العمل في حسابك: قالب تقرير أو لوحة معلومات، أو مستند معروض، أو ملف بيانات، أو مستند تم تصديره، أو صورة، وما إلى ذلك.</PlanItemsInfo>
+    <PlanMaxDataRows>الحد الأقصى لصفوف البيانات</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>الحد الأقصى لعدد صفوف البيانات في جدول واحد، أو في ذاكرة مؤقتة واحدة للبيانات، أو في جميع بيانات تقرير واحد أو لوحة معلومات واحدة. عدد الأعمدة غير محدود.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>الحد الأقصى لحجم الملف</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>الحد الأقصى لحجم الملف الواحد في التخزين السحابي. ينطبق على جميع الملفات: القوالب وملفات البيانات والمستندات المعروضة والمستندات التي تم تصديرها.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>الحد الأقصى لصفحات التقرير</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>الحد الأقصى لعدد الصفحات في تقرير معروض واحد. عند بلوغ الحد، يتوقف عرض التقرير عند آخر صفحة متاحة.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>الحد الأقصى للموارد</PlanMaxResources>
+    <PlanMaxResourcesInfo>الحد الأقصى لعدد الموارد في قالب واحد. يمكن أن تكون الموارد ملفات بيانات أو صورًا أو ملفات بتنسيقات أخرى متاحة.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>الحد الأقصى لحجم الموارد</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>الحد الأقصى للحجم الإجمالي للموارد في قالب واحد. يمكن أن تكون الموارد ملفات بيانات أو صورًا أو ملفات بتنسيقات أخرى متاحة.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>عمليات التحديث</PlanRefreshes>
+    <PlanRefreshesInfo>عدد عمليات التحديث لجميع لوحات المعلومات والتقارير والبيانات. تُحتسب عملية تحديث واحدة عند فتح لوحة معلومات أو إنشاء تقرير أو تحديث البيانات.</PlanRefreshesInfo>
+    <PlanResources>موارد Stimulsoft Cloud</PlanResources>
+    <PlanUnlimited>غير محدود</PlanUnlimited>
+    <PlanUpgradeInfo>إذا كنت بحاجة إلى المزيد من {0}، فقم بترقية خطة اشتراكك. ستحصل على حدود أعلى وميزات أكثر.</PlanUpgradeInfo>
     <Platforms>المنصات</Platforms>
     <Port>المنفذ</Port>
     <PrivacyPolicy>سياسة الخصوصية</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>عرض الصور المصغرة</ToolTipThumbnailMode>
     <ToolTipViewFile>عرض الملف المحدد.</ToolTipViewFile>
     <ToolTipViewReport>عرض التقرير المحدد في العارض.</ToolTipViewReport>
+    <TrialLicense>ترخيص تجريبي</TrialLicense>
     <TwoFactorAttemptsExceeded>عدد كبير جدًا من الرموز غير الصحيحة. يرجى تسجيل الدخول مرة أخرى.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>رمز التحقق</TwoFactorCode>
     <TwoFactorEnterTheCode>أدخل الرمز المكون من ستة أرقام من تطبيق المصادقة.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>نص في خلايا</StiTextInCells>
     <StiTreeView>عرض شجري</StiTreeView>
     <StiTreeViewBox>مربع عرض شجري</StiTreeViewBox>
+    <StiUndefinedComponent>مكون غير معرف</StiUndefinedComponent>
     <StiVerticalLinePrimitive>خط عمودي</StiVerticalLinePrimitive>
     <StiWebContent>محتوى ويب</StiWebContent>
     <StiWinControl>عنصر تحكم Windows</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>تحديد الكل</CheckedAll>
+    <EnglishName>الاسم بالإنجليزية</EnglishName>
     <HideText>إخفاء النص</HideText>
+    <IsoCode>رمز ISO</IsoCode>
     <KeysChangePosition>تغير المفاتيح (يسار، أعلى، يمين، أسفل) موضع النص</KeysChangePosition>
     <KeysChangeSize>تغير Shift + المفاتيح (يسار، أعلى، يمين، أسفل) حجم منطقة النص</KeysChangeSize>
     <UncheckedAll>إلغاء تحديد الكل</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>مسح عامل التصفية من '{0}'</ClearFilterFrom>
     <ColorScale>مقياس الألوان</ColorScale>
     <ColumnInteractions>تفاعلات الأعمدة</ColumnInteractions>
+    <CountDistinct>العدد (القيم الفريدة)</CountDistinct>
     <CreateDataBinding>إنشاء ربط بيانات</CreateDataBinding>
     <CustomFilter>عامل تصفية &amp;مخصص...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>لوحات المعلومات غير مدعومة في مصمم WPF.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>تخطي الصفوف وتحديد عددها</LimitRows>
     <Measure>مقياس</Measure>
     <Measures>المقاييس</Measures>
+    <Median>الوسيط</Median>
     <Metrics>المؤشرات</Metrics>
     <NewDimension>بعد جديد</NewDimension>
     <NewField>حقل جديد</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} محدد</NSelected>
     <Nulls>(قيم فارغة)</Nulls>
     <NumberFilters>عوامل تصفية الأرقام</NumberFilters>
+    <OnlineMapAdminDivision1Hint>المستوى الإداري الأول داخل البلد/المنطقة، مثل الولاية أو المقاطعة.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>المستوى الإداري الثاني داخل البلد/المنطقة، مثل القضاء.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>المستوى الإداري للمنطقة في التسلسل الهرمي للبلد، مثل الولاية أو البلدية. لا تتطابق مستويات البلدان المختلفة إلا بشكل تقريبي.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>جزء من منطقة مأهولة معروف جيدًا، لكن حدوده غير واضحة غالبًا.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>الفئة التالية الأكبر من الرموز البريدية، وتنشأ من دمج مناطق '{0}'.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>منطقة ذات تجمع سكاني كثيف، مثل مدينة أو بلدة أو قرية.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>أصغر فئة من الرموز البريدية، مثل الرمز البريدي الواحد.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>افتح التقرير في المصمم لعرض لوحات المعلومات فيه.</OpenInDesignerToViewDashboards>
     <ParentElement>العنصر الأصل</ParentElement>
     <Priority>الأولوية</Priority>
     <RangeMode>وضع النطاق</RangeMode>
     <RangeType>نوع النطاق</RangeType>
+    <Rank>الرتبة</Rank>
     <RemoveActions>إ&amp;زالة الإجراءات</RemoveActions>
     <RemoveAllFields>إزالة كل الحقول</RemoveAllFields>
     <RemoveExpression>إزالة التعبير</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>استبدال القيم</ReplaceValues>
     <ReportContainsDashboards>يحتوي هذا التقرير على لوحات معلومات</ReportContainsDashboards>
     <ReportSnapshot>لقطة التقرير</ReportSnapshot>
+    <RowNumber>رقم الصف</RowNumber>
     <RowsCount>عدد الصفوف</RowsCount>
     <RunFieldsEditor>تشغيل محرر الحقول</RunFieldsEditor>
     <RunFieldsEditorInfo>شغّل محرر الحقول لتغيير تفاعل كل عمود في الجدول.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>فرز من Z إلى A</SortZA>
     <Sparklines>خطوط المؤشر</Sparklines>
     <StringFilters>عوامل تصفية النصوص</StringFilters>
+    <Subtotal>الإجمالي الفرعي</Subtotal>
     <TransformationHint>انقر على رأس الجدول لتطبيق الفرز أو التصفية أو لتغيير البيانات. سيتم تطبيق هذا التحويل على بيانات هذا العنصر فقط.</TransformationHint>
     <Trend>الاتجاه</Trend>
     <ViewEditCompilationNotice>لا يمكنك تحرير تقرير تم تعيين الخاصية 'Report.CalculationMode' فيه إلى 'Compilation'. يرجى تعيين هذه الخاصية إلى 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>التحرير غير متاح</ViewEditCompilationTitle>
     <ViewModeDesktop>سطح المكتب</ViewModeDesktop>
     <ViewModeMobile>الهاتف المحمول</ViewModeMobile>
+    <WeightedAverage>المتوسط المرجح</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>اتصال</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>قائمة الأخطاء</ErrorsList>
     <FieldRequire>الحقل "{0}" إلزامي.</FieldRequire>
     <FileNotFound>لم يتم العثور على الملف "{0}".</FileNotFound>
+    <FormsNotSupported>التقارير التي تحتوي على نماذج غير مدعومة.</FormsNotSupported>
     <IdentifierIsNotValid>المعرف '{0}' غير صالح.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>من المستحيل العثور على مصدر البيانات.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>المسار غير صالح. لا يُسمح بمسار إلى موارد محلية.</LocalPathNotAllowed>
     <NameExists>يوجد بالفعل كائن بالاسم '{0}'. يجب أن تكون أسماء الكائنات فريدة.</NameExists>
     <NoServices>لم يتم العثور على الخدمات في '{0}'</NoServices>
     <NotAssign>مصدر البيانات غير محدد.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>يمكن استخدام مكون 'جدول المحتويات' واحد فقط في التقرير في الوقت نفسه.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>تعذر تطبيق هذا الإجراء على العمود الأساسي لـ '{0}'.</PrimaryColumnAction>
     <RelationsNotFound>العلاقات غير موجودة.</RelationsNotFound>
+    <ReportCannotBeRendered>لا يمكن إنشاء التقرير.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>لا يمكن حفظ هذا التقرير لوجود أخطاء.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>أرجع الخادم استجابة فارغة.</ServerResponseEmpty>
+    <ServerResponseNotRead>لا يمكن قراءة استجابة الخادم.</ServerResponseNotRead>
     <ServiceNotFound>الخدمة '{0}' غير موجودة.</ServiceNotFound>
     <SpreadsheetsNotSupported>جداول البيانات غير متاحة: لم يتم تحميل التجميعة "Stimulsoft.Spreadsheet".</SpreadsheetsNotSupported>
+    <UnexpectedError>حدث خطأ غير متوقع. يرجى إعادة المحاولة.</UnexpectedError>
+    <WebsiteUnavailable>موقع الويب غير متاح مؤقتًا.</WebsiteUnavailable>
+    <WebsiteUpdating>جارٍ التحديث...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>تحليل {0}</Analysis>
     <Assemblies>التجميعات</Assemblies>
     <BackupsKeptFor30Days>يتم الاحتفاظ بالنسخ الاحتياطية التي لا تستعيدها الآن لمدة 30 يومًا.</BackupsKeptFor30Days>
     <ClickIgnore>انقر على 'تجاهل' لحذف جميع الملفات المحفوظة تلقائيًا.</ClickIgnore>
@@ -1806,10 +1858,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>رمز الوصول</AccessToken>
+    <AccessTokenError>تعذر الحصول على رمز الوصول.</AccessTokenError>
     <AccountKey>مفتاح الحساب</AccountKey>
     <AccountName>اسم الحساب</AccountName>
     <AnyoneWithTheLink>أي شخص لديه الرابط</AnyoneWithTheLink>
+    <AttachDatabaseFile>إرفاق ملف قاعدة بيانات</AttachDatabaseFile>
     <AuthorizationCode>رمز التفويض</AuthorizationCode>
+    <AuthorizationCodeError>تعذر الحصول على رمز التفويض.</AuthorizationCodeError>
     <BlankAppsDatabase>قاعدة بيانات Apps فارغة</BlankAppsDatabase>
     <BlobContentType>نوع محتوى blob</BlobContentType>
     <BlobName>اسم blob</BlobName>
@@ -1824,10 +1879,12 @@
     <DB2Edit>تحرير اتصال IBM DB2</DB2Edit>
     <DB2New>اتصال IBM DB2 جديد</DB2New>
     <EditConnection>تحرير اتصال {0}</EditConnection>
+    <ExpiresInMinutes>تنتهي الصلاحية خلال {0} دقيقة</ExpiresInMinutes>
     <Favorites>المفضلة</Favorites>
     <FirebirdEdit>تحرير اتصال Firebird</FirebirdEdit>
     <FirebirdNew>اتصال Firebird جديد</FirebirdNew>
     <FirstRowIsHeader>الصف الأول هو الرأس</FirstRowIsHeader>
+    <FreeTables>الجداول الحرة</FreeTables>
     <GeneralAccess>الوصول العام</GeneralAccess>
     <GetAuthorizationCode>الحصول على رمز التفويض</GetAuthorizationCode>
     <GetTokens>الحصول على الرموز</GetTokens>
@@ -1840,6 +1897,7 @@
     <InsertSampleConnectionString>إدراج نموذج لسلسلة الاتصال</InsertSampleConnectionString>
     <JsonEdit>تحرير بيانات JSON</JsonEdit>
     <JsonNew>بيانات JSON جديدة</JsonNew>
+    <LogicalName>الاسم المنطقي</LogicalName>
     <MySQLEdit>تحرير اتصال MySQL</MySQLEdit>
     <MySQLNew>اتصال MySQL جديد</MySQLNew>
     <NewConnection>اتصال {0} جديد</NewConnection>
@@ -1865,12 +1923,16 @@
     <RecentConnections>أخيرة</RecentConnections>
     <RedirectUrl>عنوان URL لإعادة التوجيه</RedirectUrl>
     <RefreshAccessToken>تحديث رمز الوصول</RefreshAccessToken>
+    <RefreshAccessTokenError>تعذر تحديث رمز الوصول.</RefreshAccessTokenError>
     <RefreshToken>رمز التحديث</RefreshToken>
     <RelationDirection>اتجاه العلاقة</RelationDirection>
     <ReportConnections>اتصالات التقرير</ReportConnections>
     <Restricted>مقيد</Restricted>
     <RetrievingListOfDatabases>جلب قائمة قواعد البيانات...</RetrievingListOfDatabases>
+    <SaveMyPassword>حفظ كلمة المرور</SaveMyPassword>
     <SelectData>تحديد البيانات</SelectData>
+    <SelectOrEnterDatabaseName>حدد اسم قاعدة البيانات أو أدخله</SelectOrEnterDatabaseName>
+    <Server>الخادم</Server>
     <ServiceAccountKeyFile>ملف مفتاح حساب الخدمة</ServiceAccountKeyFile>
     <SpreadsheetId>معرف جدول البيانات</SpreadsheetId>
     <SqlCeEdit>تحرير اتصال SQLServerCE</SqlCeEdit>
@@ -1887,7 +1949,9 @@
     <Unpin>فك تثبيت</Unpin>
     <UseBearerAuthentication>استخدام مصادقة الحامل</UseBearerAuthentication>
     <UseOwnClientID>استخدم "معرف العميل" و"سر العميل" الخاصين بك</UseOwnClientID>
+    <UseSqlAuthentication>استخدام مصادقة SQL</UseSqlAuthentication>
     <UseToken>استخدام الرمز المميز</UseToken>
+    <UseWindowsAuthentication>استخدام مصادقة Windows</UseWindowsAuthentication>
     <VistaDBEdit>تحرير اتصال VistaDB</VistaDBEdit>
     <VistaDBNew>اتصال VistaDB جديد</VistaDBNew>
     <XmlEdit>تحرير بيانات XML</XmlEdit>
@@ -1989,10 +2053,32 @@
     <QueryNew>استعلام جديد</QueryNew>
     <QueryText>نص الاستعلام</QueryText>
     <QueryTimeout>مهلة الاستعلام</QueryTimeout>
+    <RelationDifferentCounts>عدد أعمدة الأصل لا يطابق عدد أعمدة التابع.</RelationDifferentCounts>
+    <RelationDifferentDataSets>مصدر البيانات الأصل '{0}' ومصدر البيانات التابع '{1}' ليسا في DataSet واحد، لذلك لا يمكن استخدامهما في هذه العلاقة. فعّل خاصية التقرير "تخزين كل البيانات مؤقتًا" لوضعهما في DataSet واحد.</RelationDifferentDataSets>
+    <RelationDifferentTypes>النوع '{0}' للعمود '{1}' لا يطابق النوع '{2}' للعمود '{3}'.</RelationDifferentTypes>
     <RelationEdit>تحرير العلاقة</RelationEdit>
     <RelationNew>علاقة جديدة</RelationNew>
+    <ResourceAddAlias>إضافة اسم مستعار: الاسم الذي يظهر في قاموس البيانات</ResourceAddAlias>
+    <ResourceAliasHint>يظهر في قاموس البيانات</ResourceAliasHint>
+    <ResourceChooseSource>أو اختر المكان الذي تريد إحضاره منه</ResourceChooseSource>
+    <ResourceCreateDataSource>إنشاء مصدر بيانات من هذا الملف</ResourceCreateDataSource>
     <ResourceEdit>تحرير المورد</ResourceEdit>
+    <ResourceFontError>ملف الخط غير صالح</ResourceFontError>
+    <ResourceFormats>ملفات البيانات والصور والخطوط والتقارير ومستندات PDF وWord والنص الغني</ResourceFormats>
+    <ResourceImageError>لا يمكن إظهار الصورة</ResourceImageError>
+    <ResourceLargeFile>ملف كبير: يضيف {0} إلى قالب التقرير.</ResourceLargeFile>
+    <ResourceNameFromFile>سيؤخذ الاسم من اسم الملف</ResourceNameFromFile>
+    <ResourceNameInUse>هذا الاسم موجود بالفعل.</ResourceNameInUse>
     <ResourceNew>مورد جديد</ResourceNew>
+    <ResourceUseData>هذه معاينة. لتغيير البيانات، استبدل الملف.</ResourceUseData>
+    <ResourceUseDocument>عند تفعيل "متاح في العارض"، يمكن للقراء فتح المستند وحفظه.</ResourceUseDocument>
+    <ResourceUseEditableData>هذه معاينة. انقر على "تحرير" لتغيير البيانات.</ResourceUseEditableData>
+    <ResourceUseFont>يضيف {0} إلى قائمة الخطوط في مكونات النص.</ResourceUseFont>
+    <ResourceUseGis>يتم تخزين البيانات في التقرير وقراءتها عند عرضه.</ResourceUseGis>
+    <ResourceUseImage>استخدمها في مكونات الصورة أو كعلامة مائية للصفحة.</ResourceUseImage>
+    <ResourceUseMap>استخدمها في مكونات الخريطة.</ResourceUseMap>
+    <ResourceUseReport>استخدمه في مكون التقرير الفرعي. تعمل المعلمات مع .mrt و.mrz فقط.</ResourceUseReport>
+    <ResourceUseRichText>استخدمه في مكون النص الغني. سيظل بإمكانك تحرير النص هناك.</ResourceUseRichText>
     <RetrieveColumns>الحصول على الأعمدة</RetrieveColumns>
     <RetrieveColumnsAllowRun>السماح بتشغيل الإجراء المخزن</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>جلب الأعمدة والمعلمات</RetrieveColumnsAndParameters>
@@ -2145,6 +2231,7 @@
     <ZToA>من ي إلى أ</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>اختصار الأرقام الكبيرة: 1.2K، 3.4M، 5.6B</AbbreviationDescription>
     <Accounting>محاسبة</Accounting>
     <AccountingDescription>تقوم تنسيقات المحاسبة بمحاذاة رموز العملات والفواصل العشرية في العمود.</AccountingDescription>
     <AlignCenterAcrossSelection>توسيط عبر التحديد</AlignCenterAcrossSelection>
@@ -2162,6 +2249,7 @@
     <CurrencySymbol>رمز العملة</CurrencySymbol>
     <Custom>مخصص</Custom>
     <CustomDescription>اكتب رمز تنسيق الأرقام، باستخدام أحد الرموز الموجودة كنقطة بداية.</CustomDescription>
+    <CustomMaskHint>اكتب قناعًا أو اختر واحدًا من القائمة.</CustomMaskHint>
     <Date>التاريخ</Date>
     <DateDescription>تعرض تنسيقات التاريخ الأرقام التسلسلية للتاريخ والوقت كقيم تاريخ. تستجيب تنسيقات التاريخ التي تبدأ بعلامة نجمية (*) للتغييرات في إعدادات التاريخ والوقت الإقليمية المحددة لنظام التشغيل.</DateDescription>
     <DateTimeFormat>تنسيق الوقت والتاريخ</DateTimeFormat>
@@ -2191,6 +2279,8 @@
     <JapaneseNumerals>أرقام يابانية</JapaneseNumerals>
     <JustifyDistributed>ضبط موزع</JustifyDistributed>
     <Locale>الإعدادات المحلية (الموقع)</Locale>
+    <LocalFormatsDescription>التنسيقات التي تحمل العلامة "محلي" تتبع الإعدادات المحلية للكمبيوتر الذي يعرض التقرير.</LocalFormatsDescription>
+    <LocalMark>محلي</LocalMark>
     <MobilePhoneNumber>رقم الهاتف المحمول</MobilePhoneNumber>
     <nameFalse>خطأ</nameFalse>
     <nameNo>لا</nameNo>
@@ -2201,6 +2291,7 @@
     <NegativeInRed>السالب باللون الأحمر</NegativeInRed>
     <NegativeNumbers>الأرقام السالبة</NegativeNumbers>
     <NegativePattern>نمط الرقم السالب</NegativePattern>
+    <NoFormatDescription>تظهر القيم كما هي دون تنسيق. لا يوجد ما يمكن إعداده هنا.</NoFormatDescription>
     <Number>رقم</Number>
     <NumberDescription>يُستخدم تنسيق الأرقام للعرض العام للأرقام. يوفر تنسيقا العملة والمحاسبة تنسيقاً متخصصاً للقيم النقدية.</NumberDescription>
     <Percentage>نسبة مئوية</Percentage>
@@ -2217,6 +2308,9 @@
     <Properties>خصائص</Properties>
     <ResidentRegistrationNumber>رقم تسجيل المقيم</ResidentRegistrationNumber>
     <Sample>مثال</Sample>
+    <SampleLarge>كبير</SampleLarge>
+    <SampleNegative>سالب</SampleNegative>
+    <SamplePositive>موجب</SamplePositive>
     <SampleText>نص المثال</SampleText>
     <Scientific>علمي</Scientific>
     <SocialSecurityNumber>رقم الضمان الاجتماعي</SocialSecurityNumber>
@@ -2685,6 +2779,7 @@
     <Save>حفظ نمط</Save>
     <Style>النمط</Style>
     <StyleCollectionsNotFound>لم يتم العثور على مجموعات أنماط.</StyleCollectionsNotFound>
+    <StyleFromComponent>نمط يعتمد على تنسيق المكون '{0}'</StyleFromComponent>
     <title>مصمم الأنماط</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2796,6 +2891,8 @@
     <ReportWizard>معالج التقرير</ReportWizard>
     <ServiceSelectForm>اختر خدمة</ServiceSelectForm>
     <SqlExpressionsForm>تعبيرات SQL</SqlExpressionsForm>
+    <StringCollectionEditor>محرر مجموعة السلاسل النصية</StringCollectionEditor>
+    <StringCollectionInfo>أدخل السلاسل النصية للمجموعة (واحدة في كل سطر)</StringCollectionInfo>
     <SubReportPageSelectForm>اختر صفحة التقرير الفرعي</SubReportPageSelectForm>
     <TextEditorForm>محرر النص</TextEditorForm>
     <ViewDataForm>عرض البيانات</ViewDataForm>
@@ -3373,6 +3470,7 @@
     <PdfACompliance>اتباع معيار PDF/A للأرشفة طويلة المدى للمستندات.</PdfACompliance>
     <PdfUniversalAccessibility>اتباع معيار PDF/UA للمستندات المتاحة للجميع.</PdfUniversalAccessibility>
     <Print>طباعة التقرير.</Print>
+    <ProtectionPassword>كلمة المرور المطلوبة لتحرير صفحات المستند.</ProtectionPassword>
     <PutFeedPageCode>بدء كل صفحة على ورقة جديدة باستخدام حرف تغذية الصفحة.</PutFeedPageCode>
     <RangePages>نطاق الصفحات: صفحة واحدة، أو قائمة مفصولة بفواصل، أو نطاق بشرطة، مثلا 1,3,5-12.</RangePages>
     <RangePagesField>الصفحات المراد تصديرها: اترك الحقل فارغًا لتصدير جميع الصفحات، أو اكتب الصفحات والنطاقات مفصولة بفواصل، مثل 1, 3, 5-12. يضع الزر «الحالية» الصفحة الحالية.</RangePagesField>
@@ -3584,6 +3682,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>مهلة الطلب لاستعلامات SQL تتجاوز مهلة الطلب في مصمم التقارير. اضبط مهلة الطلب لمكون المصمم على ما لا يقل عن {0} ثانية.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>القيمة المدخلة في العمود '{0}' بتنسيق غير صالح.</ColumnValueInvalidFormat>
     <Copied>تم النسخ</Copied>
     <DatabaseAlreadyExists>قاعدة البيانات موجودة بالفعل</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>توجد بالفعل قاعدة بيانات بهذا الاسم. هل تريد إضافة جداول إليها؟</DatabaseAlreadyExistsAddTables>
@@ -3600,6 +3699,7 @@
     <RenderingWillOccurInTheInterpretationMode>عند عرض التقرير المشترك، سيتم الإنشاء في وضع التفسير.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>لا يمكن حذف المورد "{0}" لأنه مستخدم في التقرير.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>احفظ إعدادات الوصول إلى التقرير قبل فتح الرابط.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>اتصال التقرير بالخادم لم يعد نشطًا. أعد فتح التقرير أو استخدم "حفظ باسم".</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>تم تحديث رابط المشاركة للعنصر.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>لمشاركة تقريرك يجب عليك حفظه في Stimulsoft Cloud.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>سيؤدي التبديل بين الأوضاع إلى فقدان التغييرات. هل تريد المتابعة؟</SwitchingBetweenModes>
@@ -3636,6 +3736,7 @@
     <ActivationWrongAccountType>نوع حسابك لا يسمح بتنشيط Stimulsoft Server.</ActivationWrongAccountType>
     <AITokensExhausted>لقد نفدت رموزك. يرجى التواصل مع إدارة المبيعات على sales@stimulsoft.com.</AITokensExhausted>
     <Alert>تنبيه</Alert>
+    <AllRightsReserved>جميع الحقوق محفوظة</AllRightsReserved>
     <AuthAccountAlreadyExists>الحساب الذي يحمل اسم المستخدم (البريد الإلكتروني) هذا موجود بالفعل. لربطه بحساب {0} الخاص بك، يرجى استخدام كلمة مرور حساب Stimulsoft.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>لا يمكن استخدام الحساب الآن.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>الحساب غير منشط بعد. يرجى اتباع التعليمات المرسلة إلى البريد الإلكتروني أثناء التسجيل.</AuthAccountIsNotActivated>
@@ -3761,6 +3862,7 @@
     <OutOfRange>خارج النطاق ("{0}")</OutOfRange>
     <ParsingCommandException>حصل استثناء أثناء تنفيذ الأمر في XML: {0}</ParsingCommandException>
     <PleaseLogin>يرجى تسجيل الدخول باستخدام بيانات اعتماد حساب Stimulsoft الخاص بك أو تسجيل حساب جديد قبل نشر التقرير.</PleaseLogin>
+    <PleaseLoginBeforeOpening>سجّل الدخول باستخدام بيانات حسابك في Stimulsoft أو سجّل حسابًا جديدًا قبل فتح التقرير.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>قيمة الخاصية غير صالحة</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>اشترِ اشتراكًا أو أضف مفتاح الترخيص إلى التطبيق لمواصلة استخدام منتجات Stimulsoft بعد انتهاء الفترة التجريبية.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>اشترِ اشتراكًا لمواصلة استخدام منتجات Stimulsoft بعد انتهاء الفترة التجريبية.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4821,6 +4923,8 @@
     <StiStyleConditionTypeComponentType>نوع المكون</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>الموقع</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>التموضع</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>المتوسط الحسابي</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>التعبير</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>كل القيم</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>تخطي القيم الفارغة</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>تخطي الأصفار والقيم الفارغة</StiSummaryValuesSkipZerosAndNulls>
@@ -5258,6 +5362,7 @@
     <CustomFonts>خطوط مخصصة</CustomFonts>
     <CustomFormat>تنسيق مخصص</CustomFormat>
     <CutPieList>قائمة الشرائح المفصولة</CutPieList>
+    <DashboardFunctions>دوال لوحة المعلومات</DashboardFunctions>
     <Data>بيانات</Data>
     <DataAdapter>محول البيانات</DataAdapter>
     <DataAdapters>محولات البيانات</DataAdapters>
@@ -6079,6 +6184,7 @@
     <Summaries>الملخصات</Summaries>
     <Summary>الملخص</Summary>
     <SummaryAlignment>محاذاة الملخص</SummaryAlignment>
+    <SummaryCalculationMode>وضع حساب الملخص</SummaryCalculationMode>
     <SummaryExpression>تعبير الملخص</SummaryExpression>
     <SummarySortDirection>اتجاه فرز الملخص</SummarySortDirection>
     <SummaryType>نوع الملخص</SummaryType>
@@ -6311,6 +6417,7 @@
     <CriteriaSortOrder>ترتيب الفرز</CriteriaSortOrder>
     <CriteriaSortType>نوع الفرز</CriteriaSortType>
     <Database>قاعدة بيانات</Database>
+    <DataSourceNotSupported>هذا النوع من مصادر البيانات لا يدعم منشئ الاستعلامات.</DataSourceNotSupported>
     <DataSourceProperties>خصائص مصدر البيانات</DataSourceProperties>
     <DialectDontSupportDatabases>لا يدعم الخادم الاستعلامات التي تحتوي على كائنات من قواعد بيانات مختلفة.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>الخادم لا يدعم مخططات.</DialectDontSupportSchemas>
@@ -6369,6 +6476,7 @@
     <qnDataWritingResponsibility>أنت تتحمل المسؤولية عما تتم كتابته. هل تسمح بالكتابة؟</qnDataWritingResponsibility>
     <qnDeleteAll>هل تريد حذف جميع العناصر؟</qnDeleteAll>
     <qnDeleteAllSchedulers>هل تريد حذف جميع المجدولات؟</qnDeleteAllSchedulers>
+    <qnDeleteColumn>هل أنت متأكد من أنك تريد حذف العمود المحدد '{0}'؟</qnDeleteColumn>
     <qnDeleteInvitation>هل تريد حذف الدعوة المرسلة إلى {0}؟</qnDeleteInvitation>
     <qnDeleteInvitationDescription>سيتوقف الرابط الموجود في رسالة الدعوة عن العمل. يمكنك إرسال دعوة جديدة في أي وقت.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>هل تريد حذف المجدول "{0}"؟</qnDeleteScheduler>
@@ -6403,6 +6511,7 @@
     <DoYouWantTo>ماذا تريد أن تفعل؟</DoYouWantTo>
     <LastWeek>الأسبوع الماضي</LastWeek>
     <LocalDisk>القرص المحلي ({0})</LocalDisk>
+    <MessageFolderNotAvailable>لا يمكننا الوصول إلى هذا المجلد الآن. ربما لا يوجد اتصال به أو لم يعد المجلد موجودًا.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>اسم المجلد غير صالح</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>هذا الاسم موجود بالفعل. يرجى استخدام اسم مختلف.</MessageThatNameAlreadyExists>
     <MoreLocations>مزيد من المواقع →</MoreLocations>
@@ -6607,7 +6716,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>تصفح</Browse>
+    <DatabasesAndDocuments>قواعد البيانات والمستندات</DatabasesAndDocuments>
     <Import>استيراد</Import>
+    <ReportTools>أدوات إعداد التقارير</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>تشغيل التقرير</ActionRunReport>
@@ -6936,11 +7047,14 @@
     <CustomCategory>فئة مخصصة</CustomCategory>
     <EditCode>تحرير الكود</EditCode>
     <EditWithBlockly>التحرير باستخدام Blockly</EditWithBlockly>
+    <FunctionExecuted>تم تنفيذ الطريقة</FunctionExecuted>
+    <InterpretationModeInfo>يستخدم هذا التقرير وضع التفسير الذي لا تعمل فيه الدوال التي تحتوي على كود. بدّل وضع البرنامج النصي إلى "الكتل".</InterpretationModeInfo>
     <LanguageBlockly>Blockly: مولدات التقارير على جميع المنصات</LanguageBlockly>
     <LanguageCSharp>C#: مولدات التقارير لـ .NET Framework و.NET وJavaScript</LanguageCSharp>
     <LanguageJS>JS: مولدات التقارير لـ JavaScript وPHP وPython</LanguageJS>
     <LanguagesIntroduction>يعمل نص الدالة وفق لغة النص البرمجي للتقرير. يستخدم هذا التقرير {0}.</LanguagesIntroduction>
     <LanguageVB>VB: مولد التقارير لـ .NET Framework فقط، في وضع الحساب «التجميع»</LanguageVB>
+    <Result>النتيجة: {0}</Result>
     <ReturnType>نوع الإرجاع</ReturnType>
     <Script>البرنامج النصي</Script>
     <ScriptMode>وضع البرنامج النصي</ScriptMode>
@@ -6964,6 +7078,24 @@
     <AIGeneratedReport>تقرير منشأ بالذكاء الاصطناعي</AIGeneratedReport>
     <AIWizard>معالج الذكاء الاصطناعي</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>اختر طريقة إنشاء قاعدة البيانات الجديدة</AppsChooseOption>
+    <AppsCompleted>تم إنشاء قاعدة البيانات والجداول. انقر على "الانتهاء" لإنشاء تقرير متصل بقاعدة البيانات.</AppsCompleted>
+    <AppsCompletedWithoutExamples>تم إنشاء قاعدة البيانات والجداول، ولكن تعذر استيراد البيانات النموذجية. انقر على "الانتهاء" لإنشاء تقرير متصل بقاعدة البيانات.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>حدد الجداول والحقول والبنية بنفسك</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>جارٍ إنشاء قاعدة البيانات '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>جارٍ إنشاء الجدول '{0}'...</AppsCreatingTable>
+    <AppsDatabase>قاعدة بيانات Apps</AppsDatabase>
+    <AppsDescribeActivity>صف مجال نشاطك، وسيتم اختيار بنية قاعدة البيانات لك:</AppsDescribeActivity>
+    <AppsExampleDataError>لم يتم استيراد البيانات النموذجية لهذه الجداول: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>تعذر إنشاء الجداول بناءً على طلبك. صف مهمتك بطريقة أخرى.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>جارٍ إنشاء بنية قاعدة البيانات...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>ارفع بياناتك وسننشئ الجداول لك</AppsImportFilesDescription>
+    <AppsImportingExampleData>جارٍ استيراد البيانات النموذجية إلى الجدول '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>جارٍ استيراد الجدول '{0}': {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>تم استيراد الجدول '{0}'.</AppsImportTableCompleted>
+    <AppsImportTableError>تعذر استيراد الجدول '{0}'.</AppsImportTableError>
+    <AppsTablesAlreadyExist>هذه الجداول موجودة بالفعل في قاعدة البيانات: {0}. أعد تسميتها للمتابعة.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>صف قاعدة بياناتك بكلماتك العادية</AppsUseAIDescription>
     <BlankDashboard>لوحة معلومات فارغة</BlankDashboard>
     <BlankForm>نموذج فارغ</BlankForm>
     <BlankReport>تقرير فارغ</BlankReport>
@@ -6975,6 +7107,7 @@
     <ButtonNext>التالي&gt;</ButtonNext>
     <ColumnsOrder>ترتيب الأعمدة</ColumnsOrder>
     <Company>الشركة</Company>
+    <ContactName>اسم جهة الاتصال</ContactName>
     <CountOf>{0} من {1}</CountOf>
     <CreateDataManually>إنشاء البيانات يدويًا</CreateDataManually>
     <Custom>مخصص</Custom>
@@ -7114,11 +7247,13 @@
     <SuggestionFailed>تعذّر على الذكاء الاصطناعي اقتراح الأعمدة.</SuggestionFailed>
     <SuggestWithAI>الاقتراح باستخدام الذكاء الاصطناعي</SuggestWithAI>
     <TablesLinked>كيفية ربط الجداول</TablesLinked>
+    <ThankYouNote>رسالة شكر</ThankYouNote>
     <Themes>السمات</Themes>
     <title>تقرير جديد</title>
     <Totals>الإجماليات</Totals>
     <UseDemoData>استخدام البيانات التجريبية</UseDemoData>
     <UsingReportWizard>استخدام معالج التقارير</UsingReportWizard>
+    <Website>موقع الويب</Website>
     <Where>حيث</Where>
     <Wizard>معالج</Wizard>
     <YouHaveNotOpenedAnyReportRecently>لم تفتح أي تقرير مؤخرًا. للبحث عن تقرير، ابدأ بالنقر على فتح ملف موجود.</YouHaveNotOpenedAnyReportRecently>

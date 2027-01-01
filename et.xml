@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>Kõik komponendid</AllComponents>
     <AllComponentsFrom>Kõik komponendid allikast</AllComponentsFrom>
+    <ChangeBrush>Muuda pintslit</ChangeBrush>
     <ColorHex>Värvi kuueteistkümnendkood</ColorHex>
     <ColumnName>Veeru nimi</ColumnName>
     <DateTime>Kuupäev ja kellaaeg</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Määra omadus</SetProperty>
     <SetSqlCommand>Määra SQL-käsk</SetSqlCommand>
     <SetVariable>Määra muutuja</SetVariable>
+    <ShowMessage>Kuva teade</ShowMessage>
     <Strings>Stringid</Strings>
     <ThisComponent>See komponent</ThisComponent>
     <ThisReport>See aruanne</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>Kas olete kindel, et soovite aruande "{0}" kettalt kustutada?</AreYouSureYouWantDeleteReport>
     <Authorize>Autoriseeri</Authorize>
     <AuthorizeWithLicenseKey>Autoriseeri litsentsivõtmega</AuthorizeWithLicenseKey>
+    <BasicLicense>Põhilitsents</BasicLicense>
     <ButtonChangePassword>Muuda parooli</ButtonChangePassword>
     <ButtonDeleteAll>Kustuta kõik</ButtonDeleteAll>
     <ButtonDesign>Kujunda aruanne</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>Vaata</ButtonView>
     <ButtonWhereUsed>Kus seda kasutatakse?</ButtonWhereUsed>
     <Cancel>Loobu</Cancel>
+    <Chat>Vestlus</Chat>
+    <ChatMessage>Tippige sõnum...</ChatMessage>
+    <ChatYou>Teie</ChatYou>
     <CheckBoxMoveToRecycleBin>Teisalda prügikasti</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Jäta mind meelde</CheckBoxRememberMe>
     <CheckForUpdate>Otsi värskendusi</CheckForUpdate>
     <Cloud>Pilv</Cloud>
     <Collection>Kogum</Collection>
     <ConfirmEmailAddress>Kinnitage oma e-posti aadress</ConfirmEmailAddress>
+    <ContactUs>Võta meiega ühendust</ContactUs>
     <ContinueAcceptTerms>Jätkates nõustute dokumentidega {0} ja {1}.</ContinueAcceptTerms>
     <Create>Loo</Create>
     <CreateError>Viga aruande loomisel.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Unustasin parooli</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Mul on parool</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>Registreeri TASUTA konto</HyperlinkRegisterAccount>
+    <InstallDesigner>Installi kujundaja rakendus</InstallDesigner>
     <InstallSamples>Installi näidised</InstallSamples>
     <Invitations>Kutsed</Invitations>
     <Invite>Kutsu</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>Nimeta '{0}' ümber nimeks '{1}'</OperationRename>
     <OperationUpload>Laadi '{0}' serverisse üles</OperationUpload>
     <page>lehekülg</page>
+    <PlanCreators>Loojad</PlanCreators>
+    <PlanCreatorsInfo>Looja on isik, kellel on serveris konto ja kes kasutab toodet aruannete mallide ja armatuurlaudade loomiseks, redigeerimiseks, vaatamiseks ja kustutamiseks.</PlanCreatorsInfo>
+    <PlanItemsInfo>Üksus on mis tahes fail, mis on teie konto tööruumi üles laaditud või seal loodud: aruande või armatuurlaua mall, renderdatud dokument, andmefail, eksporditud dokument, pilt jne.</PlanItemsInfo>
+    <PlanMaxDataRows>Maks andmeridu</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>Maksimaalne andmeridade arv ühes tabelis, ühes andmete vahemälus või ühe aruande või armatuurlaua kõigis andmetes. Veergude arv ei ole piiratud.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Maks faili suurus</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>Ühe faili maksimaalne suurus pilvesalvestusruumis. See kehtib kõigi failide kohta: mallid, andmefailid, renderdatud ja eksporditud dokumendid.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Maks aruande lehekülgi</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>Maksimaalne lehekülgede arv ühes renderdatud aruandes. Kui limiit on täis, peatub renderdamine viimasel saadaoleval leheküljel.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Maks ressursse</PlanMaxResources>
+    <PlanMaxResourcesInfo>Maksimaalne ressursside arv ühes mallis. Ressursid võivad olla andmefailid, pildid ja muude saadaolevate vormingute failid.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Maks ressursside maht</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>Ühe malli ressursside maksimaalne kogumaht. Ressursid võivad olla andmefailid, pildid ja muude saadaolevate vormingute failid.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Värskendused</PlanRefreshes>
+    <PlanRefreshesInfo>Kõigi armatuurlaudade, aruannete ja andmete värskenduste arv. Üks värskendus on armatuurlaua vaatamine, aruande renderdamine või andmete uuendamine.</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloudi ressursse</PlanResources>
+    <PlanUnlimited>Piiramatu</PlanUnlimited>
+    <PlanUpgradeInfo>Kui vajate rohkem {0}, täiendage oma tellimuse paketti. Saate suuremad limiidid ja rohkem funktsioone.</PlanUpgradeInfo>
     <Platforms>Platvormid</Platforms>
     <Port>Port</Port>
     <PrivacyPolicy>Privaatsus</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Pisipiltide vaade</ToolTipThumbnailMode>
     <ToolTipViewFile>Näita valitud faili.</ToolTipViewFile>
     <ToolTipViewReport>Näita valitud aruannet vaaturis.</ToolTipViewReport>
+    <TrialLicense>Proovilitsents</TrialLicense>
     <TwoFactorAttemptsExceeded>Liiga palju valesid koode. Logige uuesti sisse.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Kinnituskood</TwoFactorCode>
     <TwoFactorEnterTheCode>Sisestage autentimisrakenduse kuuekohaline kood.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>Tekst lahtrites</StiTextInCells>
     <StiTreeView>Puuvaade</StiTreeView>
     <StiTreeViewBox>Puuvaate boks</StiTreeViewBox>
+    <StiUndefinedComponent>Määratlemata komponent</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Vertikaalne joon</StiVerticalLinePrimitive>
     <StiWebContent>Veebisisu</StiWebContent>
     <StiWinControl>Win-juhtelement</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Märgi kõik</CheckedAll>
+    <EnglishName>Ingliskeelne nimi</EnglishName>
     <HideText>Peida tekst</HideText>
+    <IsoCode>ISO kood</IsoCode>
     <KeysChangePosition>Klahvid (vasak, üles, parem, alla) muudavad teksti asukohta</KeysChangePosition>
     <KeysChangeSize>Shift + klahvid (vasak, üles, parem, alla) muudavad tekstiala suurust</KeysChangeSize>
     <UncheckedAll>Tühjenda kõik</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>Tühjenda filter väljalt '{0}'</ClearFilterFrom>
     <ColorScale>Värviskaala</ColorScale>
     <ColumnInteractions>Veergude interaktsioonid</ColumnInteractions>
+    <CountDistinct>Arv (unikaalsed)</CountDistinct>
     <CreateDataBinding>Loo andmesidumine</CreateDataBinding>
     <CustomFilter>Kohandatud &amp;filter...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Armatuurlaudu WPF-kujundajas ei toetata.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>Jäta vahele ja piira read</LimitRows>
     <Measure>Mõõt</Measure>
     <Measures>Mõõdud</Measures>
+    <Median>Mediaan</Median>
     <Metrics>Mõõdikud</Metrics>
     <NewDimension>Uus dimensioon</NewDimension>
     <NewField>Uus väli</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} valitud</NSelected>
     <Nulls>(Tühiväärtused)</Nulls>
     <NumberFilters>Arvufiltrid</NumberFilters>
+    <OnlineMapAdminDivision1Hint>Riigi/piirkonna esimene haldustasand, näiteks osariik või provints.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Riigi/piirkonna teine haldustasand, näiteks maakond.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>Ala haldustasand riigi hierarhias, näiteks osariik või omavalitsus. Eri riikide tasandid vastavad üksteisele ainult ligikaudu.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>Asula osa, mis on hästi tuntud, kuid millel sageli puuduvad selged piirid.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>Suuruselt järgmine postiindeksite kategooria, mis saadakse alade '{0}' ühendamisel.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>Tihedalt asustatud ala, näiteks linn, alev või küla.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>Väikseim postiindeksite kategooria, näiteks üksik postiindeks.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Armatuurlaudade vaatamiseks avage aruanne kujundajas.</OpenInDesignerToViewDashboards>
     <ParentElement>Ülemelement</ParentElement>
     <Priority>Prioriteet</Priority>
     <RangeMode>Vahemiku režiim</RangeMode>
     <RangeType>Vahemiku tüüp</RangeType>
+    <Rank>Astak</Rank>
     <RemoveActions>&amp;Eemalda toimingud</RemoveActions>
     <RemoveAllFields>Eemalda kõik väljad</RemoveAllFields>
     <RemoveExpression>Eemalda avaldis</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>Asenda väärtused</ReplaceValues>
     <ReportContainsDashboards>See aruanne sisaldab armatuurlaudu</ReportContainsDashboards>
     <ReportSnapshot>Aruande hetktõmmis</ReportSnapshot>
+    <RowNumber>Rea number</RowNumber>
     <RowsCount>Ridade arv</RowsCount>
     <RunFieldsEditor>Käivita väljade redaktor</RunFieldsEditor>
     <RunFieldsEditorInfo>Käivitage väljade redaktor, et muuta iga tabeliveeru interaktsiooni.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Sordi Z-st A-ni</SortZA>
     <Sparklines>Sädediagrammid</Sparklines>
     <StringFilters>Stringifiltrid</StringFilters>
+    <Subtotal>Vahesumma</Subtotal>
     <TransformationHint>Sortimise või filtreerimise rakendamiseks või andmete muutmiseks klõpsake tabeli päisel. See teisendus rakendatakse ainult selle elemendi andmetele.</TransformationHint>
     <Trend>Trend</Trend>
     <ViewEditCompilationNotice>Aruannet, mille omadus 'Report.CalculationMode' on 'Compilation', ei saa redigeerida. Määrake selle omaduse väärtuseks 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Redigeerimine pole saadaval</ViewEditCompilationTitle>
     <ViewModeDesktop>Töölaud</ViewModeDesktop>
     <ViewModeMobile>Mobiil</ViewModeMobile>
+    <WeightedAverage>Kaalutud keskmine</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Ühendus</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>Vigade loend</ErrorsList>
     <FieldRequire>Väli "{0}" on kohustuslik.</FieldRequire>
     <FileNotFound>Faili "{0}" ei leitud.</FileNotFound>
+    <FormsNotSupported>Vormidega aruandeid ei toetata.</FormsNotSupported>
     <IdentifierIsNotValid>Identifikaator '{0}' ei ole sobiv.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Andmeallikat ei leitud.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>Tee ei ole sobiv. Tee kohalike ressurssideni pole lubatud.</LocalPathNotAllowed>
     <NameExists>Objekt nimega '{0}' on juba olemas. Objektidel peavad olema unikaalsed nimed.</NameExists>
     <NoServices>Teenuseid ei leitud asukohas '{0}'</NoServices>
     <NotAssign>Andmeallikas pole määratud.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>Aruandes saab korraga kasutada ainult ühte komponenti 'Sisukord'.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Seda toimingut ei saa rakendada objekti '{0}' primaarveerule.</PrimaryColumnAction>
     <RelationsNotFound>Seoseid ei leitud.</RelationsNotFound>
+    <ReportCannotBeRendered>Aruannet ei saa renderdada.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>Aruannet ei saa vigade tõttu salvestada.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>Server tagastas tühja vastuse.</ServerResponseEmpty>
+    <ServerResponseNotRead>Serveri vastust ei saa lugeda.</ServerResponseNotRead>
     <ServiceNotFound>Teenust '{0}' ei leitud.</ServiceNotFound>
     <SpreadsheetsNotSupported>Arvutustabelid pole saadaval: koost "Stimulsoft.Spreadsheet" pole laaditud.</SpreadsheetsNotSupported>
+    <UnexpectedError>Ilmnes ootamatu viga. Proovige uuesti.</UnexpectedError>
+    <WebsiteUnavailable>Veebisait pole ajutiselt saadaval.</WebsiteUnavailable>
+    <WebsiteUpdating>Uuendamine on pooleli...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0} analüüs</Analysis>
     <Assemblies>Komplektid</Assemblies>
     <BackupsKeptFor30Days>Varukoopiaid, mida te praegu ei taasta, säilitatakse 30 päeva.</BackupsKeptFor30Days>
     <ClickIgnore>Kõigi automaatselt salvestatud failide kustutamiseks klõpsake 'Ignoreeri'.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Juurdepääsuluba</AccessToken>
+    <AccessTokenError>Juurdepääsuluba ei õnnestunud hankida.</AccessTokenError>
     <AccountKey>Konto võti</AccountKey>
     <AccountName>Konto nimi</AccountName>
     <AnyoneWithTheLink>Kõik, kellel on link</AnyoneWithTheLink>
+    <AttachDatabaseFile>Manusta andmebaasifail</AttachDatabaseFile>
     <AuthorizationCode>Autoriseerimiskood</AuthorizationCode>
+    <AuthorizationCodeError>Autoriseerimiskoodi ei õnnestunud hankida.</AuthorizationCodeError>
     <BlankAppsDatabase>Tühi rakenduste andmebaas</BlankAppsDatabase>
     <BlobContentType>Blobi sisu tüüp</BlobContentType>
     <BlobName>Blobi nimi</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>Redigeeri IBM DB2 ühendust</DB2Edit>
     <DB2New>Uus IBM DB2 ühendus</DB2New>
     <EditConnection>Redigeeri {0} ühendust</EditConnection>
+    <ExpiresInMinutes>Aegub {0} minuti pärast</ExpiresInMinutes>
     <Favorites>Lemmikud</Favorites>
     <FirebirdEdit>Redigeeri Firebird ühendust</FirebirdEdit>
     <FirebirdNew>Uus Firebird ühendus</FirebirdNew>
     <FirstRowIsHeader>Esimene rida on päis</FirstRowIsHeader>
+    <FreeTables>Vabad tabelid</FreeTables>
     <GeneralAccess>Üldine juurdepääs</GeneralAccess>
     <GetAuthorizationCode>Hangi autoriseerimiskood</GetAuthorizationCode>
     <GetTokens>Hangi load</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>Lisa näidisühendusstring</InsertSampleConnectionString>
     <JsonEdit>Redigeeri JSON-andmeid</JsonEdit>
     <JsonNew>Uued JSON-andmed</JsonNew>
+    <LogicalName>Loogiline nimi</LogicalName>
     <MySQLEdit>Redigeeri MySQL ühendust</MySQLEdit>
     <MySQLNew>Uus MySQL ühendus</MySQLNew>
     <NewConnection>Uus {0} ühendus</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>Hiljutised</RecentConnections>
     <RedirectUrl>Ümbersuunamise URL</RedirectUrl>
     <RefreshAccessToken>Värskenda juurdepääsuluba</RefreshAccessToken>
+    <RefreshAccessTokenError>Juurdepääsuluba ei õnnestunud värskendada.</RefreshAccessTokenError>
     <RefreshToken>Värskendusluba</RefreshToken>
     <RelationDirection>Seose suund</RelationDirection>
     <ReportConnections>Aruande ühendused</ReportConnections>
     <Restricted>Piiratud</Restricted>
     <RetrievingListOfDatabases>Andmebaaside loendi toomine...</RetrievingListOfDatabases>
+    <SaveMyPassword>Salvesta minu parool</SaveMyPassword>
     <SelectData>Vali andmed</SelectData>
+    <SelectOrEnterDatabaseName>Valige või sisestage andmebaasi nimi</SelectOrEnterDatabaseName>
+    <Server>Server</Server>
     <ServiceAccountKeyFile>Teenusekonto võtmefail</ServiceAccountKeyFile>
     <SpreadsheetId>Arvutustabeli ID</SpreadsheetId>
     <SqlCeEdit>Redigeeri SQLServerCE ühendust</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>Vabasta</Unpin>
     <UseBearerAuthentication>Kasuta bearer-autentimist</UseBearerAuthentication>
     <UseOwnClientID>Kasuta oma "Client ID" ja "Client secret"</UseOwnClientID>
+    <UseSqlAuthentication>Kasuta SQL-autentimist</UseSqlAuthentication>
     <UseToken>Kasuta luba</UseToken>
+    <UseWindowsAuthentication>Kasuta Windowsi autentimist</UseWindowsAuthentication>
     <VistaDBEdit>Redigeeri VistaDB ühendust</VistaDBEdit>
     <VistaDBNew>Uus VistaDB ühendus</VistaDBNew>
     <XmlEdit>Redigeeri XML-andmeid</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>Uus päring</QueryNew>
     <QueryText>Päringu tekst</QueryText>
     <QueryTimeout>Päringu ajalõpp</QueryTimeout>
+    <RelationDifferentCounts>Ülemveergude arv ei vasta alamveergude arvule.</RelationDifferentCounts>
+    <RelationDifferentDataSets>Ülemandmeallikas '{0}' ja alamandmeallikas '{1}' ei ole samas DataSetis, seega ei saa neid selles seoses kasutada. Nende viimiseks ühte DataSeti lülitage sisse aruande omadus "Puhverda kõik andmed".</RelationDifferentDataSets>
+    <RelationDifferentTypes>Veeru '{1}' tüüp '{0}' ei vasta veeru '{3}' tüübile '{2}'.</RelationDifferentTypes>
     <RelationEdit>Redigeeri seost</RelationEdit>
     <RelationNew>Uus seos</RelationNew>
+    <ResourceAddAlias>Lisa alias: nimi, mida kuvatakse andmesõnastikus</ResourceAddAlias>
+    <ResourceAliasHint>Kuvatakse andmesõnastikus</ResourceAliasHint>
+    <ResourceChooseSource>või valige, kust see võtta</ResourceChooseSource>
+    <ResourceCreateDataSource>Loo sellest failist andmeallikas</ResourceCreateDataSource>
     <ResourceEdit>Redigeeri ressurssi</ResourceEdit>
+    <ResourceFontError>Vigane fondifail</ResourceFontError>
+    <ResourceFormats>Andmefailid, pildid, fondid, aruanded, PDF- ja Wordi dokumendid, vormindatud tekst</ResourceFormats>
+    <ResourceImageError>Pilti ei saa kuvada</ResourceImageError>
+    <ResourceLargeFile>Suur fail: aruande malli maht kasvab {0} võrra.</ResourceLargeFile>
+    <ResourceNameFromFile>Nimi võetakse faili nimest</ResourceNameFromFile>
+    <ResourceNameInUse>See nimi on juba olemas.</ResourceNameInUse>
     <ResourceNew>Uus ressurss</ResourceNew>
+    <ResourceUseData>See on eelvaade. Andmete muutmiseks asendage fail.</ResourceUseData>
+    <ResourceUseDocument>Kui suvand "Saadaval vaaturis" on sisse lülitatud, saavad lugejad dokumendi avada ja salvestada.</ResourceUseDocument>
+    <ResourceUseEditableData>See on eelvaade. Andmete muutmiseks klõpsake nuppu "Redigeeri".</ResourceUseEditableData>
+    <ResourceUseFont>Lisab fondi {0} tekstikomponentide fondiloendisse.</ResourceUseFont>
+    <ResourceUseGis>Andmed salvestatakse aruandesse ja loetakse aruande renderdamisel.</ResourceUseGis>
+    <ResourceUseImage>Kasutage seda komponentides "Pilt" või lehekülje vesimärgina.</ResourceUseImage>
+    <ResourceUseMap>Kasutage seda komponentides "Kaart".</ResourceUseMap>
+    <ResourceUseReport>Kasutage seda komponendis "Alamaruanne". Parameetrid töötavad ainult .mrt ja .mrz puhul.</ResourceUseReport>
+    <ResourceUseRichText>Kasutage seda komponendis "Vormindatud tekst". Seal saab teksti endiselt redigeerida.</ResourceUseRichText>
     <RetrieveColumns>Too veerud</RetrieveColumns>
     <RetrieveColumnsAllowRun>Luba salvestatud protseduuri käivitamine</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Too veerud ja parameetrid</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Y-st A-ni</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Lühenda suuri arve: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Arvestus</Accounting>
     <AccountingDescription>Arvestusvormingud joondavad veerus valuutasümbolid ja kümnenderaldajad.</AccountingDescription>
     <AlignCenterAcrossSelection>Keskele üle valiku</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>Valuuta sümbol</CurrencySymbol>
     <Custom>Kohandatud</Custom>
     <CustomDescription>Tippige arvuvormingu kood, kasutades lähtepunktina mõnda olemasolevat koodi.</CustomDescription>
+    <CustomMaskHint>Tippige mask või valige see loendist.</CustomMaskHint>
     <Date>Kuupäev</Date>
     <DateDescription>Kuupäevavormingud kuvavad kuupäeva ja kellaaja järjenumbreid kuupäevaväärtustena. Tärniga (*) algavad kuupäevavormingud reageerivad operatsioonisüsteemis määratud piirkondlike kuupäeva- ja kellaajasätete muutustele.</DateDescription>
     <DateTimeFormat>Kuupäeva ja kellaaja vorming</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>Jaapani numbrid</JapaneseNumerals>
     <JustifyDistributed>Rööpjoonda jaotatult</JustifyDistributed>
     <Locale>Lokaat (asukoht)</Locale>
+    <LocalFormatsDescription>Vormingud märkega "Kohalik" järgivad selle arvuti piirkonnasätteid, milles aruannet kuvatakse.</LocalFormatsDescription>
+    <LocalMark>Kohalik</LocalMark>
     <MobilePhoneNumber>Mobiiltelefoni number</MobilePhoneNumber>
     <nameFalse>Väär</nameFalse>
     <nameNo>Ei</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>Negatiivsed punasega</NegativeInRed>
     <NegativeNumbers>Negatiivsed arvud</NegativeNumbers>
     <NegativePattern>Negatiivse arvu muster</NegativePattern>
+    <NoFormatDescription>Väärtused kuvatakse muutmata kujul, ilma vorminduseta. Siin pole midagi seadistada.</NoFormatDescription>
     <Number>Number</Number>
     <NumberDescription>Arvuvormingut kasutatakse arvude üldiseks kuvamiseks. Valuuta- ja arvestusvormingud pakuvad rahaliste väärtuste eriomast vormindamist.</NumberDescription>
     <Percentage>Protsent</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>Omadused</Properties>
     <ResidentRegistrationNumber>Elaniku registreerimisnumber</ResidentRegistrationNumber>
     <Sample>Näidis</Sample>
+    <SampleLarge>Suur</SampleLarge>
+    <SampleNegative>Negatiivne</SampleNegative>
+    <SamplePositive>Positiivne</SamplePositive>
     <SampleText>Näidistekst</SampleText>
     <Scientific>Teaduslik</Scientific>
     <SocialSecurityNumber>Sotsiaalkindlustuse number</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>Salvesta stiil</Save>
     <Style>Stiil</Style>
     <StyleCollectionsNotFound>Stiilikogumeid ei leitud.</StyleCollectionsNotFound>
+    <StyleFromComponent>Stiil komponendi '{0}' vorminduse põhjal</StyleFromComponent>
     <title>Stiilikujundaja</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>Aruandeviisard</ReportWizard>
     <ServiceSelectForm>Vali teenus</ServiceSelectForm>
     <SqlExpressionsForm>SQL-avaldised</SqlExpressionsForm>
+    <StringCollectionEditor>Stringikogumi redaktor</StringCollectionEditor>
+    <StringCollectionInfo>Sisestage kogumi stringid (üks rea kohta)</StringCollectionInfo>
     <SubReportPageSelectForm>Vali alamaruande lehekülg</SubReportPageSelectForm>
     <TextEditorForm>Tekstiredaktor</TextEditorForm>
     <ViewDataForm>Vaata andmeid</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>Järgi PDF/A standardit dokumentide pikaajaliseks arhiveerimiseks.</PdfACompliance>
     <PdfUniversalAccessibility>Järgi PDF/UA standardit, et dokumendid oleksid kõigile ligipääsetavad.</PdfUniversalAccessibility>
     <Print>Prindi aruanne.</Print>
+    <ProtectionPassword>Parool, mida on vaja dokumendi lehtede muutmiseks.</ProtectionPassword>
     <PutFeedPageCode>Alusta iga lehekülge lehevahetusmärgiga uuelt lehelt.</PutFeedPageCode>
     <RangePages>Lehekülgede vahemik: üks lehekülg, komadega eraldatud loend või sidekriipsuga vahemik, näiteks 1,3,5-12.</RangePages>
     <RangePagesField>Eksporditavad leheküljed: jätke väli kõigi jaoks tühjaks või loetlege komadega eraldatud leheküljed ja vahemikud, näiteks 1, 3, 5-12. Nupp Praegune lisab praeguse lehekülje.</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL-päringute ajalõpp ületab aruande kujundaja päringu ajalõpu. Määrake kujundaja komponendi päringu ajalõpuks vähemalt {0} sekundit.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>Veergu '{0}' sisestatud väärtus on vales vormingus.</ColumnValueInvalidFormat>
     <Copied>Kopeeritud</Copied>
     <DatabaseAlreadyExists>Andmebaas on juba olemas</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Selle nimega andmebaas on juba olemas. Kas soovite sellesse tabeleid lisada?</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>Jagatud aruande vaatamisel toimub renderdamine interpreteerimisrežiimis.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>Ressurssi "{0}" ei saa kustutada, kuna seda kasutatakse aruandes.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Salvestage aruande juurdepääs enne lingi avamist.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>Aruande ühendus serveriga pole enam aktiivne. Avage aruanne uuesti või kasutage käsku "Salvesta nimega".</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>Üksuse jagamise URL on uuendatud.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>Aruande jagamiseks peate selle salvestama Stimulsoft Cloudi.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Režiimide vahetamisel lähevad muudatused kaotsi. Kas soovite jätkata?</SwitchingBetweenModes>
@@ -3630,6 +3730,7 @@
     <ActivationWrongAccountType>Teie kontotüüp ei võimalda Stimulsoft Serverit aktiveerida.</ActivationWrongAccountType>
     <AITokensExhausted>Teie tokenid on otsas. Palun võtke ühendust meie müügiosakonnaga aadressil sales@stimulsoft.com.</AITokensExhausted>
     <Alert>Teade</Alert>
+    <AllRightsReserved>Kõik õigused kaitstud</AllRightsReserved>
     <AuthAccountAlreadyExists>Selle kasutajanimega (e-post) konto on juba olemas. Selle sidumiseks oma {0} kontoga kasutage oma Stimulsofti konto parooli.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>Kontot ei saa praegu kasutada.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>Konto pole veel aktiveeritud. Järgige registreerimisel e-postile saadetud juhiseid.</AuthAccountIsNotActivated>
@@ -3755,6 +3856,7 @@
     <OutOfRange>Väljaspool vahemikku ("{0}")</OutOfRange>
     <ParsingCommandException>Käsu töötlemise erand määratud XML-is: {0}</ParsingCommandException>
     <PleaseLogin>Enne aruande avaldamist logige sisse oma Stimulsofti konto andmetega või registreerige uus konto.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Enne aruande avamist logige sisse oma Stimulsofti konto andmetega või registreerige uus konto.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Omaduse väärtus pole kehtiv</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Stimulsofti toodete kasutamise jätkamiseks pärast prooviperioodi ostke tellimus või lisage rakendusse oma litsentsivõti.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Stimulsofti toodete kasutamise jätkamiseks pärast prooviperioodi ostke tellimus.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4800,6 +4902,8 @@
     <StiStyleConditionTypeComponentType>Komponendi tüüp</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Asukoht</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Paigutus</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Aritmeetiline keskmine</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>Avaldis</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>Kõik väärtused</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Jäta null-väärtused vahele</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>Jäta nullid ja null-väärtused vahele</StiSummaryValuesSkipZerosAndNulls>
@@ -5234,6 +5338,7 @@
     <CustomFonts>Kohandatud fondid</CustomFonts>
     <CustomFormat>Kohandatud vorming</CustomFormat>
     <CutPieList>Väljalõigatud sektorite loend</CutPieList>
+    <DashboardFunctions>Armatuurlaua funktsioonid</DashboardFunctions>
     <Data>Andmed</Data>
     <DataAdapter>Andmeadapter</DataAdapter>
     <DataAdapters>Andmeadapterid</DataAdapters>
@@ -6053,6 +6158,7 @@
     <Summaries>Kokkuvõtted</Summaries>
     <Summary>Kokkuvõte</Summary>
     <SummaryAlignment>Kokkuvõtte joondus</SummaryAlignment>
+    <SummaryCalculationMode>Kokkuvõtte arvutusrežiim</SummaryCalculationMode>
     <SummaryExpression>Kokkuvõtte avaldis</SummaryExpression>
     <SummarySortDirection>Kokkuvõtte sortimise suund</SummarySortDirection>
     <SummaryType>Kokkuvõtte tüüp</SummaryType>
@@ -6285,6 +6391,7 @@
     <CriteriaSortOrder>Sortimisjärjestus</CriteriaSortOrder>
     <CriteriaSortType>Sortimise tüüp</CriteriaSortType>
     <Database>Andmebaas</Database>
+    <DataSourceNotSupported>Seda tüüpi andmeallikas ei toeta päringukoostajat.</DataSourceNotSupported>
     <DataSourceProperties>Andmeallika omadused</DataSourceProperties>
     <DialectDontSupportDatabases>Server ei toeta päringuid, mis kasutavad objekte erinevatest andmebaasidest.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>Server ei toeta skeeme.</DialectDontSupportSchemas>
@@ -6343,6 +6450,7 @@
     <qnDataWritingResponsibility>Vastutate kirjutatu eest ise. Kas lubada kirjutamine?</qnDataWritingResponsibility>
     <qnDeleteAll>Kas kustutada kõik elemendid?</qnDeleteAll>
     <qnDeleteAllSchedulers>Kas kustutada kõik ajastajad?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Kas olete kindel, et soovite valitud veeru '{0}' kustutada?</qnDeleteColumn>
     <qnDeleteInvitation>Kas kustutada kutse aadressile {0}?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>Kutse e-kirjas olev link lakkab töötamast. Uue kutse saate saata igal ajal.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>Kas kustutada ajastaja "{0}"?</qnDeleteScheduler>
@@ -6377,6 +6485,7 @@
     <DoYouWantTo>Kas soovite</DoYouWantTo>
     <LastWeek>Eelmine nädal</LastWeek>
     <LocalDisk>Kohalik ketas ({0})</LocalDisk>
+    <MessageFolderNotAvailable>See kaust pole praegu kättesaadav. Võimalik, et teil pole sellega ühendust või kausta pole enam olemas.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Vigane kausta nimi.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>See nimi on juba olemas. Kasutage muud nime.</MessageThatNameAlreadyExists>
     <MoreLocations>Rohkem asukohti →</MoreLocations>
@@ -6578,7 +6687,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>Sirvi</Browse>
+    <DatabasesAndDocuments>Andmebaasid ja dokumendid</DatabasesAndDocuments>
     <Import>Impordi</Import>
+    <ReportTools>Aruandlustööriistad</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Käivita aruanne</ActionRunReport>
@@ -6907,11 +7018,14 @@
     <CustomCategory>Kohandatud kategooria</CustomCategory>
     <EditCode>Redigeeri koodi</EditCode>
     <EditWithBlockly>Redigeeri Blocklyga</EditWithBlockly>
+    <FunctionExecuted>Meetod täidetud</FunctionExecuted>
+    <InterpretationModeInfo>See aruanne kasutab interpreteerimisrežiimi, milles koodiga funktsioonid ei tööta. Lülitage skriptirežiim valikule "Plokid".</InterpretationModeInfo>
     <LanguageBlockly>Blockly: aruandegeneraatorid kõigil platvormidel.</LanguageBlockly>
     <LanguageCSharp>C#: .NET Frameworki, .NET-i ja JavaScripti aruandegeneraatorid.</LanguageCSharp>
     <LanguageJS>JS: JavaScripti, PHP ja Pythoni aruandegeneraatorid.</LanguageJS>
     <LanguagesIntroduction>Funktsiooni keha käivitatakse aruande skriptikeele järgi. See aruanne kasutab keelt {0}.</LanguagesIntroduction>
     <LanguageVB>VB: ainult .NET Frameworki aruandegeneraator, kompileerimise arvutusrežiimis.</LanguageVB>
+    <Result>Tulemus: {0}</Result>
     <ReturnType>Tagastustüüp</ReturnType>
     <Script>Skript</Script>
     <ScriptMode>Skriptirežiim</ScriptMode>
@@ -6935,6 +7049,24 @@
     <AIGeneratedReport>AI loodud aruanne</AIGeneratedReport>
     <AIWizard>AI viisard</AIWizard>
     <Apps>Rakendused</Apps>
+    <AppsChooseOption>Valige, kuidas uus andmebaas luua</AppsChooseOption>
+    <AppsCompleted>Andmebaas ja tabelid on loodud. Klõpsake nuppu "Lõpeta", et luua ühendatud andmebaasiga aruanne.</AppsCompleted>
+    <AppsCompletedWithoutExamples>Andmebaas ja tabelid on loodud, kuid näidisandmeid ei õnnestunud importida. Klõpsake nuppu "Lõpeta", et luua ühendatud andmebaasiga aruanne.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Määrake oma tabelid, väljad ja struktuur</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>Andmebaasi '{0}' loomine...</AppsCreatingDatabase>
+    <AppsCreatingTable>Tabeli '{0}' loomine...</AppsCreatingTable>
+    <AppsDatabase>Rakenduste andmebaas</AppsDatabase>
+    <AppsDescribeActivity>Kirjeldage oma tegevusvaldkonda ja andmebaasi struktuur valitakse teie eest:</AppsDescribeActivity>
+    <AppsExampleDataError>Nende tabelite näidisandmeid ei imporditud: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>Teie päringu põhjal ei õnnestunud tabeleid genereerida. Kirjeldage ülesannet teisiti.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Andmebaasi struktuuri genereerimine...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Laadige andmed üles ja me koostame tabelid</AppsImportFilesDescription>
+    <AppsImportingExampleData>Näidisandmete importimine tabelisse '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>Tabeli '{0}' importimine: {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>Tabel '{0}' on imporditud.</AppsImportTableCompleted>
+    <AppsImportTableError>Tabelit '{0}' ei õnnestunud importida.</AppsImportTableError>
+    <AppsTablesAlreadyExist>Need tabelid on andmebaasis juba olemas: {0}. Jätkamiseks nimetage need ümber.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Kirjeldage oma andmebaasi loomulikus keeles</AppsUseAIDescription>
     <BlankDashboard>Tühi armatuurlaud</BlankDashboard>
     <BlankForm>Tühi vorm</BlankForm>
     <BlankReport>Tühi aruanne</BlankReport>
@@ -6946,6 +7078,7 @@
     <ButtonNext>&amp;Edasi &gt;</ButtonNext>
     <ColumnsOrder>Veergude järjestus</ColumnsOrder>
     <Company>Ettevõte</Company>
+    <ContactName>Kontaktisik</ContactName>
     <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>Loo andmed käsitsi</CreateDataManually>
     <Custom>Kohandatud</Custom>
@@ -7064,7 +7197,7 @@
     <Reset>&amp;Lähtesta</Reset>
     <Results>Tulemused</Results>
     <RunWizard>Käivita viisard</RunWizard>
-    <SampleData>Näidisandmed.</SampleData>
+    <SampleData>Näidisandmed</SampleData>
     <SearchAllTypes>Otsi kõiki tüüpe</SearchAllTypes>
     <SearchTryOtherWords>Proovige muid sõnu või kontrollige õigekirja.</SearchTryOtherWords>
     <SelectColumns>Vali veerud</SelectColumns>
@@ -7085,11 +7218,13 @@
     <SuggestionFailed>AI ei suutnud veerge soovitada.</SuggestionFailed>
     <SuggestWithAI>Soovita AI abil</SuggestWithAI>
     <TablesLinked>Kuidas tabelid on seotud</TablesLinked>
+    <ThankYouNote>Tänusõnad</ThankYouNote>
     <Themes>Teemad</Themes>
     <title>Uus aruanne</title>
     <Totals>Kokkuvõtted</Totals>
     <UseDemoData>Kasuta näidisandmeid</UseDemoData>
     <UsingReportWizard>Aruandeviisardi kasutamine</UsingReportWizard>
+    <Website>Veebisait</Website>
     <Where>Kus</Where>
     <Wizard>Viisard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Te pole hiljuti ühtegi aruannet avanud. Aruande sirvimiseks klõpsake kõigepealt nupul Ava olemasolev fail.</YouHaveNotOpenedAnyReportRecently>

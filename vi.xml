@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>Tất cả thành phần</AllComponents>
     <AllComponentsFrom>Tất cả thành phần từ</AllComponentsFrom>
+    <ChangeBrush>Thay đổi cọ</ChangeBrush>
     <ColorHex>Mã màu HEX</ColorHex>
     <ColumnName>Tên cột</ColumnName>
     <DateTime>Ngày giờ</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Đặt thuộc tính</SetProperty>
     <SetSqlCommand>Đặt lệnh SQL</SetSqlCommand>
     <SetVariable>Đặt biến</SetVariable>
+    <ShowMessage>Hiển thị thông báo</ShowMessage>
     <Strings>Chuỗi</Strings>
     <ThisComponent>Thành phần này</ThisComponent>
     <ThisReport>Báo cáo này</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>Bạn có chắc chắn muốn xóa báo cáo "{0}" khỏi đĩa không?</AreYouSureYouWantDeleteReport>
     <Authorize>Ủy quyền</Authorize>
     <AuthorizeWithLicenseKey>Ủy quyền với mã bản quyền</AuthorizeWithLicenseKey>
+    <BasicLicense>Giấy phép cơ bản</BasicLicense>
     <ButtonChangePassword>Đổi mật khẩu</ButtonChangePassword>
     <ButtonDeleteAll>Xóa tất cả</ButtonDeleteAll>
     <ButtonDesign>Thiết kế báo cáo</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>Xem</ButtonView>
     <ButtonWhereUsed>Nơi sử dụng?</ButtonWhereUsed>
     <Cancel>Hủy</Cancel>
+    <Chat>Trò chuyện</Chat>
+    <ChatMessage>Nhập tin nhắn...</ChatMessage>
+    <ChatYou>Bạn</ChatYou>
     <CheckBoxMoveToRecycleBin>Chuyển đến thùng rác</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Nhớ lại</CheckBoxRememberMe>
     <CheckForUpdate>Kiểm tra cập nhật</CheckForUpdate>
     <Cloud>Đám mây</Cloud>
     <Collection>Bộ sưu tập</Collection>
     <ConfirmEmailAddress>Xác nhận địa chỉ thư điện tử của bạn</ConfirmEmailAddress>
+    <ContactUs>Liên hệ với chúng tôi</ContactUs>
     <ContinueAcceptTerms>Khi tiếp tục, bạn đồng ý với {0} và {1}.</ContinueAcceptTerms>
     <Create>Tạo</Create>
     <CreateError>Lỗi khi tạo báo cáo.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Quên mật khẩu</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Có mật khẩu</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>Đăng ký tài khoản MIỄN PHÍ</HyperlinkRegisterAccount>
+    <InstallDesigner>Cài đặt ứng dụng thiết kế</InstallDesigner>
     <InstallSamples>Cài đặt mẫu</InstallSamples>
     <Invitations>Lời mời</Invitations>
     <Invite>Mời</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>Đổi tên từ '{0}' sang '{1}'</OperationRename>
     <OperationUpload>Tải '{0}' lên máy chủ</OperationUpload>
     <page>trang</page>
+    <PlanCreators>Người sáng tạo</PlanCreators>
+    <PlanCreatorsInfo>Người sáng tạo là người có tài khoản trên máy chủ và sử dụng sản phẩm để tạo, chỉnh sửa, xem và xóa các mẫu báo cáo và bảng thông tin.</PlanCreatorsInfo>
+    <PlanItemsInfo>Mục là bất kỳ tệp nào được tải lên hoặc tạo trong không gian làm việc của tài khoản: mẫu báo cáo hoặc bảng thông tin, tài liệu đã kết xuất, tệp dữ liệu, tài liệu đã xuất, hình ảnh, v.v.</PlanItemsInfo>
+    <PlanMaxDataRows>Số hàng dữ liệu tối đa</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>Số hàng dữ liệu tối đa trong một bảng, trong một bộ nhớ đệm dữ liệu hoặc trong toàn bộ dữ liệu của một báo cáo hay bảng thông tin. Số lượng cột không bị giới hạn.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Kích thước tệp tối đa</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>Kích thước tối đa của một tệp trong kho lưu trữ đám mây. Áp dụng cho tất cả các tệp: mẫu, tệp dữ liệu, tài liệu đã kết xuất và tài liệu đã xuất.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Số trang báo cáo tối đa</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>Số trang tối đa trong một báo cáo đã kết xuất. Khi đạt giới hạn, quá trình kết xuất dừng ở trang cuối cùng có thể dùng.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Số tài nguyên tối đa</PlanMaxResources>
+    <PlanMaxResourcesInfo>Số lượng tài nguyên tối đa trong một mẫu. Tài nguyên có thể là tệp dữ liệu, hình ảnh và tệp thuộc các định dạng khác được hỗ trợ.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Kích thước tài nguyên tối đa</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>Tổng kích thước tối đa của các tài nguyên trong một mẫu. Tài nguyên có thể là tệp dữ liệu, hình ảnh và tệp thuộc các định dạng khác được hỗ trợ.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Số lần làm mới</PlanRefreshes>
+    <PlanRefreshesInfo>Số lần làm mới tất cả bảng thông tin, báo cáo và dữ liệu. Mỗi lần xem bảng thông tin, kết xuất báo cáo hoặc cập nhật dữ liệu được tính là một lần làm mới.</PlanRefreshesInfo>
+    <PlanResources>tài nguyên Stimulsoft Cloud</PlanResources>
+    <PlanUnlimited>Không giới hạn</PlanUnlimited>
+    <PlanUpgradeInfo>Nếu bạn cần thêm {0}, hãy nâng cấp gói đăng ký. Bạn sẽ có giới hạn cao hơn và nhiều tính năng hơn.</PlanUpgradeInfo>
     <Platforms>Nền tảng</Platforms>
     <Port>Cổng</Port>
     <PrivacyPolicy>Bảo mật</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Chế độ xem hình thu nhỏ</ToolTipThumbnailMode>
     <ToolTipViewFile>Hiển thị tệp tin đã chọn.</ToolTipViewFile>
     <ToolTipViewReport>Hiển thị báo cáo đã chọn trong trình xem.</ToolTipViewReport>
+    <TrialLicense>Giấy phép dùng thử</TrialLicense>
     <TwoFactorAttemptsExceeded>Quá nhiều mã không đúng. Vui lòng đăng nhập lại.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Mã xác minh</TwoFactorCode>
     <TwoFactorEnterTheCode>Nhập mã sáu chữ số từ ứng dụng xác thực của bạn.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>Văn bản trong các ô</StiTextInCells>
     <StiTreeView>Xem dạng cây</StiTreeView>
     <StiTreeViewBox>Hộp xem dạng cây</StiTreeViewBox>
+    <StiUndefinedComponent>Thành phần chưa xác định</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Đường thẳng đứng</StiVerticalLinePrimitive>
     <StiWebContent>Nội dung web</StiWebContent>
     <StiWinControl>Cửa sổ điều khiển</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Chọn tất cả</CheckedAll>
+    <EnglishName>Tên tiếng Anh</EnglishName>
     <HideText>Ẩn chữ</HideText>
+    <IsoCode>Mã ISO</IsoCode>
     <KeysChangePosition>Các phím (Trái, Trên, Phải, Dưới) thay đổi vị trí của văn bản</KeysChangePosition>
     <KeysChangeSize>Shift + các phím (Trái, Trên, Phải, Dưới) thay đổi kích thước của vùng văn bản</KeysChangeSize>
     <UncheckedAll>Bỏ chọn tất cả</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>Xóa bộ lọc từ '{0}'</ClearFilterFrom>
     <ColorScale>Tỉ lệ màu</ColorScale>
     <ColumnInteractions>Cột tương tác</ColumnInteractions>
+    <CountDistinct>Số lượng (không trùng lặp)</CountDistinct>
     <CreateDataBinding>Tạo liên kết dữ liệu</CreateDataBinding>
     <CustomFilter>Bộ lọc tùy chỉnh...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Trang tổng quan không được hỗ trợ trong trình thiết kế WPF.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>Bỏ qua và giới hạn hàng</LimitRows>
     <Measure>Cách đo</Measure>
     <Measures>Các cách đo</Measures>
+    <Median>Trung vị</Median>
     <Metrics>Số liệu</Metrics>
     <NewDimension>Kích thước mới</NewDimension>
     <NewField>Lĩnh vực mới</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} được lựa chọn</NSelected>
     <Nulls>(Giá trị null)</Nulls>
     <NumberFilters>Bộ lọc số</NumberFilters>
+    <OnlineMapAdminDivision1Hint>Cấp hành chính thứ nhất trong quốc gia/khu vực, chẳng hạn như bang hoặc tỉnh.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Cấp hành chính thứ hai trong quốc gia/khu vực, chẳng hạn như quận hoặc huyện.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>Cấp hành chính của khu vực trong hệ thống phân cấp của quốc gia, chẳng hạn như bang hoặc thành phố. Các cấp của những quốc gia khác nhau chỉ tương ứng gần đúng.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>Một phần của nơi đông dân cư, được nhiều người biết đến nhưng thường không có ranh giới rõ ràng.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>Nhóm mã bưu điện lớn hơn kế tiếp, được tạo bằng cách gộp các khu vực '{0}'.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>Khu vực tập trung dân cư sinh sống, chẳng hạn như thành phố, thị trấn hoặc làng.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>Nhóm mã bưu điện nhỏ nhất, chẳng hạn như một mã bưu chính.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Mở báo cáo trong trình thiết kế để xem các trang tổng quan của nó.</OpenInDesignerToViewDashboards>
     <ParentElement>Thành phần chính</ParentElement>
     <Priority>Sự ưu tiên</Priority>
     <RangeMode>Chế độ phạm vi</RangeMode>
     <RangeType>Loại phạm vi</RangeType>
+    <Rank>Thứ hạng</Rank>
     <RemoveActions>Xóa tác vụ</RemoveActions>
     <RemoveAllFields>Xóa tất cả các trường</RemoveAllFields>
     <RemoveExpression>Xóa biểu thức</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>Thay thế giá trị</ReplaceValues>
     <ReportContainsDashboards>Báo cáo này chứa trang tổng quan</ReportContainsDashboards>
     <ReportSnapshot>Báo cáo nhanh</ReportSnapshot>
+    <RowNumber>Số thứ tự hàng</RowNumber>
     <RowsCount>Số hàng</RowsCount>
     <RunFieldsEditor>Chạy trình soạn thảo trường</RunFieldsEditor>
     <RunFieldsEditorInfo>Chạy trình soạn thảo trường để thay đổi tương tác của từng cột trong bảng.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Sắp xếp từ Z đến A</SortZA>
     <Sparklines>Biểu đồ trong ô</Sparklines>
     <StringFilters>Bộ lọc chuỗi ký tự</StringFilters>
+    <Subtotal>Tổng phụ</Subtotal>
     <TransformationHint>Nhấp vào tiêu đề bảng để áp dụng sắp xếp, lọc hoặc thay đổi dữ liệu. Chuyển đổi này sẽ chỉ được áp dụng cho dữ liệu của mục này.</TransformationHint>
     <Trend>Xu thế</Trend>
     <ViewEditCompilationNotice>Bạn không thể chỉnh sửa báo cáo có thuộc tính 'Report.CalculationMode' bằng giá trị 'Compilation'. Vui lòng đặt thuộc tính đó thành giá trị 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Không thể chỉnh sửa</ViewEditCompilationTitle>
     <ViewModeDesktop>Máy tính để bàn</ViewModeDesktop>
     <ViewModeMobile>Di động</ViewModeMobile>
+    <WeightedAverage>Trung bình có trọng số</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Kết nối</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>Danh sách lỗi</ErrorsList>
     <FieldRequire>Trường "{0}" yêu cầu điền.</FieldRequire>
     <FileNotFound>Tệp "{0}" không tồn tại.</FileNotFound>
+    <FormsNotSupported>Báo cáo có biểu mẫu không được hỗ trợ.</FormsNotSupported>
     <IdentifierIsNotValid>Định danh '{0}' không hợp lệ.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Không thể tìm nguồn dữ liệu.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>Đường dẫn không hợp lệ. Không cho phép đường dẫn đến tài nguyên cục bộ.</LocalPathNotAllowed>
     <NameExists>Đã có một đối tượng có tên '{0}'. Đối tượng phải có tên duy nhất.</NameExists>
     <NoServices>Dịch vụ không được tìm thấy trong '{0}'</NoServices>
     <NotAssign>Nguồn dữ liệu không được chỉ định.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>Chỉ có thể sử dụng một thành phần 'Mục lục' trong báo cáo cùng một lúc.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Không thể áp dụng tác vụ này vào cột chính của '{0}'.</PrimaryColumnAction>
     <RelationsNotFound>Quan hệ không được tìm thấy.</RelationsNotFound>
+    <ReportCannotBeRendered>Không thể kết xuất báo cáo.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>Không thể lưu báo cáo do lỗi.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>Máy chủ trả về phản hồi trống.</ServerResponseEmpty>
+    <ServerResponseNotRead>Không thể đọc phản hồi từ máy chủ.</ServerResponseNotRead>
     <ServiceNotFound>Dịch vụ '{0}' không tìm thấy.</ServiceNotFound>
     <SpreadsheetsNotSupported>Bảng tính không khả dụng: thư viện "Stimulsoft.Spreadsheet" chưa được tải.</SpreadsheetsNotSupported>
+    <UnexpectedError>Đã xảy ra lỗi không mong muốn. Vui lòng thử lại.</UnexpectedError>
+    <WebsiteUnavailable>Trang web tạm thời không khả dụng.</WebsiteUnavailable>
+    <WebsiteUpdating>Đang cập nhật...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>Phân tích của {0}</Analysis>
     <Assemblies>Lắp ráp</Assemblies>
     <BackupsKeptFor30Days>Các bản sao lưu bạn không khôi phục bây giờ sẽ được giữ trong 30 ngày.</BackupsKeptFor30Days>
     <ClickIgnore>Nhấp vào 'Bỏ qua' để xóa tất cả các tệp được lưu tự động.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Mã thông báo truy cập</AccessToken>
+    <AccessTokenError>Không thể lấy mã thông báo truy cập.</AccessTokenError>
     <AccountKey>Chìa khóa tài khoản</AccountKey>
     <AccountName>Tên tài khoản</AccountName>
     <AnyoneWithTheLink>Bất kỳ ai có liên kết</AnyoneWithTheLink>
+    <AttachDatabaseFile>Đính kèm tệp cơ sở dữ liệu</AttachDatabaseFile>
     <AuthorizationCode>Mã ủy quyền</AuthorizationCode>
+    <AuthorizationCodeError>Không thể lấy mã ủy quyền.</AuthorizationCodeError>
     <BlankAppsDatabase>Cơ sở dữ liệu Apps trống</BlankAppsDatabase>
     <BlobContentType>Loại nội dung blob</BlobContentType>
     <BlobName>Tên blob</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>Chỉnh sửa kết nối IBM DB2</DB2Edit>
     <DB2New>Tạo mới kết nối IBM DB2</DB2New>
     <EditConnection>Chỉnh sửa {0} kết nối</EditConnection>
+    <ExpiresInMinutes>Hết hạn sau {0} phút</ExpiresInMinutes>
     <Favorites>Yêu thích</Favorites>
     <FirebirdEdit>Chỉnh sửa kết nối Firebird</FirebirdEdit>
     <FirebirdNew>Tạo mới kết nối Firebird</FirebirdNew>
     <FirstRowIsHeader>Dòng đầu tiên là tiêu đề</FirstRowIsHeader>
+    <FreeTables>Bảng tự do</FreeTables>
     <GeneralAccess>Quyền truy cập chung</GeneralAccess>
     <GetAuthorizationCode>Nhận mã ủy quyền</GetAuthorizationCode>
     <GetTokens>Nhận mã</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>Chèn chuỗi kết nối mẫu</InsertSampleConnectionString>
     <JsonEdit>Chỉnh sửa dữ liệu JSON</JsonEdit>
     <JsonNew>Tạo mới dữ liệu JSON</JsonNew>
+    <LogicalName>Tên logic</LogicalName>
     <MySQLEdit>Chỉnh sửa kết nối MySQL</MySQLEdit>
     <MySQLNew>Tạo mới kết nối MySQL</MySQLNew>
     <NewConnection>Tạo mới {0} kết nối</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>Gần đây</RecentConnections>
     <RedirectUrl>Chuyển hướng URL</RedirectUrl>
     <RefreshAccessToken>Làm mới mã thông báo truy cập</RefreshAccessToken>
+    <RefreshAccessTokenError>Không thể làm mới mã thông báo truy cập.</RefreshAccessTokenError>
     <RefreshToken>Làm mới mã thông báo</RefreshToken>
     <RelationDirection>Hướng quan hệ</RelationDirection>
     <ReportConnections>Kết nối báo cáo</ReportConnections>
     <Restricted>Bị hạn chế</Restricted>
     <RetrievingListOfDatabases>Đang lấy danh sách cơ sở dữ liệu...</RetrievingListOfDatabases>
+    <SaveMyPassword>Lưu mật khẩu của tôi</SaveMyPassword>
     <SelectData>Chọn dữ liệu</SelectData>
+    <SelectOrEnterDatabaseName>Chọn hoặc nhập tên cơ sở dữ liệu</SelectOrEnterDatabaseName>
+    <Server>Máy chủ</Server>
     <ServiceAccountKeyFile>Tệp khóa tài khoản dịch vụ</ServiceAccountKeyFile>
     <SpreadsheetId>Mã bảng tính</SpreadsheetId>
     <SqlCeEdit>Chỉnh sửa kết nối SQLServerCE</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>Bỏ ghim</Unpin>
     <UseBearerAuthentication>Sử dụng xác thực bearer</UseBearerAuthentication>
     <UseOwnClientID>Sử dụng "ID khách hàng" và "Bí mật khách hàng"</UseOwnClientID>
+    <UseSqlAuthentication>Sử dụng xác thực SQL</UseSqlAuthentication>
     <UseToken>Sử dụng mã thông báo</UseToken>
+    <UseWindowsAuthentication>Sử dụng xác thực Windows</UseWindowsAuthentication>
     <VistaDBEdit>Chỉnh sửa kết nối VistaDB</VistaDBEdit>
     <VistaDBNew>Tạo mới kết nối VistaDB</VistaDBNew>
     <XmlEdit>Chỉnh sửa dữ liệu XML</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>Tạo truy vấn mới</QueryNew>
     <QueryText>Văn bản truy vấn</QueryText>
     <QueryTimeout>Thời gian chờ truy vấn</QueryTimeout>
+    <RelationDifferentCounts>Số cột cha không khớp với số cột con.</RelationDifferentCounts>
+    <RelationDifferentDataSets>Nguồn dữ liệu cha '{0}' và nguồn dữ liệu con '{1}' không nằm trong cùng một DataSet nên không thể dùng trong quan hệ này. Bật thuộc tính "Lưu tạm tất cả dữ liệu" của báo cáo để đưa chúng vào một DataSet.</RelationDifferentDataSets>
+    <RelationDifferentTypes>Kiểu '{0}' của cột '{1}' không khớp với kiểu '{2}' của cột '{3}'.</RelationDifferentTypes>
     <RelationEdit>Chỉnh sửa quan hệ</RelationEdit>
     <RelationNew>Tạo quan hệ mới</RelationNew>
+    <ResourceAddAlias>Thêm bí danh: tên hiển thị trong từ điển dữ liệu</ResourceAddAlias>
+    <ResourceAliasHint>Hiển thị trong từ điển dữ liệu</ResourceAliasHint>
+    <ResourceChooseSource>hoặc chọn nơi lấy tệp</ResourceChooseSource>
+    <ResourceCreateDataSource>Tạo nguồn dữ liệu từ tệp này</ResourceCreateDataSource>
     <ResourceEdit>Chỉnh sửa tài nguyên</ResourceEdit>
+    <ResourceFontError>Tệp phông chữ không hợp lệ</ResourceFontError>
+    <ResourceFormats>Tệp dữ liệu, hình ảnh, phông chữ, báo cáo, tài liệu PDF và Word, văn bản đa dạng</ResourceFormats>
+    <ResourceImageError>Không thể hiển thị hình ảnh</ResourceImageError>
+    <ResourceLargeFile>Tệp lớn: mẫu báo cáo sẽ tăng thêm {0}.</ResourceLargeFile>
+    <ResourceNameFromFile>Tên sẽ được lấy từ tên tệp</ResourceNameFromFile>
+    <ResourceNameInUse>Tên đó đã tồn tại.</ResourceNameInUse>
     <ResourceNew>Tạo tài nguyên mới</ResourceNew>
+    <ResourceUseData>Đây là bản xem trước. Để thay đổi dữ liệu, hãy thay thế tệp.</ResourceUseData>
+    <ResourceUseDocument>Khi bật "Có sẵn trong trình xem", người đọc có thể mở và lưu tài liệu.</ResourceUseDocument>
+    <ResourceUseEditableData>Đây là bản xem trước. Nhấp vào "Chỉnh sửa" để thay đổi dữ liệu.</ResourceUseEditableData>
+    <ResourceUseFont>Thêm {0} vào danh sách phông chữ của các thành phần văn bản.</ResourceUseFont>
+    <ResourceUseGis>Dữ liệu được lưu trong báo cáo và được đọc khi kết xuất báo cáo.</ResourceUseGis>
+    <ResourceUseImage>Dùng trong thành phần "Hình ảnh" hoặc làm thủy ấn của trang.</ResourceUseImage>
+    <ResourceUseMap>Dùng trong thành phần "Bản đồ".</ResourceUseMap>
+    <ResourceUseReport>Dùng trong thành phần "Báo cáo phụ". Tham số chỉ hoạt động với .mrt và .mrz.</ResourceUseReport>
+    <ResourceUseRichText>Dùng trong thành phần "Văn bản đa dạng". Bạn vẫn có thể chỉnh sửa văn bản tại đó.</ResourceUseRichText>
     <RetrieveColumns>Lấy cột</RetrieveColumns>
     <RetrieveColumnsAllowRun>Cho phép thực thi StoredProc</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Lấy cột và tham số</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Z đến A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Rút gọn số lớn: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Kế toán</Accounting>
     <AccountingDescription>Định dạng kế toán căn thẳng các ký hiệu tiền tệ và dấu thập phân trong một cột.</AccountingDescription>
     <AlignCenterAcrossSelection>Căn giữa qua vùng chọn</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>Ký hiệu tiền tệ</CurrencySymbol>
     <Custom>Tùy chỉnh</Custom>
     <CustomDescription>Nhập mã định dạng số, sử dụng một trong các mã hiện có làm điểm bắt đầu.</CustomDescription>
+    <CustomMaskHint>Nhập mặt nạ hoặc chọn từ danh sách.</CustomMaskHint>
     <Date>Ngày</Date>
     <DateDescription>Định dạng ngày hiển thị số sê-ri ngày và giờ dưới dạng giá trị ngày. Các định dạng ngày bắt đầu bằng dấu sao (*) sẽ thay đổi theo cài đặt ngày và giờ khu vực được chỉ định cho hệ điều hành.</DateDescription>
     <DateTimeFormat>Định dạng thời gian</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>Chữ số Nhật Bản</JapaneseNumerals>
     <JustifyDistributed>Căn đều phân bố</JustifyDistributed>
     <Locale>Bản địa (vị trí)</Locale>
+    <LocalFormatsDescription>Các định dạng có nhãn "Cục bộ" tuân theo cài đặt cục bộ của máy tính hiển thị báo cáo.</LocalFormatsDescription>
+    <LocalMark>Cục bộ</LocalMark>
     <MobilePhoneNumber>Số điện thoại di động</MobilePhoneNumber>
     <nameFalse>Sai</nameFalse>
     <nameNo>Không</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>Giá trị âm màu đỏ</NegativeInRed>
     <NegativeNumbers>Số âm</NegativeNumbers>
     <NegativePattern>Mẫu tiêu cực</NegativePattern>
+    <NoFormatDescription>Giá trị được hiển thị nguyên trạng, không định dạng. Không cần thiết lập gì.</NoFormatDescription>
     <Number>Số</Number>
     <NumberDescription>Số được dùng để hiển thị số thông thường. Tiền tệ và Kế toán cung cấp định dạng chuyên biệt cho giá trị tiền tệ.</NumberDescription>
     <Percentage>Phần trăm</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>Thuộc tính</Properties>
     <ResidentRegistrationNumber>Số đăng ký cư trú</ResidentRegistrationNumber>
     <Sample>Mẫu</Sample>
+    <SampleLarge>Số lớn</SampleLarge>
+    <SampleNegative>Số âm</SampleNegative>
+    <SamplePositive>Số dương</SamplePositive>
     <SampleText>Văn bản mẫu</SampleText>
     <Scientific>Khoa học</Scientific>
     <SocialSecurityNumber>Số an sinh xã hội</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>Lưu kiểu</Save>
     <Style>Kiểu</Style>
     <StyleCollectionsNotFound>Không tìm thấy bộ sưu tập kiểu.</StyleCollectionsNotFound>
+    <StyleFromComponent>Kiểu dựa trên định dạng của thành phần '{0}'</StyleFromComponent>
     <title>Trình thiết kế kiểu</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>Thuật sĩ báo cáo</ReportWizard>
     <ServiceSelectForm>Chọn dịch vụ</ServiceSelectForm>
     <SqlExpressionsForm>Các biểu thức SQL</SqlExpressionsForm>
+    <StringCollectionEditor>Trình chỉnh sửa tập hợp chuỗi</StringCollectionEditor>
+    <StringCollectionInfo>Nhập các chuỗi trong tập hợp (mỗi chuỗi một dòng)</StringCollectionInfo>
     <SubReportPageSelectForm>Chọn trang báo cáo phụ</SubReportPageSelectForm>
     <TextEditorForm>Trình soạn thảo văn bản</TextEditorForm>
     <ViewDataForm>Xem dữ liệu</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>Tuân thủ tiêu chuẩn PDF/A để lưu trữ tài liệu lâu dài.</PdfACompliance>
     <PdfUniversalAccessibility>Tuân thủ tiêu chuẩn PDF/UA cho tài liệu mà mọi người đều có thể truy cập.</PdfUniversalAccessibility>
     <Print>In báo cáo.</Print>
+    <ProtectionPassword>Mật khẩu được yêu cầu để chỉnh sửa các trang của tài liệu.</ProtectionPassword>
     <PutFeedPageCode>Bắt đầu mỗi trang trên một tờ mới bằng ký tự nạp trang.</PutFeedPageCode>
     <RangePages>Phạm vi trang: một trang, danh sách phân tách bằng dấu phẩy hoặc khoảng trang có dấu gạch nối, ví dụ 1,3,5-12.</RangePages>
     <RangePagesField>Các trang cần xuất: để trống trường cho tất cả các trang, hoặc nhập các trang và khoảng trang cách nhau bằng dấu phẩy, ví dụ 1, 3, 5-12. Nút "Hiện tại" chèn trang hiện tại.</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Thời gian chờ yêu cầu cho các truy vấn SQL vượt quá thời gian chờ yêu cầu của trình thiết kế báo cáo. Đặt thời gian chờ yêu cầu cho thành phần thiết kế không quá {0} giây.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>Giá trị nhập vào cột '{0}' có định dạng không hợp lệ.</ColumnValueInvalidFormat>
     <Copied>Đã sao chép</Copied>
     <DatabaseAlreadyExists>Cơ sở dữ liệu đã tồn tại</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Đã có cơ sở dữ liệu với tên này. Bạn có muốn thêm bảng vào đó không?</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>Khi xem báo cáo được chia sẻ, kết xuất sẽ xảy ra ở chế độ giải thích</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>Tài nguyên "{0}" không thể bị xóa vì nó được sử dụng trong báo cáo.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Hãy lưu quyền truy cập báo cáo trước khi mở đường dẫn.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>Kết nối máy chủ của báo cáo không còn hoạt động. Hãy mở lại báo cáo hoặc dùng "Lưu thành".</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>URL chia sẻ của mục đã được cập nhật.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>Để chia sẻ báo cáo của bạn, bạn nên lưu báo cáo vào đám mây Stimulsoft.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Chuyển đổi giữa các chế độ sẽ làm mất các thay đổi. Bạn có muốn tiếp tục?</SwitchingBetweenModes>
@@ -3630,6 +3730,7 @@
     <ActivationWrongAccountType>Loại tài khoản của bạn không được cho phép kích hoạt Stimulsoft Server.</ActivationWrongAccountType>
     <AITokensExhausted>Tokens của bạn đã hết. Vui lòng liên hệ với bộ phận bán hàng của chúng tôi tại sales@stimulsoft.com.</AITokensExhausted>
     <Alert>Cảnh báo</Alert>
+    <AllRightsReserved>Bảo lưu mọi quyền</AllRightsReserved>
     <AuthAccountAlreadyExists>Tài khoản có tên người dùng (email) này đã tồn tại. Để liên kết nó với tài khoản {0} của bạn, vui lòng sử dụng mật khẩu tài khoản Stimulsoft của bạn.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>Không thể sử dụng tài khoản ngay bây giờ.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>Tài khoản chưa được kích hoạt. Vui lòng làm theo các hướng dẫn được gửi đến thư điện tử trong quá trình đăng ký.</AuthAccountIsNotActivated>
@@ -3755,6 +3856,7 @@
     <OutOfRange>Ngoài phạm vi ("{0}")</OutOfRange>
     <ParsingCommandException>Một ngoại lệ xử lý lệnh trong XML được chỉ định: {0}</ParsingCommandException>
     <PleaseLogin>Vui lòng đăng nhập bằng thông tin xác thực tài khoản Stimulsoft của bạn hoặc đăng ký tài khoản mới trước khi xuất bản báo cáo.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Vui lòng đăng nhập bằng thông tin xác thực tài khoản Stimulsoft của bạn hoặc đăng ký tài khoản mới trước khi mở báo cáo.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Giá trị thuộc tính không hợp lệ</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Hãy mua gói đăng ký hoặc thêm mã bản quyền của bạn vào ứng dụng để tiếp tục sử dụng các sản phẩm Stimulsoft sau thời gian dùng thử.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Hãy mua gói đăng ký để tiếp tục sử dụng các sản phẩm Stimulsoft sau thời gian dùng thử.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4800,6 +4902,8 @@
     <StiStyleConditionTypeComponentType>Kiểu thành phần</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Vị trí</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Vị trí</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Trung bình cộng</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>Biểu thức</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>Tất cả các giá trị</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Bỏ qua giá trị null</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>Bỏ qua 0 và null</StiSummaryValuesSkipZerosAndNulls>
@@ -5234,6 +5338,7 @@
     <CustomFonts>Phông tùy chỉnh</CustomFonts>
     <CustomFormat>Tùy chỉnh định dạng</CustomFormat>
     <CutPieList>Danh sách hình tròn cắt</CutPieList>
+    <DashboardFunctions>Hàm bảng thông tin</DashboardFunctions>
     <Data>Dữ liệu</Data>
     <DataAdapter>Bộ điều hợp dữ liệu</DataAdapter>
     <DataAdapters>Các bộ điều hợp dữ liệu</DataAdapters>
@@ -6053,6 +6158,7 @@
     <Summaries>Tóm tắt</Summaries>
     <Summary>Tóm tắt</Summary>
     <SummaryAlignment>Căn chỉnh tóm tắt</SummaryAlignment>
+    <SummaryCalculationMode>Chế độ tính toán tóm tắt</SummaryCalculationMode>
     <SummaryExpression>Biểu thức tóm tắt</SummaryExpression>
     <SummarySortDirection>Hướng sắp xếp tóm tắt</SummarySortDirection>
     <SummaryType>Loại tóm tắt</SummaryType>
@@ -6285,6 +6391,7 @@
     <CriteriaSortOrder>Thứ tự sắp xếp</CriteriaSortOrder>
     <CriteriaSortType>Kiểu sắp xếp</CriteriaSortType>
     <Database>Cơ sở dữ liệu</Database>
+    <DataSourceNotSupported>Loại nguồn dữ liệu này không hỗ trợ trình tạo truy vấn.</DataSourceNotSupported>
     <DataSourceProperties>Thuộc tính nguồn dữ liệu</DataSourceProperties>
     <DialectDontSupportDatabases>Máy chủ không hỗ trợ các truy vấn với các đối tượng từ các cơ sở dữ liệu khác nhau.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>Máy chủ không hỗ trợ các lược đồ.</DialectDontSupportSchemas>
@@ -6343,6 +6450,7 @@
     <qnDataWritingResponsibility>Bạn chịu trách nhiệm về những gì được ghi. Cho phép ghi?</qnDataWritingResponsibility>
     <qnDeleteAll>Bạn có muốn xóa tất cả các mục không?</qnDeleteAll>
     <qnDeleteAllSchedulers>Bạn có muốn xóa tất cả các bộ lập kế hoạch không?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Bạn có chắc chắn muốn xóa cột đã chọn '{0}' không?</qnDeleteColumn>
     <qnDeleteInvitation>Bạn có muốn xóa lời mời gửi đến {0} không?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>Liên kết trong email mời sẽ không còn hoạt động. Bạn có thể gửi lời mời mới bất cứ lúc nào.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>Bạn có muốn xóa bộ lập kế hoạch "{0}" không?</qnDeleteScheduler>
@@ -6377,6 +6485,7 @@
     <DoYouWantTo>Bạn có muốn</DoYouWantTo>
     <LastWeek>Tuần trước</LastWeek>
     <LocalDisk>Ổ đĩa cục bộ ({0})</LocalDisk>
+    <MessageFolderNotAvailable>Hiện không thể truy cập thư mục đó. Có thể bạn chưa kết nối với thư mục hoặc thư mục không còn tồn tại.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Tên thư mục không hợp lệ.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>Tên đó đã tồn tại. Vui lòng sử dụng một tên khác.</MessageThatNameAlreadyExists>
     <MoreLocations>Các vị trí khác →</MoreLocations>
@@ -6578,7 +6687,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>Duyệt</Browse>
+    <DatabasesAndDocuments>Cơ sở dữ liệu và tài liệu</DatabasesAndDocuments>
     <Import>Nhập vào</Import>
+    <ReportTools>Công cụ báo cáo</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Chạy báo cáo</ActionRunReport>
@@ -6907,11 +7018,14 @@
     <CustomCategory>Danh mục tùy chỉnh</CustomCategory>
     <EditCode>Chỉnh sửa mã</EditCode>
     <EditWithBlockly>Chỉnh sửa với blockly</EditWithBlockly>
+    <FunctionExecuted>Đã thực thi phương thức</FunctionExecuted>
+    <InterpretationModeInfo>Báo cáo này sử dụng chế độ thông dịch, trong đó các hàm có mã không hoạt động. Chuyển chế độ kịch bản sang "Khối".</InterpretationModeInfo>
     <LanguageBlockly>Blockly: trình tạo báo cáo trên mọi nền tảng.</LanguageBlockly>
     <LanguageCSharp>C#: trình tạo báo cáo cho .NET Framework, .NET và JavaScript.</LanguageCSharp>
     <LanguageJS>JS: trình tạo báo cáo cho JavaScript, PHP và Python.</LanguageJS>
     <LanguagesIntroduction>Thân hàm chạy theo ngôn ngữ kịch bản của báo cáo. Báo cáo này dùng {0}.</LanguagesIntroduction>
     <LanguageVB>VB: chỉ trình tạo báo cáo cho .NET Framework, ở chế độ tính toán Biên dịch.</LanguageVB>
+    <Result>Kết quả: {0}</Result>
     <ReturnType>Kiểu trả về</ReturnType>
     <Script>Kịch bản</Script>
     <ScriptMode>Chế độ kịch bản</ScriptMode>
@@ -6935,6 +7049,24 @@
     <AIGeneratedReport>Báo cáo được tạo bởi AI</AIGeneratedReport>
     <AIWizard>Thuật sĩ AI</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>Chọn cách tạo cơ sở dữ liệu mới</AppsChooseOption>
+    <AppsCompleted>Cơ sở dữ liệu và các bảng đã được tạo. Nhấp vào "Hoàn thành" để tạo báo cáo với cơ sở dữ liệu đã kết nối.</AppsCompleted>
+    <AppsCompletedWithoutExamples>Cơ sở dữ liệu và các bảng đã được tạo nhưng không thể nhập dữ liệu mẫu. Nhấp vào "Hoàn thành" để tạo báo cáo với cơ sở dữ liệu đã kết nối.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Tự xác định các bảng, trường và cấu trúc</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>Đang tạo cơ sở dữ liệu '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>Đang tạo bảng '{0}'...</AppsCreatingTable>
+    <AppsDatabase>Cơ sở dữ liệu Apps</AppsDatabase>
+    <AppsDescribeActivity>Hãy mô tả lĩnh vực hoạt động của bạn, cấu trúc cơ sở dữ liệu sẽ được chọn cho bạn:</AppsDescribeActivity>
+    <AppsExampleDataError>Dữ liệu mẫu của các bảng sau chưa được nhập: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>Không thể tạo bảng từ yêu cầu của bạn. Hãy mô tả tác vụ theo cách khác.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Đang tạo cấu trúc cơ sở dữ liệu...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Tải dữ liệu lên và chúng tôi sẽ tạo bảng cho bạn</AppsImportFilesDescription>
+    <AppsImportingExampleData>Đang nhập dữ liệu mẫu vào bảng '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>Đang nhập bảng '{0}': {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>Bảng '{0}' đã được nhập.</AppsImportTableCompleted>
+    <AppsImportTableError>Không thể nhập bảng '{0}'.</AppsImportTableError>
+    <AppsTablesAlreadyExist>Các bảng này đã có trong cơ sở dữ liệu: {0}. Hãy đổi tên chúng để tiếp tục.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Mô tả cơ sở dữ liệu bằng ngôn ngữ tự nhiên</AppsUseAIDescription>
     <BlankDashboard>Bảng thông tin trống</BlankDashboard>
     <BlankForm>Mẫu trống</BlankForm>
     <BlankReport>Báo cáo trống</BlankReport>
@@ -6946,6 +7078,7 @@
     <ButtonNext>Tiếp</ButtonNext>
     <ColumnsOrder>Thứ tự cột</ColumnsOrder>
     <Company>Công ty</Company>
+    <ContactName>Tên người liên hệ</ContactName>
     <CountOf>{0} trên {1}</CountOf>
     <CreateDataManually>Tạo dữ liệu thủ công</CreateDataManually>
     <Custom>Tùy chỉnh</Custom>
@@ -7064,7 +7197,7 @@
     <Reset>Cài lại</Reset>
     <Results>Kết quả</Results>
     <RunWizard>Chạy thuật sĩ</RunWizard>
-    <SampleData>Dữ liệu mẫu.</SampleData>
+    <SampleData>Dữ liệu mẫu</SampleData>
     <SearchAllTypes>Tìm trong tất cả các loại</SearchAllTypes>
     <SearchTryOtherWords>Hãy thử từ khác hoặc kiểm tra chính tả.</SearchTryOtherWords>
     <SelectColumns>Chọn cột</SelectColumns>
@@ -7085,11 +7218,13 @@
     <SuggestionFailed>AI không thể đề xuất cột.</SuggestionFailed>
     <SuggestWithAI>Gợi ý bằng AI</SuggestWithAI>
     <TablesLinked>Cách các bảng được liên kết</TablesLinked>
+    <ThankYouNote>Lời cảm ơn</ThankYouNote>
     <Themes>Chủ đề</Themes>
     <title>Báo cáo mới</title>
     <Totals>Tất cả</Totals>
     <UseDemoData>Sử dụng dữ liệu mẫu</UseDemoData>
     <UsingReportWizard>Sử dụng thuật sỹ báo cáo</UsingReportWizard>
+    <Website>Trang web</Website>
     <Where>Điều kiện</Where>
     <Wizard>Thuật sĩ</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Bạn đã không mở bất kỳ báo cáo gần đây. Để duyệt báo cáo, hãy bắt đầu bằng cách nhấp vào Mở tệp hiện có.</YouHaveNotOpenedAnyReportRecently>

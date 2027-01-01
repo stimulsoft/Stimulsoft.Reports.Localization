@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>Alle Komponenten</AllComponents>
     <AllComponentsFrom>Alle Komponenten aus</AllComponentsFrom>
+    <ChangeBrush>Pinsel ändern</ChangeBrush>
     <ColorHex>Farbe-Hex</ColorHex>
     <ColumnName>Spaltenname</ColumnName>
     <DateTime>Datum und Zeit</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Eigenschaft festlegen</SetProperty>
     <SetSqlCommand>SQL-Befehl festlegen</SetSqlCommand>
     <SetVariable>Variable festlegen</SetVariable>
+    <ShowMessage>Meldung anzeigen</ShowMessage>
     <Strings>Zeichenfolgen</Strings>
     <ThisComponent>Diese Komponente</ThisComponent>
     <ThisReport>Dieser Bericht</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>Wollen Sie den Bericht "{0}" aus dem Speicher wirklich löschen?</AreYouSureYouWantDeleteReport>
     <Authorize>Autorisieren</Authorize>
     <AuthorizeWithLicenseKey>Mit dem Lizenzschlüssel autorisieren</AuthorizeWithLicenseKey>
+    <BasicLicense>Basislizenz</BasicLicense>
     <ButtonChangePassword>Passwort ändern</ButtonChangePassword>
     <ButtonDeleteAll>Alles löschen</ButtonDeleteAll>
     <ButtonDesign>Bericht entwerfen</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>Ansicht</ButtonView>
     <ButtonWhereUsed>Wo wird es verwendet?</ButtonWhereUsed>
     <Cancel>Abbrechen</Cancel>
+    <Chat>Chat</Chat>
+    <ChatMessage>Nachricht eingeben...</ChatMessage>
+    <ChatYou>Sie</ChatYou>
     <CheckBoxMoveToRecycleBin>In Papierkorb verschieben</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Angemeldet bleiben</CheckBoxRememberMe>
     <CheckForUpdate>Nach Aktualisierungen suchen</CheckForUpdate>
     <Cloud>Cloud</Cloud>
     <Collection>Sammlung</Collection>
     <ConfirmEmailAddress>Bestätigen Sie Ihre E-Mail-Adresse</ConfirmEmailAddress>
+    <ContactUs>Kontakt aufnehmen</ContactUs>
     <ContinueAcceptTerms>Wenn Sie fortfahren, akzeptieren Sie {0} und {1}.</ContinueAcceptTerms>
     <Create>Erstellen</Create>
     <CreateError>Fehler beim Erstellen des Berichtes.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Passwort vergessen</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Ich habe ein Passwort</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>Neues Konto erstellen</HyperlinkRegisterAccount>
+    <InstallDesigner>Designer-App installieren</InstallDesigner>
     <InstallSamples>Beispiele installieren</InstallSamples>
     <Invitations>Einladungen</Invitations>
     <Invite>Einladen</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>Umbenennen von '{0}' nach '{1}'</OperationRename>
     <OperationUpload>'{0}' zum Server hochladen</OperationUpload>
     <page>Seite</page>
+    <PlanCreators>Ersteller</PlanCreators>
+    <PlanCreatorsInfo>Ein Ersteller ist eine Person, die ein Konto auf dem Server hat und mit dem Produkt Berichtsvorlagen und Dashboards erstellt, bearbeitet, anzeigt und löscht.</PlanCreatorsInfo>
+    <PlanItemsInfo>Ein Element ist jede Datei, die in einem Arbeitsbereich Ihres Kontos hochgeladen oder erstellt wurde: eine Berichts- oder Dashboard-Vorlage, ein gerendertes Dokument, eine Datendatei, ein exportiertes Dokument, ein Bild usw.</PlanItemsInfo>
+    <PlanMaxDataRows>Max. Datenzeilen</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>Die maximale Anzahl der Datenzeilen in einer Tabelle, in einem Datencache oder in allen Daten eines Berichts oder Dashboards. Die Anzahl der Spalten ist nicht begrenzt.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Max. Dateigröße</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>Die maximale Größe einer Datei im Cloud-Speicher. Sie gilt für alle Dateien: Vorlagen, Datendateien, gerenderte und exportierte Dokumente.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Max. Berichtsseiten</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>Die maximale Anzahl der Seiten in einem gerenderten Bericht. Wird das Limit erreicht, endet das Rendern auf der letzten verfügbaren Seite.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Max. Ressourcen</PlanMaxResources>
+    <PlanMaxResourcesInfo>Die maximale Anzahl der Ressourcen in einer Vorlage. Ressourcen können Datendateien, Bilder und Dateien anderer verfügbarer Formate sein.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Max. Ressourcengröße</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>Die maximale Gesamtgröße der Ressourcen in einer Vorlage. Ressourcen können Datendateien, Bilder und Dateien anderer verfügbarer Formate sein.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Aktualisierungen</PlanRefreshes>
+    <PlanRefreshesInfo>Die Anzahl der Aktualisierungen aller Dashboards, Berichte und Daten. Eine Aktualisierung ist das Anzeigen eines Dashboards, das Rendern eines Berichts oder das Aktualisieren von Daten.</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloud-Ressourcen</PlanResources>
+    <PlanUnlimited>Unbegrenzt</PlanUnlimited>
+    <PlanUpgradeInfo>Wenn Sie mehr {0} benötigen, erweitern Sie Ihren Abonnementplan. Damit erhalten Sie höhere Limits und mehr Funktionen.</PlanUpgradeInfo>
     <Platforms>Plattformen</Platforms>
     <Port>Port</Port>
     <PrivacyPolicy>Datenschutz</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Miniaturansicht</ToolTipThumbnailMode>
     <ToolTipViewFile>Ausgewählte Datei anzeigen.</ToolTipViewFile>
     <ToolTipViewReport>Den ausgewählten Bericht im Viewer anzeigen.</ToolTipViewReport>
+    <TrialLicense>Testlizenz</TrialLicense>
     <TwoFactorAttemptsExceeded>Zu viele falsche Codes. Bitte melden Sie sich erneut an.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Bestätigungscode</TwoFactorCode>
     <TwoFactorEnterTheCode>Geben Sie den sechsstelligen Code aus Ihrer Authentifizierungs-App ein.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>Text in Zellen</StiTextInCells>
     <StiTreeView>Baumansicht</StiTreeView>
     <StiTreeViewBox>Baumansichtsfeld</StiTreeViewBox>
+    <StiUndefinedComponent>Nicht definierte Komponente</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Vertikale Linie</StiVerticalLinePrimitive>
     <StiWebContent>Webinhalt</StiWebContent>
     <StiWinControl>Win Control</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Alle auswählen</CheckedAll>
+    <EnglishName>Englischer Name</EnglishName>
     <HideText>Text ausblenden</HideText>
+    <IsoCode>ISO-Code</IsoCode>
     <KeysChangePosition>Die Tasten (links, oben, rechts, unten)werden für die Veränderung der Textposition verwendet</KeysChangePosition>
     <KeysChangeSize>Shift + Tasten (links, oben, rechts, unten) werden für die Veränderung von Größe des Textbereiches</KeysChangeSize>
     <UncheckedAll>Alle abwählen</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>Filter von '{0}' leeren</ClearFilterFrom>
     <ColorScale>Farbenskala</ColorScale>
     <ColumnInteractions>Spalten-Interaktionen</ColumnInteractions>
+    <CountDistinct>Anzahl (eindeutig)</CountDistinct>
     <CreateDataBinding>Datenbindung erstellen</CreateDataBinding>
     <CustomFilter>Benutzerdefinierter Filter...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Dashboards werden nicht im WPF-Designer unterstützt.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>Reihen überspringen und begrenzen</LimitRows>
     <Measure>Maß</Measure>
     <Measures>Maße</Measures>
+    <Median>Median</Median>
     <Metrics>Metriken</Metrics>
     <NewDimension>Neue Dimension</NewDimension>
     <NewField>Neues Feld</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} ausgewählt</NSelected>
     <Nulls>(Nullen)</Nulls>
     <NumberFilters>Anzahlfilter</NumberFilters>
+    <OnlineMapAdminDivision1Hint>Erste Verwaltungsebene innerhalb des Landes/der Region, z. B. ein Bundesland oder eine Provinz.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Zweite Verwaltungsebene innerhalb des Landes/der Region, z. B. ein Landkreis.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>Die Verwaltungsebene des Gebiets in der Hierarchie des Landes, z. B. Bundesland oder Gemeinde. Die Ebenen verschiedener Länder entsprechen einander nur ungefähr.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>Ein Teil einer Ortschaft, der bekannt ist, aber oft keine klaren Grenzen hat.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>Die nächstgrößere Postleitzahlkategorie, die durch das Zusammenfassen der Gebiete '{0}' entsteht.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>Ein dicht besiedeltes Gebiet, z. B. eine Stadt, eine Kleinstadt oder ein Dorf.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>Die kleinste Postleitzahlkategorie, z. B. eine einzelne Postleitzahl.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Öffnen Sie den Bericht im Designer, um seine Dashboards anzuzeigen.</OpenInDesignerToViewDashboards>
     <ParentElement>Übergeordnetes Element</ParentElement>
     <Priority>Priorität</Priority>
     <RangeMode>Bereich-Modus</RangeMode>
     <RangeType>Bereich-Typ</RangeType>
+    <Rank>Rang</Rank>
     <RemoveActions>Aktionen entfernen</RemoveActions>
     <RemoveAllFields>Alle Felder entfernen</RemoveAllFields>
     <RemoveExpression>Ausdruck entfernen</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>Werte ersetzen</ReplaceValues>
     <ReportContainsDashboards>Dieser Bericht enthält Dashboards</ReportContainsDashboards>
     <ReportSnapshot>Berichtsschnappschuss</ReportSnapshot>
+    <RowNumber>Zeilennummer</RowNumber>
     <RowsCount>Reihenanzahl</RowsCount>
     <RunFieldsEditor>Feldereditor ausführen</RunFieldsEditor>
     <RunFieldsEditorInfo>Feldereditor ausführen, um die Interaktion jeder Tabellenspalte zu ändern.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Sortieren von Z bis A</SortZA>
     <Sparklines>Sparklines</Sparklines>
     <StringFilters>Textfilter</StringFilters>
+    <Subtotal>Zwischensumme</Subtotal>
     <TransformationHint>Auf die Kopfzeile der Tabelle klicken, um Sortierung, Filterung oder Bearbeitung der Daten zu übernehmen. Diese Verarbeitung wird nur für Daten dieses Elementes übernommen werden.</TransformationHint>
     <Trend>Trend</Trend>
     <ViewEditCompilationNotice>Sie können nicht den Bericht, in dem die Eigenschaft 'Report.CalculationMode' dem Wert 'Compilation' entspricht, bearbeiten. Bitte, setzen Sie diese Eigenschaft auf den Wert 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Bearbeiten ist nicht verfügbar</ViewEditCompilationTitle>
     <ViewModeDesktop>Desktop</ViewModeDesktop>
     <ViewModeMobile>Mobile</ViewModeMobile>
+    <WeightedAverage>Gewichteter Durchschnitt</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Verbindung</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>Fehlerliste</ErrorsList>
     <FieldRequire>Das Feld "{0}" muss ausgefüllt werden.</FieldRequire>
     <FileNotFound>Datei '{0}' wurde nicht gefunden.</FileNotFound>
+    <FormsNotSupported>Berichte mit Formularen werden nicht unterstützt.</FormsNotSupported>
     <IdentifierIsNotValid>Der Bezeichner '{0}' ist unzulässig.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Datenquelle für die Komponente konnte nicht gefunden werden.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>Der Pfad ist ungültig. Ein Pfad zu lokalen Ressourcen ist nicht zulässig.</LocalPathNotAllowed>
     <NameExists>Es gibt bereits eine Komponente mit dem Namen '{0}'. Die Namen der Komponenten müssen eindeutig.</NameExists>
     <NoServices>Dienste wurden in '{0}' nicht gefunden</NoServices>
     <NotAssign>Datenquelle undefiniert.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>Es kann nur eine Komponente 'Inhaltstabelle' gleichzeitig in einem Bericht verwendet werden.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Unmöglich, diese Aktion zur Primärspalte von '{0}' zu übernehmen.</PrimaryColumnAction>
     <RelationsNotFound>Beziehungen wurden nicht gefunden.</RelationsNotFound>
+    <ReportCannotBeRendered>Der Bericht kann nicht gerendert werden.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>Es sind Fehler aufgetreten. Der Bericht konnte nicht gespeichert werden.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>Der Server hat eine leere Antwort zurückgegeben.</ServerResponseEmpty>
+    <ServerResponseNotRead>Die Antwort des Servers kann nicht gelesen werden.</ServerResponseNotRead>
     <ServiceNotFound>'{0}'-Dienst wurde nicht gefunden.</ServiceNotFound>
     <SpreadsheetsNotSupported>Tabellenkalkulationen sind nicht verfügbar: Die Assembly "Stimulsoft.Spreadsheet" ist nicht geladen.</SpreadsheetsNotSupported>
+    <UnexpectedError>Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.</UnexpectedError>
+    <WebsiteUnavailable>Die Website ist vorübergehend nicht verfügbar.</WebsiteUnavailable>
+    <WebsiteUpdating>Ein Update wird durchgeführt...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0}-Analyse</Analysis>
     <Assemblies>Assemblierungen</Assemblies>
     <BackupsKeptFor30Days>Backups, die Sie jetzt nicht wiederherstellen, werden 30 Tage lang aufbewahrt.</BackupsKeptFor30Days>
     <ClickIgnore>Klicken Sie 'Ignorieren', um alle automatisch gespeicherten Dateien zu löschen.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Zugangstoken</AccessToken>
+    <AccessTokenError>Das Zugangstoken konnte nicht abgerufen werden.</AccessTokenError>
     <AccountKey>Account-Schlüssel</AccountKey>
     <AccountName>Accountname</AccountName>
     <AnyoneWithTheLink>Jeder mit dem Link</AnyoneWithTheLink>
+    <AttachDatabaseFile>Datenbankdatei anfügen</AttachDatabaseFile>
     <AuthorizationCode>Autorisierungscode</AuthorizationCode>
+    <AuthorizationCodeError>Der Autorisierungscode konnte nicht abgerufen werden.</AuthorizationCodeError>
     <BlankAppsDatabase>Leere Apps-Datenbank</BlankAppsDatabase>
     <BlobContentType>Blob Inhaltstyp</BlobContentType>
     <BlobName>Blob-Name</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>IBM DB2 Verbindung ändern</DB2Edit>
     <DB2New>Neue IBM DB2 Verbindung</DB2New>
     <EditConnection>{0} Verbindung bearbeiten</EditConnection>
+    <ExpiresInMinutes>Läuft in {0} Minuten ab</ExpiresInMinutes>
     <Favorites>Favoriten</Favorites>
     <FirebirdEdit>Firebird-Verbindung ändern</FirebirdEdit>
     <FirebirdNew>Neue Firebird-Verbindung</FirebirdNew>
     <FirstRowIsHeader>In der ersten Reihe sind die Kopfdaten</FirstRowIsHeader>
+    <FreeTables>Freie Tabellen</FreeTables>
     <GeneralAccess>Allgemeiner Zugang</GeneralAccess>
     <GetAuthorizationCode>Autorisierungscode erhalten</GetAuthorizationCode>
     <GetTokens>Token erhalten</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>Beispiel der Verbindungszeichenfolge einfügen</InsertSampleConnectionString>
     <JsonEdit>JSON-Daten bearbeiten</JsonEdit>
     <JsonNew>Neue JSON-Daten</JsonNew>
+    <LogicalName>Logischer Name</LogicalName>
     <MySQLEdit>MySQL-Verbindung bearbeiten</MySQLEdit>
     <MySQLNew>Neue MySQL-Verbindung</MySQLNew>
     <NewConnection>Neue {0} Verbindung</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>Zuletzt verwendet</RecentConnections>
     <RedirectUrl>Umleitungs-URL</RedirectUrl>
     <RefreshAccessToken>Zugangstoken aktualisieren</RefreshAccessToken>
+    <RefreshAccessTokenError>Das Zugangstoken konnte nicht aktualisiert werden.</RefreshAccessTokenError>
     <RefreshToken>Token aktualisieren</RefreshToken>
     <RelationDirection>Verbindungsrichtung</RelationDirection>
     <ReportConnections>Berichtsverbindungen</ReportConnections>
     <Restricted>Beschränkt</Restricted>
     <RetrievingListOfDatabases>Die Liste der Datenbanken wird abgerufen...</RetrievingListOfDatabases>
+    <SaveMyPassword>Kennwort speichern</SaveMyPassword>
     <SelectData>Daten auswählen</SelectData>
+    <SelectOrEnterDatabaseName>Datenbanknamen auswählen oder eingeben</SelectOrEnterDatabaseName>
+    <Server>Server</Server>
     <ServiceAccountKeyFile>Die Schlüssel-Datei des Service-Accounts</ServiceAccountKeyFile>
     <SpreadsheetId>Tabellenkalkulation-ID</SpreadsheetId>
     <SqlCeEdit>SQLServerCE-Verbindung ändern</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>Losheften</Unpin>
     <UseBearerAuthentication>Bearer-Authentifizierung verwenden</UseBearerAuthentication>
     <UseOwnClientID>Verwenden Sie eigene "Client ID" und "Client Secret"</UseOwnClientID>
+    <UseSqlAuthentication>SQL-Authentifizierung verwenden</UseSqlAuthentication>
     <UseToken>Token verwenden</UseToken>
+    <UseWindowsAuthentication>Windows-Authentifizierung verwenden</UseWindowsAuthentication>
     <VistaDBEdit>VistaDB-Verbindung bearbeiten</VistaDBEdit>
     <VistaDBNew>Neue VistaDB-Verbindung</VistaDBNew>
     <XmlEdit>XML-Daten ändern</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>Neue Abfrage</QueryNew>
     <QueryText>Abfragetext</QueryText>
     <QueryTimeout>Anfrage-Timeout</QueryTimeout>
+    <RelationDifferentCounts>Die Anzahl der übergeordneten Spalten stimmt nicht mit der Anzahl der untergeordneten Spalten überein.</RelationDifferentCounts>
+    <RelationDifferentDataSets>Die übergeordnete Datenquelle '{0}' und die untergeordnete Datenquelle '{1}' liegen nicht im selben DataSet und können daher in dieser Beziehung nicht verwendet werden. Aktivieren Sie die Berichtseigenschaft "Alle Daten cachieren", um sie in ein DataSet zu legen.</RelationDifferentDataSets>
+    <RelationDifferentTypes>Der Typ '{0}' der Spalte '{1}' stimmt nicht mit dem Typ '{2}' der Spalte '{3}' überein.</RelationDifferentTypes>
     <RelationEdit>Beziehung bearbeiten</RelationEdit>
     <RelationNew>Neue Beziehung</RelationNew>
+    <ResourceAddAlias>Alias hinzufügen: der Name, der im Datenwörterbuch angezeigt wird</ResourceAddAlias>
+    <ResourceAliasHint>Wird im Datenwörterbuch angezeigt</ResourceAliasHint>
+    <ResourceChooseSource>oder wählen Sie, woher sie kommen soll</ResourceChooseSource>
+    <ResourceCreateDataSource>Datenquelle aus dieser Datei erstellen</ResourceCreateDataSource>
     <ResourceEdit>Ressource bearbeiten</ResourceEdit>
+    <ResourceFontError>Ungültige Schriftartdatei</ResourceFontError>
+    <ResourceFormats>Datendateien, Bilder, Schriftarten, Berichte, PDF- und Word-Dokumente, Rich Text</ResourceFormats>
+    <ResourceImageError>Das Bild kann nicht angezeigt werden</ResourceImageError>
+    <ResourceLargeFile>Große Datei: vergrößert die Berichtsvorlage um {0}.</ResourceLargeFile>
+    <ResourceNameFromFile>Der Name wird aus dem Dateinamen übernommen</ResourceNameFromFile>
+    <ResourceNameInUse>Dieser Name wird bereits verwendet.</ResourceNameInUse>
     <ResourceNew>Neue Ressource</ResourceNew>
+    <ResourceUseData>Dies ist eine Vorschau. Um die Daten zu ändern, ersetzen Sie die Datei.</ResourceUseData>
+    <ResourceUseDocument>Wenn "Verfügbar im Viewer" aktiviert ist, können Leser das Dokument öffnen und speichern.</ResourceUseDocument>
+    <ResourceUseEditableData>Dies ist eine Vorschau. Klicken Sie auf "Bearbeiten", um die Daten zu ändern.</ResourceUseEditableData>
+    <ResourceUseFont>Fügt {0} zur Schriftartenliste der Textkomponenten hinzu.</ResourceUseFont>
+    <ResourceUseGis>Die Daten werden im Bericht gespeichert und beim Rendern des Berichts gelesen.</ResourceUseGis>
+    <ResourceUseImage>Verwenden Sie es in Bildkomponenten oder als Seitenwasserzeichen.</ResourceUseImage>
+    <ResourceUseMap>Verwenden Sie sie in Kartenkomponenten.</ResourceUseMap>
+    <ResourceUseReport>Verwenden Sie ihn in einer Unterberichtskomponente. Parameter funktionieren nur für .mrt und .mrz.</ResourceUseReport>
+    <ResourceUseRichText>Verwenden Sie ihn in einer Rich-Text-Komponente. Der Text kann dort weiterhin bearbeitet werden.</ResourceUseRichText>
     <RetrieveColumns>Alle Spalten auslesen</RetrieveColumns>
     <RetrieveColumnsAllowRun>StoredProc-Ausführen zulassen</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Spalten und Parameter abrufen</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Z bis A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Große Zahlen abkürzen: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Buchhaltung</Accounting>
     <AccountingDescription>Buchhaltungsformate richten die Währungssymbole und Dezimaltrennzeichen in einer Spalte aus.</AccountingDescription>
     <AlignCenterAcrossSelection>Über Auswahl zentrieren</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>Währungssymbol</CurrencySymbol>
     <Custom>Benutzerdefiniert</Custom>
     <CustomDescription>Geben Sie den Zahlenformatcode ein, und verwenden Sie dabei einen der vorhandenen Codes als Ausgangspunkt.</CustomDescription>
+    <CustomMaskHint>Geben Sie eine Maske ein oder wählen Sie eine aus der Liste.</CustomMaskHint>
     <Date>Datum</Date>
     <DateDescription>Datumsformate zeigen fortlaufende Datums- und Uhrzeitzahlen als Datumswerte an. Datumsformate, die mit einem Sternchen (*) beginnen, reagieren auf Änderungen der regionalen Datums- und Uhrzeiteinstellungen, die für das Betriebssystem festgelegt sind.</DateDescription>
     <DateTimeFormat>Datum-/Zeitanzeigeformat</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>Japanische Zahlzeichen</JapaneseNumerals>
     <JustifyDistributed>Verteilter Blocksatz</JustifyDistributed>
     <Locale>Gebietsschema (Standort)</Locale>
+    <LocalFormatsDescription>Die mit "Lokal" gekennzeichneten Formate folgen den Regionaleinstellungen des Computers, auf dem der Bericht angezeigt wird.</LocalFormatsDescription>
+    <LocalMark>Lokal</LocalMark>
     <MobilePhoneNumber>Mobiltelefonnummer</MobilePhoneNumber>
     <nameFalse>Falsch</nameFalse>
     <nameNo>Nein</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>Negative in Rot</NegativeInRed>
     <NegativeNumbers>Negative Zahlen</NegativeNumbers>
     <NegativePattern>Negative Maske</NegativePattern>
+    <NoFormatDescription>Werte werden unverändert und ohne Formatierung angezeigt. Hier gibt es nichts einzustellen.</NoFormatDescription>
     <Number>Zahl</Number>
     <NumberDescription>Das Format Zahl wird für die allgemeine Darstellung von Zahlen verwendet. Währung und Buchhaltung bieten spezielle Formate für Geldbeträge.</NumberDescription>
     <Percentage>Prozentsatz</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>Eigenschaften</Properties>
     <ResidentRegistrationNumber>Melderegisternummer</ResidentRegistrationNumber>
     <Sample>Beispiel</Sample>
+    <SampleLarge>Groß</SampleLarge>
+    <SampleNegative>Negativ</SampleNegative>
+    <SamplePositive>Positiv</SamplePositive>
     <SampleText>Beispieltext</SampleText>
     <Scientific>Wissenschaft</Scientific>
     <SocialSecurityNumber>Sozialversicherungsnummer</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>Stil speichern</Save>
     <Style>Stil</Style>
     <StyleCollectionsNotFound>Stile-Sammlungen nicht gefunden.</StyleCollectionsNotFound>
+    <StyleFromComponent>Stil basierend auf der Formatierung der Komponente '{0}'</StyleFromComponent>
     <title>Stil-Editor</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>Bericht-Assistent</ReportWizard>
     <ServiceSelectForm>Dienste auswählen</ServiceSelectForm>
     <SqlExpressionsForm>SQL-Ausdrücke</SqlExpressionsForm>
+    <StringCollectionEditor>Editor für Zeichenfolgensammlungen</StringCollectionEditor>
+    <StringCollectionInfo>Geben Sie die Zeichenfolgen der Sammlung ein (eine pro Zeile)</StringCollectionInfo>
     <SubReportPageSelectForm>Seite des Unterberichts auswählen</SubReportPageSelectForm>
     <TextEditorForm>Text-Editor</TextEditorForm>
     <ViewDataForm>Daten anzeigen</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>Den Standard PDF/A für die Langzeitarchivierung von Dokumenten einhalten.</PdfACompliance>
     <PdfUniversalAccessibility>Den Standard PDF/UA für barrierefreie Dokumente einhalten.</PdfUniversalAccessibility>
     <Print>Bericht drucken.</Print>
+    <ProtectionPassword>Das benötigte Passwort, um die Seiten des Dokuments zu bearbeiten.</ProtectionPassword>
     <PutFeedPageCode>Jede Seite mit einem Seitenvorschubzeichen auf einem neuen Blatt beginnen.</PutFeedPageCode>
     <RangePages>Der Seitenbereich: eine Seite, eine durch Kommas getrennte Liste oder ein Bereich mit Bindestrich, zum Beispiel 1,3,5-12.</RangePages>
     <RangePagesField>Die zu exportierenden Seiten: Lassen Sie das Feld für alle Seiten leer oder geben Sie Seiten und Bereiche durch Kommas getrennt ein, zum Beispiel 1, 3, 5-12. Die Schaltfläche „Aktuelle“ setzt die aktuelle Seite ein.</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Anforderungs-Timeout für SQL-Quellen überschreitet Anforderungs-Timeout des Berichtsdesigners. Stellen Sie Anforderungs-Timeout für Designer-Komponente nicht weniger als {0} Sekunden ein.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>Der in der Spalte '{0}' eingegebene Wert hat ein ungültiges Format.</ColumnValueInvalidFormat>
     <Copied>Kopiert</Copied>
     <DatabaseAlreadyExists>Die Datenbank existiert bereits</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Eine Datenbank mit diesem Namen existiert bereits. Möchten Sie ihr Tabellen hinzufügen?</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>Bei der Anzeige des geteilten Berichtes wird das Rendering im Interpretation-Modus erfolgt.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>Die Ressource "{0}" kann nicht gelöscht werden, weil sie im Bericht verwendet wird.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Speichern Sie den Zugriff auf den Bericht, bevor Sie den Link öffnen.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>Die Serververbindung des Berichts ist nicht mehr aktiv. Öffnen Sie den Bericht erneut oder verwenden Sie "Speichern unter".</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>Die URL-Adresse des Elementes ist aktualisiert.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>Um den Bericht freizugeben, speichern Sie ihn in Stimulsoft Cloud.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Umschaltung zwischen Modi führt zum Verlust von Veränderungen. Wollen Sie fortfahren?</SwitchingBetweenModes>
@@ -3628,6 +3728,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ActivationWrongAccountType>Ihrer Kontotyp erlaubt nicht Stimulsoft Server zu aktivieren.</ActivationWrongAccountType>
     <AITokensExhausted>Ihre Tokens sind erschöpft. Bitte, kontaktieren Sie unsere Verkaufsabteilung unter sales@stimulsoft.com.</AITokensExhausted>
     <Alert>Warnung</Alert>
+    <AllRightsReserved>Alle Rechte vorbehalten</AllRightsReserved>
     <AuthAccountAlreadyExists>Das Konto mit diesem Benutzernamen (E-Mail) existiert schon. Um es mit Ihrem {0} Konto zu verknüpfen, bitte, verwenden Sie Ihr Stimulsoft Konto-Passwort.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>Das Konto kann nicht verwendet werden.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>Das Konto ist noch nicht aktiviert. Bitte, folgen Sie der Anleitung, die Sie in der E-Mail während der Registrierung erhalten haben.</AuthAccountIsNotActivated>
@@ -3753,6 +3854,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <OutOfRange>Außerhalb des Bereichs ("{0}")</OutOfRange>
     <ParsingCommandException>Ausnahme der Befehlsverarbeitung in der angegebenen XML: {0}</ParsingCommandException>
     <PleaseLogin>Bitte, loggen Sie mit Ihren Anmeldedaten ein oder registrieren Sie vor die Veröffentlichung des Berichtes.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Melden Sie sich mit Ihren Stimulsoft-Anmeldedaten an oder registrieren Sie ein neues Konto, bevor Sie einen Bericht öffnen.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Ungültiger Eigenschaftswert</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Erwerben Sie ein Abonnement oder fügen Sie Ihren Lizenzschlüssel der Anwendung hinzu, um die Stimulsoft-Produkte nach Ablauf der Testphase weiter zu verwenden.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Erwerben Sie ein Abonnement, um die Stimulsoft-Produkte nach Ablauf der Testphase weiter zu verwenden.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4798,6 +4900,8 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <StiStyleConditionTypeComponentType>Komponententyp</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Position</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Ausrichtung</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Arithmetisches Mittel</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>Ausdruck</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>Alle Werte</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>NULL-Werte unterdrücken</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>0- und NULL-Werte unterdrücken</StiSummaryValuesSkipZerosAndNulls>
@@ -5232,6 +5336,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <CustomFonts> Eigene Schriftarten</CustomFonts>
     <CustomFormat>Benutzerdefiniertes Format</CustomFormat>
     <CutPieList>Liste der ausgeschnittenen Segmente</CutPieList>
+    <DashboardFunctions>Dashboard-Funktionen</DashboardFunctions>
     <Data>Daten</Data>
     <DataAdapter>Daten-Adapter</DataAdapter>
     <DataAdapters>Daten-Adapter</DataAdapters>
@@ -6051,6 +6156,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Summaries>Zusammenfassungen</Summaries>
     <Summary>Gesamt</Summary>
     <SummaryAlignment>Zusammenfassung-Ausrichtung</SummaryAlignment>
+    <SummaryCalculationMode>Berechnungsmodus für Gesamtwerte</SummaryCalculationMode>
     <SummaryExpression>Summierung Ausdruck</SummaryExpression>
     <SummarySortDirection>Summierung Sortierung</SummarySortDirection>
     <SummaryType>Summierung Typ</SummaryType>
@@ -6283,6 +6389,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <CriteriaSortOrder>Sortierreihenfolge</CriteriaSortOrder>
     <CriteriaSortType>Sortierungstyp</CriteriaSortType>
     <Database>Datenbank</Database>
+    <DataSourceNotSupported>Dieser Datenquellentyp unterstützt den Abfrage-Assistenten nicht.</DataSourceNotSupported>
     <DataSourceProperties>Eigenschaften der Datenquelle</DataSourceProperties>
     <DialectDontSupportDatabases>Der Server unterstützt keine Abfragen über mehrere Datenbanken.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>Der Server unterstützt keine Schemata.</DialectDontSupportSchemas>
@@ -6341,6 +6448,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <qnDataWritingResponsibility>Sie übernehmen die Verantwortung für das, was geschrieben wird. Das Schreiben erlauben?</qnDataWritingResponsibility>
     <qnDeleteAll>Alle Elemente löschen?</qnDeleteAll>
     <qnDeleteAllSchedulers>Alle Schedulers löschen?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Möchten Sie die ausgewählte Spalte '{0}' wirklich löschen?</qnDeleteColumn>
     <qnDeleteInvitation>Einladung für {0} löschen?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>Der Link in der Einladungs-E-Mail funktioniert dann nicht mehr. Sie können jederzeit eine neue Einladung senden.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>Scheduler "{0}" löschen?</qnDeleteScheduler>
@@ -6375,6 +6483,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <DoYouWantTo>Möchten Sie</DoYouWantTo>
     <LastWeek>Letzte Woche</LastWeek>
     <LocalDisk>Lokale Festplatte ({0})</LocalDisk>
+    <MessageFolderNotAvailable>Dieser Ordner ist zurzeit nicht erreichbar. Möglicherweise besteht keine Verbindung oder der Ordner existiert nicht mehr.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Ungültiger Ordner-Name.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>Dieser Name existiert schon. Bitte, wählen Sie einen anderen Namen aus.</MessageThatNameAlreadyExists>
     <MoreLocations>Mehr Speicherorten →</MoreLocations>
@@ -6576,7 +6685,9 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
   </ReportInfo>
   <ReportOpen>
     <Browse>Durchsuchen</Browse>
+    <DatabasesAndDocuments>Datenbanken und Dokumente</DatabasesAndDocuments>
     <Import>Import</Import>
+    <ReportTools>Reporting-Tools</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Bericht ausführen</ActionRunReport>
@@ -6905,11 +7016,14 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <CustomCategory>Benutzerdefinierte Kategorie</CustomCategory>
     <EditCode>Code bearbeiten</EditCode>
     <EditWithBlockly>Mit Blockly bearbeiten</EditWithBlockly>
+    <FunctionExecuted>Methode ausgeführt</FunctionExecuted>
+    <InterpretationModeInfo>Dieser Bericht verwendet den Interpretationsmodus, in dem Funktionen mit Code nicht funktionieren. Stellen Sie den Skriptmodus auf "Blöcke" um.</InterpretationModeInfo>
     <LanguageBlockly>Blockly: Berichtsgeneratoren auf allen Plattformen.</LanguageBlockly>
     <LanguageCSharp>C#: Berichtsgeneratoren für .NET Framework, .NET und JavaScript.</LanguageCSharp>
     <LanguageJS>JS: Berichtsgeneratoren für JavaScript, PHP und Python.</LanguageJS>
     <LanguagesIntroduction>Der Funktionsrumpf wird gemäß der Skriptsprache des Berichts ausgeführt. Dieser Bericht verwendet {0}.</LanguagesIntroduction>
     <LanguageVB>VB: nur der Berichtsgenerator für .NET Framework, im Berechnungsmodus Kompilation.</LanguageVB>
+    <Result>Ergebnis: {0}</Result>
     <ReturnType>Rückgabetyp</ReturnType>
     <Script>Skript</Script>
     <ScriptMode>Skript-Modus</ScriptMode>
@@ -6933,6 +7047,24 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <AIGeneratedReport>KI-generierter Bericht</AIGeneratedReport>
     <AIWizard>KI-Assistent</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>Wählen Sie, wie die neue Datenbank erstellt werden soll</AppsChooseOption>
+    <AppsCompleted>Die Datenbank und die Tabellen wurden erstellt. Klicken Sie auf "Fertig", um einen Bericht mit der verbundenen Datenbank zu erstellen.</AppsCompleted>
+    <AppsCompletedWithoutExamples>Die Datenbank und die Tabellen wurden erstellt, aber die Beispieldaten konnten nicht importiert werden. Klicken Sie auf "Fertig", um einen Bericht mit der verbundenen Datenbank zu erstellen.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Definieren Sie eigene Tabellen, Felder und die Struktur</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>Datenbank '{0}' wird erstellt...</AppsCreatingDatabase>
+    <AppsCreatingTable>Tabelle '{0}' wird erstellt...</AppsCreatingTable>
+    <AppsDatabase>Apps-Datenbank</AppsDatabase>
+    <AppsDescribeActivity>Beschreiben Sie Ihr Tätigkeitsfeld, und die Datenbankstruktur wird für Sie ausgewählt:</AppsDescribeActivity>
+    <AppsExampleDataError>Die Beispieldaten dieser Tabellen wurden nicht importiert: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>Die Tabellen konnten aus Ihrer Anfrage nicht generiert werden. Beschreiben Sie Ihre Aufgabe anders.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Datenbankstruktur wird generiert...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Laden Sie Ihre Daten hoch, wir erstellen die Tabellen</AppsImportFilesDescription>
+    <AppsImportingExampleData>Beispieldaten werden in die Tabelle '{0}' importiert...</AppsImportingExampleData>
+    <AppsImportingTable>Tabelle '{0}' wird importiert: {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>Die Tabelle '{0}' wurde importiert.</AppsImportTableCompleted>
+    <AppsImportTableError>Die Tabelle '{0}' konnte nicht importiert werden.</AppsImportTableError>
+    <AppsTablesAlreadyExist>Diese Tabellen sind in der Datenbank bereits vorhanden: {0}. Benennen Sie sie um, um fortzufahren.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Beschreiben Sie Ihre Datenbank in natürlicher Sprache</AppsUseAIDescription>
     <BlankDashboard>Leeres Dashboard</BlankDashboard>
     <BlankForm>Blankformular</BlankForm>
     <BlankReport>Leerer Bericht</BlankReport>
@@ -6944,6 +7076,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ButtonNext>&amp;Weiter &gt;</ButtonNext>
     <ColumnsOrder>Spalten-Reihenfolge</ColumnsOrder>
     <Company>Unternehmen</Company>
+    <ContactName>Ansprechpartner</ContactName>
     <CountOf>{0} von {1}</CountOf>
     <CreateDataManually>Daten manuell erstellen</CreateDataManually>
     <Custom>Benutzerdefiniert</Custom>
@@ -7062,7 +7195,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Reset>Zurüc&amp;ksetzen</Reset>
     <Results>Resultate</Results>
     <RunWizard>Assistent ausführen</RunWizard>
-    <SampleData>Beispieldaten.</SampleData>
+    <SampleData>Beispieldaten</SampleData>
     <SearchAllTypes>In allen Typen suchen</SearchAllTypes>
     <SearchTryOtherWords>Versuchen Sie es mit anderen Wörtern oder prüfen Sie die Schreibweise.</SearchTryOtherWords>
     <SelectColumns>Spalten auswählen</SelectColumns>
@@ -7083,11 +7216,13 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <SuggestionFailed>KI konnte keine Spalten vorschlagen.</SuggestionFailed>
     <SuggestWithAI>Empfehlen mit AI</SuggestWithAI>
     <TablesLinked>Wie die Tabellen verknüpft sind</TablesLinked>
+    <ThankYouNote>Dankestext</ThankYouNote>
     <Themes>Themen</Themes>
     <title>Neuer Bericht</title>
     <Totals>Gesamt</Totals>
     <UseDemoData>Demodaten verwenden</UseDemoData>
     <UsingReportWizard>Berichts-Assistent</UsingReportWizard>
+    <Website>Website</Website>
     <Where>Wo</Where>
     <Wizard>Assistent</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Sie haben kürzlich keinen Bericht geöffnet. Öffnen Sie existierende Datei, um Durchsuchen von einem Bericht zu starten.</YouHaveNotOpenedAnyReportRecently>

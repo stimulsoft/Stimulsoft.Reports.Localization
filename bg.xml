@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>Всички компоненти</AllComponents>
     <AllComponentsFrom>Всички компоненти от</AllComponentsFrom>
+    <ChangeBrush>Промяна на четката</ChangeBrush>
     <ColorHex>Цвят в hex</ColorHex>
     <ColumnName>Име на колона</ColumnName>
     <DateTime>Дата и час</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Задай свойство</SetProperty>
     <SetSqlCommand>Задай SQL команда</SetSqlCommand>
     <SetVariable>Задай променлива</SetVariable>
+    <ShowMessage>Показване на съобщение</ShowMessage>
     <Strings>Низове</Strings>
     <ThisComponent>Тази компонента</ThisComponent>
     <ThisReport>Този отчет</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>Сигурни ли сте, че искате да изтриете "{0}" отчет от диска?</AreYouSureYouWantDeleteReport>
     <Authorize>Упълномощаване</Authorize>
     <AuthorizeWithLicenseKey>Упълномощаване с лицензен ключ</AuthorizeWithLicenseKey>
+    <BasicLicense>Основен лиценз</BasicLicense>
     <ButtonChangePassword>Промяна на парола</ButtonChangePassword>
     <ButtonDeleteAll>Изтрий всичко</ButtonDeleteAll>
     <ButtonDesign>Дизайн на отчет</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>Преглед</ButtonView>
     <ButtonWhereUsed>Къде се използва?</ButtonWhereUsed>
     <Cancel>Отказ</Cancel>
+    <Chat>Чат</Chat>
+    <ChatMessage>Въведете съобщение...</ChatMessage>
+    <ChatYou>Вие</ChatYou>
     <CheckBoxMoveToRecycleBin>Преместване в кошчето</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Запомни ме</CheckBoxRememberMe>
     <CheckForUpdate>Проверка за актуализация</CheckForUpdate>
     <Cloud>Облак</Cloud>
     <Collection>Колекция</Collection>
     <ConfirmEmailAddress>Потвърдете своя email адрес</ConfirmEmailAddress>
+    <ContactUs>Свържете се с нас</ContactUs>
     <ContinueAcceptTerms>Продължавайки, вие приемате {0} и {1}.</ContinueAcceptTerms>
     <Create>Създай</Create>
     <CreateError>Грешка при създаване на отчета.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Забравена парола</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Има парола</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>Регистрирайте нов профил</HyperlinkRegisterAccount>
+    <InstallDesigner>Инсталиране на приложението за дизайн</InstallDesigner>
     <InstallSamples>Инсталиране на примери</InstallSamples>
     <Invitations>Покани</Invitations>
     <Invite>Поканете</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>Преименувай '{0}' до '{1}'</OperationRename>
     <OperationUpload>Съхрани '{0}' в сървера</OperationUpload>
     <page>страница</page>
+    <PlanCreators>Създатели</PlanCreators>
+    <PlanCreatorsInfo>Създател е човек, който има профил на сървъра и използва продукта, за да създава, редактира, преглежда и изтрива шаблони на отчети и табла.</PlanCreatorsInfo>
+    <PlanItemsInfo>Елемент е всеки файл, качен или създаден в работно пространство на вашия профил: шаблон на отчет или табло, генериран документ, файл с данни, експортиран документ, картинка и т.н.</PlanItemsInfo>
+    <PlanMaxDataRows>Макс. редове с данни</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>Максималният брой редове с данни в една таблица, в един кеш с данни или във всички данни на един отчет или табло. Броят на колоните не е ограничен.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Макс. размер на файл</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>Максималният размер на един файл в облачното хранилище. Отнася се за всички файлове: шаблони, файлове с данни, генерирани и експортирани документи.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Макс. страници на отчет</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>Максималният брой страници в един генериран отчет. Когато лимитът бъде достигнат, генерирането спира на последната налична страница.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Макс. ресурси</PlanMaxResources>
+    <PlanMaxResourcesInfo>Максималният брой ресурси в един шаблон. Ресурсите могат да бъдат файлове с данни, картинки и файлове в други налични формати.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Макс. размер на ресурсите</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>Максималният общ размер на ресурсите в един шаблон. Ресурсите могат да бъдат файлове с данни, картинки и файлове в други налични формати.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Обновявания</PlanRefreshes>
+    <PlanRefreshesInfo>Броят на обновяванията на всички табла, отчети и данни. Едно обновяване е преглед на табло, генериране на отчет или обновяване на данни.</PlanRefreshesInfo>
+    <PlanResources>ресурси на Stimulsoft Cloud</PlanResources>
+    <PlanUnlimited>Без ограничения</PlanUnlimited>
+    <PlanUpgradeInfo>Ако са ви нужни повече {0}, надградете абонаментния си план. Така ще получите по-високи лимити и повече възможности.</PlanUpgradeInfo>
     <Platforms>Платформи</Platforms>
     <Port>Порт</Port>
     <PrivacyPolicy>Поверителност</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Преглед като решетка</ToolTipThumbnailMode>
     <ToolTipViewFile>Покажи избрания файл.</ToolTipViewFile>
     <ToolTipViewReport>Покажи избрания отчет за преглед.</ToolTipViewReport>
+    <TrialLicense>Пробен лиценз</TrialLicense>
     <TwoFactorAttemptsExceeded>Твърде много грешни кодове. Моля, влезте отново.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Код за потвърждение</TwoFactorCode>
     <TwoFactorEnterTheCode>Въведете шестцифрения код от приложението за удостоверяване.</TwoFactorEnterTheCode>
@@ -844,6 +871,7 @@
     <StiTextInCells>Текст в клетки</StiTextInCells>
     <StiTreeView>Дърво</StiTreeView>
     <StiTreeViewBox>Поле с дърво</StiTreeViewBox>
+    <StiUndefinedComponent>Недефиниран компонент</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Вертикална линия</StiVerticalLinePrimitive>
     <StiWebContent>Уеб съдържание</StiWebContent>
     <StiWinControl>Win компонент</StiWinControl>
@@ -851,7 +879,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Всичко е маркирано</CheckedAll>
+    <EnglishName>Английско име</EnglishName>
     <HideText>Скрий текст</HideText>
+    <IsoCode>ISO код</IsoCode>
     <KeysChangePosition>Стрелки (наляво, нагоре, надясно, надолу) за промяна позицията на текста</KeysChangePosition>
     <KeysChangeSize>Shift + стрелки (наляво, нагоре, надясно, надолу) за промяна размера на текста</KeysChangeSize>
     <UncheckedAll>Всички отметки премахнати</UncheckedAll>
@@ -876,6 +906,7 @@
     <ClearFilterFrom>Изчистване на филтъра от '{0}'</ClearFilterFrom>
     <ColorScale>Скала с цветове</ColorScale>
     <ColumnInteractions>Взаимодействия с колони</ColumnInteractions>
+    <CountDistinct>Брой (уникални)</CountDistinct>
     <CreateDataBinding>Създаване на свързани данни</CreateDataBinding>
     <CustomFilter>Потребителски &amp;филтри...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Таблата не се поддържат в WPF дизайнера.</DashboardsNotSupportedIntheWPFDesigner>
@@ -910,6 +941,7 @@
     <LimitRows>Пропусни и ограничи редовете</LimitRows>
     <Measure>Мярка</Measure>
     <Measures>Мерки</Measures>
+    <Median>Медиана</Median>
     <Metrics>Показатели</Metrics>
     <NewDimension>Нов размер</NewDimension>
     <NewField>Ново поле</NewField>
@@ -921,11 +953,19 @@
     <NSelected>{0} избрани</NSelected>
     <Nulls>(Null стойности)</Nulls>
     <NumberFilters>Числови филтри</NumberFilters>
+    <OnlineMapAdminDivision1Hint>Първо административно ниво в държавата или региона, например щат или провинция.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Второ административно ниво в държавата или региона, например окръг.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>Административното ниво на територията в йерархията на държавата, например щат или община. Нивата в различните държави си съответстват само приблизително.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>Част от населено място, която е добре позната, но често няма ясни граници.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>Следващата по големина категория пощенски кодове, получена чрез обединяване на областите '{0}'.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>Гъсто населена територия, например град, градче или село.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>Най-малката категория пощенски кодове, например отделен пощенски код.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Отворете отчета в дизайнера, за да видите таблата му за управление.</OpenInDesignerToViewDashboards>
     <ParentElement>Родителски елемент</ParentElement>
     <Priority>Приоритет</Priority>
     <RangeMode>Режим на обхват</RangeMode>
     <RangeType>Тип обхват</RangeType>
+    <Rank>Ранг</Rank>
     <RemoveActions>П&amp;ремахнете действията</RemoveActions>
     <RemoveAllFields>Премахнете всички полета</RemoveAllFields>
     <RemoveExpression>Премахване на израз</RemoveExpression>
@@ -934,6 +974,7 @@
     <ReplaceValues>Заменете стойностите</ReplaceValues>
     <ReportContainsDashboards>Този отчет съдържа табла за управление</ReportContainsDashboards>
     <ReportSnapshot>Докладвайте моментна снимка</ReportSnapshot>
+    <RowNumber>Номер на ред</RowNumber>
     <RowsCount>Брой редове</RowsCount>
     <RunFieldsEditor>Стартиране редактор на полета</RunFieldsEditor>
     <RunFieldsEditorInfo>Стартиране редактора на полетата за промяна на всяка колона в таблицата.</RunFieldsEditorInfo>
@@ -950,12 +991,14 @@
     <SortZA>Сортиране Я до А</SortZA>
     <Sparklines>Микродиаграми</Sparklines>
     <StringFilters>Низови филтри</StringFilters>
+    <Subtotal>Междинна сума</Subtotal>
     <TransformationHint>Натиснете върху заглавието на таблицата за да приложите сортиране, филтриране или промяна на данни. Тази трансформация се отнася само за данни от този елемент.</TransformationHint>
     <Trend>Тренд</Trend>
     <ViewEditCompilationNotice>Не можете да редактирате отчета, който има свойството 'Report.CalculationMode', равно на стойността 'Compilation'. Моля, задайте това свойство на стойност 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Редактирането не е налично</ViewEditCompilationTitle>
     <ViewModeDesktop>Работен плот</ViewModeDesktop>
     <ViewModeMobile>Мобилен</ViewModeMobile>
+    <WeightedAverage>Среднопретеглена стойност</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Връзка</Connection>
@@ -1158,8 +1201,10 @@
     <ErrorsList>Списък грешки</ErrorsList>
     <FieldRequire>Полета "{0}" изисква въвеждане.</FieldRequire>
     <FileNotFound>Файла "{0}" не е намерен.</FileNotFound>
+    <FormsNotSupported>Отчети с форми не се поддържат.</FormsNotSupported>
     <IdentifierIsNotValid>Идентификатора '{0}' е невалиден.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Невъзможно е да се намери източника на данни.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>Невалиден път. Не се допуска път до локални ресурси.</LocalPathNotAllowed>
     <NameExists>Има вече обект именован като '{0}'. Обектите трябва да имат уникални имена.</NameExists>
     <NoServices>Услугите не са намерени '{0}'</NoServices>
     <NotAssign>Източника на данни е неопределен.</NotAssign>
@@ -1167,11 +1212,18 @@
     <OneTableOfContentsAllowed>Само един компонент 'Съдържание' може да се използва едновременно в отчет.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Това действие не може да се приложи в основната колона на '{0}'.</PrimaryColumnAction>
     <RelationsNotFound>Релациите не са намерени.</RelationsNotFound>
+    <ReportCannotBeRendered>Отчетът не може да бъде генериран.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>Поради грешки отчета не може да се съхрани.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>Сървърът върна празен отговор.</ServerResponseEmpty>
+    <ServerResponseNotRead>Отговорът на сървъра не може да бъде прочетен.</ServerResponseNotRead>
     <ServiceNotFound>'{0}' услугата не е намерена.</ServiceNotFound>
     <SpreadsheetsNotSupported>Електронните таблици не са достъпни: асемблито "Stimulsoft.Spreadsheet" не е заредено.</SpreadsheetsNotSupported>
+    <UnexpectedError>Възникна неочаквана грешка. Опитайте отново.</UnexpectedError>
+    <WebsiteUnavailable>Уебсайтът временно не е достъпен.</WebsiteUnavailable>
+    <WebsiteUpdating>Извършва се актуализация...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>Анализ на {0}</Analysis>
     <Assemblies>Събирания</Assemblies>
     <BackupsKeptFor30Days>Резервните копия, които не възстановите сега, се пазят 30 дни.</BackupsKeptFor30Days>
     <ClickIgnore>Щракнете върху 'Игнориране', за да изтриете всички автоматично запазени файлове.</ClickIgnore>
@@ -1808,10 +1860,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Токен за достъп</AccessToken>
+    <AccessTokenError>Неуспешно получаване на токена за достъп.</AccessTokenError>
     <AccountKey>Акаунт ключ</AccountKey>
     <AccountName>Акаунт име</AccountName>
     <AnyoneWithTheLink>Всеки с връзката</AnyoneWithTheLink>
+    <AttachDatabaseFile>Прикачи файл на база данни</AttachDatabaseFile>
     <AuthorizationCode>Код за оторизация</AuthorizationCode>
+    <AuthorizationCodeError>Неуспешно получаване на кода за оторизация.</AuthorizationCodeError>
     <BlankAppsDatabase>Празна база данни Apps</BlankAppsDatabase>
     <BlobContentType>Blob тип съдържание</BlobContentType>
     <BlobName>Blob име</BlobName>
@@ -1826,10 +1881,12 @@
     <DB2Edit>Редакция IBM DB2 връзка</DB2Edit>
     <DB2New>Нова IBM DB2 връзка</DB2New>
     <EditConnection>Редакция {0} връзка</EditConnection>
+    <ExpiresInMinutes>Изтича след {0} минути</ExpiresInMinutes>
     <Favorites>Фаворити</Favorites>
     <FirebirdEdit>Редакция Firebird връзка</FirebirdEdit>
     <FirebirdNew>Нова Firebird връзка</FirebirdNew>
     <FirstRowIsHeader>Първият ред е заглавие</FirstRowIsHeader>
+    <FreeTables>Свободни таблици</FreeTables>
     <GeneralAccess>Общ достъп</GeneralAccess>
     <GetAuthorizationCode>Вземете код за оторизация</GetAuthorizationCode>
     <GetTokens>Вземете токен</GetTokens>
@@ -1842,6 +1899,7 @@
     <InsertSampleConnectionString>Вмъкнете примерен низ за връзка</InsertSampleConnectionString>
     <JsonEdit>Редакция JSON данни</JsonEdit>
     <JsonNew>Нови JSON данни</JsonNew>
+    <LogicalName>Логическо име</LogicalName>
     <MySQLEdit>Редакция MySQL връзка</MySQLEdit>
     <MySQLNew>Нова MySQL връзка</MySQLNew>
     <NewConnection>Нова {0} връзка</NewConnection>
@@ -1867,12 +1925,16 @@
     <RecentConnections>Скорошни</RecentConnections>
     <RedirectUrl>URL за пренасочване</RedirectUrl>
     <RefreshAccessToken>Опресняване на токена за достъп</RefreshAccessToken>
+    <RefreshAccessTokenError>Неуспешно обновяване на токена за достъп.</RefreshAccessTokenError>
     <RefreshToken>Опресняване на токена</RefreshToken>
     <RelationDirection>Посока на релация</RelationDirection>
     <ReportConnections>Скорошни връзки</ReportConnections>
     <Restricted>Ограничен</Restricted>
     <RetrievingListOfDatabases>Извличане на списъка с бази данни...</RetrievingListOfDatabases>
+    <SaveMyPassword>Запомни паролата ми</SaveMyPassword>
     <SelectData>Избери данни</SelectData>
+    <SelectOrEnterDatabaseName>Изберете или въведете име на база данни</SelectOrEnterDatabaseName>
+    <Server>Сървър</Server>
     <ServiceAccountKeyFile>Файл с ключ на услугата </ServiceAccountKeyFile>
     <SpreadsheetId>Електронна таблица ИД</SpreadsheetId>
     <SqlCeEdit>Редакция SQLServerCE връзка</SqlCeEdit>
@@ -1889,7 +1951,9 @@
     <Unpin>Откачи</Unpin>
     <UseBearerAuthentication>Използвай bearer автентикация</UseBearerAuthentication>
     <UseOwnClientID>Използвайте собствени "Client ID" и "Client secret"</UseOwnClientID>
+    <UseSqlAuthentication>Използвай SQL автентикация</UseSqlAuthentication>
     <UseToken>Използвай токен</UseToken>
+    <UseWindowsAuthentication>Използвай Windows автентикация</UseWindowsAuthentication>
     <VistaDBEdit>Редакция VistaDB връзка</VistaDBEdit>
     <VistaDBNew>Нова VistaDB връзка</VistaDBNew>
     <XmlEdit>Редакция XML данни</XmlEdit>
@@ -1991,10 +2055,32 @@
     <QueryNew>Нова заявка</QueryNew>
     <QueryText>Текст заявка</QueryText>
     <QueryTimeout>Таймаут на заявка</QueryTimeout>
+    <RelationDifferentCounts>Броят на главните колони не съвпада с броя на подчинените колони.</RelationDifferentCounts>
+    <RelationDifferentDataSets>Главният източник на данни '{0}' и подчиненият източник на данни '{1}' не са в един и същ DataSet, затова не могат да се използват в тази релация. Включете свойството на отчета „Кеширай всички данни“, за да ги поставите в един DataSet.</RelationDifferentDataSets>
+    <RelationDifferentTypes>Типът '{0}' на колоната '{1}' не съвпада с типа '{2}' на колоната '{3}'.</RelationDifferentTypes>
     <RelationEdit>Редакция релация</RelationEdit>
     <RelationNew>Нова релация</RelationNew>
+    <ResourceAddAlias>Добавяне на псевдоним: името, което се показва в речника на данните</ResourceAddAlias>
+    <ResourceAliasHint>Показва се в речника на данните</ResourceAliasHint>
+    <ResourceChooseSource>или изберете откъде да бъде взет</ResourceChooseSource>
+    <ResourceCreateDataSource>Създай източник на данни от този файл</ResourceCreateDataSource>
     <ResourceEdit>Редактиране на ресурсите</ResourceEdit>
+    <ResourceFontError>Невалиден файл с шрифт</ResourceFontError>
+    <ResourceFormats>Файлове с данни, картинки, шрифтове, отчети, документи PDF и Word, rich текст</ResourceFormats>
+    <ResourceImageError>Картинката не може да бъде показана</ResourceImageError>
+    <ResourceLargeFile>Голям файл: увеличава шаблона на отчета с {0}.</ResourceLargeFile>
+    <ResourceNameFromFile>Името ще бъде взето от името на файла</ResourceNameFromFile>
+    <ResourceNameInUse>Това име вече съществува.</ResourceNameInUse>
     <ResourceNew>Нов ресурс</ResourceNew>
+    <ResourceUseData>Това е преглед. За да промените данните, заменете файла.</ResourceUseData>
+    <ResourceUseDocument>Когато „Налични в прегледа“ е включено, читателите могат да отварят и съхраняват документа.</ResourceUseDocument>
+    <ResourceUseEditableData>Това е преглед. Щракнете върху „Редакция“, за да промените данните.</ResourceUseEditableData>
+    <ResourceUseFont>Добавя {0} в списъка с шрифтове на текстовите компоненти.</ResourceUseFont>
+    <ResourceUseGis>Данните се съхраняват в отчета и се четат при генерирането му.</ResourceUseGis>
+    <ResourceUseImage>Използвайте я в компоненти „Картинка“ или като воден знак на страницата.</ResourceUseImage>
+    <ResourceUseMap>Използвайте я в компоненти „Карта“.</ResourceUseMap>
+    <ResourceUseReport>Използвайте го в компонент „Вложен отчет“. Параметрите работят само за .mrt и .mrz.</ResourceUseReport>
+    <ResourceUseRichText>Използвайте го в компонент „Rich текст“. Там текстът пак може да се редактира.</ResourceUseRichText>
     <RetrieveColumns>Извлечи колоните</RetrieveColumns>
     <RetrieveColumnsAllowRun>Разреши изпълнение на съхранени процедури</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Получаване на колони и параметри</RetrieveColumnsAndParameters>
@@ -2147,6 +2233,7 @@
     <ZToA>От Я до А</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Съкращавай големите числа: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Счетоводен</Accounting>
     <AccountingDescription>Счетоводните формати подравняват валутните символи и десетичните знаци в колона.</AccountingDescription>
     <AlignCenterAcrossSelection>Центриране в селекцията</AlignCenterAcrossSelection>
@@ -2164,6 +2251,7 @@
     <CurrencySymbol>Символ валута</CurrencySymbol>
     <Custom>По избор</Custom>
     <CustomDescription>Въведете кода на числовия формат, като използвате някой от съществуващите кодове за отправна точка.</CustomDescription>
+    <CustomMaskHint>Въведете маска или изберете от списъка.</CustomMaskHint>
     <Date>Дата</Date>
     <DateDescription>Форматите за дата показват серийните числа за дата и час като стойности за дата. Форматите за дата, които започват със звездичка (*), се променят според регионалните настройки за дата и час, зададени в операционната система.</DateDescription>
     <DateTimeFormat>Формат дата час</DateTimeFormat>
@@ -2193,6 +2281,8 @@
     <JapaneseNumerals>Японски цифри</JapaneseNumerals>
     <JustifyDistributed>Двустранно разпределено</JustifyDistributed>
     <Locale>Локал (местоположение)</Locale>
+    <LocalFormatsDescription>Форматите с означение „Локален“ следват регионалните настройки на компютъра, на който се показва отчетът.</LocalFormatsDescription>
+    <LocalMark>Локален</LocalMark>
     <MobilePhoneNumber>Мобилен телефонен номер</MobilePhoneNumber>
     <nameFalse>Лъжа</nameFalse>
     <nameNo>Не</nameNo>
@@ -2203,6 +2293,7 @@
     <NegativeInRed>Отрицатено в червено</NegativeInRed>
     <NegativeNumbers>Отрицателни числа</NegativeNumbers>
     <NegativePattern>Отрицателен шаблон</NegativePattern>
+    <NoFormatDescription>Стойностите се показват такива, каквито са, без форматиране. Тук няма нищо за настройване.</NoFormatDescription>
     <Number>Число</Number>
     <NumberDescription>Числовият формат се използва за общо показване на числа. Валутният и счетоводният формат предлагат специализирано форматиране на парични стойности.</NumberDescription>
     <Percentage>Процент</Percentage>
@@ -2219,6 +2310,9 @@
     <Properties>Свойства</Properties>
     <ResidentRegistrationNumber>Регистрационен номер на жител</ResidentRegistrationNumber>
     <Sample>Пример</Sample>
+    <SampleLarge>Голямо</SampleLarge>
+    <SampleNegative>Отрицателно</SampleNegative>
+    <SamplePositive>Положително</SamplePositive>
     <SampleText>Примерен текст</SampleText>
     <Scientific>Научен</Scientific>
     <SocialSecurityNumber>Номер на социална осигуровка</SocialSecurityNumber>
@@ -2687,6 +2781,7 @@
     <Save>Съхрани стил</Save>
     <Style>Стил</Style>
     <StyleCollectionsNotFound>Не са намерени колекции от стилове.</StyleCollectionsNotFound>
+    <StyleFromComponent>Стил на базата на форматирането на компонента '{0}'</StyleFromComponent>
     <title>Дизайнер на стил</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2798,6 +2893,8 @@
     <ReportWizard>Съветник на отчет</ReportWizard>
     <ServiceSelectForm>Изберете сервиз</ServiceSelectForm>
     <SqlExpressionsForm>SQL израз</SqlExpressionsForm>
+    <StringCollectionEditor>Редактор на колекция от низове</StringCollectionEditor>
+    <StringCollectionInfo>Въведете низовете в колекцията (по един на ред)</StringCollectionInfo>
     <SubReportPageSelectForm>Изберете страница на под-отчета</SubReportPageSelectForm>
     <TextEditorForm>Текстови редактор</TextEditorForm>
     <ViewDataForm>Преглед данни</ViewDataForm>
@@ -3375,6 +3472,7 @@
     <PdfACompliance>Спазване на стандарта PDF/A за дългосрочно архивно съхранение на документи.</PdfACompliance>
     <PdfUniversalAccessibility>Спазване на стандарта PDF/UA за документи, достъпни за всички.</PdfUniversalAccessibility>
     <Print>Отпечатване на отчета.</Print>
+    <ProtectionPassword>Паролата за редактиране на страниците на документа.</ProtectionPassword>
     <PutFeedPageCode>Започване на всяка страница на нов лист със символ за нова страница.</PutFeedPageCode>
     <RangePages>Диапазонът от страници: една страница, списък, разделен със запетаи, или диапазон с тире, например 1,3,5-12.</RangePages>
     <RangePagesField>Страниците за експортиране: оставете полето празно за всички страници или въведете страници и диапазони, разделени със запетая, например 1, 3, 5-12. Бутонът „Текуща“ вмъква текущата страница.</RangePagesField>
@@ -3586,6 +3684,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Времето на заявката за SQL командите надхвърля времето за изчакване на заявката на дизайнера на отчета. Задайте срока на заявката за дизайнерския компонент за не по-малко от {0} секунди.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>Стойността, въведена в колоната '{0}', е в невалиден формат.</ColumnValueInvalidFormat>
     <Copied>Копирано</Copied>
     <DatabaseAlreadyExists>Базата данни вече съществува</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>База данни с това име вече съществува. Искате ли да добавите таблици към нея?</DatabaseAlreadyExistsAddTables>
@@ -3602,6 +3701,7 @@
     <RenderingWillOccurInTheInterpretationMode>Когато разглеждате споделения отчет, изпълнението ще се извърши в режим на интерпретация</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>Ресурсът "{0}" не може да бъде изтрит, защото се използва в отчета.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Запазете достъпа до отчета, преди да отворите връзката.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>Връзката на отчета със сървъра вече не е активна. Отворете отчета отново или използвайте „Съхрани като“.</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>URL адресът за споделяне на елемента е актуализиран.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>За да споделите отчета си, трябва да запазите отчета в Stimulsoft облака.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Превключването между режимите ще доведе до загуба на промени. Искаш ли да продължиш? </SwitchingBetweenModes>
@@ -3638,6 +3738,7 @@
     <ActivationWrongAccountType>Типа на профила ви не позволява да активирате Stimulsoft Server.</ActivationWrongAccountType>
     <AITokensExhausted>Вашите tokens са изчерпани. Моля, свържете се с нашия отдел продажби на sales@stimulsoft.com.</AITokensExhausted>
     <Alert>Внимание</Alert>
+    <AllRightsReserved>Всички права запазени</AllRightsReserved>
     <AuthAccountAlreadyExists>Акаунтът с това потребителско име (имейл) вече съществува. За да го свържете с вашия акаунт в {0}, моля, използвайте паролата за вашия акаунт в Stimulsoft.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>Профила не може да бъде използван сега.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>Профила ви не е активиран все още. Моля, следвайте инструкциите, изпратени на email по време на регистрацията.</AuthAccountIsNotActivated>
@@ -3763,6 +3864,7 @@
     <OutOfRange>Извън обхват ("{0}")</OutOfRange>
     <ParsingCommandException>Изключение от обработката на команда в зададен XML: {0}</ParsingCommandException>
     <PleaseLogin>Моля, влезте с помощта на идентификационните си данни за акаунта в Stimulsoft или регистрирайте нов акаунт, преди да публикувате отчет.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Влезте с данните на своя профил в Stimulsoft или регистрирайте нов профил, преди да отворите отчет.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Невалидна стойност на свойството</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Закупете абонамент или добавете лицензния си ключ в приложението, за да продължите да използвате продуктите на Stimulsoft след края на пробния период.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Закупете абонамент, за да продължите да използвате продуктите на Stimulsoft след края на пробния период.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4824,6 +4926,8 @@
     <StiStyleConditionTypeComponentType>Тип на компонент</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Местонахождение</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Разположение</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Средно аритметично</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>Израз</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>Всички стойности</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Пропускане на nulls</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>Пропускане на нула и nulls</StiSummaryValuesSkipZerosAndNulls>
@@ -5259,6 +5363,7 @@
     <CustomFonts>Персонален шрифт</CustomFonts>
     <CustomFormat>Формат по избор</CustomFormat>
     <CutPieList>Списък кръгова диаграма</CutPieList>
+    <DashboardFunctions>Функции за табла</DashboardFunctions>
     <Data>Данни</Data>
     <DataAdapter>Адаптер данни</DataAdapter>
     <DataAdapters>Адаптери данни</DataAdapters>
@@ -6080,6 +6185,7 @@
     <Summaries>Сумарно</Summaries>
     <Summary>Сумарно</Summary>
     <SummaryAlignment>Резюме изравняване</SummaryAlignment>
+    <SummaryCalculationMode>Режим на сумарно изчисление</SummaryCalculationMode>
     <SummaryExpression>Сумиращ израз</SummaryExpression>
     <SummarySortDirection>Сумиращо направление сортиране</SummarySortDirection>
     <SummaryType>Сумиращ тип</SummaryType>
@@ -6312,6 +6418,7 @@
     <CriteriaSortOrder>Ред на сортиране</CriteriaSortOrder>
     <CriteriaSortType>Тип на сортиране</CriteriaSortType>
     <Database>База данни</Database>
+    <DataSourceNotSupported>Този тип източник на данни не поддържа създателя на заявки.</DataSourceNotSupported>
     <DataSourceProperties>Свойства на източника на данни</DataSourceProperties>
     <DialectDontSupportDatabases>Сървера не поддържа заявки от обекти от други бази данни.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>Сървера не поддържа схеми.</DialectDontSupportSchemas>
@@ -6370,6 +6477,7 @@
     <qnDataWritingResponsibility>Вие поемате отговорността за това, което се записва. Да се разреши ли записът?</qnDataWritingResponsibility>
     <qnDeleteAll>Желаете ли изтриване на всички елементи?</qnDeleteAll>
     <qnDeleteAllSchedulers>Да се изтрият ли всички задания?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Наистина ли искате да изтриете избраната колона '{0}'?</qnDeleteColumn>
     <qnDeleteInvitation>Да се изтрие ли поканата за {0}?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>Връзката в имейла с поканата ще спре да работи. Можете да изпратите нова покана по всяко време.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>Да се изтрие ли заданието "{0}"?</qnDeleteScheduler>
@@ -6404,6 +6512,7 @@
     <DoYouWantTo>Искате ли да</DoYouWantTo>
     <LastWeek>Последна седмица</LastWeek>
     <LocalDisk>Локален диск ({0})</LocalDisk>
+    <MessageFolderNotAvailable>В момента тази папка не е достъпна. Възможно е да нямате връзка с нея или папката вече да не съществува.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Невалидно име на папка.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>Това име вече съществува. Моля, използвайте друго име.</MessageThatNameAlreadyExists>
     <MoreLocations>Още локации →</MoreLocations>
@@ -6607,7 +6716,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>Разгледай</Browse>
+    <DatabasesAndDocuments>Бази данни и документи</DatabasesAndDocuments>
     <Import>Импорт</Import>
+    <ReportTools>Инструменти за отчети</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Стартиране на отчета</ActionRunReport>
@@ -6941,11 +7052,14 @@
     <CustomCategory>Персонализирана категория</CustomCategory>
     <EditCode>Редакция на кода</EditCode>
     <EditWithBlockly>Редакция с blockly</EditWithBlockly>
+    <FunctionExecuted>Методът е изпълнен</FunctionExecuted>
+    <InterpretationModeInfo>Този отчет използва режима на интерпретация, в който функциите с код не работят. Превключете режима на скрипт на „Блокове“.</InterpretationModeInfo>
     <LanguageBlockly>Blockly: генератори на отчети на всички платформи.</LanguageBlockly>
     <LanguageCSharp>C#: генератори на отчети за .NET Framework, .NET и JavaScript.</LanguageCSharp>
     <LanguageJS>JS: генератори на отчети за JavaScript, PHP и Python.</LanguageJS>
     <LanguagesIntroduction>Тялото на функцията се изпълнява според скриптовия език на отчета. Този отчет използва {0}.</LanguagesIntroduction>
     <LanguageVB>VB: само генераторът на отчети за .NET Framework, в режим на изчисление Компилиране.</LanguageVB>
+    <Result>Резултат: {0}</Result>
     <ReturnType>Тип връщане</ReturnType>
     <Script>Скрипт</Script>
     <ScriptMode>Режим на скрипт</ScriptMode>
@@ -6969,6 +7083,24 @@
     <AIGeneratedReport>ИИ-генериран отчет</AIGeneratedReport>
     <AIWizard>ИИ съветник</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>Изберете как да се създаде новата база данни</AppsChooseOption>
+    <AppsCompleted>Базата данни и таблиците са създадени. Щракнете върху „Край“, за да създадете отчет със свързаната база данни.</AppsCompleted>
+    <AppsCompletedWithoutExamples>Базата данни и таблиците са създадени, но примерните данни не можаха да бъдат импортирани. Щракнете върху „Край“, за да създадете отчет със свързаната база данни.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Задайте собствени таблици, полета и структура</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>Създаване на базата данни '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>Създаване на таблицата '{0}'...</AppsCreatingTable>
+    <AppsDatabase>База данни Apps</AppsDatabase>
+    <AppsDescribeActivity>Опишете сферата си на дейност и структурата на базата данни ще бъде избрана вместо вас:</AppsDescribeActivity>
+    <AppsExampleDataError>Примерните данни за тези таблици не са импортирани: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>Таблиците не можаха да бъдат генерирани по вашата заявка. Опишете задачата си по друг начин.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Генериране на структурата на базата данни...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Качете данните си и ние ще създадем таблиците</AppsImportFilesDescription>
+    <AppsImportingExampleData>Импортиране на примерни данни в таблицата '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>Импортиране на таблицата '{0}': {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>Таблицата '{0}' е импортирана.</AppsImportTableCompleted>
+    <AppsImportTableError>Таблицата '{0}' не можа да бъде импортирана.</AppsImportTableError>
+    <AppsTablesAlreadyExist>Тези таблици вече съществуват в базата данни: {0}. Преименувайте ги, за да продължите.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Опишете базата данни с обикновени думи</AppsUseAIDescription>
     <BlankDashboard>Празно табло</BlankDashboard>
     <BlankForm>Празен формуляр</BlankForm>
     <BlankReport>Празен отчет</BlankReport>
@@ -6980,6 +7112,7 @@
     <ButtonNext>&amp;Следващ &gt;</ButtonNext>
     <ColumnsOrder>Подредба на колони</ColumnsOrder>
     <Company>Компания</Company>
+    <ContactName>Лице за контакт</ContactName>
     <CountOf>{0} от {1}</CountOf>
     <CreateDataManually>Създаване на данни ръчно</CreateDataManually>
     <Custom>По избор</Custom>
@@ -7098,7 +7231,7 @@
     <Reset>&amp;Изходно</Reset>
     <Results>Резултати</Results>
     <RunWizard>Стартирайте wizard</RunWizard>
-    <SampleData>Примерни данни.</SampleData>
+    <SampleData>Примерни данни</SampleData>
     <SearchAllTypes>Търсене във всички типове</SearchAllTypes>
     <SearchTryOtherWords>Опитайте с други думи или проверете правописа.</SearchTryOtherWords>
     <SelectColumns>Изберете колони</SelectColumns>
@@ -7119,11 +7252,13 @@
     <SuggestionFailed>ИИ не успя да предложи колони.</SuggestionFailed>
     <SuggestWithAI>Предложи с ИИ</SuggestWithAI>
     <TablesLinked>Как са свързани таблиците</TablesLinked>
+    <ThankYouNote>Благодарност</ThankYouNote>
     <Themes>Теми</Themes>
     <title>Нов отчет</title>
     <Totals>Суми</Totals>
     <UseDemoData>Използвайте демонстрационни данни</UseDemoData>
     <UsingReportWizard>Използване на съветника на отчета</UsingReportWizard>
+    <Website>Уебсайт</Website>
     <Where>Където</Where>
     <Wizard>Съветник</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Наскоро не сте отворили нито един отчет. За да прегледате отчет, започнете с щракване върху Отваряне на съществуващ файл.</YouHaveNotOpenedAnyReportRecently>

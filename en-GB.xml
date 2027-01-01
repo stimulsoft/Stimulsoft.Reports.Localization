@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>All components</AllComponents>
     <AllComponentsFrom>All components from</AllComponentsFrom>
+    <ChangeBrush>Change brush</ChangeBrush>
     <ColorHex>Colour hex</ColorHex>
     <ColumnName>Column name</ColumnName>
     <DateTime>Date time</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Set property</SetProperty>
     <SetSqlCommand>Set SQL command</SetSqlCommand>
     <SetVariable>Set variable</SetVariable>
+    <ShowMessage>Show message</ShowMessage>
     <Strings>Strings</Strings>
     <ThisComponent>This component</ThisComponent>
     <ThisReport>This report</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>Are you sure you want to delete "{0}" report from disk?</AreYouSureYouWantDeleteReport>
     <Authorize>Authorise</Authorize>
     <AuthorizeWithLicenseKey>Authorise with licence key</AuthorizeWithLicenseKey>
+    <BasicLicense>Basic licence</BasicLicense>
     <ButtonChangePassword>Change password</ButtonChangePassword>
     <ButtonDeleteAll>Delete all</ButtonDeleteAll>
     <ButtonDesign>Design report</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>View</ButtonView>
     <ButtonWhereUsed>Where is it used?</ButtonWhereUsed>
     <Cancel>Cancel</Cancel>
+    <Chat>Chat</Chat>
+    <ChatMessage>Type a message...</ChatMessage>
+    <ChatYou>You</ChatYou>
     <CheckBoxMoveToRecycleBin>Move to Recycle Bin</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Remember me</CheckBoxRememberMe>
     <CheckForUpdate>Check for update</CheckForUpdate>
     <Cloud>Cloud</Cloud>
     <Collection>Collection</Collection>
     <ConfirmEmailAddress>Confirm your email address</ConfirmEmailAddress>
+    <ContactUs>Contact us</ContactUs>
     <ContinueAcceptTerms>By continuing, you agree to the {0} and acknowledge the {1}.</ContinueAcceptTerms>
     <Create>Create</Create>
     <CreateError>Couldn't create the report.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Forgot password</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Have password</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>Register FREE account</HyperlinkRegisterAccount>
+    <InstallDesigner>Install the designer app</InstallDesigner>
     <InstallSamples>Install samples</InstallSamples>
     <Invitations>Invitations</Invitations>
     <Invite>Invite</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>Rename '{0}' to '{1}'</OperationRename>
     <OperationUpload>Upload '{0}' to server</OperationUpload>
     <page>page</page>
+    <PlanCreators>Creators</PlanCreators>
+    <PlanCreatorsInfo>A creator is a person who has an account on the server and uses the product to create, edit, view and delete report templates and dashboards.</PlanCreatorsInfo>
+    <PlanItemsInfo>An item is any file uploaded or created in a workspace of your account: a report or dashboard template, a rendered document, a data file, an exported document, an image and so on.</PlanItemsInfo>
+    <PlanMaxDataRows>Max data rows</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>The maximum number of data rows in one table, in one data cache or in all data of one report or dashboard. The number of columns is not limited.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Max file size</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>The maximum size of one file in the cloud storage. It applies to all files: templates, data files, rendered and exported documents.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Max report pages</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>The maximum number of pages in one rendered report. When the limit is reached, rendering stops at the last available page.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Max resources</PlanMaxResources>
+    <PlanMaxResourcesInfo>The maximum number of resources in one template. Resources can be data files, images and files of other available formats.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Max resource size</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>The maximum total size of the resources in one template. Resources can be data files, images and files of other available formats.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Refreshes</PlanRefreshes>
+    <PlanRefreshesInfo>The number of refreshes of all dashboards, reports and data. One refresh is viewing a dashboard, rendering a report or updating data.</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloud resources</PlanResources>
+    <PlanUnlimited>Unlimited</PlanUnlimited>
+    <PlanUpgradeInfo>If you need more {0}, upgrade your subscription plan. It gives you higher limits and more features.</PlanUpgradeInfo>
     <Platforms>Platforms</Platforms>
     <Port>Port</Port>
     <PrivacyPolicy>Privacy policy</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Thumbnail view</ToolTipThumbnailMode>
     <ToolTipViewFile>Show the selected file.</ToolTipViewFile>
     <ToolTipViewReport>Show the selected report in the viewer.</ToolTipViewReport>
+    <TrialLicense>Trial licence</TrialLicense>
     <TwoFactorAttemptsExceeded>Too many incorrect codes. Sign in again.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Verification code</TwoFactorCode>
     <TwoFactorEnterTheCode>Enter the six-digit code from your authenticator application.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>Text in cells</StiTextInCells>
     <StiTreeView>Tree view</StiTreeView>
     <StiTreeViewBox>Tree view box</StiTreeViewBox>
+    <StiUndefinedComponent>Undefined component</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Vertical line</StiVerticalLinePrimitive>
     <StiWebContent>Web content</StiWebContent>
     <StiWinControl>Win control</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Checked all</CheckedAll>
+    <EnglishName>English name</EnglishName>
     <HideText>Hide text</HideText>
+    <IsoCode>ISO code</IsoCode>
     <KeysChangePosition>Keys (Left, Top, Right, Bottom) change the position of the text</KeysChangePosition>
     <KeysChangeSize>Shift + keys (Left, Top, Right, Bottom) change the size of the text area</KeysChangeSize>
     <UncheckedAll>Unchecked all</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>Clear filter from '{0}'</ClearFilterFrom>
     <ColorScale>Colour scale</ColorScale>
     <ColumnInteractions>Column interactions</ColumnInteractions>
+    <CountDistinct>Count (distinct)</CountDistinct>
     <CreateDataBinding>Create data binding</CreateDataBinding>
     <CustomFilter>Custom &amp;filter...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Dashboards are not supported in the WPF designer.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>Skip and limit rows</LimitRows>
     <Measure>Measure</Measure>
     <Measures>Measures</Measures>
+    <Median>Median</Median>
     <Metrics>Metrics</Metrics>
     <NewDimension>New dimension</NewDimension>
     <NewField>New field</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} selected</NSelected>
     <Nulls>(Nulls)</Nulls>
     <NumberFilters>Number filters</NumberFilters>
+    <OnlineMapAdminDivision1Hint>First administrative level within the country/region, such as a state or a province.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Second administrative level within the country/region, such as a county.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>The administrative level of the area in the country's hierarchy, such as state or municipality. The levels of different countries match only approximately.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>A section of a populated place that is well known but often has no clear boundaries.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>The next largest postcode category, created by combining the '{0}' areas.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>A concentrated area of human settlement, such as a city, town or village.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>The smallest postcode category, such as a single postcode.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Open the report in the designer to view its dashboards.</OpenInDesignerToViewDashboards>
     <ParentElement>Parent element</ParentElement>
     <Priority>Priority</Priority>
     <RangeMode>Range mode</RangeMode>
     <RangeType>Range type</RangeType>
+    <Rank>Rank</Rank>
     <RemoveActions>R&amp;emove actions</RemoveActions>
     <RemoveAllFields>Remove all fields</RemoveAllFields>
     <RemoveExpression>Remove expression</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>Replace values</ReplaceValues>
     <ReportContainsDashboards>This report contains dashboards</ReportContainsDashboards>
     <ReportSnapshot>Report snapshot</ReportSnapshot>
+    <RowNumber>Row number</RowNumber>
     <RowsCount>Rows count</RowsCount>
     <RunFieldsEditor>Run fields editor</RunFieldsEditor>
     <RunFieldsEditorInfo>Run the fields editor to change interaction of each table column.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Sort Z to A</SortZA>
     <Sparklines>Sparklines</Sparklines>
     <StringFilters>String filters</StringFilters>
+    <Subtotal>Subtotal</Subtotal>
     <TransformationHint>Click on the table header to apply sorting, filtering or change data. This transformation will be applied only to the data of this item.</TransformationHint>
     <Trend>Trend</Trend>
     <ViewEditCompilationNotice>You can't edit the report which has the 'Report.CalculationMode' property equals to the 'Compilation' value. Set that property to 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Editing is not available</ViewEditCompilationTitle>
     <ViewModeDesktop>Desktop</ViewModeDesktop>
     <ViewModeMobile>Mobile</ViewModeMobile>
+    <WeightedAverage>Weighted average</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Connection</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>Errors list</ErrorsList>
     <FieldRequire>Field "{0}" required filling.</FieldRequire>
     <FileNotFound>File "{0}" not found.</FileNotFound>
+    <FormsNotSupported>Reports with forms are not supported.</FormsNotSupported>
     <IdentifierIsNotValid>Identifier '{0}' is not valid.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Impossible to find data source.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>The path is not valid. A path to local resources is not allowed.</LocalPathNotAllowed>
     <NameExists>There is already an object named '{0}'. Objects must have unique names.</NameExists>
     <NoServices>Services are not found in '{0}'</NoServices>
     <NotAssign>Data source is not specified.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>A report can have only one 'Table of contents' component.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Unable to apply this action to the primary column of the '{0}'.</PrimaryColumnAction>
     <RelationsNotFound>Relations not found.</RelationsNotFound>
+    <ReportCannotBeRendered>The report cannot be rendered.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>The report can't be saved because it has errors.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>The server returned an empty response.</ServerResponseEmpty>
+    <ServerResponseNotRead>The response from the server cannot be read.</ServerResponseNotRead>
     <ServiceNotFound>'{0}' service not found.</ServiceNotFound>
     <SpreadsheetsNotSupported>Spreadsheets are not available: the assembly "Stimulsoft.Spreadsheet" is not loaded.</SpreadsheetsNotSupported>
+    <UnexpectedError>An unexpected error has occurred. Please try your request again.</UnexpectedError>
+    <WebsiteUnavailable>The website is temporarily unavailable.</WebsiteUnavailable>
+    <WebsiteUpdating>An update is in progress...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0} analysis</Analysis>
     <Assemblies>Assemblies</Assemblies>
     <BackupsKeptFor30Days>Backups you don't recover now are kept for 30 days.</BackupsKeptFor30Days>
     <ClickIgnore>Click 'Ignore' to delete all auto-saved files.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Access token</AccessToken>
+    <AccessTokenError>Couldn't get the access token.</AccessTokenError>
     <AccountKey>Account key</AccountKey>
     <AccountName>Account name</AccountName>
     <AnyoneWithTheLink>Anyone with the link</AnyoneWithTheLink>
+    <AttachDatabaseFile>Attach a database file</AttachDatabaseFile>
     <AuthorizationCode>Authorization code</AuthorizationCode>
+    <AuthorizationCodeError>Couldn't get the authorisation code.</AuthorizationCodeError>
     <BlankAppsDatabase>Blank Apps Database</BlankAppsDatabase>
     <BlobContentType>Blob content type</BlobContentType>
     <BlobName>Blob name</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>Edit IBM DB2 connection</DB2Edit>
     <DB2New>New IBM DB2 connection</DB2New>
     <EditConnection>Edit {0} connection</EditConnection>
+    <ExpiresInMinutes>Expires in {0} minutes</ExpiresInMinutes>
     <Favorites>Favourites</Favorites>
     <FirebirdEdit>Edit Firebird connection</FirebirdEdit>
     <FirebirdNew>New Firebird connection</FirebirdNew>
     <FirstRowIsHeader>First row is header</FirstRowIsHeader>
+    <FreeTables>Free tables</FreeTables>
     <GeneralAccess>General access</GeneralAccess>
     <GetAuthorizationCode>Get authorization code</GetAuthorizationCode>
     <GetTokens>Get tokens</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>Insert sample connection string</InsertSampleConnectionString>
     <JsonEdit>Edit JSON data</JsonEdit>
     <JsonNew>New JSON data</JsonNew>
+    <LogicalName>Logical name</LogicalName>
     <MySQLEdit>Edit MySQL connection</MySQLEdit>
     <MySQLNew>New MySQL connection</MySQLNew>
     <NewConnection>New {0} connection</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>Recent</RecentConnections>
     <RedirectUrl>Redirect URL</RedirectUrl>
     <RefreshAccessToken>Refresh access token</RefreshAccessToken>
+    <RefreshAccessTokenError>Couldn't refresh the access token.</RefreshAccessTokenError>
     <RefreshToken>Refresh token</RefreshToken>
     <RelationDirection>Relation direction</RelationDirection>
     <ReportConnections>Report connections</ReportConnections>
     <Restricted>Restricted</Restricted>
     <RetrievingListOfDatabases>Retrieving databases ...</RetrievingListOfDatabases>
+    <SaveMyPassword>Save my password</SaveMyPassword>
     <SelectData>Select data</SelectData>
+    <SelectOrEnterDatabaseName>Select or enter a database name</SelectOrEnterDatabaseName>
+    <Server>Server</Server>
     <ServiceAccountKeyFile>Service account key file</ServiceAccountKeyFile>
     <SpreadsheetId>Spreadsheet ID</SpreadsheetId>
     <SqlCeEdit>Edit SQLServerCE connection</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>Unpin</Unpin>
     <UseBearerAuthentication>Use bearer authentication</UseBearerAuthentication>
     <UseOwnClientID>Use own "Client ID" and "Client secret"</UseOwnClientID>
+    <UseSqlAuthentication>Use SQL authentication</UseSqlAuthentication>
     <UseToken>Use token</UseToken>
+    <UseWindowsAuthentication>Use Windows authentication</UseWindowsAuthentication>
     <VistaDBEdit>Edit VistaDB connection</VistaDBEdit>
     <VistaDBNew>New VistaDB connection</VistaDBNew>
     <XmlEdit>Edit XML data</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>New query</QueryNew>
     <QueryText>Query text</QueryText>
     <QueryTimeout>Query timeout</QueryTimeout>
+    <RelationDifferentCounts>The number of parent columns doesn't match the number of child columns.</RelationDifferentCounts>
+    <RelationDifferentDataSets>The parent data source '{0}' and the child data source '{1}' are not in the same DataSet, so they can't be used in this relation. Turn on the Cache all data property of the report to put them into one DataSet.</RelationDifferentDataSets>
+    <RelationDifferentTypes>The '{0}' type of the '{1}' column doesn't match the '{2}' type of the '{3}' column.</RelationDifferentTypes>
     <RelationEdit>Edit relation</RelationEdit>
     <RelationNew>New relation</RelationNew>
+    <ResourceAddAlias>Add an alias: the name shown in the data dictionary</ResourceAddAlias>
+    <ResourceAliasHint>Shown in the data dictionary</ResourceAliasHint>
+    <ResourceChooseSource>or choose where to get it from</ResourceChooseSource>
+    <ResourceCreateDataSource>Create a data source from this file</ResourceCreateDataSource>
     <ResourceEdit>Edit resource</ResourceEdit>
+    <ResourceFontError>Invalid font file</ResourceFontError>
+    <ResourceFormats>Data files, images, fonts, reports, PDF and Word documents, rich text</ResourceFormats>
+    <ResourceImageError>The image cannot be shown</ResourceImageError>
+    <ResourceLargeFile>Large file: adds {0} to the report template.</ResourceLargeFile>
+    <ResourceNameFromFile>The name will be filled in from the file name</ResourceNameFromFile>
+    <ResourceNameInUse>This name is already in use.</ResourceNameInUse>
     <ResourceNew>New resource</ResourceNew>
+    <ResourceUseData>This is a preview. To change the data, replace the file.</ResourceUseData>
+    <ResourceUseDocument>With Available in the viewer on, readers can open and save the document.</ResourceUseDocument>
+    <ResourceUseEditableData>This is a preview. Click Edit to change the data.</ResourceUseEditableData>
+    <ResourceUseFont>Adds {0} to the font list of text components.</ResourceUseFont>
+    <ResourceUseGis>The data is stored in the report and read when the report is rendered.</ResourceUseGis>
+    <ResourceUseImage>Use it in image components or as a page watermark.</ResourceUseImage>
+    <ResourceUseMap>Use it in map components.</ResourceUseMap>
+    <ResourceUseReport>Use it in a sub-report component. Parameters work for .mrt and .mrz only.</ResourceUseReport>
+    <ResourceUseRichText>Use it in a rich text component. The text can still be edited there.</ResourceUseRichText>
     <RetrieveColumns>Retrieve columns</RetrieveColumns>
     <RetrieveColumnsAllowRun>Allow run StoredProc</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Retrieve columns and parameters</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Z to A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Shorten large numbers: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Accounting</Accounting>
     <AccountingDescription>Accounting formats line up the currency symbols and decimal points in a column.</AccountingDescription>
     <AlignCenterAcrossSelection>Center across selection</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>Currency symbol</CurrencySymbol>
     <Custom>Custom</Custom>
     <CustomDescription>Type the number format code, using one of the existing codes as a starting point.</CustomDescription>
+    <CustomMaskHint>Type a mask or choose one from the list.</CustomMaskHint>
     <Date>Date</Date>
     <DateDescription>Date formats display date and time serial numbers as date values. Date formats that begin with an asterisk (*) respond to changes in regional date and time settings that are specified for the operating system.</DateDescription>
     <DateTimeFormat>Date time format</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>Japanese numerals</JapaneseNumerals>
     <JustifyDistributed>Justify distributed</JustifyDistributed>
     <Locale>Locale (location)</Locale>
+    <LocalFormatsDescription>Formats marked Local follow the local settings of the computer that shows the report.</LocalFormatsDescription>
+    <LocalMark>Local</LocalMark>
     <MobilePhoneNumber>Mobile phone number</MobilePhoneNumber>
     <nameFalse>False</nameFalse>
     <nameNo>No</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>Negative in red</NegativeInRed>
     <NegativeNumbers>Negative numbers</NegativeNumbers>
     <NegativePattern>Negative pattern</NegativePattern>
+    <NoFormatDescription>Values are shown as they are, without formatting. There is nothing to set up.</NoFormatDescription>
     <Number>Number</Number>
     <NumberDescription>Number is used for general display of numbers. Currency and Accounting offer specialized formatting for monetary value.</NumberDescription>
     <Percentage>Percentage</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>Properties</Properties>
     <ResidentRegistrationNumber>Resident registration number</ResidentRegistrationNumber>
     <Sample>Sample</Sample>
+    <SampleLarge>Large</SampleLarge>
+    <SampleNegative>Negative</SampleNegative>
+    <SamplePositive>Positive</SamplePositive>
     <SampleText>Sample text</SampleText>
     <Scientific>Scientific</Scientific>
     <SocialSecurityNumber>Social security number</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>Save style</Save>
     <Style>Style</Style>
     <StyleCollectionsNotFound>Style collections not found.</StyleCollectionsNotFound>
+    <StyleFromComponent>Style based on the formatting of the '{0}' component</StyleFromComponent>
     <title>Style designer</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>Report wizard</ReportWizard>
     <ServiceSelectForm>Select service</ServiceSelectForm>
     <SqlExpressionsForm>SQL expressions</SqlExpressionsForm>
+    <StringCollectionEditor>String collection editor</StringCollectionEditor>
+    <StringCollectionInfo>Enter the strings in the collection (one per line)</StringCollectionInfo>
     <SubReportPageSelectForm>Select sub-report page</SubReportPageSelectForm>
     <TextEditorForm>Text editor</TextEditorForm>
     <ViewDataForm>View data</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>Follow the PDF/A standard for long-term archiving of documents.</PdfACompliance>
     <PdfUniversalAccessibility>Follow the PDF/UA standard for documents accessible to everyone.</PdfUniversalAccessibility>
     <Print>Print the report.</Print>
+    <ProtectionPassword>The password required to edit document pages.</ProtectionPassword>
     <PutFeedPageCode>Start each page on a new sheet with a form feed character.</PutFeedPageCode>
     <RangePages>The page range: one page, a list separated by commas, or a range with a hyphen, for example 1,3,5-12.</RangePages>
     <RangePagesField>The pages to export: leave the field empty for all of them, or list pages and ranges separated by commas, for example 1, 3, 5-12. The Current button puts in the current page.</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>The request timeout for SQL queries exceeds the request timeout of the report designer. Set the request timeout for the designer component in no less than {0} seconds.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>The value entered in the '{0}' column is in an invalid format.</ColumnValueInvalidFormat>
     <Copied>Copied</Copied>
     <DatabaseAlreadyExists>Database already exists</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>A database with this name already exists. Do you want to add tables to it?</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>When viewing the shared report, the rendering will occur in the interpretation mode.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>The resource "{0}" cannot be deleted because it is used in the report.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Save access to the report before opening the link.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>The report's server connection is no longer active. Reopen the report or use Save as.</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>The share URL of the item has been updated.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>To share your report, save it to Stimulsoft Cloud.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Switching between modes will cause the loss of changes. Do you want to proceed?</SwitchingBetweenModes>
@@ -3630,6 +3730,7 @@
     <ActivationWrongAccountType>Your account type does not allow to activate Stimulsoft Server.</ActivationWrongAccountType>
     <AITokensExhausted>Your tokens have been exhausted. Contact Stimulsoft sales at sales@stimulsoft.com.</AITokensExhausted>
     <Alert>Alert</Alert>
+    <AllRightsReserved>All rights reserved</AllRightsReserved>
     <AuthAccountAlreadyExists>The account with this user name (email) already exists. To associate it with your {0} account, use your Stimulsoft account password.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>The account cannot be used now.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>The account is not activated yet. Follow the instructions sent to your email during registration.</AuthAccountIsNotActivated>
@@ -3755,6 +3856,7 @@
     <OutOfRange>Out of range ("{0}")</OutOfRange>
     <ParsingCommandException>An exception of processing the command in the specified XML: {0}</ParsingCommandException>
     <PleaseLogin>Log in using your Stimulsoft account credentials or register a new account before publishing a report.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Log in using your Stimulsoft account credentials or register a new account before opening a report.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Property value is not valid</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Purchase a subscription or add your licence key to the application to keep using Stimulsoft products after the trial.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Purchase a subscription to keep using Stimulsoft products after the trial.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4800,6 +4902,8 @@
     <StiStyleConditionTypeComponentType>Component type</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Location</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Placement</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Arithmetic mean</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>Expression</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>All values</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Skip nulls</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>Skip zeros and nulls</StiSummaryValuesSkipZerosAndNulls>
@@ -5234,6 +5338,7 @@
     <CustomFonts>Custom fonts</CustomFonts>
     <CustomFormat>Custom format</CustomFormat>
     <CutPieList>Cut pie list</CutPieList>
+    <DashboardFunctions>Dashboard functions</DashboardFunctions>
     <Data>Data</Data>
     <DataAdapter>Data adapter</DataAdapter>
     <DataAdapters>Data adapters</DataAdapters>
@@ -6053,6 +6158,7 @@
     <Summaries>Summaries</Summaries>
     <Summary>Summary</Summary>
     <SummaryAlignment>Summary alignment</SummaryAlignment>
+    <SummaryCalculationMode>Summary calculation mode</SummaryCalculationMode>
     <SummaryExpression>Summary expression</SummaryExpression>
     <SummarySortDirection>Summary sort direction</SummarySortDirection>
     <SummaryType>Summary type</SummaryType>
@@ -6285,6 +6391,7 @@
     <CriteriaSortOrder>Sort order</CriteriaSortOrder>
     <CriteriaSortType>Sort type</CriteriaSortType>
     <Database>Database</Database>
+    <DataSourceNotSupported>This data source type does not support the query builder.</DataSourceNotSupported>
     <DataSourceProperties>Data source properties</DataSourceProperties>
     <DialectDontSupportDatabases>The server does not support queries with objects from different databases.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>The server does not support schemas.</DialectDontSupportSchemas>
@@ -6343,6 +6450,7 @@
     <qnDataWritingResponsibility>You take the responsibility for what is written. Allow the writing?</qnDataWritingResponsibility>
     <qnDeleteAll>Delete all items?</qnDeleteAll>
     <qnDeleteAllSchedulers>Delete all schedulers?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Are you sure you want to delete the selected column '{0}'?</qnDeleteColumn>
     <qnDeleteInvitation>Delete the invitation for {0}?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>The link in the invitation email will stop working. You can send a new invitation at any time.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>Delete the scheduler "{0}"?</qnDeleteScheduler>
@@ -6377,6 +6485,7 @@
     <DoYouWantTo>What do you want to do?</DoYouWantTo>
     <LastWeek>Last week</LastWeek>
     <LocalDisk>Local disk ({0})</LocalDisk>
+    <MessageFolderNotAvailable>We can't reach that folder right now. It's possible you're not connected to it or the folder no longer exists.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Invalid folder name</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>That name already exists. Use a different name.</MessageThatNameAlreadyExists>
     <MoreLocations>More locations →</MoreLocations>
@@ -6578,7 +6687,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>Browse</Browse>
+    <DatabasesAndDocuments>Databases and documents</DatabasesAndDocuments>
     <Import>Import</Import>
+    <ReportTools>Report tools</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Run report</ActionRunReport>
@@ -6907,11 +7018,14 @@
     <CustomCategory>Custom category</CustomCategory>
     <EditCode>Edit code</EditCode>
     <EditWithBlockly>Edit with blockly</EditWithBlockly>
+    <FunctionExecuted>Method executed</FunctionExecuted>
+    <InterpretationModeInfo>This report uses the interpretation mode, in which functions with code do not work. Switch the script mode to Blocks.</InterpretationModeInfo>
     <LanguageBlockly>Blockly: report generators on all platforms</LanguageBlockly>
     <LanguageCSharp>C#: .NET Framework, .NET and JavaScript report generators</LanguageCSharp>
     <LanguageJS>JS: JavaScript, PHP and Python report generators</LanguageJS>
     <LanguagesIntroduction>The function body runs according to the script language of the report. This report uses {0}.</LanguagesIntroduction>
     <LanguageVB>VB: only the .NET Framework report generator, in the Compilation calculation mode</LanguageVB>
+    <Result>Result: {0}</Result>
     <ReturnType>Return type</ReturnType>
     <Script>Script</Script>
     <ScriptMode>Script mode</ScriptMode>
@@ -6935,6 +7049,24 @@
     <AIGeneratedReport>AI-generated report</AIGeneratedReport>
     <AIWizard>AI wizard</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>Choose how to create the new database</AppsChooseOption>
+    <AppsCompleted>The database and tables are created. Click Finish to create a report with the connected database.</AppsCompleted>
+    <AppsCompletedWithoutExamples>The database and tables are created, but the example data could not be imported. Click Finish to create a report with the connected database.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Define your own tables, fields and structure</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>Creating the '{0}' database...</AppsCreatingDatabase>
+    <AppsCreatingTable>Creating the '{0}' table...</AppsCreatingTable>
+    <AppsDatabase>Apps Database</AppsDatabase>
+    <AppsDescribeActivity>Describe your field of activity, and the database structure will be selected for you:</AppsDescribeActivity>
+    <AppsExampleDataError>The example data of these tables was not imported: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>The tables could not be generated from your request. Describe your task differently.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Generating the database structure...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Upload your data and we'll build the tables for you</AppsImportFilesDescription>
+    <AppsImportingExampleData>Importing example data to the '{0}' table...</AppsImportingExampleData>
+    <AppsImportingTable>Importing the '{0}' table: {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>The '{0}' table is imported.</AppsImportTableCompleted>
+    <AppsImportTableError>The '{0}' table could not be imported.</AppsImportTableError>
+    <AppsTablesAlreadyExist>These tables already exist in the database: {0}. Rename them to continue.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Describe your database in natural language</AppsUseAIDescription>
     <BlankDashboard>Blank dashboard</BlankDashboard>
     <BlankForm>Blank form</BlankForm>
     <BlankReport>Blank report</BlankReport>
@@ -6946,6 +7078,7 @@
     <ButtonNext>&amp;Next &gt;</ButtonNext>
     <ColumnsOrder>Columns order</ColumnsOrder>
     <Company>Company</Company>
+    <ContactName>Contact name</ContactName>
     <CountOf>{0} of {1}</CountOf>
     <CreateDataManually>Create data manually</CreateDataManually>
     <Custom>Custom</Custom>
@@ -7085,11 +7218,13 @@
     <SuggestionFailed>AI could not suggest columns.</SuggestionFailed>
     <SuggestWithAI>Suggest with AI</SuggestWithAI>
     <TablesLinked>How the tables are linked</TablesLinked>
+    <ThankYouNote>Thank-you note</ThankYouNote>
     <Themes>Themes</Themes>
     <title>New report</title>
     <Totals>Totals</Totals>
     <UseDemoData>Use demo data</UseDemoData>
     <UsingReportWizard>Using report wizard</UsingReportWizard>
+    <Website>Website</Website>
     <Where>Where</Where>
     <Wizard>Wizard</Wizard>
     <YouHaveNotOpenedAnyReportRecently>You haven't opened any report recently. To browse for a report, start by clicking on Open existing file.</YouHaveNotOpenedAnyReportRecently>

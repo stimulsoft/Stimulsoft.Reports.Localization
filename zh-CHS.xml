@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>所有组件</AllComponents>
     <AllComponentsFrom>所有组件来自</AllComponentsFrom>
+    <ChangeBrush>更改画笔</ChangeBrush>
     <ColorHex>颜色十六进制</ColorHex>
     <ColumnName>列名称</ColumnName>
     <DateTime>日期时间</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>设置属性</SetProperty>
     <SetSqlCommand>设置 SQL 命令</SetSqlCommand>
     <SetVariable>设置变量</SetVariable>
+    <ShowMessage>显示消息</ShowMessage>
     <Strings>字符串</Strings>
     <ThisComponent>此组件</ThisComponent>
     <ThisReport>此报告</ThisReport>
@@ -520,6 +522,7 @@
     <AreYouSureYouWantDeleteReport>您确定要从磁盘中删除"{0}" 报告吗?</AreYouSureYouWantDeleteReport>
     <Authorize>授权</Authorize>
     <AuthorizeWithLicenseKey>许可证密钥授权</AuthorizeWithLicenseKey>
+    <BasicLicense>基本许可证</BasicLicense>
     <ButtonChangePassword>更改密码</ButtonChangePassword>
     <ButtonDeleteAll>全部删除</ButtonDeleteAll>
     <ButtonDesign>设计报表</ButtonDesign>
@@ -542,12 +545,16 @@
     <ButtonView>视图</ButtonView>
     <ButtonWhereUsed>用于何处？</ButtonWhereUsed>
     <Cancel>取消</Cancel>
+    <Chat>聊天</Chat>
+    <ChatMessage>输入消息...</ChatMessage>
+    <ChatYou>您</ChatYou>
     <CheckBoxMoveToRecycleBin>移至回收站</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>记住账号</CheckBoxRememberMe>
     <CheckForUpdate>检查更新</CheckForUpdate>
     <Cloud>云端</Cloud>
     <Collection>集合</Collection>
     <ConfirmEmailAddress>确认您的电子邮件地址</ConfirmEmailAddress>
+    <ContactUs>联系我们</ContactUs>
     <ContinueAcceptTerms>继续即表示您同意{0}和{1}。</ContinueAcceptTerms>
     <Create>创建</Create>
     <CreateError>创建报表时出错.</CreateError>
@@ -574,6 +581,7 @@
     <HyperlinkForgotPassword>忘记密码</HyperlinkForgotPassword>
     <HyperlinkHavePassword>有密码</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>注册免费账户</HyperlinkRegisterAccount>
+    <InstallDesigner>安装设计器应用</InstallDesigner>
     <InstallSamples>示例安装</InstallSamples>
     <Invitations>邀请函</Invitations>
     <Invite>邀请</Invite>
@@ -628,6 +636,24 @@
     <OperationRename>重命名 '{0}' 到 '{1}'</OperationRename>
     <OperationUpload>上传 '{0}' 到服务器</OperationUpload>
     <page>页面</page>
+    <PlanCreators>创建者</PlanCreators>
+    <PlanCreatorsInfo>创建者是指在服务器上拥有账户，并使用产品创建、编辑、查看和删除报表模板和仪表盘的人员。</PlanCreatorsInfo>
+    <PlanItemsInfo>项目是指在您账户的工作区中上传或创建的任何文件：报表或仪表盘模板、已渲染的文档、数据文件、导出的文档、图片等。</PlanItemsInfo>
+    <PlanMaxDataRows>最大数据行数</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>单个表、单个数据缓存，或者单个报表或仪表盘全部数据中的最大数据行数。列数不受限制。</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>最大文件大小</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>云存储中单个文件的最大大小。适用于所有文件：模板、数据文件、已渲染和导出的文档。</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>最大报表页数</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>一个已渲染报表的最大页数。达到限制后，渲染将在最后一个可用页面停止。</PlanMaxReportPagesInfo>
+    <PlanMaxResources>最大资源数</PlanMaxResources>
+    <PlanMaxResourcesInfo>一个模板中资源的最大数量。资源可以是数据文件、图片以及其他可用格式的文件。</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>最大资源大小</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>一个模板中资源的最大总大小。资源可以是数据文件、图片以及其他可用格式的文件。</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>刷新次数</PlanRefreshes>
+    <PlanRefreshesInfo>所有仪表盘、报表和数据的刷新次数。查看仪表盘、渲染报表或更新数据均计为一次刷新。</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloud 资源</PlanResources>
+    <PlanUnlimited>无限制</PlanUnlimited>
+    <PlanUpgradeInfo>如果您需要更多 {0}，请升级您的订阅计划。升级后可获得更高的限额和更多功能。</PlanUpgradeInfo>
     <Platforms>平台</Platforms>
     <Port>端口</Port>
     <PrivacyPolicy>隐私</PrivacyPolicy>
@@ -724,6 +750,7 @@
     <ToolTipThumbnailMode>缩略图视图</ToolTipThumbnailMode>
     <ToolTipViewFile>显示所选文件.</ToolTipViewFile>
     <ToolTipViewReport>在查看器中显示所选报表.</ToolTipViewReport>
+    <TrialLicense>试用许可证</TrialLicense>
     <TwoFactorAttemptsExceeded>错误代码次数过多。请重新登录.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>验证码</TwoFactorCode>
     <TwoFactorEnterTheCode>请输入身份验证器应用中的六位数代码。</TwoFactorEnterTheCode>
@@ -844,6 +871,7 @@
     <StiTextInCells>单元格文本</StiTextInCells>
     <StiTreeView>树视图</StiTreeView>
     <StiTreeViewBox>树视图框</StiTreeViewBox>
+    <StiUndefinedComponent>未定义的组件</StiUndefinedComponent>
     <StiVerticalLinePrimitive>竖线</StiVerticalLinePrimitive>
     <StiWebContent>Web内容</StiWebContent>
     <StiWinControl>Windows 控件</StiWinControl>
@@ -851,7 +879,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>全选</CheckedAll>
+    <EnglishName>英文名称</EnglishName>
     <HideText>隐藏文本</HideText>
+    <IsoCode>ISO 代码</IsoCode>
     <KeysChangePosition>键(左，上，右，下)改变文本的位置  </KeysChangePosition>
     <KeysChangeSize>Shift +键(左，上，右，下)改变文本区域的大小  </KeysChangeSize>
     <UncheckedAll>取消全选</UncheckedAll>
@@ -876,6 +906,7 @@
     <ClearFilterFrom>从 '{0}'清除过滤器</ClearFilterFrom>
     <ColorScale>色标</ColorScale>
     <ColumnInteractions>纵列交互</ColumnInteractions>
+    <CountDistinct>计数(非重复)</CountDistinct>
     <CreateDataBinding>创建数据绑定</CreateDataBinding>
     <CustomFilter>自定义 &amp;过滤器...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>WPF设计器不支持仪表板.</DashboardsNotSupportedIntheWPFDesigner>
@@ -910,6 +941,7 @@
     <LimitRows>跳过和限制行</LimitRows>
     <Measure>测量</Measure>
     <Measures>测量</Measures>
+    <Median>中位数</Median>
     <Metrics>指标</Metrics>
     <NewDimension>新尺寸</NewDimension>
     <NewField>新领域</NewField>
@@ -921,11 +953,19 @@
     <NSelected>{0} 选择</NSelected>
     <Nulls>(空值)</Nulls>
     <NumberFilters>数字过滤器</NumberFilters>
+    <OnlineMapAdminDivision1Hint>国家/地区内的第一级行政区，例如州或省。</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>国家/地区内的第二级行政区，例如县。</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>该区域在国家行政层级中的级别，例如州或市。不同国家的级别仅大致对应。</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>居住地中广为人知但通常没有明确边界的一部分。</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>合并 '{0}' 区域后形成的更大一级邮编类别。</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>人口集中居住的区域，例如城市、城镇或村庄。</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>最小的邮编类别，例如单个邮政编码。</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>请在设计器中打开此报表以查看其仪表盘。</OpenInDesignerToViewDashboards>
     <ParentElement>父元素</ParentElement>
     <Priority>优先</Priority>
     <RangeMode>范围模式</RangeMode>
     <RangeType>范围类型</RangeType>
+    <Rank>排名</Rank>
     <RemoveActions>R&amp;删除动作</RemoveActions>
     <RemoveAllFields>删除所有字段</RemoveAllFields>
     <RemoveExpression>删除表达式</RemoveExpression>
@@ -934,6 +974,7 @@
     <ReplaceValues>替换值</ReplaceValues>
     <ReportContainsDashboards>此报表包含仪表盘</ReportContainsDashboards>
     <ReportSnapshot>报告快照</ReportSnapshot>
+    <RowNumber>行号</RowNumber>
     <RowsCount>行数</RowsCount>
     <RunFieldsEditor>运行字段编辑器</RunFieldsEditor>
     <RunFieldsEditorInfo>运行字段编辑器来更改每个表纵列的交互。</RunFieldsEditorInfo>
@@ -950,12 +991,14 @@
     <SortZA>从Z到A排序</SortZA>
     <Sparklines>走势图</Sparklines>
     <StringFilters>字符串筛选器</StringFilters>
+    <Subtotal>小计</Subtotal>
     <TransformationHint>单击表标题去应用排序，过滤或更改数据。此转换仅适用于此数据项目。</TransformationHint>
     <Trend>趋向</Trend>
     <ViewEditCompilationNotice>您不能编辑 "Report.CalculationMode" 属性设置为 "Compilation" 的报表。请将该属性设置为"Interpretation"</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>无法编辑</ViewEditCompilationTitle>
     <ViewModeDesktop>桌面端</ViewModeDesktop>
     <ViewModeMobile>移动端</ViewModeMobile>
+    <WeightedAverage>加权平均值</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>连接</Connection>
@@ -1158,8 +1201,10 @@
     <ErrorsList>错误列表</ErrorsList>
     <FieldRequire>字段 "{0}" 需要填充.</FieldRequire>
     <FileNotFound>文件 "{0}" 未找到.</FileNotFound>
+    <FormsNotSupported>不支持包含窗体的报表。</FormsNotSupported>
     <IdentifierIsNotValid>标识 '{0}' 不合法.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>无法找到数据源.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>路径无效。不允许使用指向本地资源的路径。</LocalPathNotAllowed>
     <NameExists>已经有名称为 '{0}' 的对象存在. 对象名区分大小字且必须唯一.</NameExists>
     <NoServices>在 '{0}'找不到服务</NoServices>
     <NotAssign>数据源未定义.</NotAssign>
@@ -1167,11 +1212,18 @@
     <OneTableOfContentsAllowed>一个报表中只能同时使用一个"目录"组件.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>无法将此操作应用于 '{0}'的主列.</PrimaryColumnAction>
     <RelationsNotFound>找不到关系定义.</RelationsNotFound>
+    <ReportCannotBeRendered>无法渲染报表。</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>由于错误,报表无法保存.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>服务器返回了空响应。</ServerResponseEmpty>
+    <ServerResponseNotRead>无法读取服务器的响应。</ServerResponseNotRead>
     <ServiceNotFound>找不到服务 '{0}'.</ServiceNotFound>
     <SpreadsheetsNotSupported>电子表格不可用：未加载程序集 "Stimulsoft.Spreadsheet"。</SpreadsheetsNotSupported>
+    <UnexpectedError>发生意外错误。请重试。</UnexpectedError>
+    <WebsiteUnavailable>网站暂时不可用。</WebsiteUnavailable>
+    <WebsiteUpdating>正在更新...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0} 分析</Analysis>
     <Assemblies>组合</Assemblies>
     <BackupsKeptFor30Days>未立即恢复的备份将保留 30 天。</BackupsKeptFor30Days>
     <ClickIgnore>点击"忽略"删除所有自动保存的文件。</ClickIgnore>
@@ -1807,10 +1859,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>访问令牌</AccessToken>
+    <AccessTokenError>无法获取访问令牌。</AccessTokenError>
     <AccountKey>账户密钥</AccountKey>
     <AccountName>账户名称</AccountName>
     <AnyoneWithTheLink>拥有链接的任何人</AnyoneWithTheLink>
+    <AttachDatabaseFile>附加数据库文件</AttachDatabaseFile>
     <AuthorizationCode>授权码模式</AuthorizationCode>
+    <AuthorizationCodeError>无法获取授权码。</AuthorizationCodeError>
     <BlankAppsDatabase>空白 Apps 数据库</BlankAppsDatabase>
     <BlobContentType>Blob内容类型</BlobContentType>
     <BlobName>Blob名称</BlobName>
@@ -1825,10 +1880,12 @@
     <DB2Edit>编辑 IBM DB2 连接</DB2Edit>
     <DB2New>新建 IBM DB2 连接</DB2New>
     <EditConnection>编辑 {0} 连接</EditConnection>
+    <ExpiresInMinutes>{0} 分钟后过期</ExpiresInMinutes>
     <Favorites>偏好</Favorites>
     <FirebirdEdit>编辑 Firebird 连接</FirebirdEdit>
     <FirebirdNew>新建 Firebird 连接</FirebirdNew>
     <FirstRowIsHeader>第一行为标题</FirstRowIsHeader>
+    <FreeTables>自由表</FreeTables>
     <GeneralAccess>一般访问权限</GeneralAccess>
     <GetAuthorizationCode>获取授权码</GetAuthorizationCode>
     <GetTokens>获取令牌</GetTokens>
@@ -1841,6 +1898,7 @@
     <InsertSampleConnectionString>插入示例连接字符串</InsertSampleConnectionString>
     <JsonEdit>编辑JSON数据</JsonEdit>
     <JsonNew>更新JSON数据</JsonNew>
+    <LogicalName>逻辑名称</LogicalName>
     <MySQLEdit>编辑 MySQL 连接</MySQLEdit>
     <MySQLNew>新建 MySQL 连接</MySQLNew>
     <NewConnection>新建{0}连接</NewConnection>
@@ -1866,12 +1924,16 @@
     <RecentConnections>近期</RecentConnections>
     <RedirectUrl>重定向URL</RedirectUrl>
     <RefreshAccessToken>刷新访问令牌</RefreshAccessToken>
+    <RefreshAccessTokenError>无法刷新访问令牌。</RefreshAccessTokenError>
     <RefreshToken>刷新令牌</RefreshToken>
     <RelationDirection>关系方向</RelationDirection>
     <ReportConnections>报表连接</ReportConnections>
     <Restricted>受限</Restricted>
     <RetrievingListOfDatabases>正在检索数据库列表...</RetrievingListOfDatabases>
+    <SaveMyPassword>保存密码</SaveMyPassword>
     <SelectData>选择数据</SelectData>
+    <SelectOrEnterDatabaseName>选择或输入数据库名称</SelectOrEnterDatabaseName>
+    <Server>服务器</Server>
     <ServiceAccountKeyFile>服务帐户密钥文件</ServiceAccountKeyFile>
     <SpreadsheetId>电子表格ID</SpreadsheetId>
     <SqlCeEdit>编辑 SQLServerCE 连接</SqlCeEdit>
@@ -1888,7 +1950,9 @@
     <Unpin>取消固定</Unpin>
     <UseBearerAuthentication>使用不记名身份认证</UseBearerAuthentication>
     <UseOwnClientID>使用自己的"客户ID"和"客户秘钥"</UseOwnClientID>
+    <UseSqlAuthentication>使用 SQL 身份验证</UseSqlAuthentication>
     <UseToken>使用令牌</UseToken>
+    <UseWindowsAuthentication>使用 Windows 身份验证</UseWindowsAuthentication>
     <VistaDBEdit>编辑 VistaDB 连接</VistaDBEdit>
     <VistaDBNew>新建 VistaDB 连接</VistaDBNew>
     <XmlEdit>编辑 XML data</XmlEdit>
@@ -1990,10 +2054,32 @@
     <QueryNew>新建查询</QueryNew>
     <QueryText>查询文本</QueryText>
     <QueryTimeout>查询超时</QueryTimeout>
+    <RelationDifferentCounts>父列数与子列数不匹配。</RelationDifferentCounts>
+    <RelationDifferentDataSets>父数据源 '{0}' 和子数据源 '{1}' 不在同一个 DataSet 中，因此无法在此关系中使用。请启用报表的“缓存全部数据”属性，将它们放入同一个 DataSet。</RelationDifferentDataSets>
+    <RelationDifferentTypes>列 '{1}' 的类型 '{0}' 与列 '{3}' 的类型 '{2}' 不匹配。</RelationDifferentTypes>
     <RelationEdit>编辑关系</RelationEdit>
     <RelationNew>新建关系</RelationNew>
+    <ResourceAddAlias>添加别名：在数据字典中显示的名称</ResourceAddAlias>
+    <ResourceAliasHint>在数据字典中显示</ResourceAliasHint>
+    <ResourceChooseSource>或选择文件来源</ResourceChooseSource>
+    <ResourceCreateDataSource>从此文件创建数据源</ResourceCreateDataSource>
     <ResourceEdit>编辑资源</ResourceEdit>
+    <ResourceFontError>字体文件无效</ResourceFontError>
+    <ResourceFormats>数据文件、图片、字体、报表、PDF 和 Word 文档、富文本</ResourceFormats>
+    <ResourceImageError>无法显示图片</ResourceImageError>
+    <ResourceLargeFile>文件较大：报表模板将增大 {0}。</ResourceLargeFile>
+    <ResourceNameFromFile>名称将取自文件名</ResourceNameFromFile>
+    <ResourceNameInUse>该名称已经存在了。</ResourceNameInUse>
     <ResourceNew>更新资源</ResourceNew>
+    <ResourceUseData>这是预览。要更改数据，请替换文件。</ResourceUseData>
+    <ResourceUseDocument>启用“在查看器中可用”后，读者可以打开并保存该文档。</ResourceUseDocument>
+    <ResourceUseEditableData>这是预览。要更改数据，请单击“编辑”。</ResourceUseEditableData>
+    <ResourceUseFont>将 {0} 添加到文本组件的字体列表。</ResourceUseFont>
+    <ResourceUseGis>数据存储在报表中，并在渲染报表时读取。</ResourceUseGis>
+    <ResourceUseImage>可用于“图片”组件或用作页面水印。</ResourceUseImage>
+    <ResourceUseMap>可用于“地图”组件。</ResourceUseMap>
+    <ResourceUseReport>可用于“子报表”组件。参数仅适用于 .mrt 和 .mrz。</ResourceUseReport>
+    <ResourceUseRichText>可用于“富文本”组件。文本在组件中仍可编辑。</ResourceUseRichText>
     <RetrieveColumns>获取所有列</RetrieveColumns>
     <RetrieveColumnsAllowRun>允许存储过程运行</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>检索列和参数</RetrieveColumnsAndParameters>
@@ -2146,6 +2232,7 @@
     <ZToA>Z 到 A</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>缩写大数字：1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>会计专用</Accounting>
     <AccountingDescription>会计格式可对一列数值进行货币符号和小数点对齐。</AccountingDescription>
     <AlignCenterAcrossSelection>跨列居中</AlignCenterAcrossSelection>
@@ -2163,6 +2250,7 @@
     <CurrencySymbol>货币符号</CurrencySymbol>
     <Custom>自定义</Custom>
     <CustomDescription>以现有格式代码为基础，键入数字格式代码。</CustomDescription>
+    <CustomMaskHint>键入格式掩码或从列表中选择。</CustomMaskHint>
     <Date>日期</Date>
     <DateDescription>日期格式将日期和时间系列数值显示为日期值。以星号(*)开头的日期格式会随操作系统中指定的区域日期和时间设置的更改而变化。</DateDescription>
     <DateTimeFormat>日期时间格式</DateTimeFormat>
@@ -2192,6 +2280,8 @@
     <JapaneseNumerals>日文数字</JapaneseNumerals>
     <JustifyDistributed>两端分散对齐</JustifyDistributed>
     <Locale>区域设置(国家/地区)</Locale>
+    <LocalFormatsDescription>标有“本地”的格式采用显示报表的计算机的本地设置。</LocalFormatsDescription>
+    <LocalMark>本地</LocalMark>
     <MobilePhoneNumber>手机号码</MobilePhoneNumber>
     <nameFalse>假</nameFalse>
     <nameNo>否</nameNo>
@@ -2202,6 +2292,7 @@
     <NegativeInRed>负数为红色</NegativeInRed>
     <NegativeNumbers>负数</NegativeNumbers>
     <NegativePattern>负数</NegativePattern>
+    <NoFormatDescription>值按原样显示，不设置格式。此处无需任何设置。</NoFormatDescription>
     <Number>数字</Number>
     <NumberDescription>数值格式用于一般数字的表示。货币和会计格式则提供货币值的专用格式。</NumberDescription>
     <Percentage>百分数</Percentage>
@@ -2218,6 +2309,9 @@
     <Properties>属性</Properties>
     <ResidentRegistrationNumber>居民登记号码</ResidentRegistrationNumber>
     <Sample>示例</Sample>
+    <SampleLarge>大数</SampleLarge>
+    <SampleNegative>负数</SampleNegative>
+    <SamplePositive>正数</SamplePositive>
     <SampleText>示例文本</SampleText>
     <Scientific>科学记数</Scientific>
     <SocialSecurityNumber>社会保障号码</SocialSecurityNumber>
@@ -2685,6 +2779,7 @@
     <Save>保存样式</Save>
     <Style>样式</Style>
     <StyleCollectionsNotFound>没有找到样式集.</StyleCollectionsNotFound>
+    <StyleFromComponent>基于组件 '{0}' 格式的样式</StyleFromComponent>
     <title>样式设计器</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2796,6 +2891,8 @@
     <ReportWizard>报表向导</ReportWizard>
     <ServiceSelectForm>选择服务</ServiceSelectForm>
     <SqlExpressionsForm>SQL 表达式</SqlExpressionsForm>
+    <StringCollectionEditor>字符串集合编辑器</StringCollectionEditor>
+    <StringCollectionInfo>输入集合中的字符串（每行一个）</StringCollectionInfo>
     <SubReportPageSelectForm>选择子报表页面</SubReportPageSelectForm>
     <TextEditorForm>文本编辑器</TextEditorForm>
     <ViewDataForm>查看数据</ViewDataForm>
@@ -3374,6 +3471,7 @@
     <PdfACompliance>遵循用于文档长期存档的 PDF/A 标准。</PdfACompliance>
     <PdfUniversalAccessibility>遵循让所有人都能访问文档的 PDF/UA 标准。</PdfUniversalAccessibility>
     <Print>打印报表.</Print>
+    <ProtectionPassword>编辑文档页面所需的密码。</ProtectionPassword>
     <PutFeedPageCode>使用换页符使每一页从新的一张纸开始。</PutFeedPageCode>
     <RangePages>页面范围：单个页面、以逗号分隔的列表或以连字符表示的范围，例如 1,3,5-12。</RangePages>
     <RangePagesField>要导出的页面：留空表示全部页面，或输入以逗号分隔的页码和范围，例如 1, 3, 5-12。“当前”按钮填入当前页。</RangePagesField>
@@ -3579,6 +3677,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL查询的请求超时超过报表设计器的请求超时。将设计器组件的请求超时设置为不小于超过{0}秒。</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>列 '{0}' 中输入的值格式无效。</ColumnValueInvalidFormat>
     <Copied>已复制</Copied>
     <DatabaseAlreadyExists>数据库已存在</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>已存在同名数据库。是否要向其中添加表？</DatabaseAlreadyExistsAddTables>
@@ -3595,6 +3694,7 @@
     <RenderingWillOccurInTheInterpretationMode>查看共享报告时，以解释模式呈现.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>资源 "{0}" 在报表中使用，无法删除.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>打开链接前，请先保存报表的访问权限。</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>报表的服务器连接已断开。请重新打开报表或使用“另存为”。</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>该项目的共享URL已更新.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>为分享您的报表，请您将其保存到Stimulsoft云端.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>在模式之间切换将导致更改无法生效。你想继续吗?</SwitchingBetweenModes>
@@ -3633,6 +3733,7 @@
     <ActivationWrongAccountType>您的账户类型不允许激活服务器.</ActivationWrongAccountType>
     <AITokensExhausted>您的代币已用尽.请联系我们的销售部门sales@stimulsoft.com.</AITokensExhausted>
     <Alert>警告</Alert>
+    <AllRightsReserved>保留所有权利</AllRightsReserved>
     <AuthAccountAlreadyExists>此用户名（电子邮件）的帐户已存在。若要将其与您的{0}帐户关联，请使用您的Stimulsoft帐户密码.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>该账户现在不能使用.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>账户尚未激活. 请按照注册时发送到电子邮件的说明进行操作。</AuthAccountIsNotActivated>
@@ -3758,6 +3859,7 @@
     <OutOfRange>超出范围("{0}")</OutOfRange>
     <ParsingCommandException>处理指定的可拓展标记语言命令中的异常: {0}</ParsingCommandException>
     <PleaseLogin>请在生成报表前使用您的Stimulsoft账户登录或注册一个新账户。</PleaseLogin>
+    <PleaseLoginBeforeOpening>打开报表前，请使用您的 Stimulsoft 账户登录或注册一个新账户。</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>属性值无效</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>请购买订阅或将您的许可证密钥添加到应用程序中，以便在试用期结束后继续使用 Stimulsoft 产品。</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>请购买订阅，以便在试用期结束后继续使用 Stimulsoft 产品。</PurchaseSubscriptionDesignerTrialEnds>
@@ -4810,6 +4912,8 @@
     <StiStyleConditionTypeComponentType>组件类型</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>位置</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>布局</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>算术平均值</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>表达式</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>所有值</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>忽略无效值</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>忽略零和无效值</StiSummaryValuesSkipZerosAndNulls>
@@ -5244,6 +5348,7 @@
     <CustomFonts>自定义字体</CustomFonts>
     <CustomFormat>自定义格式</CustomFormat>
     <CutPieList>Cut pie列表</CutPieList>
+    <DashboardFunctions>仪表盘函数</DashboardFunctions>
     <Data>数据</Data>
     <DataAdapter>数据适配器</DataAdapter>
     <DataAdapters>数据适配器</DataAdapters>
@@ -5825,7 +5930,7 @@
     <ProcessTilde>工艺波浪</ProcessTilde>
     <ProductHomePage>产品主页</ProductHomePage>
     <Property>属性</Property>
-    <Provider>事件提供程序</Provider>
+    <Provider>提供程序</Provider>
     <Quote>引用</Quote>
     <QuoteBar>引用栏</QuoteBar>
     <RadarStyle>雷达样式</RadarStyle>
@@ -6066,6 +6171,7 @@
     <Summaries>总结</Summaries>
     <Summary>聚合</Summary>
     <SummaryAlignment>摘要对齐</SummaryAlignment>
+    <SummaryCalculationMode>聚合计算模式</SummaryCalculationMode>
     <SummaryExpression>统计表达式</SummaryExpression>
     <SummarySortDirection>统计排序方向</SummarySortDirection>
     <SummaryType>统计类型</SummaryType>
@@ -6298,6 +6404,7 @@
     <CriteriaSortOrder>排序</CriteriaSortOrder>
     <CriteriaSortType>排序方式</CriteriaSortType>
     <Database>数据库</Database>
+    <DataSourceNotSupported>此数据源类型不支持查询构造器。</DataSourceNotSupported>
     <DataSourceProperties>数据源属性</DataSourceProperties>
     <DialectDontSupportDatabases>服务器不支持从不同数据库查询对象.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>服务器不支持 schemas.</DialectDontSupportSchemas>
@@ -6356,6 +6463,7 @@
     <qnDataWritingResponsibility>您需要对写入的内容承担责任。是否允许写入？</qnDataWritingResponsibility>
     <qnDeleteAll>您是否想要删除所有项目?</qnDeleteAll>
     <qnDeleteAllSchedulers>您是否想要删除所有调度程序?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>确定要删除所选列 '{0}' 吗？</qnDeleteColumn>
     <qnDeleteInvitation>您是否想要删除发送给 {0} 的邀请?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>邀请邮件中的链接将失效。您可以随时发送新的邀请。</qnDeleteInvitationDescription>
     <qnDeleteScheduler>您是否想要删除调度程序 "{0}"?</qnDeleteScheduler>
@@ -6390,6 +6498,7 @@
     <DoYouWantTo>您想要</DoYouWantTo>
     <LastWeek>上周</LastWeek>
     <LocalDisk>本地磁盘({0})</LocalDisk>
+    <MessageFolderNotAvailable>目前无法访问该文件夹。您可能未连接到该文件夹，或者该文件夹已不存在。</MessageFolderNotAvailable>
     <MessageInvalidFolderName>无效的文件夹名称</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>该名称已经存在了，请使用不同的名称</MessageThatNameAlreadyExists>
     <MoreLocations>更多位置→</MoreLocations>
@@ -6591,7 +6700,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>浏览</Browse>
+    <DatabasesAndDocuments>数据库和文档</DatabasesAndDocuments>
     <Import>输入</Import>
+    <ReportTools>报表工具</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>运行报表</ActionRunReport>
@@ -6923,11 +7034,14 @@
     <CustomCategory>自定义类别</CustomCategory>
     <EditCode>编辑代码</EditCode>
     <EditWithBlockly>用blockly编辑</EditWithBlockly>
+    <FunctionExecuted>方法已执行</FunctionExecuted>
+    <InterpretationModeInfo>此报表使用“说明”模式，带代码的函数在该模式下无法运行。请将脚本模式切换为“块”。</InterpretationModeInfo>
     <LanguageBlockly>Blockly：适用于所有平台的报表生成器。</LanguageBlockly>
     <LanguageCSharp>C#：适用于 .NET Framework、.NET 和 JavaScript 的报表生成器。</LanguageCSharp>
     <LanguageJS>JS：适用于 JavaScript、PHP 和 Python 的报表生成器。</LanguageJS>
     <LanguagesIntroduction>函数体按照报表的脚本语言运行。此报表使用 {0}。</LanguagesIntroduction>
     <LanguageVB>VB：仅适用于 .NET Framework 的报表生成器，计算模式为编译。</LanguageVB>
+    <Result>结果：{0}</Result>
     <ReturnType>返回值类型</ReturnType>
     <Script>脚本</Script>
     <ScriptMode>脚本模式</ScriptMode>
@@ -6951,6 +7065,24 @@
     <AIGeneratedReport>AI 生成的报告</AIGeneratedReport>
     <AIWizard>AI 向导</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>选择创建新数据库的方式</AppsChooseOption>
+    <AppsCompleted>数据库和表已创建。单击“完成”以使用已连接的数据库创建报表。</AppsCompleted>
+    <AppsCompletedWithoutExamples>数据库和表已创建，但无法导入示例数据。单击“完成”以使用已连接的数据库创建报表。</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>自行定义表、字段和结构</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>正在创建数据库 '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>正在创建表 '{0}'...</AppsCreatingTable>
+    <AppsDatabase>Apps 数据库</AppsDatabase>
+    <AppsDescribeActivity>请描述您的业务领域，系统将为您选择合适的数据库结构：</AppsDescribeActivity>
+    <AppsExampleDataError>以下表的示例数据未导入：{0}。{1}</AppsExampleDataError>
+    <AppsGenerateTablesError>无法根据您的请求生成表。请换一种方式描述您的任务。</AppsGenerateTablesError>
+    <AppsGeneratingStructure>正在生成数据库结构...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>上传您的数据，我们将为您创建表</AppsImportFilesDescription>
+    <AppsImportingExampleData>正在将示例数据导入表 '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>正在导入表 '{0}'：{1}%</AppsImportingTable>
+    <AppsImportTableCompleted>表 '{0}' 已导入。</AppsImportTableCompleted>
+    <AppsImportTableError>无法导入表 '{0}'。</AppsImportTableError>
+    <AppsTablesAlreadyExist>数据库中已存在以下表：{0}。请重命名这些表以继续。</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>用自然语言描述您的数据库</AppsUseAIDescription>
     <BlankDashboard>空白仪表盘</BlankDashboard>
     <BlankForm>空白格式</BlankForm>
     <BlankReport>空白报表</BlankReport>
@@ -6962,6 +7094,7 @@
     <ButtonNext>下一步(&amp;N) &gt;</ButtonNext>
     <ColumnsOrder>列的顺序</ColumnsOrder>
     <Company>公司</Company>
+    <ContactName>联系人姓名</ContactName>
     <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>手动创建数据</CreateDataManually>
     <Custom>自定义</Custom>
@@ -7080,7 +7213,7 @@
     <Reset>重置(&amp;R)</Reset>
     <Results>结果</Results>
     <RunWizard>运行向导</RunWizard>
-    <SampleData>示例数据。</SampleData>
+    <SampleData>示例数据</SampleData>
     <SearchAllTypes>搜索所有类型</SearchAllTypes>
     <SearchTryOtherWords>请尝试其他字词或检查拼写。</SearchTryOtherWords>
     <SelectColumns>选择列</SelectColumns>
@@ -7101,11 +7234,13 @@
     <SuggestionFailed>AI 无法建议列。</SuggestionFailed>
     <SuggestWithAI>使用 AI 提建议</SuggestWithAI>
     <TablesLinked>表的关联方式</TablesLinked>
+    <ThankYouNote>致谢语</ThankYouNote>
     <Themes>主题</Themes>
     <title>新建报表</title>
     <Totals>总计</Totals>
     <UseDemoData>使用演示数据</UseDemoData>
     <UsingReportWizard>使用报表向导</UsingReportWizard>
+    <Website>网站</Website>
     <Where>条件</Where>
     <Wizard>向导</Wizard>
     <YouHaveNotOpenedAnyReportRecently>您最近没有打开任何报表。要浏览报告，请先单击"打开现有文件"。</YouHaveNotOpenedAnyReportRecently>

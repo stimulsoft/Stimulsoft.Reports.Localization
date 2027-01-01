@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>Όλα τα στοιχεία</AllComponents>
     <AllComponentsFrom>Όλα τα στοιχεία από</AllComponentsFrom>
+    <ChangeBrush>Αλλαγή πινέλου</ChangeBrush>
     <ColorHex>Χρώμα (hex)</ColorHex>
     <ColumnName>Όνομα χρώματος</ColumnName>
     <DateTime>Ημερομηνία ώρα</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Καταχώρηση ιδιότητας</SetProperty>
     <SetSqlCommand>Καταχώρηση εντολής SQL</SetSqlCommand>
     <SetVariable>Καταχώρηση μεταβλητής</SetVariable>
+    <ShowMessage>Εμφάνιση μηνύματος</ShowMessage>
     <Strings>Αλφαριθμητικά</Strings>
     <ThisComponent>Αυτό το στοιχείο</ThisComponent>
     <ThisReport>Αυτή η αναφορά</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>Είστε βέβαιος ότι θέλετε να διαγράψετε την αναφορά "{0}" από τον δίσκο;</AreYouSureYouWantDeleteReport>
     <Authorize>Εξουσιοδότηση</Authorize>
     <AuthorizeWithLicenseKey>Εξουσιοδότηση με κλειδιά άδειας</AuthorizeWithLicenseKey>
+    <BasicLicense>Βασική άδεια</BasicLicense>
     <ButtonChangePassword>Αλλαγή κωδικού</ButtonChangePassword>
     <ButtonDeleteAll>Διαγραφή όλων</ButtonDeleteAll>
     <ButtonDesign>Σχεδιασμός αναφοράς</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>Προβολή</ButtonView>
     <ButtonWhereUsed>Που χρησιμοποιείται;</ButtonWhereUsed>
     <Cancel>Ακύρωση</Cancel>
+    <Chat>Συνομιλία</Chat>
+    <ChatMessage>Πληκτρολογήστε ένα μήνυμα...</ChatMessage>
+    <ChatYou>Εσείς</ChatYou>
     <CheckBoxMoveToRecycleBin>Μετακίνηση στον κάδο ανακύκλωσης</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Να με θυμάσαι</CheckBoxRememberMe>
     <CheckForUpdate>Έλεγχος για ενημερώσεις</CheckForUpdate>
     <Cloud>Υπολογιστικό νέφος</Cloud>
     <Collection>Συλλογή</Collection>
     <ConfirmEmailAddress>Επιβεβαιώστε τη διεύθυνση email σας</ConfirmEmailAddress>
+    <ContactUs>Επικοινωνία</ContactUs>
     <ContinueAcceptTerms>Συνεχίζοντας, αποδέχεστε {0} και {1}.</ContinueAcceptTerms>
     <Create>Δημιουργία</Create>
     <CreateError>Σφάλμα κατά τη δημιουργία της αναφοράς.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Ξέχασα τον κωδικό</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Έχω κωδικό</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>Δημιουργία νέου λογαριασμού</HyperlinkRegisterAccount>
+    <InstallDesigner>Εγκατάσταση της εφαρμογής σχεδίασης</InstallDesigner>
     <InstallSamples>Εγκατάσταση δειγμάτων</InstallSamples>
     <Invitations>Προσκλήσεις</Invitations>
     <Invite>Προσκαλέστε</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>Μετονομασία του '{0}' σε '{1}'</OperationRename>
     <OperationUpload>Μεταφόρτωση του '{0}' στο διακομιστή</OperationUpload>
     <page>σελίδα</page>
+    <PlanCreators>Δημιουργοί</PlanCreators>
+    <PlanCreatorsInfo>Δημιουργός είναι το άτομο που έχει λογαριασμό στον διακομιστή και χρησιμοποιεί το προϊόν για να δημιουργεί, να επεξεργάζεται, να προβάλλει και να διαγράφει πρότυπα αναφορών και ταμπλό.</PlanCreatorsInfo>
+    <PlanItemsInfo>Στοιχείο είναι κάθε αρχείο που έχει μεταφορτωθεί ή δημιουργηθεί σε χώρο εργασίας του λογαριασμού σας: πρότυπο αναφοράς ή ταμπλό, παραγμένο έγγραφο, αρχείο δεδομένων, εξαγμένο έγγραφο, εικόνα κ.λπ.</PlanItemsInfo>
+    <PlanMaxDataRows>Μέγ. γραμμές δεδομένων</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>Ο μέγιστος αριθμός γραμμών δεδομένων σε έναν πίνακα, σε μία προσωρινή μνήμη δεδομένων ή σε όλα τα δεδομένα μίας αναφοράς ή ενός ταμπλό. Ο αριθμός των στηλών δεν περιορίζεται.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Μέγ. μέγεθος αρχείου</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>Το μέγιστο μέγεθος ενός αρχείου στον χώρο αποθήκευσης cloud. Ισχύει για όλα τα αρχεία: πρότυπα, αρχεία δεδομένων, παραγμένα και εξαγμένα έγγραφα.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Μέγ. σελίδες αναφοράς</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>Ο μέγιστος αριθμός σελίδων σε μία παραγμένη αναφορά. Όταν συμπληρωθεί το όριο, η παραγωγή σταματά στην τελευταία διαθέσιμη σελίδα.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Μέγ. πόροι</PlanMaxResources>
+    <PlanMaxResourcesInfo>Ο μέγιστος αριθμός πόρων σε ένα πρότυπο. Οι πόροι μπορεί να είναι αρχεία δεδομένων, εικόνες και αρχεία άλλων διαθέσιμων μορφών.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Μέγ. μέγεθος πόρων</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>Το μέγιστο συνολικό μέγεθος των πόρων σε ένα πρότυπο. Οι πόροι μπορεί να είναι αρχεία δεδομένων, εικόνες και αρχεία άλλων διαθέσιμων μορφών.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Ανανεώσεις</PlanRefreshes>
+    <PlanRefreshesInfo>Ο αριθμός των ανανεώσεων όλων των ταμπλό, των αναφορών και των δεδομένων. Μία ανανέωση είναι η προβολή ενός ταμπλό, η παραγωγή μίας αναφοράς ή η ενημέρωση δεδομένων.</PlanRefreshesInfo>
+    <PlanResources>πόρους Stimulsoft Cloud</PlanResources>
+    <PlanUnlimited>Χωρίς όριο</PlanUnlimited>
+    <PlanUpgradeInfo>Εάν χρειάζεστε περισσότερους {0}, αναβαθμίστε το πρόγραμμα συνδρομής σας. Θα έχετε υψηλότερα όρια και περισσότερες δυνατότητες.</PlanUpgradeInfo>
     <Platforms>Πλατφόρμες</Platforms>
     <Port>Θύρα</Port>
     <PrivacyPolicy>Ιδιωτικότητα</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Προβολή πλέγματος</ToolTipThumbnailMode>
     <ToolTipViewFile>Προβολή επιλεγμένου αρχείου.</ToolTipViewFile>
     <ToolTipViewReport>Προβολή της επιλεγμένης αναφοράς στο παράθυρο προβολής.</ToolTipViewReport>
+    <TrialLicense>Δοκιμαστική άδεια</TrialLicense>
     <TwoFactorAttemptsExceeded>Πάρα πολλοί λανθασμένοι κωδικοί. Συνδεθείτε ξανά.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Κωδικός επαλήθευσης</TwoFactorCode>
     <TwoFactorEnterTheCode>Εισαγάγετε τον εξαψήφιο κωδικό από την εφαρμογή ελέγχου ταυτότητας.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>Κείμενο σε κελιά</StiTextInCells>
     <StiTreeView>Δενδρική απεικόνιση</StiTreeView>
     <StiTreeViewBox>Κουτί δενδρικής απεικόνισης</StiTreeViewBox>
+    <StiUndefinedComponent>Μη ορισμένο στοιχείο</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Κάθετη γραμμή</StiVerticalLinePrimitive>
     <StiWebContent>Περιεχόμενο web</StiWebContent>
     <StiWinControl>Στοιχείο των Windows</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Επιλογή όλων</CheckedAll>
+    <EnglishName>Αγγλικό όνομα</EnglishName>
     <HideText>Απόκρυψη κειμένου</HideText>
+    <IsoCode>Κωδικός ISO</IsoCode>
     <KeysChangePosition>Τα Πλήκτρα (Αριστερά, Πάνω, Δεξιά, Κάτω) αλλάζουν τη θέση του κειμένου</KeysChangePosition>
     <KeysChangeSize>Ο συνδυασμός Shift και πλήκτρων (Αριστερά, Πάνω, Δεξιά, Κάτω) αλλάζει το μέγεθος της περιοχής κειμένου τη θέση του κειμένου</KeysChangeSize>
     <UncheckedAll>Αποεπιλογή όλων</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>Καθαρισμός φίλτρου από '{0}'</ClearFilterFrom>
     <ColorScale>Χρωματική κλίμακα</ColorScale>
     <ColumnInteractions>Αλληλεπίδραση στηλών</ColumnInteractions>
+    <CountDistinct>Αριθμός (μοναδικών)</CountDistinct>
     <CreateDataBinding>Δημιουργία σύνδεσης δεδομένων</CreateDataBinding>
     <CustomFilter>Προσαρμοσμένο &amp;φίλτρο...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Ο WPF designer δεν υποστηρίζει dashboards.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>Παράλειψη και περιορισμός γραμμών</LimitRows>
     <Measure>Μέτρο</Measure>
     <Measures>Μέτρα</Measures>
+    <Median>Διάμεσος</Median>
     <Metrics>Μετρικές</Metrics>
     <NewDimension>Νέα διάσταση</NewDimension>
     <NewField>Νέο πεδίο</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} επιλεγμένα</NSelected>
     <Nulls>(Κενά)</Nulls>
     <NumberFilters>Αρίθμηση φίλτρων</NumberFilters>
+    <OnlineMapAdminDivision1Hint>Πρώτο διοικητικό επίπεδο εντός της χώρας/περιοχής, όπως πολιτεία ή επαρχία.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Δεύτερο διοικητικό επίπεδο εντός της χώρας/περιοχής, όπως νομός.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>Το διοικητικό επίπεδο της περιοχής στην ιεραρχία της χώρας, όπως πολιτεία ή δήμος. Τα επίπεδα των διαφόρων χωρών αντιστοιχούν μεταξύ τους μόνο κατά προσέγγιση.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>Τμήμα μιας κατοικημένης περιοχής που είναι ευρέως γνωστό, αλλά συχνά δεν έχει σαφή όρια.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>Η αμέσως μεγαλύτερη κατηγορία ταχυδρομικών τομέων, που προκύπτει από τη συνένωση των περιοχών '{0}'.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>Πυκνοκατοικημένη περιοχή, όπως πόλη, κωμόπολη ή χωριό.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>Η μικρότερη κατηγορία ταχυδρομικών τομέων, όπως ένας μεμονωμένος ταχυδρομικός κώδικας.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Ανοίξτε την αναφορά στο περιβάλλον σχεδιασμού για να δείτε τα ταμπλό της.</OpenInDesignerToViewDashboards>
     <ParentElement>Στοιχείο πατέρας</ParentElement>
     <Priority>Προτεραιότητα</Priority>
     <RangeMode>Λειτουργία εύρους</RangeMode>
     <RangeType>Τύπος εύρους</RangeType>
+    <Rank>Κατάταξη</Rank>
     <RemoveActions>Αφαί&amp;ρεση ενεργειών</RemoveActions>
     <RemoveAllFields>Αφαίρεση όλων των πεδίων</RemoveAllFields>
     <RemoveExpression>Αφαίρεση έκφρασης</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>Αντικατάσταση τιμών</ReplaceValues>
     <ReportContainsDashboards>Αυτή η αναφορά περιέχει ταμπλό</ReportContainsDashboards>
     <ReportSnapshot>Εικόνα αναφοράς</ReportSnapshot>
+    <RowNumber>Αριθμός γραμμής</RowNumber>
     <RowsCount>Αριθμός γραμμών</RowsCount>
     <RunFieldsEditor>Εκκίνηση επεξεργαστή πεδίων</RunFieldsEditor>
     <RunFieldsEditorInfo>Εκκίνηση του επεξεργαστή πεδίων για αλλαγή τηε αλληλεπίδρασης κάθε στήλης του πίνακα.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Ταξινόμηση από Ω προς A</SortZA>
     <Sparklines>Σπινθήρες</Sparklines>
     <StringFilters>Φίλτρα κειμένου</StringFilters>
+    <Subtotal>Μερικό σύνολο</Subtotal>
     <TransformationHint>Κάντε κλικ στην κεφαλίδα του πίνακα για να εφαρμόσετε ταξινόμηση, φιλτράρισμα η αλλαγή στα δεδομένα. Αυτός ο μετασχηματισμός θα εφαρμοστεί μόνο στα δεδομένα αυτού του στοιχείου.</TransformationHint>
     <Trend>Τάση</Trend>
     <ViewEditCompilationNotice>Δεν μπορείτε να επεξεργαστείτε την αναφορά εάν σε αυτή τη ιδιότητα 'Report.CalculationMode' έχει τιμή 'Compilation'. Παρακαλώ θέστε στην ιδιότητα αυτή την τιμή 'Interpretation'.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Η επεξεργασία δεν είναι διαθέσιμη</ViewEditCompilationTitle>
     <ViewModeDesktop>Επιφάνεια εργασίας</ViewModeDesktop>
     <ViewModeMobile>Κινητό</ViewModeMobile>
+    <WeightedAverage>Σταθμισμένος μέσος όρος</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Σύνδεση</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>Λίστα με σφάλματα</ErrorsList>
     <FieldRequire>Το πεδίο "{0}" είναι υποχρεωτικό.</FieldRequire>
     <FileNotFound>Το αρχείο "{0}" δεν βρέθηκε.</FileNotFound>
+    <FormsNotSupported>Οι αναφορές με φόρμες δεν υποστηρίζονται.</FormsNotSupported>
     <IdentifierIsNotValid>Το αναγνωριστικό '{0}' δεν είναι έγκυρο.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Είναι αδύνατο να βρεθεί η πηγή δεδομένων.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>Η διαδρομή δεν είναι έγκυρη. Δεν επιτρέπεται διαδρομή προς τοπικούς πόρους.</LocalPathNotAllowed>
     <NameExists>Υπάρχει ήδη ένα αντικείμενο με όνομα '{0}'. Τα αντικείμενα πρέπει να έχουν μοναδικά ονόματα, και τα ονόματα πρέπει να είναι μην είναι ευαίσθητα σε εναλλαγές πεζών-κεφαλαίων.</NameExists>
     <NoServices>Η υπηρεσίες δεν βρέθηκαν στο '{0}'</NoServices>
     <NotAssign>Δεν καθορίστηκε η πηγή δεδομένων.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>Μια αναφορά μπορεί να έχει μόνο ένα στοιχείο 'Πίνακα περιεχομένων' ανά πάσα στιγμή.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Δεν είναι δυνατόν να εφαρμοστεί η ενέργεια στην βασική στήλη του '{0}'.</PrimaryColumnAction>
     <RelationsNotFound>Δεν βρέθηκαν σχέσεις.</RelationsNotFound>
+    <ReportCannotBeRendered>Δεν είναι δυνατή η παραγωγή της αναφοράς.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>Η αναφορά δεν μπορεί να αποθηκευθεί λόγω σφαλμάτων.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>Ο διακομιστής επέστρεψε κενή απάντηση.</ServerResponseEmpty>
+    <ServerResponseNotRead>Δεν είναι δυνατή η ανάγνωση της απάντησης του διακομιστή.</ServerResponseNotRead>
     <ServiceNotFound>'{0}' η υπηρεσία δεν βρέθηκε.</ServiceNotFound>
     <SpreadsheetsNotSupported>Τα υπολογιστικά φύλλα δεν είναι διαθέσιμα: η συγκρότηση "Stimulsoft.Spreadsheet" δεν έχει φορτωθεί.</SpreadsheetsNotSupported>
+    <UnexpectedError>Παρουσιάστηκε απροσδόκητο σφάλμα. Δοκιμάστε ξανά.</UnexpectedError>
+    <WebsiteUnavailable>Ο ιστότοπος είναι προσωρινά μη διαθέσιμος.</WebsiteUnavailable>
+    <WebsiteUpdating>Γίνεται ενημέρωση...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>Ανάλυση {0}</Analysis>
     <Assemblies>Συγκροτήματα</Assemblies>
     <BackupsKeptFor30Days>Τα αντίγραφα ασφαλείας που δεν θα ανακτήσετε τώρα διατηρούνται για 30 ημέρες.</BackupsKeptFor30Days>
     <ClickIgnore>Πατήστε 'Αγνόηση' για να διαγράψετε όλα τα αυτομάτως αποθηκευθέντα αρχεία.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Διακριτικό πρόσβασης</AccessToken>
+    <AccessTokenError>Δεν ήταν δυνατή η λήψη του διακριτικού πρόσβασης.</AccessTokenError>
     <AccountKey>Κλειδί λογαριασμού</AccountKey>
     <AccountName>Όνομα λογαριασμού</AccountName>
     <AnyoneWithTheLink>Οποιοσδήποτε με τον σύνδεσμο</AnyoneWithTheLink>
+    <AttachDatabaseFile>Επισύναψη αρχείου βάσης δεδομένων</AttachDatabaseFile>
     <AuthorizationCode>Κωδικός εξουσιοδότησης</AuthorizationCode>
+    <AuthorizationCodeError>Δεν ήταν δυνατή η λήψη του κωδικού εξουσιοδότησης.</AuthorizationCodeError>
     <BlankAppsDatabase>Κενή βάση δεδομένων Apps</BlankAppsDatabase>
     <BlobContentType>Τύπος περιεχομένου blob</BlobContentType>
     <BlobName>Όνομα blob</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>Επεξεργασία σύνδεσης IBM DB2</DB2Edit>
     <DB2New>Νέα σύνδεση IBM DB2</DB2New>
     <EditConnection>Επεξεργασία σύνδεσης {0}</EditConnection>
+    <ExpiresInMinutes>Λήγει σε {0} λεπτά</ExpiresInMinutes>
     <Favorites>Αγαπημένα</Favorites>
     <FirebirdEdit>Επεξεργασία σύνδεσης Firebird</FirebirdEdit>
     <FirebirdNew>Νέα σύνδεση Firebird</FirebirdNew>
     <FirstRowIsHeader>Η πρώτη γραμμή είναι κεφαλίδα</FirstRowIsHeader>
+    <FreeTables>Ελεύθεροι πίνακες</FreeTables>
     <GeneralAccess>Γενική πρόσβαση</GeneralAccess>
     <GetAuthorizationCode>Πάρτε κωδικό εξουσιοδότησης</GetAuthorizationCode>
     <GetTokens>Λήψη διακριτικών</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>Εισαγωγή παραδείγματος έκφρασης σύνδεσης (connection string)</InsertSampleConnectionString>
     <JsonEdit>Επεξεργασία δεδομένων JSON</JsonEdit>
     <JsonNew>Νέα δεδομένα JSON</JsonNew>
+    <LogicalName>Λογικό όνομα</LogicalName>
     <MySQLEdit>Επεξεργασία σύνδεσης MySQL</MySQLEdit>
     <MySQLNew>Νέα σύνδεση MySQL</MySQLNew>
     <NewConnection>Νέα σύνδεση {0}</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>Πρόσφατα</RecentConnections>
     <RedirectUrl>URL ανακατεύθυνσης</RedirectUrl>
     <RefreshAccessToken>Ανανέωση access token</RefreshAccessToken>
+    <RefreshAccessTokenError>Δεν ήταν δυνατή η ανανέωση του διακριτικού πρόσβασης.</RefreshAccessTokenError>
     <RefreshToken>Ανανέωση token</RefreshToken>
     <RelationDirection>Κατεύθυνση σχέσης</RelationDirection>
     <ReportConnections>Συνδέσεις αναφοράς</ReportConnections>
     <Restricted>Περιορισμένο</Restricted>
     <RetrievingListOfDatabases>Λήψη λίστας βάσεων δεδομένων...</RetrievingListOfDatabases>
+    <SaveMyPassword>Αποθήκευση του κωδικού μου</SaveMyPassword>
     <SelectData>Επιλογή δεδομένων</SelectData>
+    <SelectOrEnterDatabaseName>Επιλέξτε ή εισαγάγετε όνομα βάσης δεδομένων</SelectOrEnterDatabaseName>
+    <Server>Διακομιστής</Server>
     <ServiceAccountKeyFile>Αρχείο κλειδιών λογαριασμού εξυπηρέτησης</ServiceAccountKeyFile>
     <SpreadsheetId>Αναγνωριστικό υπολογιστικού φύλλου</SpreadsheetId>
     <SqlCeEdit>Επεξεργασία σύνδεσης SQLServerCE</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>Ξεκαρφίτσωμα</Unpin>
     <UseBearerAuthentication>Χρήση ιστοποίησης ταυτότητας στον κομιστή</UseBearerAuthentication>
     <UseOwnClientID>Χρησιμοποιήστε το δικό σας "Client ID" και "Client secret"</UseOwnClientID>
+    <UseSqlAuthentication>Χρήση ελέγχου ταυτότητας SQL</UseSqlAuthentication>
     <UseToken>Χρησιμοποιήστε token</UseToken>
+    <UseWindowsAuthentication>Χρήση ελέγχου ταυτότητας Windows</UseWindowsAuthentication>
     <VistaDBEdit>Επεξεργασία σύνδεσης VistaDB</VistaDBEdit>
     <VistaDBNew>Νέα σύνδεση VistaDB</VistaDBNew>
     <XmlEdit>Επεξεργασία σύνδεσης δεδομένων XML</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>Νέο ερώτημα</QueryNew>
     <QueryText>Κείμενο ερωτήματος</QueryText>
     <QueryTimeout>Προθεσμία ολοκλήρωσης ερώτησης</QueryTimeout>
+    <RelationDifferentCounts>Ο αριθμός των γονικών στηλών δεν συμφωνεί με τον αριθμό των θυγατρικών στηλών.</RelationDifferentCounts>
+    <RelationDifferentDataSets>Η γονική πηγή δεδομένων '{0}' και η θυγατρική πηγή δεδομένων '{1}' δεν βρίσκονται στο ίδιο DataSet, επομένως δεν μπορούν να χρησιμοποιηθούν σε αυτή τη σχέση. Ενεργοποιήστε την ιδιότητα της αναφοράς "Χρήση λανθάνουσας μνήμης για όλα τα δεδομένα" για να τοποθετηθούν σε ένα DataSet.</RelationDifferentDataSets>
+    <RelationDifferentTypes>Ο τύπος '{0}' της στήλης '{1}' δεν συμφωνεί με τον τύπο '{2}' της στήλης '{3}'.</RelationDifferentTypes>
     <RelationEdit>Επεξεργασία σχέσης</RelationEdit>
     <RelationNew>Νέα σχέση</RelationNew>
+    <ResourceAddAlias>Προσθήκη ψευδωνύμου: το όνομα που εμφανίζεται στο λεξικό δεδομένων</ResourceAddAlias>
+    <ResourceAliasHint>Εμφανίζεται στο λεξικό δεδομένων</ResourceAliasHint>
+    <ResourceChooseSource>ή επιλέξτε από πού θα ληφθεί</ResourceChooseSource>
+    <ResourceCreateDataSource>Δημιουργία πηγής δεδομένων από αυτό το αρχείο</ResourceCreateDataSource>
     <ResourceEdit>Επεξεργασία στοιχείου</ResourceEdit>
+    <ResourceFontError>Μη έγκυρο αρχείο γραμματοσειράς</ResourceFontError>
+    <ResourceFormats>Αρχεία δεδομένων, εικόνες, γραμματοσειρές, αναφορές, έγγραφα PDF και Word, εμπλουτισμένο κείμενο</ResourceFormats>
+    <ResourceImageError>Δεν είναι δυνατή η εμφάνιση της εικόνας</ResourceImageError>
+    <ResourceLargeFile>Μεγάλο αρχείο: αυξάνει το πρότυπο αναφοράς κατά {0}.</ResourceLargeFile>
+    <ResourceNameFromFile>Το όνομα θα συμπληρωθεί από το όνομα του αρχείου</ResourceNameFromFile>
+    <ResourceNameInUse>Το όνομα αυτό υπάρχει ήδη.</ResourceNameInUse>
     <ResourceNew>Νέο στοιχείο</ResourceNew>
+    <ResourceUseData>Αυτή είναι μια προεπισκόπηση. Για να αλλάξετε τα δεδομένα, αντικαταστήστε το αρχείο.</ResourceUseData>
+    <ResourceUseDocument>Όταν είναι ενεργή η επιλογή "Διαθέσιμο στο παράθυρο του οπτικοποίησης", οι αναγνώστες μπορούν να ανοίξουν και να αποθηκεύσουν το έγγραφο.</ResourceUseDocument>
+    <ResourceUseEditableData>Αυτή είναι μια προεπισκόπηση. Πατήστε "Επεξεργασία" για να αλλάξετε τα δεδομένα.</ResourceUseEditableData>
+    <ResourceUseFont>Προσθέτει τη γραμματοσειρά {0} στη λίστα γραμματοσειρών των στοιχείων κειμένου.</ResourceUseFont>
+    <ResourceUseGis>Τα δεδομένα αποθηκεύονται στην αναφορά και διαβάζονται κατά την παραγωγή της.</ResourceUseGis>
+    <ResourceUseImage>Χρησιμοποιήστε την σε στοιχεία "Εικόνα" ή ως υδατογράφημα σελίδας.</ResourceUseImage>
+    <ResourceUseMap>Χρησιμοποιήστε τον σε στοιχεία "Χάρτης".</ResourceUseMap>
+    <ResourceUseReport>Χρησιμοποιήστε την σε στοιχείο "Υπο-αναφορά". Οι παράμετροι λειτουργούν μόνο για .mrt και .mrz.</ResourceUseReport>
+    <ResourceUseRichText>Χρησιμοποιήστε το σε στοιχείο "Εμπλουτισμένο κείμενο". Εκεί το κείμενο εξακολουθεί να είναι επεξεργάσιμο.</ResourceUseRichText>
     <RetrieveColumns>Λήψη στηλών</RetrieveColumns>
     <RetrieveColumnsAllowRun>Να επιτρέπεται η εκτέλεση αποθηκευμένης διαδικασίας</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Ανάκτηση στηλών και παραμέτρων</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Ω έως Α</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Σύντμηση μεγάλων αριθμών: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Λογιστική</Accounting>
     <AccountingDescription>Οι λογιστικές μορφές στοιχίζουν τα σύμβολα νομισματικής μονάδας και τις υποδιαστολές σε μια στήλη.</AccountingDescription>
     <AlignCenterAcrossSelection>Στο κέντρο της επιλογής</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>Σύμβολο νομίσματος</CurrencySymbol>
     <Custom>Προσαρμοσμένο</Custom>
     <CustomDescription>Πληκτρολογήστε τον κωδικό μορφής αριθμού, χρησιμοποιώντας έναν από τους υπάρχοντες κωδικούς ως σημείο εκκίνησης.</CustomDescription>
+    <CustomMaskHint>Πληκτρολογήστε μια μάσκα ή επιλέξτε μία από τη λίστα.</CustomMaskHint>
     <Date>Ημερομηνία</Date>
     <DateDescription>Οι μορφές ημερομηνίας εμφανίζουν τους αύξοντες αριθμούς ημερομηνίας και ώρας ως τιμές ημερομηνίας. Οι μορφές ημερομηνίας που αρχίζουν με αστερίσκο (*) ανταποκρίνονται στις αλλαγές των τοπικών ρυθμίσεων ημερομηνίας και ώρας που έχουν οριστεί για το λειτουργικό σύστημα.</DateDescription>
     <DateTimeFormat>Μορφή ημ/νίας</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>Ιαπωνικά αριθμητικά</JapaneseNumerals>
     <JustifyDistributed>Πλήρης στοίχιση κατανεμημένη</JustifyDistributed>
     <Locale>Τοπικές ρυθμίσεις (τοποθεσία)</Locale>
+    <LocalFormatsDescription>Οι μορφές με την ένδειξη "Τοπική" ακολουθούν τις τοπικές ρυθμίσεις του υπολογιστή στον οποίο εμφανίζεται η αναφορά.</LocalFormatsDescription>
+    <LocalMark>Τοπική</LocalMark>
     <MobilePhoneNumber>Αριθμός κινητού τηλεφώνου</MobilePhoneNumber>
     <nameFalse>Λάθος</nameFalse>
     <nameNo>Όχι</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>Αρνητικά σε κόκκινο</NegativeInRed>
     <NegativeNumbers>Αρνητικοί αριθμοί</NegativeNumbers>
     <NegativePattern>Αρνητικό πρότυπο</NegativePattern>
+    <NoFormatDescription>Οι τιμές εμφανίζονται όπως είναι, χωρίς μορφοποίηση. Δεν υπάρχει κάτι να ρυθμίσετε εδώ.</NoFormatDescription>
     <Number>Αριθμός</Number>
     <NumberDescription>Η μορφή Αριθμός χρησιμοποιείται για τη γενική εμφάνιση αριθμών. Οι μορφές Νομισματική μονάδα και Λογιστική προσφέρουν εξειδικευμένη μορφοποίηση για χρηματικές τιμές.</NumberDescription>
     <Percentage>Ποσοστό</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>Ιδιότητες</Properties>
     <ResidentRegistrationNumber>Αριθμός μητρώου κατοίκου</ResidentRegistrationNumber>
     <Sample>Δείγμα</Sample>
+    <SampleLarge>Μεγάλος</SampleLarge>
+    <SampleNegative>Αρνητικός</SampleNegative>
+    <SamplePositive>Θετικός</SamplePositive>
     <SampleText>Δείγμα κειμένου</SampleText>
     <Scientific>Επιστημονική</Scientific>
     <SocialSecurityNumber>Αριθμός κοινωνικής ασφάλισης</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>Αποθήκευση ύφους</Save>
     <Style>Ύφους</Style>
     <StyleCollectionsNotFound>Δεν βρέθηκαν συλλογές υφών.</StyleCollectionsNotFound>
+    <StyleFromComponent>Στυλ με βάση τη μορφοποίηση του στοιχείου '{0}'</StyleFromComponent>
     <title>Σχεδιαστής ύφους</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>Οδηγός αναφοράς</ReportWizard>
     <ServiceSelectForm>Επιλογή υπηρεσίας</ServiceSelectForm>
     <SqlExpressionsForm>Ερωτήματα SQL</SqlExpressionsForm>
+    <StringCollectionEditor>Επεξεργασία συλλογής αλφαριθμητικών</StringCollectionEditor>
+    <StringCollectionInfo>Εισαγάγετε τα αλφαριθμητικά της συλλογής (ένα ανά γραμμή)</StringCollectionInfo>
     <SubReportPageSelectForm>Επιλέξτε σελίδα υπο-αναφοράς</SubReportPageSelectForm>
     <TextEditorForm>Επεξεργασία κειμένου</TextEditorForm>
     <ViewDataForm>Προβολή δεδομένων</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>Συμμόρφωση με το πρότυπο PDF/A για μακροχρόνια αρχειοθέτηση εγγράφων.</PdfACompliance>
     <PdfUniversalAccessibility>Συμμόρφωση με το πρότυπο PDF/UA για έγγραφα προσβάσιμα σε όλους.</PdfUniversalAccessibility>
     <Print>Εκτύπωση της αναφοράς.</Print>
+    <ProtectionPassword>Ο κωδικός πρόσβασης που απαιτείται για την επεξεργασία των σελίδων του εγγράφου.</ProtectionPassword>
     <PutFeedPageCode>Έναρξη κάθε σελίδας σε νέο φύλλο με χαρακτήρα αλλαγής σελίδας.</PutFeedPageCode>
     <RangePages>Το εύρος σελίδων: μία σελίδα, λίστα χωρισμένη με κόμματα ή εύρος με παύλα, για παράδειγμα 1,3,5-12.</RangePages>
     <RangePagesField>Οι σελίδες για εξαγωγή: αφήστε το πεδίο κενό για όλες ή πληκτρολογήστε σελίδες και περιοχές χωρισμένες με κόμματα, για παράδειγμα 1, 3, 5-12. Το κουμπί «Τρέχουσα» εισάγει την τρέχουσα σελίδα.</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Η λήξη χρόνου εκτέλεσης για τα ερωτήματα SQL υπερβαίνει την λήξη χρόνου εκτέλεσης για τις κλήσεις του σχεδιαστή αναφοράς. Ορίστε την λήξη χρόνου εκτέλεσης για τον σχεδιαστή ώστε να μην είναι λιγότερο από {0} δεπτερόλεπτα.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>Η τιμή που καταχωρίστηκε στη στήλη '{0}' έχει μη έγκυρη μορφή.</ColumnValueInvalidFormat>
     <Copied>Αντιγράφηκε</Copied>
     <DatabaseAlreadyExists>Η βάση δεδομένων υπάρχει ήδη</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Υπάρχει ήδη βάση δεδομένων με αυτό το όνομα. Θέλετε να προσθέσετε πίνακες σε αυτήν;</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>Κατά την προβολή μιας διαμοιρασμένης αναφοράς, η εκτέλεση της αναφοράς θα γίνει σε κατάσταση μεταγλώττισης.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>Ο πόρος "{0}" δεν είναι δυνατό να διαγραφεί, γιατί χρησιμοποιείται από την αναφορά.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Αποθηκεύστε την πρόσβαση στην αναφορά πριν ανοίξετε τον σύνδεσμο.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>Η σύνδεση της αναφοράς με τον διακομιστή δεν είναι πλέον ενεργή. Ανοίξτε ξανά την αναφορά ή χρησιμοποιήστε την εντολή "Αποθήκευση ως".</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>Το λινκ διαμοιρασμού του στοιχείου έχει ανανεωθεί.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>Για να μοιραστείτε την αναφορά σας πρέπει να αποθηκεύσετε την αναφορά στο υπολογιστικό νέφος της Stimulsoft.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Αλλαγή μεταξύ modes λειτουργίας θα οδηγήσει σε απώλεια των αλλαγών. Επιθυμείτε να προχωρήσετε?</SwitchingBetweenModes>
@@ -3628,6 +3728,7 @@
     <ActivationWrongAccountType>Ο τύπος του λογαριασμού σας δεν επιτρέπει την ενεργοποίηση του Stimulsoft Server.</ActivationWrongAccountType>
     <AITokensExhausted>Έχετε εξαντλήσει τα διαθέσιμα tokens. Παρακαλώ επικοινωνήστε με το τμήμα πωλήσεων στο sales@stimulsoft.com.</AITokensExhausted>
     <Alert>Εδοποίηση</Alert>
+    <AllRightsReserved>Με την επιφύλαξη παντός δικαιώματος</AllRightsReserved>
     <AuthAccountAlreadyExists>Ο λογαριασμός με αυτό το όνομα χρήστη (email) υπάρχει ήδη. Για να τον συσχετίσετε με τον λογαριασμό {0}, παρακαλώ χρησιμοποιήστε τον κωδικό του Stimulsoft λογαριασμού σας.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>Ο λογαριασμός δεν μπορεί να χρησιμοποιηθεί αυτή τη στιγμή.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>Ο λογαριασμός δεν είναι ενεργοποιημένος ακόμα. Παρακαλούμε, ακολουθήστε τις οδηγίες που στείλαμε στο email εγγραφής.</AuthAccountIsNotActivated>
@@ -3753,6 +3854,7 @@
     <OutOfRange>Εκτός εύρους ("{0}")</OutOfRange>
     <ParsingCommandException>Υπήρξε σφάλμα κατά την επεξεργασία της εντολής στο καθορισμένο XML: {0}</ParsingCommandException>
     <PleaseLogin>Παρακαλώ συνδεθείτε με τον Stimulsoft λογαριασμό σας ή δημιουργήστε ένα νέο λογαριασμό πριν τη δημοσίευση αναφοράς.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Πριν ανοίξετε μια αναφορά, συνδεθείτε με τα στοιχεία του λογαριασμού σας Stimulsoft ή δημιουργήστε νέο λογαριασμό.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Η τιμή της ιδιότητας δεν είναι έγκυρη</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Αγοράστε μια συνδρομή ή προσθέστε το κλειδί άδειας στην εφαρμογή για να συνεχίσετε να χρησιμοποιείτε τα προϊόντα Stimulsoft μετά τη δοκιμαστική περίοδο.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Αγοράστε μια συνδρομή για να συνεχίσετε να χρησιμοποιείτε τα προϊόντα Stimulsoft μετά τη δοκιμαστική περίοδο.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4798,6 +4900,8 @@
     <StiStyleConditionTypeComponentType>Τύπος εξαρτήματος</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Τοποθεσία</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Περιοχή</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Αριθμητικός μέσος</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>Έκφραση</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>Όλες οι τιμές</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Παράλειψη τιμών null</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>Παράλειψη μηδενικών τιμών και τιμών null</StiSummaryValuesSkipZerosAndNulls>
@@ -5232,6 +5336,7 @@
     <CustomFonts>Προσαρμοσμένες γραμματοσειρές</CustomFonts>
     <CustomFormat>Προσαρμοσμένη διαμόρφωση</CustomFormat>
     <CutPieList>Λίστα αποκοπής διαγράμματος πίτας</CutPieList>
+    <DashboardFunctions>Συναρτήσεις ταμπλό</DashboardFunctions>
     <Data>Δεδομένα</Data>
     <DataAdapter>Προσαρμογέας δεδομένων</DataAdapter>
     <DataAdapters>Προσαρμογείς δεδομένων</DataAdapters>
@@ -6051,6 +6156,7 @@
     <Summaries>Περιλήψεις</Summaries>
     <Summary>Περίληψη</Summary>
     <SummaryAlignment>Ευθυγράμμιση περίληψης</SummaryAlignment>
+    <SummaryCalculationMode>Λειτουργία υπολογισμού περίληψης</SummaryCalculationMode>
     <SummaryExpression>Έκφραση περίληψης</SummaryExpression>
     <SummarySortDirection>Κατεύθυνση ταξινόμησης περίληψης</SummarySortDirection>
     <SummaryType>Τύπος περίληψης</SummaryType>
@@ -6283,6 +6389,7 @@
     <CriteriaSortOrder>Σειρά ταξινόμησης</CriteriaSortOrder>
     <CriteriaSortType>Τύπος ταξινόμησης</CriteriaSortType>
     <Database>Βάση δεδομένων</Database>
+    <DataSourceNotSupported>Αυτός ο τύπος πηγής δεδομένων δεν υποστηρίζει τον σχεδιαστή ερωτημάτων.</DataSourceNotSupported>
     <DataSourceProperties>Ιδιότητες πηγής δεδομένων</DataSourceProperties>
     <DialectDontSupportDatabases>Ο διακομιστής δεν υποστηρίζει ερωτήματα με αντικείμενα από διαφορετικές βάσεις δεδομένων.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>Ο διακομιστής δεν υποστηρίζει σχήματα.</DialectDontSupportSchemas>
@@ -6341,6 +6448,7 @@
     <qnDataWritingResponsibility>Αναλαμβάνετε την ευθύνη για ό,τι γράφεται. Να επιτραπεί η εγγραφή;</qnDataWritingResponsibility>
     <qnDeleteAll>Θέλετε να διαγράψετε όλα τα στοιχεία;</qnDeleteAll>
     <qnDeleteAllSchedulers>Θέλετε να διαγράψετε όλους τους χρονοπρογραμματισμούς;</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Είστε βέβαιοι ότι θέλετε να διαγράψετε την επιλεγμένη στήλη '{0}';</qnDeleteColumn>
     <qnDeleteInvitation>Θέλετε να διαγράψετε την πρόσκληση για {0};</qnDeleteInvitation>
     <qnDeleteInvitationDescription>Ο σύνδεσμος στο email της πρόσκλησης θα σταματήσει να λειτουργεί. Μπορείτε να στείλετε νέα πρόσκληση οποιαδήποτε στιγμή.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>Θέλετε να διαγράψετε τον χρονοπρογραμματισμό "{0}";</qnDeleteScheduler>
@@ -6375,6 +6483,7 @@
     <DoYouWantTo>Επιθυμείτε να</DoYouWantTo>
     <LastWeek>Προηγούμενη εβδομάδα</LastWeek>
     <LocalDisk>Τοπικός δίσκος({0})</LocalDisk>
+    <MessageFolderNotAvailable>Δεν είναι δυνατή η πρόσβαση σε αυτόν τον φάκελο αυτή τη στιγμή. Ίσως δεν είστε συνδεδεμένοι σε αυτόν ή ο φάκελος δεν υπάρχει πλέον.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Άκυρο όνομα φακέλου.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>Το όνομα αυτό υπάρχει ήδη. Παρακαλώ επιλέξτε ένα διαφορετικό όνομα.</MessageThatNameAlreadyExists>
     <MoreLocations>Περισσότερες τοποθεσίες →</MoreLocations>
@@ -6576,7 +6685,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>Περιήγηση</Browse>
+    <DatabasesAndDocuments>Βάσεις δεδομένων και έγγραφα</DatabasesAndDocuments>
     <Import>Εισαγωγή</Import>
+    <ReportTools>Εργαλεία αναφορών</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Εκτέλεση αναφοράς</ActionRunReport>
@@ -6905,11 +7016,14 @@
     <CustomCategory>Προσαρμοσμένη κατηγορία</CustomCategory>
     <EditCode>Επεξεργασία κώδικα</EditCode>
     <EditWithBlockly>Επεξεργασία με το Blockly</EditWithBlockly>
+    <FunctionExecuted>Η μέθοδος εκτελέστηκε</FunctionExecuted>
+    <InterpretationModeInfo>Αυτή η αναφορά χρησιμοποιεί τη λειτουργία διερμήνευσης, στην οποία οι συναρτήσεις με κώδικα δεν λειτουργούν. Αλλάξτε τη λειτουργία σεναρίου σε "Μπλοκ".</InterpretationModeInfo>
     <LanguageBlockly>Blockly: γεννήτριες αναφορών σε όλες τις πλατφόρμες.</LanguageBlockly>
     <LanguageCSharp>C#: γεννήτριες αναφορών για .NET Framework, .NET και JavaScript.</LanguageCSharp>
     <LanguageJS>JS: γεννήτριες αναφορών για JavaScript, PHP και Python.</LanguageJS>
     <LanguagesIntroduction>Το σώμα της συνάρτησης εκτελείται σύμφωνα με τη γλώσσα δέσμης ενεργειών της αναφοράς. Αυτή η αναφορά χρησιμοποιεί {0}.</LanguagesIntroduction>
     <LanguageVB>VB: μόνο η γεννήτρια αναφορών για .NET Framework, στη λειτουργία υπολογισμού Μεταγλώττιση.</LanguageVB>
+    <Result>Αποτέλεσμα: {0}</Result>
     <ReturnType>Τύπος επιστροφής</ReturnType>
     <Script>Σενάριο</Script>
     <ScriptMode>Λειτουργία script</ScriptMode>
@@ -6933,6 +7047,24 @@
     <AIGeneratedReport>Αναφορά δημιουργημένη από AI</AIGeneratedReport>
     <AIWizard>Οδηγός AI</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>Επιλέξτε πώς θα δημιουργηθεί η νέα βάση δεδομένων</AppsChooseOption>
+    <AppsCompleted>Η βάση δεδομένων και οι πίνακες δημιουργήθηκαν. Πατήστε "Τέλος" για να δημιουργήσετε μια αναφορά με τη συνδεδεμένη βάση δεδομένων.</AppsCompleted>
+    <AppsCompletedWithoutExamples>Η βάση δεδομένων και οι πίνακες δημιουργήθηκαν, αλλά δεν ήταν δυνατή η εισαγωγή των δεδομένων παραδείγματος. Πατήστε "Τέλος" για να δημιουργήσετε μια αναφορά με τη συνδεδεμένη βάση δεδομένων.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Ορίστε τους δικούς σας πίνακες, τα πεδία και τη δομή</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>Δημιουργία της βάσης δεδομένων '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>Δημιουργία του πίνακα '{0}'...</AppsCreatingTable>
+    <AppsDatabase>Βάση δεδομένων Apps</AppsDatabase>
+    <AppsDescribeActivity>Περιγράψτε τον τομέα δραστηριότητάς σας και η δομή της βάσης δεδομένων θα επιλεγεί για εσάς:</AppsDescribeActivity>
+    <AppsExampleDataError>Δεν έγινε εισαγωγή των δεδομένων παραδείγματος αυτών των πινάκων: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>Δεν ήταν δυνατή η παραγωγή των πινάκων από το αίτημά σας. Περιγράψτε την εργασία σας διαφορετικά.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Παραγωγή της δομής της βάσης δεδομένων...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Ανεβάστε δεδομένα και θα δημιουργήσουμε πίνακες</AppsImportFilesDescription>
+    <AppsImportingExampleData>Εισαγωγή δεδομένων παραδείγματος στον πίνακα '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>Εισαγωγή του πίνακα '{0}': {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>Ο πίνακας '{0}' εισήχθη.</AppsImportTableCompleted>
+    <AppsImportTableError>Δεν ήταν δυνατή η εισαγωγή του πίνακα '{0}'.</AppsImportTableError>
+    <AppsTablesAlreadyExist>Αυτοί οι πίνακες υπάρχουν ήδη στη βάση δεδομένων: {0}. Μετονομάστε τους για να συνεχίσετε.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Περιγράψτε τη βάση δεδομένων σας σε φυσική γλώσσα</AppsUseAIDescription>
     <BlankDashboard>Κενό ταμπλό</BlankDashboard>
     <BlankForm>Κενή φόρμα</BlankForm>
     <BlankReport>Κενή αναφορά</BlankReport>
@@ -6944,6 +7076,7 @@
     <ButtonNext>&amp;Επόμενο &gt;</ButtonNext>
     <ColumnsOrder>Σειρά στηλών</ColumnsOrder>
     <Company>Εταιρία</Company>
+    <ContactName>Υπεύθυνος επικοινωνίας</ContactName>
     <CountOf>{0} από {1}</CountOf>
     <CreateDataManually>Δημιουργία δεδομένων χειροκίνητα</CreateDataManually>
     <Custom>Προσαρμοσμένη</Custom>
@@ -7062,7 +7195,7 @@
     <Reset>&amp;Επαναφορά</Reset>
     <Results>Αποτελέσματα</Results>
     <RunWizard>Εκτέλεση οδηγού</RunWizard>
-    <SampleData>Δείγμα δεδομένων.</SampleData>
+    <SampleData>Δείγμα δεδομένων</SampleData>
     <SearchAllTypes>Αναζήτηση σε όλους τους τύπους</SearchAllTypes>
     <SearchTryOtherWords>Δοκιμάστε άλλες λέξεις ή ελέγξτε την ορθογραφία.</SearchTryOtherWords>
     <SelectColumns>Επιλογή στηλών</SelectColumns>
@@ -7083,11 +7216,13 @@
     <SuggestionFailed>Το AI δεν μπόρεσε να προτείνει στήλες.</SuggestionFailed>
     <SuggestWithAI>Πρόταση με AI</SuggestWithAI>
     <TablesLinked>Πώς συνδέονται οι πίνακες</TablesLinked>
+    <ThankYouNote>Ευχαριστήριο κείμενο</ThankYouNote>
     <Themes>Θέματα</Themes>
     <title>Νέα αναφορά</title>
     <Totals>Σύνολα</Totals>
     <UseDemoData>Χρήση δοκιμαστικών δεδομένων</UseDemoData>
     <UsingReportWizard>Με χρήση του οδηγού αναφορών</UsingReportWizard>
+    <Website>Ιστότοπος</Website>
     <Where>Όπου</Where>
     <Wizard>Οδηγός</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Δεν έχετε ανοίξει κάποια αναφορά πρόσφατα. Για να επιλέξετε μια αναφορά, ξεκινήστε πατώντας στο "Άνοιγμα υπάρχοντος αρχείου".</YouHaveNotOpenedAnyReportRecently>

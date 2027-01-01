@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>Tüm bileşenler</AllComponents>
     <AllComponentsFrom>'dan tüm bileşenler</AllComponentsFrom>
+    <ChangeBrush>Fırçayı değiştir</ChangeBrush>
     <ColorHex>Renk hex</ColorHex>
     <ColumnName>Sütun adı</ColumnName>
     <DateTime>Tarih saat</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>Özellik ayarla</SetProperty>
     <SetSqlCommand>SQL komutunu ayarla</SetSqlCommand>
     <SetVariable>Değişkeni ayarla</SetVariable>
+    <ShowMessage>Mesajı göster</ShowMessage>
     <Strings>Dizeler</Strings>
     <ThisComponent>Bu bileşen</ThisComponent>
     <ThisReport>Bu rapor</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>"{0}" raporunu diskten silmek istediğinizden emin misiniz?</AreYouSureYouWantDeleteReport>
     <Authorize>Yetkilendir</Authorize>
     <AuthorizeWithLicenseKey>Lisans anahtarı ile yetkilendir</AuthorizeWithLicenseKey>
+    <BasicLicense>Temel lisans</BasicLicense>
     <ButtonChangePassword>Şifre değiştir</ButtonChangePassword>
     <ButtonDeleteAll>Tümünü sil</ButtonDeleteAll>
     <ButtonDesign>Rapor tasarla</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>Görüntüle</ButtonView>
     <ButtonWhereUsed>Nerede kullanılır?</ButtonWhereUsed>
     <Cancel>İptal</Cancel>
+    <Chat>Sohbet</Chat>
+    <ChatMessage>Bir mesaj yazın...</ChatMessage>
+    <ChatYou>Siz</ChatYou>
     <CheckBoxMoveToRecycleBin>Geri Dönüşüm Kutusuna taşı</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>Beni hatırla</CheckBoxRememberMe>
     <CheckForUpdate>Güncellemeyi kontrol et</CheckForUpdate>
     <Cloud>Bulut</Cloud>
     <Collection>Koleksiyon</Collection>
     <ConfirmEmailAddress>E-posta adresinizi onaylayın</ConfirmEmailAddress>
+    <ContactUs>Bize ulaşın</ContactUs>
     <ContinueAcceptTerms>Devam ederek {0} ve {1} metinlerini kabul etmiş olursunuz.</ContinueAcceptTerms>
     <Create>Oluştur</Create>
     <CreateError>Rapor oluşturulurken hata oluştu.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>Şifremi unuttum</HyperlinkForgotPassword>
     <HyperlinkHavePassword>Şifrem var</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>ÜCRETSİZ hesap açın</HyperlinkRegisterAccount>
+    <InstallDesigner>Tasarımcı uygulamasını yükle</InstallDesigner>
     <InstallSamples>Örnekleri yükle</InstallSamples>
     <Invitations>Davetiyeler</Invitations>
     <Invite>Davet</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>'{0}' öğesini '{1}' olarak yeniden adlandırın</OperationRename>
     <OperationUpload>'{0}' sunucuya yükle</OperationUpload>
     <page>Sayfa</page>
+    <PlanCreators>Oluşturanlar</PlanCreators>
+    <PlanCreatorsInfo>Oluşturan, sunucuda hesabı olan ve ürünü rapor şablonları ile panolar oluşturmak, düzenlemek, görüntülemek ve silmek için kullanan kişidir.</PlanCreatorsInfo>
+    <PlanItemsInfo>Öğe, hesabınızın bir çalışma alanına yüklenen veya orada oluşturulan herhangi bir dosyadır: rapor veya pano şablonu, oluşturulmuş belge, veri dosyası, dışa aktarılmış belge, resim vb.</PlanItemsInfo>
+    <PlanMaxDataRows>Maks. veri satırı</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>Bir tablodaki, bir veri önbelleğindeki veya bir raporun ya da panonun tüm verilerindeki maksimum veri satırı sayısı. Sütun sayısı sınırlı değildir.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>Maks. dosya boyutu</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>Bulut depolamadaki bir dosyanın maksimum boyutu. Tüm dosyalar için geçerlidir: şablonlar, veri dosyaları, oluşturulmuş ve dışa aktarılmış belgeler.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>Maks. rapor sayfası</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>Oluşturulmuş bir rapordaki maksimum sayfa sayısı. Sınıra ulaşıldığında rapor oluşturma, kullanılabilir son sayfada durur.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>Maks. kaynak</PlanMaxResources>
+    <PlanMaxResourcesInfo>Bir şablondaki maksimum kaynak sayısı. Kaynaklar veri dosyaları, resimler ve kullanılabilir diğer biçimlerdeki dosyalar olabilir.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>Maks. kaynak boyutu</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>Bir şablondaki kaynakların maksimum toplam boyutu. Kaynaklar veri dosyaları, resimler ve kullanılabilir diğer biçimlerdeki dosyalar olabilir.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>Yenilemeler</PlanRefreshes>
+    <PlanRefreshesInfo>Tüm panoların, raporların ve verilerin yenilenme sayısı. Bir pano görüntüleme, rapor oluşturma veya veri güncelleme bir yenileme sayılır.</PlanRefreshesInfo>
+    <PlanResources>Stimulsoft Cloud kaynağına</PlanResources>
+    <PlanUnlimited>Sınırsız</PlanUnlimited>
+    <PlanUpgradeInfo>Daha fazla {0} ihtiyacınız varsa abonelik planınızı yükseltin. Böylece daha yüksek sınırlara ve daha fazla özelliğe sahip olursunuz.</PlanUpgradeInfo>
     <Platforms>Platformlar</Platforms>
     <Port>Port</Port>
     <PrivacyPolicy>Gizlilik</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>Küçük resim görünümü</ToolTipThumbnailMode>
     <ToolTipViewFile>Seçilen dosyayı göster.</ToolTipViewFile>
     <ToolTipViewReport>Seçilen raporu görüntüleyicide göster.</ToolTipViewReport>
+    <TrialLicense>Deneme lisansı</TrialLicense>
     <TwoFactorAttemptsExceeded>Çok fazla hatalı kod girildi. Lütfen yeniden oturum açın.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>Doğrulama kodu</TwoFactorCode>
     <TwoFactorEnterTheCode>Kimlik doğrulama uygulamanızdaki altı haneli kodu girin.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>Hücre içi metin</StiTextInCells>
     <StiTreeView>Ağaç görünümü</StiTreeView>
     <StiTreeViewBox>Ağaç görünümü kutusu</StiTreeViewBox>
+    <StiUndefinedComponent>Tanımsız bileşen</StiUndefinedComponent>
     <StiVerticalLinePrimitive>Dikey çizgi</StiVerticalLinePrimitive>
     <StiWebContent>Web içeriği</StiWebContent>
     <StiWinControl>Win kontrol</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>Tümünü işaretle</CheckedAll>
+    <EnglishName>İngilizce ad</EnglishName>
     <HideText>Metni gizle</HideText>
+    <IsoCode>ISO kodu</IsoCode>
     <KeysChangePosition>Sol, Üst, Sağ, Alt tuşları metnin konumunu değiştirir</KeysChangePosition>
     <KeysChangeSize>Shift + Tuşlar (Sol, Üst, Sağ, Alt) metin alanının boyutunu değiştirir</KeysChangeSize>
     <UncheckedAll>Tümünün işaretini kaldır</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>'{0}' filtresini temizle</ClearFilterFrom>
     <ColorScale>Renk skalası</ColorScale>
     <ColumnInteractions>Sütun etkileşimleri</ColumnInteractions>
+    <CountDistinct>Sayım (benzersiz)</CountDistinct>
     <CreateDataBinding>Veri bağlama oluştur</CreateDataBinding>
     <CustomFilter>Özel &amp;filtre...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>Panolar WPF tasarımcısında desteklenmez.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>Satırları atla ve sınırla</LimitRows>
     <Measure>Ölçü</Measure>
     <Measures>Ölçüler</Measures>
+    <Median>Medyan</Median>
     <Metrics>Metrik</Metrics>
     <NewDimension>Yeni boyut</NewDimension>
     <NewField>Yeni alan</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} seçildi</NSelected>
     <Nulls>(Boşlar)</Nulls>
     <NumberFilters>Sayı filtreleri</NumberFilters>
+    <OnlineMapAdminDivision1Hint>Ülke/bölge içindeki birinci idari düzey, örneğin eyalet veya il.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>Ülke/bölge içindeki ikinci idari düzey, örneğin ilçe.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>Alanın ülke hiyerarşisindeki idari düzeyi, örneğin eyalet veya belediye. Farklı ülkelerin düzeyleri birbirine yalnızca yaklaşık olarak karşılık gelir.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>Bir semtin iyi bilinen, ancak çoğu zaman net sınırları olmayan bölümü.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>'{0}' alanlarının birleştirilmesiyle oluşan, bir sonraki en büyük posta kodu kategorisi.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>İnsanların yoğun olarak yaşadığı alan, örneğin şehir, kasaba veya köy.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>En küçük posta kodu kategorisi, örneğin tek bir posta kodu.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>Panolarını görüntülemek için raporu tasarımcıda açın.</OpenInDesignerToViewDashboards>
     <ParentElement>Üst öğe</ParentElement>
     <Priority>Öncelik</Priority>
     <RangeMode>Aralık modu</RangeMode>
     <RangeType>Aralık türü</RangeType>
+    <Rank>Sıra</Rank>
     <RemoveActions>Eylemleri kaldır</RemoveActions>
     <RemoveAllFields>Tüm alanları kaldır</RemoveAllFields>
     <RemoveExpression>İfadeyi kaldır</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>Değerleri değiştir</ReplaceValues>
     <ReportContainsDashboards>Bu rapor panolar içeriyor</ReportContainsDashboards>
     <ReportSnapshot>Anlık rapor</ReportSnapshot>
+    <RowNumber>Satır numarası</RowNumber>
     <RowsCount>Satır sayısı</RowsCount>
     <RunFieldsEditor>Alan düzenleyicisini çalıştır</RunFieldsEditor>
     <RunFieldsEditorInfo>Her bir tablo sütununun etkileşimini değiştirmek için alan düzenleyicisini çalıştırın.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>Z'den A'ya sırala</SortZA>
     <Sparklines>Mini grafikler</Sparklines>
     <StringFilters>Dize filtreleri</StringFilters>
+    <Subtotal>Ara toplam</Subtotal>
     <TransformationHint>Verileri sıralamak, filtrelemek veya değiştirmek için tablo başlığına tıklayın. Bu dönüşüm sadece bu maddenin verisine uygulanacaktır.</TransformationHint>
     <Trend>Trend</Trend>
     <ViewEditCompilationNotice>Report.CalculationMode' özelliği 'Derleme' değerine eşit olan raporu düzenleyemezsiniz. Lütfen bu özelliği bir 'Interpretation' değerine ayarlayın.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>Düzenleme kullanılamıyor</ViewEditCompilationTitle>
     <ViewModeDesktop>Masaüstü</ViewModeDesktop>
     <ViewModeMobile>Mobil</ViewModeMobile>
+    <WeightedAverage>Ağırlıklı ortalama</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>Bağlantı</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>Hata listesi</ErrorsList>
     <FieldRequire>"{0}" alanının doldurulması zorunludur.</FieldRequire>
     <FileNotFound>"{0}" dosyası bulunamadı.</FileNotFound>
+    <FormsNotSupported>Form içeren raporlar desteklenmez.</FormsNotSupported>
     <IdentifierIsNotValid>'{0}' tanımlayıcısı geçerli değil.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>Veri kaynağı bulunamadı.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>Yol geçerli değil. Yerel kaynaklara giden yollara izin verilmez.</LocalPathNotAllowed>
     <NameExists>'{0}' adlı bir nesne zaten var. Nesnelerin benzersiz adları olmalıdır.</NameExists>
     <NoServices>'{0}' içinde servisler bulunamadı</NoServices>
     <NotAssign>Veri kaynağı belirtilmemiş.</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>Bir raporda aynı anda yalnızca bir 'İçindekiler' bileşeni kullanılabilir.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>Bu eylem '{0}' öğesinin birincil sütununa uygulanamıyor.</PrimaryColumnAction>
     <RelationsNotFound>İlişkiler bulunamadı.</RelationsNotFound>
+    <ReportCannotBeRendered>Rapor oluşturulamıyor.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>Rapor hatalardan dolayı kaydedilemiyor.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>Sunucu boş bir yanıt döndürdü.</ServerResponseEmpty>
+    <ServerResponseNotRead>Sunucunun yanıtı okunamıyor.</ServerResponseNotRead>
     <ServiceNotFound>'{0}' servisi bulunamadı.</ServiceNotFound>
     <SpreadsheetsNotSupported>Elektronik tablolar kullanılamıyor: "Stimulsoft.Spreadsheet" derlemesi yüklenmedi.</SpreadsheetsNotSupported>
+    <UnexpectedError>Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin.</UnexpectedError>
+    <WebsiteUnavailable>Web sitesi geçici olarak kullanılamıyor.</WebsiteUnavailable>
+    <WebsiteUpdating>Güncelleme yapılıyor...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>{0} analizi</Analysis>
     <Assemblies>Montajlar</Assemblies>
     <BackupsKeptFor30Days>Şimdi kurtarmadığınız yedekler 30 gün boyunca saklanır.</BackupsKeptFor30Days>
     <ClickIgnore>Otomatik kaydedilen tüm dosyaları silmek için 'Yoksay'ı tıklayın.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>Erişim token'ı</AccessToken>
+    <AccessTokenError>Erişim token'ı alınamadı.</AccessTokenError>
     <AccountKey>Hesap anahtarı</AccountKey>
     <AccountName>Hesap adı</AccountName>
     <AnyoneWithTheLink>Bağlantıya sahip olan herkes</AnyoneWithTheLink>
+    <AttachDatabaseFile>Veritabanı dosyası iliştir</AttachDatabaseFile>
     <AuthorizationCode>Yetkilendirme kodu</AuthorizationCode>
+    <AuthorizationCodeError>Yetkilendirme kodu alınamadı.</AuthorizationCodeError>
     <BlankAppsDatabase>Boş Apps veritabanı</BlankAppsDatabase>
     <BlobContentType>Blob içerik türü</BlobContentType>
     <BlobName>Blob adı</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit>IBM DB2 bağlantısını düzenle</DB2Edit>
     <DB2New>Yeni IBM DB2 bağlantısı</DB2New>
     <EditConnection>{0} bağlantısını düzenle</EditConnection>
+    <ExpiresInMinutes>{0} dakika içinde sona eriyor</ExpiresInMinutes>
     <Favorites>Favoriler</Favorites>
     <FirebirdEdit>Firebird bağlantısını düzenle</FirebirdEdit>
     <FirebirdNew>Yeni Firebird bağlantısı</FirebirdNew>
     <FirstRowIsHeader>İlk satır başlıktır</FirstRowIsHeader>
+    <FreeTables>Serbest tablolar</FreeTables>
     <GeneralAccess>Genel erişim</GeneralAccess>
     <GetAuthorizationCode>Yetkilendirme kodunu al</GetAuthorizationCode>
     <GetTokens>Token al</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>Örnek bağlantı dizesi ekle</InsertSampleConnectionString>
     <JsonEdit>JSON verisi düzenle</JsonEdit>
     <JsonNew>Yeni JSON verisi</JsonNew>
+    <LogicalName>Mantıksal ad</LogicalName>
     <MySQLEdit>MySQL bağlantısını düzenle</MySQLEdit>
     <MySQLNew>Yeni MySQL bağlantısı</MySQLNew>
     <NewConnection>Yeni {0} bağlantısı</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>Son</RecentConnections>
     <RedirectUrl>Yönlendirme URL'si</RedirectUrl>
     <RefreshAccessToken>Erişim token'ını yenile</RefreshAccessToken>
+    <RefreshAccessTokenError>Erişim token'ı yenilenemedi.</RefreshAccessTokenError>
     <RefreshToken>Token'ı yenile</RefreshToken>
     <RelationDirection>İlişki yönü</RelationDirection>
     <ReportConnections>Rapor bağlantıları</ReportConnections>
     <Restricted>Kısıtlı</Restricted>
     <RetrievingListOfDatabases>Veritabanı listesi alınıyor...</RetrievingListOfDatabases>
+    <SaveMyPassword>Şifremi kaydet</SaveMyPassword>
     <SelectData>Veri seç</SelectData>
+    <SelectOrEnterDatabaseName>Veritabanı adını seçin veya girin</SelectOrEnterDatabaseName>
+    <Server>Sunucu</Server>
     <ServiceAccountKeyFile>Hizmet hesabı anahtar dosyası</ServiceAccountKeyFile>
     <SpreadsheetId>E-tablo kimliği</SpreadsheetId>
     <SqlCeEdit>SQLServerCE bağlantısını düzenle</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>Sabitlemeyi kaldır</Unpin>
     <UseBearerAuthentication>Taşıyıcı doğrulaması kullan</UseBearerAuthentication>
     <UseOwnClientID>Kendi "İstemci kimliği" ve "İstemci gizli anahtarı" değerlerinizi kullanın</UseOwnClientID>
+    <UseSqlAuthentication>SQL kimlik doğrulaması kullan</UseSqlAuthentication>
     <UseToken>Token'ı kullan</UseToken>
+    <UseWindowsAuthentication>Windows kimlik doğrulaması kullan</UseWindowsAuthentication>
     <VistaDBEdit>VistaDB bağlantısını düzenle</VistaDBEdit>
     <VistaDBNew>Yeni VistaDB bağlantısı</VistaDBNew>
     <XmlEdit>XML verisi düzenle</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>Yeni sorgu</QueryNew>
     <QueryText>Sorgu metni</QueryText>
     <QueryTimeout>Sorgu zaman aşımı</QueryTimeout>
+    <RelationDifferentCounts>Ana sütunların sayısı alt sütunların sayısıyla eşleşmiyor.</RelationDifferentCounts>
+    <RelationDifferentDataSets>'{0}' ana veri kaynağı ile '{1}' alt veri kaynağı aynı DataSet içinde değil, bu nedenle bu ilişkide kullanılamaz. Bunları tek bir DataSet içine almak için raporun "Tüm verileri önbelleğe al" özelliğini açın.</RelationDifferentDataSets>
+    <RelationDifferentTypes>'{1}' sütununun '{0}' türü, '{3}' sütununun '{2}' türüyle eşleşmiyor.</RelationDifferentTypes>
     <RelationEdit>İlişkiyi düzenle</RelationEdit>
     <RelationNew>Yeni ilişki</RelationNew>
+    <ResourceAddAlias>Takma ad ekle: veri sözlüğünde gösterilen ad</ResourceAddAlias>
+    <ResourceAliasHint>Veri sözlüğünde gösterilir</ResourceAliasHint>
+    <ResourceChooseSource>veya nereden alınacağını seçin</ResourceChooseSource>
+    <ResourceCreateDataSource>Bu dosyadan veri kaynağı oluştur</ResourceCreateDataSource>
     <ResourceEdit>Kaynağı düzenle</ResourceEdit>
+    <ResourceFontError>Geçersiz yazı tipi dosyası</ResourceFontError>
+    <ResourceFormats>Veri dosyaları, resimler, yazı tipleri, raporlar, PDF ve Word belgeleri, zengin metin</ResourceFormats>
+    <ResourceImageError>Resim gösterilemiyor</ResourceImageError>
+    <ResourceLargeFile>Büyük dosya: rapor şablonunu {0} büyütür.</ResourceLargeFile>
+    <ResourceNameFromFile>Ad, dosya adından alınacak</ResourceNameFromFile>
+    <ResourceNameInUse>Bu ad zaten var.</ResourceNameInUse>
     <ResourceNew>Yeni kaynak</ResourceNew>
+    <ResourceUseData>Bu bir önizlemedir. Verileri değiştirmek için dosyayı değiştirin.</ResourceUseData>
+    <ResourceUseDocument>"Görüntüleyicide kullanılabilir" seçeneği açıkken okuyucular belgeyi açabilir ve kaydedebilir.</ResourceUseDocument>
+    <ResourceUseEditableData>Bu bir önizlemedir. Verileri değiştirmek için "Düzenle" düğmesine tıklayın.</ResourceUseEditableData>
+    <ResourceUseFont>{0} yazı tipini metin bileşenlerinin yazı tipi listesine ekler.</ResourceUseFont>
+    <ResourceUseGis>Veriler raporda saklanır ve rapor oluşturulurken okunur.</ResourceUseGis>
+    <ResourceUseImage>"Resim" bileşenlerinde veya sayfa filigranı olarak kullanın.</ResourceUseImage>
+    <ResourceUseMap>"Harita" bileşenlerinde kullanın.</ResourceUseMap>
+    <ResourceUseReport>"Alt-rapor" bileşeninde kullanın. Parametreler yalnızca .mrt ve .mrz için çalışır.</ResourceUseReport>
+    <ResourceUseRichText>"Zengin metin" bileşeninde kullanın. Metin orada yine düzenlenebilir.</ResourceUseRichText>
     <RetrieveColumns>Sütunları getir</RetrieveColumns>
     <RetrieveColumnsAllowRun>Saklı yordamın çalışmasına izin ver</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>Sütunları ve parametreleri getir</RetrieveColumnsAndParameters>
@@ -2144,6 +2230,7 @@
     <ZToA>Z'den A'ya</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>Büyük sayıları kısalt: 1.2K, 3.4M, 5.6B</AbbreviationDescription>
     <Accounting>Finansal</Accounting>
     <AccountingDescription>Finansal biçimler, bir sütundaki para birimi simgelerini ve ondalık ayırıcıları hizalar.</AccountingDescription>
     <AlignCenterAcrossSelection>Seçim ortasında</AlignCenterAcrossSelection>
@@ -2161,6 +2248,7 @@
     <CurrencySymbol>Para birimi simgesi</CurrencySymbol>
     <Custom>Özel</Custom>
     <CustomDescription>Mevcut kodlardan birini başlangıç noktası olarak kullanarak sayı biçimi kodunu yazın.</CustomDescription>
+    <CustomMaskHint>Bir maske yazın veya listeden birini seçin.</CustomMaskHint>
     <Date>Tarih</Date>
     <DateDescription>Tarih biçimleri, tarih ve saat seri numaralarını tarih değeri olarak görüntüler. Yıldız işaretiyle (*) başlayan tarih biçimleri, işletim sistemi için belirtilen bölgesel tarih ve saat ayarlarındaki değişikliklere uyum sağlar.</DateDescription>
     <DateTimeFormat>Tarih saat biçimi</DateTimeFormat>
@@ -2190,6 +2278,8 @@
     <JapaneseNumerals>Japonca rakamlar</JapaneseNumerals>
     <JustifyDistributed>Dağıtılmış iki yana yasla</JustifyDistributed>
     <Locale>Yerel ayar (konum)</Locale>
+    <LocalFormatsDescription>"Yerel" olarak işaretlenen biçimler, raporun gösterildiği bilgisayarın bölge ayarlarını kullanır.</LocalFormatsDescription>
+    <LocalMark>Yerel</LocalMark>
     <MobilePhoneNumber>Cep telefonu numarası</MobilePhoneNumber>
     <nameFalse>Yanlış</nameFalse>
     <nameNo>Hayır</nameNo>
@@ -2200,6 +2290,7 @@
     <NegativeInRed>Negatif kırmızı</NegativeInRed>
     <NegativeNumbers>Negatif sayılar</NegativeNumbers>
     <NegativePattern>Negatif desen</NegativePattern>
+    <NoFormatDescription>Değerler olduğu gibi, biçimlendirilmeden gösterilir. Burada ayarlanacak bir şey yok.</NoFormatDescription>
     <Number>Sayı</Number>
     <NumberDescription>Sayı, sayıların genel gösterimi için kullanılır. Para birimi ve Finansal, parasal değerler için özel biçimlendirme sunar.</NumberDescription>
     <Percentage>Yüzde</Percentage>
@@ -2216,6 +2307,9 @@
     <Properties>Özellikler</Properties>
     <ResidentRegistrationNumber>Yerleşik kayıt numarası</ResidentRegistrationNumber>
     <Sample>Örnek</Sample>
+    <SampleLarge>Büyük</SampleLarge>
+    <SampleNegative>Negatif</SampleNegative>
+    <SamplePositive>Pozitif</SamplePositive>
     <SampleText>Örnek metin</SampleText>
     <Scientific>Bilimsel</Scientific>
     <SocialSecurityNumber>Sosyal güvenlik numarası</SocialSecurityNumber>
@@ -2683,6 +2777,7 @@
     <Save>Stili kaydet</Save>
     <Style>Stil</Style>
     <StyleCollectionsNotFound>Stil koleksiyonları bulunamadı.</StyleCollectionsNotFound>
+    <StyleFromComponent>'{0}' bileşeninin biçimlendirmesine dayalı stil</StyleFromComponent>
     <title>Stil tasarımcısı</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2794,6 +2889,8 @@
     <ReportWizard>Rapor sihirbazı</ReportWizard>
     <ServiceSelectForm>Hizmet seç</ServiceSelectForm>
     <SqlExpressionsForm>SQL ifadeleri</SqlExpressionsForm>
+    <StringCollectionEditor>Dize koleksiyonu düzenleyicisi</StringCollectionEditor>
+    <StringCollectionInfo>Koleksiyondaki dizeleri girin (her satıra bir tane)</StringCollectionInfo>
     <SubReportPageSelectForm>Alt rapor sayfası seç</SubReportPageSelectForm>
     <TextEditorForm>Metin düzenleyici</TextEditorForm>
     <ViewDataForm>Verileri görüntüle</ViewDataForm>
@@ -3371,6 +3468,7 @@
     <PdfACompliance>Belgelerin uzun süreli arşivlenmesi için PDF/A standardına uyun.</PdfACompliance>
     <PdfUniversalAccessibility>Herkesin erişebileceği belgeler için PDF/UA standardına uyun.</PdfUniversalAccessibility>
     <Print>Raporu yazdırın.</Print>
+    <ProtectionPassword>Belgenin sayfalarını düzenlemek için gereken şifre.</ProtectionPassword>
     <PutFeedPageCode>Her sayfayı form besleme karakteriyle yeni bir yaprakta başlatın.</PutFeedPageCode>
     <RangePages>Sayfa aralığı: tek bir sayfa, virgülle ayrılmış bir liste veya kısa çizgiyle belirtilen bir aralık, örneğin 1,3,5-12.</RangePages>
     <RangePagesField>Dışa aktarılacak sayfalar: tüm sayfalar için alanı boş bırakın veya sayfaları ve aralıkları virgülle ayırarak yazın, örneğin 1, 3, 5-12. "Geçerli" düğmesi geçerli sayfayı girer.</RangePagesField>
@@ -3576,6 +3674,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL sorguları için istek zaman aşımı, rapor tasarımcısının istek zaman aşımını aşıyor. Tasarımcı bileşeni için istek zaman aşımını en az {0} saniye içinde ayarlayın.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>'{0}' sütununa girilen değerin biçimi geçersiz.</ColumnValueInvalidFormat>
     <Copied>Kopyalandı</Copied>
     <DatabaseAlreadyExists>Veritabanı zaten var</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Bu ada sahip bir veritabanı zaten var. Bu veritabanına tablo eklemek istiyor musunuz?</DatabaseAlreadyExistsAddTables>
@@ -3592,6 +3691,7 @@
     <RenderingWillOccurInTheInterpretationMode>Paylaşılan raporu görüntülerken, oluşturma yorumlama modunda gerçekleşir.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>"{0}" kaynağı silinemiyor çünkü raporda kullanılıyor.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Bağlantıyı açmadan önce rapor erişimini kaydedin.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>Raporun sunucu bağlantısı artık etkin değil. Raporu yeniden açın veya "Farklı kaydet" komutunu kullanın.</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>Öğenin paylaşım URL'si güncellendi.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>Raporunuzu paylaşmak için raporu Stimulsoft Cloud'a kaydetmelisiniz.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Modlar arasında geçiş yapmak değişikliklerin kaybolmasına neden olur. Devam etmek istiyor musunuz?</SwitchingBetweenModes>
@@ -3630,6 +3730,7 @@
     <ActivationWrongAccountType>Hesap türünüz Stimulsoft Server'ı etkinleştirmeye izin vermiyor.</ActivationWrongAccountType>
     <AITokensExhausted>Jetonlarınız tükendi. Lütfen sales@stimulsoft.com adresinden satış departmanımızla iletişime geçin.</AITokensExhausted>
     <Alert>Uyarı</Alert>
+    <AllRightsReserved>Tüm hakları saklıdır</AllRightsReserved>
     <AuthAccountAlreadyExists>Bu kullanıcı adına (e-posta) sahip hesap zaten mevcut. Bunu {0} hesabınızla ilişkilendirmek için lütfen Stimulsoft hesap şifrenizi kullanın.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>Hesap artık kullanılamıyor.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>Hesap henüz aktif değil. Lütfen kayıt sırasında e-postaya gönderilen talimatları izleyin.</AuthAccountIsNotActivated>
@@ -3755,6 +3856,7 @@
     <OutOfRange>Aralık dışı ("{0}")</OutOfRange>
     <ParsingCommandException>Belirtilen XML: {0} komutunu işlerken bir istisna oluştu</ParsingCommandException>
     <PleaseLogin>Raporu yayınlamadan önce lütfen Stimulsoft hesabı kimlik bilgilerinizi kullanarak oturum açın veya yeni bir hesap kaydedin.</PleaseLogin>
+    <PleaseLoginBeforeOpening>Rapor açmadan önce Stimulsoft hesap bilgilerinizle giriş yapın veya yeni bir hesap açın.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>Özellik değeri geçerli değil</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>Deneme süresi bittikten sonra da Stimulsoft ürünlerini kullanmaya devam etmek için bir abonelik satın alın veya lisans anahtarınızı uygulamaya ekleyin.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>Deneme süresi bittikten sonra da Stimulsoft ürünlerini kullanmaya devam etmek için bir abonelik satın alın.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4800,6 +4902,8 @@
     <StiStyleConditionTypeComponentType>Bileşen türü</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>Konum</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>Yerleşim</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>Aritmetik ortalama</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>İfade</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>Tüm değerler</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>Null değerleri atla</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>Sıfırları ve null değerleri atla</StiSummaryValuesSkipZerosAndNulls>
@@ -5234,6 +5338,7 @@
     <CustomFonts>Özel yazı tipleri</CustomFonts>
     <CustomFormat>Özel biçim</CustomFormat>
     <CutPieList>Pasta listesini kes</CutPieList>
+    <DashboardFunctions>Pano fonksiyonları</DashboardFunctions>
     <Data>Veri</Data>
     <DataAdapter>Veri bağdaştırıcısı</DataAdapter>
     <DataAdapters>Veri bağdaştırıcıları</DataAdapters>
@@ -6053,6 +6158,7 @@
     <Summaries>Özetler</Summaries>
     <Summary>Özet</Summary>
     <SummaryAlignment>Özet hizalama</SummaryAlignment>
+    <SummaryCalculationMode>Özet hesaplama modu</SummaryCalculationMode>
     <SummaryExpression>Özet ifadesi</SummaryExpression>
     <SummarySortDirection>Özet sıralama yönü</SummarySortDirection>
     <SummaryType>Özet türü</SummaryType>
@@ -6285,6 +6391,7 @@
     <CriteriaSortOrder>Sıralama düzeni</CriteriaSortOrder>
     <CriteriaSortType>Sıralama türü</CriteriaSortType>
     <Database>Veritabanı</Database>
+    <DataSourceNotSupported>Bu veri kaynağı türü sorgu oluşturucuyu desteklemiyor.</DataSourceNotSupported>
     <DataSourceProperties>Veri kaynağı özellikleri</DataSourceProperties>
     <DialectDontSupportDatabases>Sunucu, farklı veritabanlarındaki nesnelerle sorguları desteklemiyor.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>Sunucu şemaları desteklemiyor.</DialectDontSupportSchemas>
@@ -6343,6 +6450,7 @@
     <qnDataWritingResponsibility>Yazılanların sorumluluğunu siz üstlenirsiniz. Yazmaya izin verilsin mi?</qnDataWritingResponsibility>
     <qnDeleteAll>Tüm öğeleri silmek istiyor musunuz?</qnDeleteAll>
     <qnDeleteAllSchedulers>Tüm zamanlayıcıları silmek istiyor musunuz?</qnDeleteAllSchedulers>
+    <qnDeleteColumn>Seçilen '{0}' sütununu silmek istediğinizden emin misiniz?</qnDeleteColumn>
     <qnDeleteInvitation>{0} adresine gönderilen daveti silmek istiyor musunuz?</qnDeleteInvitation>
     <qnDeleteInvitationDescription>Davet e-postasındaki bağlantı artık çalışmayacak. İstediğiniz zaman yeni bir davet gönderebilirsiniz.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>"{0}" zamanlayıcısını silmek istiyor musunuz?</qnDeleteScheduler>
@@ -6377,6 +6485,7 @@
     <DoYouWantTo>Ne yapmak istiyorsunuz?</DoYouWantTo>
     <LastWeek>Geçen hafta</LastWeek>
     <LocalDisk>Yerel disk ({0})</LocalDisk>
+    <MessageFolderNotAvailable>Bu klasöre şu anda ulaşılamıyor. Klasöre bağlı olmayabilirsiniz veya klasör artık mevcut olmayabilir.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>Geçersiz klasör adı.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>Bu ad zaten var. Lütfen farklı bir ad kullanın.</MessageThatNameAlreadyExists>
     <MoreLocations>Daha fazla konum →</MoreLocations>
@@ -6578,7 +6687,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>Gözat</Browse>
+    <DatabasesAndDocuments>Veritabanları ve belgeler</DatabasesAndDocuments>
     <Import>İçe aktar</Import>
+    <ReportTools>Raporlama araçları</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>Raporu çalıştır</ActionRunReport>
@@ -6907,11 +7018,14 @@
     <CustomCategory>Özel kategori</CustomCategory>
     <EditCode>Kodu düzenle</EditCode>
     <EditWithBlockly>Blockly ile düzenle</EditWithBlockly>
+    <FunctionExecuted>Yöntem yürütüldü</FunctionExecuted>
+    <InterpretationModeInfo>Bu rapor, kod içeren fonksiyonların çalışmadığı yorumlama modunu kullanıyor. Betik modunu "Bloklar" olarak değiştirin.</InterpretationModeInfo>
     <LanguageBlockly>Blockly: tüm platformlardaki rapor oluşturucuları.</LanguageBlockly>
     <LanguageCSharp>C#: .NET Framework, .NET ve JavaScript rapor oluşturucuları.</LanguageCSharp>
     <LanguageJS>JS: JavaScript, PHP ve Python rapor oluşturucuları.</LanguageJS>
     <LanguagesIntroduction>Fonksiyon gövdesi raporun betik diline göre çalışır. Bu rapor {0} kullanıyor.</LanguagesIntroduction>
     <LanguageVB>VB: yalnızca .NET Framework rapor oluşturucusu, Derleme hesaplama modunda.</LanguageVB>
+    <Result>Sonuç: {0}</Result>
     <ReturnType>Dönüş türü</ReturnType>
     <Script>Betik</Script>
     <ScriptMode>Betik modu</ScriptMode>
@@ -6935,6 +7049,24 @@
     <AIGeneratedReport>AI ile üretilmiş rapor</AIGeneratedReport>
     <AIWizard>AI sihirbazı</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>Yeni veritabanının nasıl oluşturulacağını seçin</AppsChooseOption>
+    <AppsCompleted>Veritabanı ve tablolar oluşturuldu. Bağlı veritabanıyla bir rapor oluşturmak için "Bitir" düğmesine tıklayın.</AppsCompleted>
+    <AppsCompletedWithoutExamples>Veritabanı ve tablolar oluşturuldu, ancak örnek veriler içe aktarılamadı. Bağlı veritabanıyla bir rapor oluşturmak için "Bitir" düğmesine tıklayın.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>Kendi tablolarınızı, alanlarınızı ve yapınızı tanımlayın</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>'{0}' veritabanı oluşturuluyor...</AppsCreatingDatabase>
+    <AppsCreatingTable>'{0}' tablosu oluşturuluyor...</AppsCreatingTable>
+    <AppsDatabase>Apps veritabanı</AppsDatabase>
+    <AppsDescribeActivity>Faaliyet alanınızı açıklayın, veritabanı yapısı sizin için seçilsin:</AppsDescribeActivity>
+    <AppsExampleDataError>Bu tabloların örnek verileri içe aktarılmadı: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>İsteğinizden tablolar oluşturulamadı. Görevinizi farklı şekilde açıklayın.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>Veritabanı yapısı oluşturuluyor...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>Verilerinizi yükleyin, tabloları sizin için oluşturalım</AppsImportFilesDescription>
+    <AppsImportingExampleData>Örnek veriler '{0}' tablosuna aktarılıyor...</AppsImportingExampleData>
+    <AppsImportingTable>'{0}' tablosu içe aktarılıyor: %{1}</AppsImportingTable>
+    <AppsImportTableCompleted>'{0}' tablosu içe aktarıldı.</AppsImportTableCompleted>
+    <AppsImportTableError>'{0}' tablosu içe aktarılamadı.</AppsImportTableError>
+    <AppsTablesAlreadyExist>Bu tablolar veritabanında zaten var: {0}. Devam etmek için bunları yeniden adlandırın.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>Veritabanınızı doğal dille açıklayın</AppsUseAIDescription>
     <BlankDashboard>Boş pano</BlankDashboard>
     <BlankForm>Boş form</BlankForm>
     <BlankReport>Boş rapor</BlankReport>
@@ -6946,6 +7078,7 @@
     <ButtonNext>Sonraki</ButtonNext>
     <ColumnsOrder>Sütun sırası</ColumnsOrder>
     <Company>Şirket</Company>
+    <ContactName>İlgili kişi</ContactName>
     <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>Veriyi manuel oluştur</CreateDataManually>
     <Custom>Özel</Custom>
@@ -7064,7 +7197,7 @@
     <Reset>&amp;Sıfırla</Reset>
     <Results>Sonuçlar</Results>
     <RunWizard>Sihirbazı çalıştır</RunWizard>
-    <SampleData>Örnek veriler.</SampleData>
+    <SampleData>Örnek veriler</SampleData>
     <SearchAllTypes>Tüm türlerde ara</SearchAllTypes>
     <SearchTryOtherWords>Başka kelimeler deneyin veya yazımı kontrol edin.</SearchTryOtherWords>
     <SelectColumns>Sütunları seç</SelectColumns>
@@ -7085,11 +7218,13 @@
     <SuggestionFailed>AI sütun öneremedi.</SuggestionFailed>
     <SuggestWithAI>AI ile öner</SuggestWithAI>
     <TablesLinked>Tablolar nasıl bağlı</TablesLinked>
+    <ThankYouNote>Teşekkür notu</ThankYouNote>
     <Themes>Temalar</Themes>
     <title>Yeni rapor</title>
     <Totals>Toplamlar</Totals>
     <UseDemoData>Demo verilerini kullan</UseDemoData>
     <UsingReportWizard>Rapor sihirbazını kullan</UsingReportWizard>
+    <Website>Web sitesi</Website>
     <Where>Koşul</Where>
     <Wizard>Sihirbaz</Wizard>
     <YouHaveNotOpenedAnyReportRecently>Son zamanlarda herhangi bir rapor açmadınız. Bir rapora göz atmak için Mevcut dosyayı aç'ı tıklatarak başlayın.</YouHaveNotOpenedAnyReportRecently>

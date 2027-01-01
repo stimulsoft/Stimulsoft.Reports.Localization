@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>همه مؤلفه‌ها</AllComponents>
     <AllComponentsFrom>همه مؤلفه‌ها از</AllComponentsFrom>
+    <ChangeBrush>تغییر قلم‌مو</ChangeBrush>
     <ColorHex>رنگ hex</ColorHex>
     <ColumnName>نام ستون</ColumnName>
     <DateTime>تاریخ و زمان</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>تنظیم خصوصیت</SetProperty>
     <SetSqlCommand>تنظیم فرمان SQL</SetSqlCommand>
     <SetVariable>تنظیم متغیر</SetVariable>
+    <ShowMessage>نمایش پیام</ShowMessage>
     <Strings>رشته‌ها</Strings>
     <ThisComponent>این مؤلفه</ThisComponent>
     <ThisReport>این گزارش</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>آیا مطمئن هستید که می‌خواهید گزارش "{0}" را از دیسک حذف کنید؟</AreYouSureYouWantDeleteReport>
     <Authorize>مجوزدهی</Authorize>
     <AuthorizeWithLicenseKey>مجوزدهی با کلید مجوز</AuthorizeWithLicenseKey>
+    <BasicLicense>مجوز پایه</BasicLicense>
     <ButtonChangePassword>تغییر رمز عبور</ButtonChangePassword>
     <ButtonDeleteAll>حذف همه</ButtonDeleteAll>
     <ButtonDesign>طراحی گزارش</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>مشاهده</ButtonView>
     <ButtonWhereUsed>کجا استفاده شده است؟</ButtonWhereUsed>
     <Cancel>انصراف</Cancel>
+    <Chat>گفتگو</Chat>
+    <ChatMessage>پیامی بنویسید...</ChatMessage>
+    <ChatYou>شما</ChatYou>
     <CheckBoxMoveToRecycleBin>انتقال به سطل بازیافت</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>مرا به خاطر بسپار</CheckBoxRememberMe>
     <CheckForUpdate>بررسی به‌روزرسانی</CheckForUpdate>
     <Cloud>ابر</Cloud>
     <Collection>مجموعه</Collection>
     <ConfirmEmailAddress>آدرس ایمیل خود را تأیید کنید</ConfirmEmailAddress>
+    <ContactUs>تماس با ما</ContactUs>
     <ContinueAcceptTerms>با ادامه دادن، {0} و {1} را می‌پذیرید.</ContinueAcceptTerms>
     <Create>ایجاد</Create>
     <CreateError>خطا هنگام ایجاد گزارش.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>رمز عبور را فراموش کرده‌ام</HyperlinkForgotPassword>
     <HyperlinkHavePassword>رمز عبور دارم</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>ثبت حساب رایگان</HyperlinkRegisterAccount>
+    <InstallDesigner>نصب برنامه طراح</InstallDesigner>
     <InstallSamples>نصب نمونه‌ها</InstallSamples>
     <Invitations>دعوت‌نامه‌ها</Invitations>
     <Invite>دعوت</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>تغییر نام '{0}' به '{1}'</OperationRename>
     <OperationUpload>بارگذاری '{0}' در سرور</OperationUpload>
     <page>صفحه</page>
+    <PlanCreators>سازندگان</PlanCreators>
+    <PlanCreatorsInfo>سازنده شخصی است که روی سرور حساب کاربری دارد و با این محصول الگوهای گزارش و داشبوردها را ایجاد، ویرایش، مشاهده و حذف می‌کند.</PlanCreatorsInfo>
+    <PlanItemsInfo>مورد هر فایلی است که در فضای کاری حساب شما بارگذاری یا ایجاد شده باشد: الگوی گزارش یا داشبورد، سند رندرشده، فایل داده، سند صادرشده، تصویر و مانند آن.</PlanItemsInfo>
+    <PlanMaxDataRows>حداکثر ردیف‌های داده</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>حداکثر تعداد ردیف‌های داده در یک جدول، در یک حافظه نهان داده یا در همه داده‌های یک گزارش یا داشبورد. تعداد ستون‌ها محدود نیست.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>حداکثر اندازه فایل</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>حداکثر اندازه یک فایل در فضای ذخیره‌سازی ابری. این محدودیت برای همه فایل‌هاست: الگوها، فایل‌های داده و سندهای رندرشده و صادرشده.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>حداکثر صفحات گزارش</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>حداکثر تعداد صفحات در یک گزارش رندرشده. با رسیدن به این حد، ساخت گزارش در آخرین صفحه مجاز متوقف می‌شود.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>حداکثر تعداد منابع</PlanMaxResources>
+    <PlanMaxResourcesInfo>حداکثر تعداد منابع در یک الگو. منابع می‌توانند فایل‌های داده، تصاویر و فایل‌هایی با قالب‌های موجود دیگر باشند.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>حداکثر اندازه منابع</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>حداکثر اندازه کل منابع در یک الگو. منابع می‌توانند فایل‌های داده، تصاویر و فایل‌هایی با قالب‌های موجود دیگر باشند.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>تازه‌سازی‌ها</PlanRefreshes>
+    <PlanRefreshesInfo>تعداد تازه‌سازی‌های همه داشبوردها، گزارش‌ها و داده‌ها. هر بار مشاهده داشبورد، ساخت گزارش یا به‌روزرسانی داده یک تازه‌سازی به حساب می‌آید.</PlanRefreshesInfo>
+    <PlanResources>منابع Stimulsoft Cloud</PlanResources>
+    <PlanUnlimited>نامحدود</PlanUnlimited>
+    <PlanUpgradeInfo>اگر به {0} بیشتری نیاز دارید، طرح اشتراک خود را ارتقا دهید. با این کار محدودیت‌ها کمتر و امکانات بیشتر می‌شود.</PlanUpgradeInfo>
     <Platforms>پلتفرم‌ها</Platforms>
     <Port>پورت</Port>
     <PrivacyPolicy>حریم خصوصی</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>نمای تصویر کوچک</ToolTipThumbnailMode>
     <ToolTipViewFile>نمایش فایل انتخاب‌شده.</ToolTipViewFile>
     <ToolTipViewReport>نمایش گزارش انتخاب‌شده در نمایشگر.</ToolTipViewReport>
+    <TrialLicense>مجوز آزمایشی</TrialLicense>
     <TwoFactorAttemptsExceeded>تعداد کدهای نادرست بیش از حد است. لطفاً دوباره وارد شوید.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>کد تأیید</TwoFactorCode>
     <TwoFactorEnterTheCode>کد شش‌رقمی را از برنامه احراز هویت خود وارد کنید.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>متن سلول ها</StiTextInCells>
     <StiTreeView>نمای درختی</StiTreeView>
     <StiTreeViewBox>جعبه نمای درختی</StiTreeViewBox>
+    <StiUndefinedComponent>مؤلفه تعریف‌نشده</StiUndefinedComponent>
     <StiVerticalLinePrimitive>خط عمودی</StiVerticalLinePrimitive>
     <StiWebContent>محتوای وب</StiWebContent>
     <StiWinControl>Win کنترل</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>انتخاب همه</CheckedAll>
+    <EnglishName>نام انگلیسی</EnglishName>
     <HideText>پنهان کردن متن</HideText>
+    <IsoCode>کد ISO</IsoCode>
     <KeysChangePosition>کلیدها (چپ، بالا، راست، پایین) موقعیت متن را تغییر می‌دهند</KeysChangePosition>
     <KeysChangeSize>Shift + کلیدها (چپ، بالا، راست، پایین) اندازه ناحیه متن را تغییر می‌دهند</KeysChangeSize>
     <UncheckedAll>لغو انتخاب همه</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>پاک کردن فیلتر از '{0}'</ClearFilterFrom>
     <ColorScale>مقیاس رنگ</ColorScale>
     <ColumnInteractions>تعامل‌های ستون</ColumnInteractions>
+    <CountDistinct>تعداد (یکتا)</CountDistinct>
     <CreateDataBinding>ایجاد اتصال داده</CreateDataBinding>
     <CustomFilter>&amp;فیلتر سفارشی...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>داشبوردها در طراح WPF پشتیبانی نمی‌شوند.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>رد کردن و محدود کردن ردیف‌ها</LimitRows>
     <Measure>سنجه</Measure>
     <Measures>سنجه‌ها</Measures>
+    <Median>میانه</Median>
     <Metrics>معیارها</Metrics>
     <NewDimension>بعد جدید</NewDimension>
     <NewField>فیلد جدید</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} انتخاب‌شده</NSelected>
     <Nulls>(مقادیر null)</Nulls>
     <NumberFilters>فیلترهای عددی</NumberFilters>
+    <OnlineMapAdminDivision1Hint>نخستین سطح اداری در کشور/منطقه، مانند ایالت یا استان.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>دومین سطح اداری در کشور/منطقه، مانند شهرستان.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>سطح اداری ناحیه در سلسله‌مراتب کشور، مانند ایالت یا شهرداری. سطح‌های کشورهای مختلف فقط به‌طور تقریبی با هم مطابقت دارند.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>بخشی از یک مکان مسکونی که شناخته‌شده است، اما اغلب مرز مشخصی ندارد.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>دسته بزرگ‌تر بعدی کدهای پستی که از ترکیب ناحیه‌های '{0}' به دست می‌آید.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>محل تمرکز سکونت انسان‌ها، مانند شهر، شهرک یا روستا.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>کوچک‌ترین دسته کدهای پستی، مانند یک کد پستی منفرد.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>برای مشاهده داشبوردهای این گزارش، آن را در طراح باز کنید.</OpenInDesignerToViewDashboards>
     <ParentElement>عنصر والد</ParentElement>
     <Priority>اولویت</Priority>
     <RangeMode>حالت بازه</RangeMode>
     <RangeType>نوع بازه</RangeType>
+    <Rank>رتبه</Rank>
     <RemoveActions>&amp;حذف اقدامات</RemoveActions>
     <RemoveAllFields>حذف همه فیلدها</RemoveAllFields>
     <RemoveExpression>حذف عبارت</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>جایگزینی مقادیر</ReplaceValues>
     <ReportContainsDashboards>این گزارش شامل داشبورد است</ReportContainsDashboards>
     <ReportSnapshot>تصویر لحظه‌ای گزارش</ReportSnapshot>
+    <RowNumber>شماره ردیف</RowNumber>
     <RowsCount>تعداد ردیف</RowsCount>
     <RunFieldsEditor>اجرای ویرایشگر فیلدها</RunFieldsEditor>
     <RunFieldsEditorInfo>ویرایشگر فیلدها را اجرا کنید تا تعامل هر ستون جدول را تغییر دهید.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>مرتب‌سازی از Z تا A</SortZA>
     <Sparklines>اسپارک‌لاین‌ها</Sparklines>
     <StringFilters>فیلترهای رشته‌ای</StringFilters>
+    <Subtotal>جمع جزء</Subtotal>
     <TransformationHint>برای اعمال مرتب‌سازی یا فیلتر، یا تغییر داده‌ها، روی سرستون جدول کلیک کنید. این تبدیل فقط روی داده‌های این مورد اعمال می‌شود.</TransformationHint>
     <Trend>روند</Trend>
     <ViewEditCompilationNotice>نمی‌توانید گزارشی را ویرایش کنید که ویژگی 'Report.CalculationMode' آن روی 'Compilation' تنظیم شده است. لطفاً این ویژگی را روی 'Interpretation' تنظیم کنید.</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>ویرایش در دسترس نیست</ViewEditCompilationTitle>
     <ViewModeDesktop>دسکتاپ</ViewModeDesktop>
     <ViewModeMobile>موبایل</ViewModeMobile>
+    <WeightedAverage>میانگین وزنی</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>ارتباط</Connection>
@@ -1156,8 +1199,10 @@
     <ErrorsList>لیست خطاها</ErrorsList>
     <FieldRequire>میدان {0} نیاز به پر کردن داشت</FieldRequire>
     <FileNotFound>پیدا نشد "{0}" فایل.</FileNotFound>
+    <FormsNotSupported>گزارش‌های دارای فرم پشتیبانی نمی‌شوند.</FormsNotSupported>
     <IdentifierIsNotValid>مشخصه {0} پیدا نشد.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>پیدا کردن منبع داده امکان پذیر نیست</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>مسیر معتبر نیست. مسیر به منابع محلی مجاز نیست.</LocalPathNotAllowed>
     <NameExists>شیئی با نام '{0}' از قبل وجود دارد. اشیاء باید نام‌های یکتا داشته باشند.</NameExists>
     <NoServices>سرویس ها در'{0}'پیدا نشد</NoServices>
     <NotAssign>منبع داده مشخص نشده است</NotAssign>
@@ -1165,11 +1210,18 @@
     <OneTableOfContentsAllowed>فقط یک مؤلفه 'فهرست مطالب' را می‌توان هم‌زمان در گزارش استفاده کرد.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>اعمال این عمل روی ستون اصلی '{0}' ممکن نیست.</PrimaryColumnAction>
     <RelationsNotFound>ارتباطات پیدا نشد</RelationsNotFound>
+    <ReportCannotBeRendered>نمی‌توان گزارش را ساخت.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>به دلیل وجود خطا، گزارش ذخیره نمی‌شود.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>سرور پاسخ خالی برگرداند.</ServerResponseEmpty>
+    <ServerResponseNotRead>نمی‌توان پاسخ سرور را خواند.</ServerResponseNotRead>
     <ServiceNotFound>'{0}' سرویس پیدا نشد</ServiceNotFound>
     <SpreadsheetsNotSupported>صفحه‌های گسترده در دسترس نیستند: اسمبلی "Stimulsoft.Spreadsheet" بارگذاری نشده است.</SpreadsheetsNotSupported>
+    <UnexpectedError>خطای غیرمنتظره‌ای رخ داد. لطفاً دوباره تلاش کنید.</UnexpectedError>
+    <WebsiteUnavailable>وب‌سایت موقتاً در دسترس نیست.</WebsiteUnavailable>
+    <WebsiteUpdating>در حال به‌روزرسانی...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>تحلیل {0}</Analysis>
     <Assemblies>اسمبلی‌ها</Assemblies>
     <BackupsKeptFor30Days>نسخه‌های پشتیبانی که اکنون بازیابی نکنید، 30 روز نگهداری می‌شوند.</BackupsKeptFor30Days>
     <ClickIgnore>برای حذف همه فایل‌های ذخیره خودکار، روی 'نادیده گرفتن' کلیک کنید.</ClickIgnore>
@@ -1805,10 +1857,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>توکن دسترسی</AccessToken>
+    <AccessTokenError>دریافت توکن دسترسی ممکن نشد.</AccessTokenError>
     <AccountKey>کلید حساب</AccountKey>
     <AccountName>نام حساب</AccountName>
     <AnyoneWithTheLink>هر کسی که پیوند را دارد</AnyoneWithTheLink>
+    <AttachDatabaseFile>پیوست فایل پایگاه داده</AttachDatabaseFile>
     <AuthorizationCode>کد مجوز</AuthorizationCode>
+    <AuthorizationCodeError>دریافت کد مجوز ممکن نشد.</AuthorizationCodeError>
     <BlankAppsDatabase>پایگاه داده Apps خالی</BlankAppsDatabase>
     <BlobContentType>نوع محتوای blob</BlobContentType>
     <BlobName>نام blob</BlobName>
@@ -1823,10 +1878,12 @@
     <DB2Edit> IBM DB2 ویرایش ارتباط</DB2Edit>
     <DB2New> IBM DB2 ارتباط جدید</DB2New>
     <EditConnection>ویرایش ارتباط {0}</EditConnection>
+    <ExpiresInMinutes>تا {0} دقیقه دیگر منقضی می‌شود</ExpiresInMinutes>
     <Favorites>موارد دلخواه</Favorites>
     <FirebirdEdit> Firebird ویرایش ارتباط</FirebirdEdit>
     <FirebirdNew>جدید Firebird ارتباط</FirebirdNew>
     <FirstRowIsHeader>ردیف اول سرآیند است</FirstRowIsHeader>
+    <FreeTables>جدول‌های آزاد</FreeTables>
     <GeneralAccess>دسترسی عمومی</GeneralAccess>
     <GetAuthorizationCode>دریافت کد مجوز</GetAuthorizationCode>
     <GetTokens>دریافت توکن‌ها</GetTokens>
@@ -1839,6 +1896,7 @@
     <InsertSampleConnectionString>درج نمونه رشته ارتباط</InsertSampleConnectionString>
     <JsonEdit>ویرایش داده JSON</JsonEdit>
     <JsonNew>داده JSON جدید</JsonNew>
+    <LogicalName>نام منطقی</LogicalName>
     <MySQLEdit>MySQL ویرایش ارتباط</MySQLEdit>
     <MySQLNew> MySQL ارتباط جدید</MySQLNew>
     <NewConnection>ارتباط {0} جدید</NewConnection>
@@ -1864,12 +1922,16 @@
     <RecentConnections>اخیر</RecentConnections>
     <RedirectUrl>URL تغییر مسیر</RedirectUrl>
     <RefreshAccessToken>تازه‌سازی توکن دسترسی</RefreshAccessToken>
+    <RefreshAccessTokenError>تازه‌سازی توکن دسترسی ممکن نشد.</RefreshAccessTokenError>
     <RefreshToken>توکن تازه‌سازی</RefreshToken>
     <RelationDirection>جهت رابطه</RelationDirection>
     <ReportConnections>ارتباط‌های گزارش</ReportConnections>
     <Restricted>محدود</Restricted>
     <RetrievingListOfDatabases>در حال بازیابی لیست پایگاه‌های داده...</RetrievingListOfDatabases>
+    <SaveMyPassword>ذخیره رمز عبور من</SaveMyPassword>
     <SelectData>انتخاب داده</SelectData>
+    <SelectOrEnterDatabaseName>نام پایگاه داده را انتخاب یا وارد کنید</SelectOrEnterDatabaseName>
+    <Server>سرور</Server>
     <ServiceAccountKeyFile>فایل کلید حساب سرویس</ServiceAccountKeyFile>
     <SpreadsheetId>شناسه صفحه‌گسترده</SpreadsheetId>
     <SqlCeEdit> SQLServerCE ویرایش ارتباط</SqlCeEdit>
@@ -1886,7 +1948,9 @@
     <Unpin>برداشتن سنجاق</Unpin>
     <UseBearerAuthentication>استفاده از احراز هویت bearer</UseBearerAuthentication>
     <UseOwnClientID>از "Client ID" و "Client secret" خود استفاده کنید</UseOwnClientID>
+    <UseSqlAuthentication>استفاده از احراز هویت SQL</UseSqlAuthentication>
     <UseToken>استفاده از توکن</UseToken>
+    <UseWindowsAuthentication>استفاده از احراز هویت Windows</UseWindowsAuthentication>
     <VistaDBEdit> VistaDB ویرایش ارتباط</VistaDBEdit>
     <VistaDBNew> VistaDB ارتباط جدید</VistaDBNew>
     <XmlEdit> XML ویرایش داده</XmlEdit>
@@ -1988,10 +2052,32 @@
     <QueryNew>پرس‌وجوی جدید</QueryNew>
     <QueryText>متن پرس‌وجو</QueryText>
     <QueryTimeout>مهلت پرس‌وجو</QueryTimeout>
+    <RelationDifferentCounts>تعداد ستون‌های والد با تعداد ستون‌های فرزند مطابقت ندارد.</RelationDifferentCounts>
+    <RelationDifferentDataSets>منبع داده والد '{0}' و منبع داده فرزند '{1}' در یک DataSet نیستند، بنابراین نمی‌توان از آن‌ها در این ارتباط استفاده کرد. برای قرار دادن آن‌ها در یک DataSet، خصوصیت "ذخیره همه داده ها" را در گزارش روشن کنید.</RelationDifferentDataSets>
+    <RelationDifferentTypes>نوع '{0}' ستون '{1}' با نوع '{2}' ستون '{3}' مطابقت ندارد.</RelationDifferentTypes>
     <RelationEdit>ویرایش ارتباط</RelationEdit>
     <RelationNew>ارتباط جدید</RelationNew>
+    <ResourceAddAlias>افزودن نام مستعار: نامی که در دیکشنری داده نمایش داده می‌شود</ResourceAddAlias>
+    <ResourceAliasHint>در دیکشنری داده نمایش داده می‌شود</ResourceAliasHint>
+    <ResourceChooseSource>یا انتخاب کنید که از کجا دریافت شود</ResourceChooseSource>
+    <ResourceCreateDataSource>ایجاد منبع داده از این فایل</ResourceCreateDataSource>
     <ResourceEdit>ویرایش منبع</ResourceEdit>
+    <ResourceFontError>فایل فونت نامعتبر است</ResourceFontError>
+    <ResourceFormats>فایل‌های داده، تصاویر، فونت‌ها، گزارش‌ها، سندهای PDF و Word، متن توانا</ResourceFormats>
+    <ResourceImageError>نمی‌توان تصویر را نمایش داد</ResourceImageError>
+    <ResourceLargeFile>فایل بزرگ: {0} به حجم الگوی گزارش اضافه می‌کند.</ResourceLargeFile>
+    <ResourceNameFromFile>نام از روی نام فایل پر می‌شود</ResourceNameFromFile>
+    <ResourceNameInUse>این نام از قبل وجود دارد.</ResourceNameInUse>
     <ResourceNew>منبع جدید</ResourceNew>
+    <ResourceUseData>این یک پیش‌نمایش است. برای تغییر داده، فایل را جایگزین کنید.</ResourceUseData>
+    <ResourceUseDocument>اگر "در دسترس در نمایشگر" روشن باشد، خوانندگان می‌توانند سند را باز و ذخیره کنند.</ResourceUseDocument>
+    <ResourceUseEditableData>این یک پیش‌نمایش است. برای تغییر داده، روی "ویرایش" کلیک کنید.</ResourceUseEditableData>
+    <ResourceUseFont>{0} را به لیست فونت‌های مؤلفه‌های متنی اضافه می‌کند.</ResourceUseFont>
+    <ResourceUseGis>داده در گزارش ذخیره می‌شود و هنگام ساخت گزارش خوانده می‌شود.</ResourceUseGis>
+    <ResourceUseImage>از آن در مؤلفه‌های تصویر یا به‌عنوان واترمارک صفحه استفاده کنید.</ResourceUseImage>
+    <ResourceUseMap>از آن در مؤلفه‌های نقشه استفاده کنید.</ResourceUseMap>
+    <ResourceUseReport>از آن در مؤلفه زیر (جزء) گزارش استفاده کنید. پارامترها فقط برای .mrt و .mrz کار می‌کنند.</ResourceUseReport>
+    <ResourceUseRichText>از آن در مؤلفه متن توانا استفاده کنید. متن همچنان در آنجا قابل ویرایش است.</ResourceUseRichText>
     <RetrieveColumns>بازیابی ستون ها </RetrieveColumns>
     <RetrieveColumnsAllowRun>اجازه اجرای رویه ذخیره‌شده</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>بازیابی ستون‌ها و پارامترها</RetrieveColumnsAndParameters>
@@ -2145,6 +2231,7 @@
     <ZToA>ی تا الف</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>کوتاه کردن اعداد بزرگ: 1.2K، 3.4M، 5.6B</AbbreviationDescription>
     <Accounting>حسابداری</Accounting>
     <AccountingDescription>قالب‌های حسابداری نمادهای واحد پول و ممیزهای اعشاری را در یک ستون هم‌تراز می‌کنند.</AccountingDescription>
     <AlignCenterAcrossSelection>وسط‌چین در محدوده انتخاب</AlignCenterAcrossSelection>
@@ -2162,6 +2249,7 @@
     <CurrencySymbol>نشانه رواج</CurrencySymbol>
     <Custom>سفارشی</Custom>
     <CustomDescription>کد قالب عدد را تایپ کنید و یکی از کدهای موجود را به عنوان نقطه شروع استفاده کنید.</CustomDescription>
+    <CustomMaskHint>یک پوشش بنویسید یا از لیست انتخاب کنید.</CustomMaskHint>
     <Date>تاریخ</Date>
     <DateDescription>قالب‌های تاریخ، اعداد سریال تاریخ و زمان را به صورت مقادیر تاریخ نمایش می‌دهند. قالب‌های تاریخی که با ستاره (*) شروع می‌شوند به تغییرات تنظیمات منطقه‌ای تاریخ و زمان که برای سیستم عامل تعیین شده‌اند واکنش نشان می‌دهند.</DateDescription>
     <DateTimeFormat>قالب تاریخ و زمان</DateTimeFormat>
@@ -2191,6 +2279,8 @@
     <JapaneseNumerals>اعداد ژاپنی</JapaneseNumerals>
     <JustifyDistributed>تراز دوطرفه توزیع‌شده</JustifyDistributed>
     <Locale>محلی (مکان)</Locale>
+    <LocalFormatsDescription>قالب‌های دارای علامت "محلی" از تنظیمات محلی رایانه‌ای که گزارش را نمایش می‌دهد پیروی می‌کنند.</LocalFormatsDescription>
+    <LocalMark>محلی</LocalMark>
     <MobilePhoneNumber>شماره تلفن همراه</MobilePhoneNumber>
     <nameFalse>غلط</nameFalse>
     <nameNo>خیر</nameNo>
@@ -2201,6 +2291,7 @@
     <NegativeInRed>منفی به رنگ قرمز</NegativeInRed>
     <NegativeNumbers>اعداد منفی</NegativeNumbers>
     <NegativePattern>الگوی منفی</NegativePattern>
+    <NoFormatDescription>مقادیر همان‌طور که هستند و بدون قالب‌بندی نمایش داده می‌شوند. چیزی برای تنظیم وجود ندارد.</NoFormatDescription>
     <Number>عدد</Number>
     <NumberDescription>قالب عدد برای نمایش عمومی اعداد استفاده می‌شود. قالب‌های واحد پول و حسابداری، قالب‌بندی ویژه‌ای برای مقادیر پولی ارائه می‌دهند.</NumberDescription>
     <Percentage>درصد</Percentage>
@@ -2217,6 +2308,9 @@
     <Properties>خصوصیات</Properties>
     <ResidentRegistrationNumber>شماره ثبت اقامت</ResidentRegistrationNumber>
     <Sample>نمونه</Sample>
+    <SampleLarge>بزرگ</SampleLarge>
+    <SampleNegative>منفی</SampleNegative>
+    <SamplePositive>مثبت</SamplePositive>
     <SampleText>متن نمونه</SampleText>
     <Scientific>علمی</Scientific>
     <SocialSecurityNumber>شماره تأمین اجتماعی</SocialSecurityNumber>
@@ -2684,6 +2778,7 @@
     <Save>ذخیره سبک</Save>
     <Style>سبک</Style>
     <StyleCollectionsNotFound>مجموعه سبکی یافت نشد.</StyleCollectionsNotFound>
+    <StyleFromComponent>سبک بر اساس قالب‌بندی مؤلفه '{0}'</StyleFromComponent>
     <title>طراح سبک</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2795,6 +2890,8 @@
     <ReportWizard>جادوگر گزارش</ReportWizard>
     <ServiceSelectForm>انتخاب سرویس</ServiceSelectForm>
     <SqlExpressionsForm>SQL عبارات</SqlExpressionsForm>
+    <StringCollectionEditor>ویرایشگر مجموعه رشته‌ها</StringCollectionEditor>
+    <StringCollectionInfo>رشته‌های مجموعه را وارد کنید (هر کدام در یک خط)</StringCollectionInfo>
     <SubReportPageSelectForm>انتخاب صفحه زیر گزارش</SubReportPageSelectForm>
     <TextEditorForm>ویرایشگر متن</TextEditorForm>
     <ViewDataForm>داده را ببین</ViewDataForm>
@@ -3380,6 +3477,7 @@
     <PdfACompliance>رعایت استاندارد PDF/A برای بایگانی بلندمدت اسناد.</PdfACompliance>
     <PdfUniversalAccessibility>رعایت استاندارد PDF/UA برای اسنادی که برای همه قابل دسترس هستند.</PdfUniversalAccessibility>
     <Print>چاپ گزارش.</Print>
+    <ProtectionPassword>رمز عبور لازم برای ویرایش صفحات سند.</ProtectionPassword>
     <PutFeedPageCode>شروع هر صفحه در برگه جدید با نویسه تغذیه کاغذ.</PutFeedPageCode>
     <RangePages>محدوده صفحه‌ها: یک صفحه، فهرستی جداشده با کاما یا محدوده‌ای با خط تیره، برای مثال 1,3,5-12.</RangePages>
     <RangePagesField>صفحه‌هایی که صادر می‌شوند: برای همه صفحه‌ها فیلد را خالی بگذارید یا صفحه‌ها و محدوده‌ها را با کاما جدا کنید، مثلاً 1, 3, 5-12. دکمه «جاری» صفحه جاری را قرار می‌دهد.</RangePagesField>
@@ -3587,6 +3685,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>مهلت درخواست برای پرس‌وجوهای SQL از مهلت درخواست طراح گزارش بیشتر است. مهلت درخواست مؤلفه طراح را کمتر از {0} ثانیه تنظیم نکنید.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>قالب مقدار واردشده در ستون '{0}' نامعتبر است.</ColumnValueInvalidFormat>
     <Copied>کپی شد</Copied>
     <DatabaseAlreadyExists>پایگاه داده از قبل وجود دارد</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>پایگاه داده‌ای با این نام از قبل وجود دارد. آیا می‌خواهید جدول‌هایی به آن اضافه کنید؟</DatabaseAlreadyExistsAddTables>
@@ -3603,6 +3702,7 @@
     <RenderingWillOccurInTheInterpretationMode>هنگام مشاهده گزارش اشتراک‌گذاری‌شده، ساخت در حالت تفسیر انجام می‌شود.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>منبع "{0}" قابل حذف نیست، زیرا در گزارش استفاده شده است.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>پیش از باز کردن پیوند، دسترسی به گزارش را ذخیره کنید.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>اتصال گزارش به سرور دیگر فعال نیست. گزارش را دوباره باز کنید یا از "ذخیره با نام" استفاده کنید.</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>URL اشتراک‌گذاری مورد به‌روزرسانی شد.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>برای اشتراک‌گذاری گزارش، باید آن را در Stimulsoft Cloud ذخیره کنید.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>جابه‌جایی بین حالت‌ها باعث از دست رفتن تغییرات می‌شود. آیا می‌خواهید ادامه دهید؟</SwitchingBetweenModes>
@@ -3638,6 +3738,7 @@
     <ActivationWrongAccountType>نوع حساب شما اجازه فعال‌سازی Stimulsoft Server را نمی‌دهد.</ActivationWrongAccountType>
     <AITokensExhausted>توکن‌های شما تمام شده است. لطفاً با بخش فروش ما به آدرس sales@stimulsoft.com تماس بگیرید.</AITokensExhausted>
     <Alert>هشدار</Alert>
+    <AllRightsReserved>همه حقوق محفوظ است</AllRightsReserved>
     <AuthAccountAlreadyExists>حسابی با این نام کاربری (ایمیل) از قبل وجود دارد. برای مرتبط کردن آن با حساب {0} خود، لطفاً از رمز عبور حساب Stimulsoft خود استفاده کنید.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>اکنون نمی‌توان از این حساب استفاده کرد.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>حساب هنوز فعال نشده است. لطفاً دستورالعمل‌های ارسال‌شده به ایمیل هنگام ثبت‌نام را دنبال کنید.</AuthAccountIsNotActivated>
@@ -3763,6 +3864,7 @@
     <OutOfRange>خارج از محدوده ("{0}")</OutOfRange>
     <ParsingCommandException>استثنا در پردازش فرمان در XML مشخص‌شده: {0}</ParsingCommandException>
     <PleaseLogin>لطفاً پیش از انتشار گزارش، با اطلاعات حساب Stimulsoft خود وارد شوید یا حساب جدیدی ثبت کنید.</PleaseLogin>
+    <PleaseLoginBeforeOpening>پیش از باز کردن گزارش، با حساب Stimulsoft خود وارد شوید یا حساب جدیدی ثبت کنید.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>مقدار خصوصیت معتبر نیست</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>برای ادامه استفاده از محصولات Stimulsoft پس از دوره آزمایشی، اشتراک خریداری کنید یا کلید مجوز خود را به برنامه اضافه کنید.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>برای ادامه استفاده از محصولات Stimulsoft پس از دوره آزمایشی، اشتراک خریداری کنید.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4814,6 +4916,8 @@
     <StiStyleConditionTypeComponentType>نوع مؤلفه</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>مکان</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>جایگذاری</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>میانگین حسابی</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>عبارت</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>همه مقادیر</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>رد کردن nullها</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>رد کردن صفرها و nullها</StiSummaryValuesSkipZerosAndNulls>
@@ -5248,6 +5352,7 @@
     <CustomFonts>فونت‌های سفارشی</CustomFonts>
     <CustomFormat>قالب سفارشی</CustomFormat>
     <CutPieList>لیست برش‌های دایره‌ای</CutPieList>
+    <DashboardFunctions>توابع داشبورد</DashboardFunctions>
     <Data>داده</Data>
     <DataAdapter>وفق دهنده</DataAdapter>
     <DataAdapters>وفق دهنده داده</DataAdapters>
@@ -6068,6 +6173,7 @@
     <Summaries>خلاصه‌ها</Summaries>
     <Summary>خلاصه</Summary>
     <SummaryAlignment>تراز خلاصه</SummaryAlignment>
+    <SummaryCalculationMode>حالت محاسبه خلاصه</SummaryCalculationMode>
     <SummaryExpression>عبارت خلاصه</SummaryExpression>
     <SummarySortDirection>جهت مرتب‌سازی خلاصه</SummarySortDirection>
     <SummaryType>نوع خلاصه</SummaryType>
@@ -6300,6 +6406,7 @@
     <CriteriaSortOrder>جهت مرتب سازی </CriteriaSortOrder>
     <CriteriaSortType> نوع مرتب سازی</CriteriaSortType>
     <Database>پایگاه داده</Database>
+    <DataSourceNotSupported>این نوع منبع داده از سازنده پرس‌وجو پشتیبانی نمی‌کند.</DataSourceNotSupported>
     <DataSourceProperties>خصوصیات منبع داده</DataSourceProperties>
     <DialectDontSupportDatabases>سرور درخواست هایی با اشیا از دیتابیس های مختلف را جوابگو نیست.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>سرور مدل را پشتیبانی نمی کند.</DialectDontSupportSchemas>
@@ -6358,6 +6465,7 @@
     <qnDataWritingResponsibility>مسئولیت آنچه نوشته می‌شود بر عهده شماست. آیا نوشتن مجاز باشد؟</qnDataWritingResponsibility>
     <qnDeleteAll>آیا می خواهید همه موارد را حذف کنید؟</qnDeleteAll>
     <qnDeleteAllSchedulers>آیا می‌خواهید همه زمان‌بندها را حذف کنید؟</qnDeleteAllSchedulers>
+    <qnDeleteColumn>آیا مطمئن هستید که می‌خواهید ستون انتخاب‌شده '{0}' را حذف کنید؟</qnDeleteColumn>
     <qnDeleteInvitation>آیا می‌خواهید دعوت‌نامه ارسال‌شده به {0} را حذف کنید؟</qnDeleteInvitation>
     <qnDeleteInvitationDescription>پیوند موجود در ایمیل دعوت‌نامه از کار می‌افتد. هر زمان که بخواهید می‌توانید دعوت‌نامه جدیدی ارسال کنید.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>آیا می‌خواهید زمان‌بند "{0}" را حذف کنید؟</qnDeleteScheduler>
@@ -6392,6 +6500,7 @@
     <DoYouWantTo>آیا می‌خواهید</DoYouWantTo>
     <LastWeek>هفته گذشته</LastWeek>
     <LocalDisk>دیسک محلی ({0})</LocalDisk>
+    <MessageFolderNotAvailable>اکنون این پوشه در دسترس نیست. ممکن است به آن متصل نباشید یا پوشه دیگر وجود نداشته باشد.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>نام پوشه نامعتبر است.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>این نام از قبل وجود دارد. لطفاً از نام دیگری استفاده کنید.</MessageThatNameAlreadyExists>
     <MoreLocations>مکان‌های بیشتر →</MoreLocations>
@@ -6593,7 +6702,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>مرور</Browse>
+    <DatabasesAndDocuments>پایگاه‌های داده و سندها</DatabasesAndDocuments>
     <Import>وارد کردن</Import>
+    <ReportTools>ابزارهای گزارش‌سازی</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>اجرای گزارش</ActionRunReport>
@@ -6922,11 +7033,14 @@
     <CustomCategory>دسته سفارشی</CustomCategory>
     <EditCode>ویرایش کد</EditCode>
     <EditWithBlockly>ویرایش با Blockly</EditWithBlockly>
+    <FunctionExecuted>متد اجرا شد</FunctionExecuted>
+    <InterpretationModeInfo>این گزارش از حالت تفسیر استفاده می‌کند که در آن توابع دارای کد کار نمی‌کنند. حالت اسکریپت را به "بلوک‌ها" تغییر دهید.</InterpretationModeInfo>
     <LanguageBlockly>Blockly: تولیدکننده‌های گزارش در همهٔ پلتفرم‌ها.</LanguageBlockly>
     <LanguageCSharp>C#: تولیدکننده‌های گزارش برای .NET Framework، .NET و JavaScript.</LanguageCSharp>
     <LanguageJS>JS: تولیدکننده‌های گزارش برای JavaScript، PHP و Python.</LanguageJS>
     <LanguagesIntroduction>بدنهٔ تابع بر اساس زبان اسکریپت گزارش اجرا می‌شود. این گزارش از {0} استفاده می‌کند.</LanguagesIntroduction>
     <LanguageVB>VB: فقط تولیدکنندهٔ گزارش برای .NET Framework، در حالت محاسبهٔ کامپایل.</LanguageVB>
+    <Result>نتیجه: {0}</Result>
     <ReturnType>نوع بازگشتی</ReturnType>
     <Script>اسکریپت</Script>
     <ScriptMode>حالت اسکریپت</ScriptMode>
@@ -6950,6 +7064,24 @@
     <AIGeneratedReport>گزارش ساخته‌شده با هوش مصنوعی</AIGeneratedReport>
     <AIWizard>جادوگر هوش مصنوعی</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>روش ایجاد پایگاه داده جدید را انتخاب کنید</AppsChooseOption>
+    <AppsCompleted>پایگاه داده و جدول‌ها ایجاد شدند. برای ایجاد گزارش متصل به پایگاه داده، روی "پایان" کلیک کنید.</AppsCompleted>
+    <AppsCompletedWithoutExamples>پایگاه داده و جدول‌ها ایجاد شدند، اما وارد کردن داده‌های نمونه ممکن نشد. برای ایجاد گزارش متصل به پایگاه داده، روی "پایان" کلیک کنید.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>جدول‌ها، فیلدها و ساختار را خودتان تعریف کنید</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>در حال ایجاد پایگاه داده '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>در حال ایجاد جدول '{0}'...</AppsCreatingTable>
+    <AppsDatabase>پایگاه داده Apps</AppsDatabase>
+    <AppsDescribeActivity>زمینه فعالیت خود را شرح دهید تا ساختار پایگاه داده برای شما انتخاب شود:</AppsDescribeActivity>
+    <AppsExampleDataError>داده‌های نمونه این جدول‌ها وارد نشدند: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>ایجاد جدول‌ها بر اساس درخواست شما ممکن نشد. کار خود را به شکل دیگری شرح دهید.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>در حال ایجاد ساختار پایگاه داده...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>داده‌های خود را بارگذاری کنید تا جدول‌ها را برایتان بسازیم</AppsImportFilesDescription>
+    <AppsImportingExampleData>در حال وارد کردن داده‌های نمونه به جدول '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>در حال وارد کردن جدول '{0}': {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>جدول '{0}' وارد شد.</AppsImportTableCompleted>
+    <AppsImportTableError>وارد کردن جدول '{0}' ممکن نشد.</AppsImportTableError>
+    <AppsTablesAlreadyExist>این جدول‌ها از قبل در پایگاه داده وجود دارند: {0}. برای ادامه، نام آن‌ها را تغییر دهید.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>پایگاه داده خود را به زبان ساده شرح دهید</AppsUseAIDescription>
     <BlankDashboard>داشبورد خالی</BlankDashboard>
     <BlankForm>فرم خالی</BlankForm>
     <BlankReport>گزارش خالی</BlankReport>
@@ -6961,6 +7093,7 @@
     <ButtonNext>&amp;بعدی &gt;</ButtonNext>
     <ColumnsOrder>نظم ستون ها</ColumnsOrder>
     <Company>شرکت</Company>
+    <ContactName>نام شخص رابط</ContactName>
     <CountOf>{0} از {1}</CountOf>
     <CreateDataManually>ایجاد دستی داده</CreateDataManually>
     <Custom>سفارشی</Custom>
@@ -7079,7 +7212,7 @@
     <Reset>پاک کردن</Reset>
     <Results>نتایج</Results>
     <RunWizard>اجرای جادوگر</RunWizard>
-    <SampleData>داده‌های نمونه.</SampleData>
+    <SampleData>داده‌های نمونه</SampleData>
     <SearchAllTypes>جستجو در همه انواع</SearchAllTypes>
     <SearchTryOtherWords>کلمات دیگری را امتحان کنید یا املا را بررسی کنید.</SearchTryOtherWords>
     <SelectColumns>انتخاب ستون ها</SelectColumns>
@@ -7100,11 +7233,13 @@
     <SuggestionFailed>هوش مصنوعی نتوانست ستونی پیشنهاد دهد.</SuggestionFailed>
     <SuggestWithAI>پیشنهاد با هوش مصنوعی</SuggestWithAI>
     <TablesLinked>نحوه ارتباط جدول‌ها</TablesLinked>
+    <ThankYouNote>متن تشکر</ThankYouNote>
     <Themes>پوسته‌ها</Themes>
     <title>گزارش جدید</title>
     <Totals>جمع ها</Totals>
     <UseDemoData>استفاده از داده‌های نمایشی</UseDemoData>
     <UsingReportWizard>جادوی استفاده از گزارش</UsingReportWizard>
+    <Website>وب‌سایت</Website>
     <Where>جایی که</Where>
     <Wizard>جادوگر</Wizard>
     <YouHaveNotOpenedAnyReportRecently>اخیراً هیچ گزارشی باز نکرده‌اید. برای یافتن گزارش، ابتدا روی باز کردن فایل موجود کلیک کنید.</YouHaveNotOpenedAnyReportRecently>

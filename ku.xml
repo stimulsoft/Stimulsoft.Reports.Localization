@@ -152,6 +152,7 @@
   <Blockly>
     <AllComponents>هەموو پێکهاتەکان</AllComponents>
     <AllComponentsFrom>هەموو پێکهاتەکان لە</AllComponentsFrom>
+    <ChangeBrush>گۆڕینی فڵچە</ChangeBrush>
     <ColorHex>ڕەنگی هێکس</ColorHex>
     <ColumnName>ناوی ستوون</ColumnName>
     <DateTime>بەروار و کات</DateTime>
@@ -177,6 +178,7 @@
     <SetProperty>دانانی تایبەتمەندی</SetProperty>
     <SetSqlCommand>دانانی فەرمانی SQL</SetSqlCommand>
     <SetVariable>دانانی گۆڕاو</SetVariable>
+    <ShowMessage>پیشاندانی پەیام</ShowMessage>
     <Strings>دەقەکان</Strings>
     <ThisComponent>ئەم پێکهاتەیە</ThisComponent>
     <ThisReport>ئەم ڕاپۆرتە</ThisReport>
@@ -519,6 +521,7 @@
     <AreYouSureYouWantDeleteReport>ئایا دڵنیای لەوەی دەتەوێت ڕاپۆرتی "{0}" بسڕیتەوە؟</AreYouSureYouWantDeleteReport>
     <Authorize>ڕێپێدان</Authorize>
     <AuthorizeWithLicenseKey>ڕێپێدان لەڕێی کلیلی مۆڵەتەوە</AuthorizeWithLicenseKey>
+    <BasicLicense>مۆڵەتی بنەڕەتی</BasicLicense>
     <ButtonChangePassword>گۆڕینی ووشەی نهێنی</ButtonChangePassword>
     <ButtonDeleteAll>هەموو بسڕەوە</ButtonDeleteAll>
     <ButtonDesign>دیزانیکردنی ڕاپۆرت</ButtonDesign>
@@ -541,12 +544,16 @@
     <ButtonView>پیشاندان</ButtonView>
     <ButtonWhereUsed>لە کوێ بەکارهاتووە؟</ButtonWhereUsed>
     <Cancel>هەڵوەشاندنەوه</Cancel>
+    <Chat>چات</Chat>
+    <ChatMessage>نامەیەک بنووسە...</ChatMessage>
+    <ChatYou>تۆ</ChatYou>
     <CheckBoxMoveToRecycleBin>کردنە ناو زبڵدان</CheckBoxMoveToRecycleBin>
     <CheckBoxRememberMe>لەبیرم بێ</CheckBoxRememberMe>
     <CheckForUpdate>دڵنایبونەوە لە نوێکاری</CheckForUpdate>
     <Cloud>هەور</Cloud>
     <Collection>کۆکردنەوە</Collection>
     <ConfirmEmailAddress>ناونیشانی نامەی ئەلیکترۆنییەکەت پشتڕاست بکەرەوە</ConfirmEmailAddress>
+    <ContactUs>پەیوەندیمان پێوە بکە</ContactUs>
     <ContinueAcceptTerms>بە بەردەوامبوون، {0} و {1} قەبووڵ دەکەیت.</ContinueAcceptTerms>
     <Create>دروستکردن</Create>
     <CreateError>هەڵە ڕوویدا لەکاتی دروستکردنی راپۆرت.</CreateError>
@@ -573,6 +580,7 @@
     <HyperlinkForgotPassword>ووشەی نهێنیم لەیادکردووە</HyperlinkForgotPassword>
     <HyperlinkHavePassword>ووشەی نهێنیم هەیە</HyperlinkHavePassword>
     <HyperlinkRegisterAccount>خۆتۆمارکردن بۆ هەژماری بێبەرامبەر</HyperlinkRegisterAccount>
+    <InstallDesigner>دامەزراندنی بەرنامەی دیزاینەر</InstallDesigner>
     <InstallSamples>دابەزاندنی نممەنەکان</InstallSamples>
     <Invitations>بانگێشتکردنەکان</Invitations>
     <Invite>بانگهێشتکردن</Invite>
@@ -627,6 +635,24 @@
     <OperationRename>ناونانەوەی '{0}' بۆ '{1}'</OperationRename>
     <OperationUpload>بارکردنی '{0}' بۆ سێرڤەر</OperationUpload>
     <page>پەڕە</page>
+    <PlanCreators>دروستکەرەکان</PlanCreators>
+    <PlanCreatorsInfo>دروستکەر کەسێکە کە لەسەر سێرڤەر هەژماری هەیە و بەم بەرهەمە تێمپلەیتی ڕاپۆرت و داشبۆردەکان دروست دەکات، دەیانگۆڕێت، دەیانبینێت و دەیانسڕێتەوە.</PlanCreatorsInfo>
+    <PlanItemsInfo>بڕگە هەر فایلێکە کە لە شوێنی کارکردنی هەژمارەکەتدا بارکراوە یان دروستکراوە: تێمپلەیتی ڕاپۆرت یان داشبۆرد، دۆکیومێنتی پێشکەشکراو، فایلی داتا، دۆکیومێنتی هەناردەکراو، وێنە و هتد.</PlanItemsInfo>
+    <PlanMaxDataRows>زۆرترین ڕیزی داتا</PlanMaxDataRows>
+    <PlanMaxDataRowsInfo>زۆرترین ژمارەی ڕیزەکانی داتا لە یەک خشتەدا، لە یەک کاشی داتادا یان لە هەموو داتای یەک ڕاپۆرت یان داشبۆردا. ژمارەی ستوونەکان سنووردار نییە.</PlanMaxDataRowsInfo>
+    <PlanMaxFileSize>گەورەترین قەبارەی فایل</PlanMaxFileSize>
+    <PlanMaxFileSizeInfo>گەورەترین قەبارەی یەک فایل لە کۆگای هەوریدا. بۆ هەموو فایلەکانە: تێمپلەیتەکان، فایلەکانی داتا و دۆکیومێنتە پێشکەشکراو و هەناردەکراوەکان.</PlanMaxFileSizeInfo>
+    <PlanMaxReportPages>زۆرترین پەڕەی ڕاپۆرت</PlanMaxReportPages>
+    <PlanMaxReportPagesInfo>زۆرترین ژمارەی پەڕەکان لە یەک ڕاپۆرتی پێشکەشکراودا. کاتێک دەگاتە سنوورەکە، ڕێندەرکردن لە دوایین پەڕەی بەردەستدا دەوەستێت.</PlanMaxReportPagesInfo>
+    <PlanMaxResources>زۆرترین سەرچاوە</PlanMaxResources>
+    <PlanMaxResourcesInfo>زۆرترین ژمارەی سەرچاوەکان لە یەک تێمپلەیتدا. سەرچاوەکان دەتوانن فایلی داتا، وێنە و فایلی فۆرماتە بەردەستەکانی تر بن.</PlanMaxResourcesInfo>
+    <PlanMaxResourceSize>گەورەترین قەبارەی سەرچاوەکان</PlanMaxResourceSize>
+    <PlanMaxResourceSizeInfo>گەورەترین قەبارەی گشتیی سەرچاوەکان لە یەک تێمپلەیتدا. سەرچاوەکان دەتوانن فایلی داتا، وێنە و فایلی فۆرماتە بەردەستەکانی تر بن.</PlanMaxResourceSizeInfo>
+    <PlanRefreshes>نوێکردنەوەکان</PlanRefreshes>
+    <PlanRefreshesInfo>ژمارەی نوێکردنەوەکانی هەموو داشبۆردەکان، ڕاپۆرتەکان و داتاکان. یەک نوێکردنەوە بریتییە لە بینینی داشبۆردێک، ڕێندەرکردنی ڕاپۆرتێک یان نوێکردنەوەی داتا.</PlanRefreshesInfo>
+    <PlanResources>سەرچاوەی Stimulsoft Cloud</PlanResources>
+    <PlanUnlimited>بێسنوور</PlanUnlimited>
+    <PlanUpgradeInfo>ئەگەر {0} زیاترت پێویستە، پلانی بەشداریکردنەکەت پێش بخە. بەمە سنووری بەرزتر و تایبەتمەندیی زیاترت دەست دەکەوێت.</PlanUpgradeInfo>
     <Platforms>سەکۆکان</Platforms>
     <Port>پۆرت</Port>
     <PrivacyPolicy>تایبەتمەندی</PrivacyPolicy>
@@ -723,6 +749,7 @@
     <ToolTipThumbnailMode>دیمەنی وێنە بچووکەکان</ToolTipThumbnailMode>
     <ToolTipViewFile>پیشاندانی فایلی دیاریکراو.</ToolTipViewFile>
     <ToolTipViewReport>پیشاندانی راپۆرتی هەڵبژێردراو لە بەشی پیشاندان.</ToolTipViewReport>
+    <TrialLicense>مۆڵەتی تاقیکردنەوە</TrialLicense>
     <TwoFactorAttemptsExceeded>کۆدی هەڵەی زۆر. تکایە دووبارە بچۆ ژوورەوە.</TwoFactorAttemptsExceeded>
     <TwoFactorCode>کۆدی پشتڕاستکردنەوە</TwoFactorCode>
     <TwoFactorEnterTheCode>کۆدە شەش ژمارەییەکە لە بەرنامەی ناسینەوەکەت بنووسە.</TwoFactorEnterTheCode>
@@ -843,6 +870,7 @@
     <StiTextInCells>دەق لە خانەکان</StiTextInCells>
     <StiTreeView>پێشاندانی درەخت</StiTreeView>
     <StiTreeViewBox>سنووقی پێشاندانی درەخت</StiTreeViewBox>
+    <StiUndefinedComponent>پێکهاتەی پێناسەنەکراو</StiUndefinedComponent>
     <StiVerticalLinePrimitive>هێڵی ستوونی</StiVerticalLinePrimitive>
     <StiWebContent>ناوەڕۆکی وێب</StiWebContent>
     <StiWinControl>کۆنترۆڵی ویندۆ</StiWinControl>
@@ -850,7 +878,9 @@
   </Components>
   <CustomMapWindow>
     <CheckedAll>هەمووی چێک کراوە</CheckedAll>
+    <EnglishName>ناوی ئینگلیزی</EnglishName>
     <HideText>شاردنەوەی دەق</HideText>
+    <IsoCode>کۆدی ISO</IsoCode>
     <KeysChangePosition>کلیلەکان (چەپ، سەرەوە، ڕاست، خوارەوە) شوێنی دەقەکە دەگۆڕن</KeysChangePosition>
     <KeysChangeSize>Shift + keys (چەپ، سەرەوە، ڕاست، خوارەوە) گۆڕینی قەبارەی ناوچەی دەق</KeysChangeSize>
     <UncheckedAll>لابردنی هەموو هەڵبژێراوەکان</UncheckedAll>
@@ -875,6 +905,7 @@
     <ClearFilterFrom>سڕینەوەی فلتەر لە '{0}'</ClearFilterFrom>
     <ColorScale>پێوەری ڕەنگ</ColorScale>
     <ColumnInteractions>کارلێکەکانی ستوون</ColumnInteractions>
+    <CountDistinct>ژماردن (بێ دووبارەبوونەوە)</CountDistinct>
     <CreateDataBinding>دابەستنی داتا دروست بکە</CreateDataBinding>
     <CustomFilter>تایبەتمەند &amp; فلتەر...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>داشبۆردەکان لە دیزاینەری WPF پشتگیری ناکرێن.</DashboardsNotSupportedIntheWPFDesigner>
@@ -909,6 +940,7 @@
     <LimitRows>بازدان و سنوردارکردنی ڕیزەکان</LimitRows>
     <Measure>پێوانە</Measure>
     <Measures>پێوانەکان</Measures>
+    <Median>میدیان</Median>
     <Metrics>پێوەرەکان</Metrics>
     <NewDimension>ڕەهەندی نوێ</NewDimension>
     <NewField>خانەی نوێ</NewField>
@@ -920,11 +952,19 @@
     <NSelected>{0} هەڵبژێردراو</NSelected>
     <Nulls>(بەتاڵەکان)</Nulls>
     <NumberFilters>فلتەرەکانی ژمارە</NumberFilters>
+    <OnlineMapAdminDivision1Hint>یەکەم ئاستی بەڕێوەبردن لەناو وڵات/هەرێمدا، وەک ویلایەت یان پارێزگا.</OnlineMapAdminDivision1Hint>
+    <OnlineMapAdminDivision2Hint>دووەم ئاستی بەڕێوەبردن لەناو وڵات/هەرێمدا، وەک قەزا.</OnlineMapAdminDivision2Hint>
+    <OnlineMapAdminLevelHint>ئاستی بەڕێوەبردنی ناوچەکە لە پلەبەندیی وڵاتدا، وەک ویلایەت یان شارەوانی. ئاستەکانی وڵاتە جیاوازەکان تەنها بە نزیکەیی لەگەڵ یەک دەگونجێن.</OnlineMapAdminLevelHint>
+    <OnlineMapNeighborhoodHint>بەشێک لە شوێنێکی ئاوەدان کە بەباشی ناسراوە، بەڵام زۆرجار سنووری ڕوونی نییە.</OnlineMapNeighborhoodHint>
+    <OnlineMapNextPostcodeHint>پۆلی گەورەتری داهاتووی کۆدەکانی پۆست، کە بە یەکخستنی ناوچەکانی '{0}' دروست دەبێت.</OnlineMapNextPostcodeHint>
+    <OnlineMapPopulatedPlaceHint>ناوچەیەکی چڕی نیشتەجێبوونی مرۆڤ، وەک شار، شارۆچکە یان گوند.</OnlineMapPopulatedPlaceHint>
+    <OnlineMapPostcode1Hint>بچووکترین پۆلی کۆدەکانی پۆست، وەک یەک کۆدی پۆستی تاک.</OnlineMapPostcode1Hint>
     <OpenInDesignerToViewDashboards>ڕاپۆرتەکە لە دیزاینەر بکەرەوە بۆ بینینی داشبۆردەکانی.</OpenInDesignerToViewDashboards>
     <ParentElement>پێکهاتەی باوان</ParentElement>
     <Priority>ئەولەویەتی</Priority>
     <RangeMode>مۆدی مەودا</RangeMode>
     <RangeType>جۆری مەودا</RangeType>
+    <Rank>پلە</Rank>
     <RemoveActions>کردارەکان لابدە</RemoveActions>
     <RemoveAllFields>لابردنی هەموو خانەکان</RemoveAllFields>
     <RemoveExpression>سڕینەوەی دەربڕین</RemoveExpression>
@@ -933,6 +973,7 @@
     <ReplaceValues>جێگۆڕکێی بەهاکان بکە</ReplaceValues>
     <ReportContainsDashboards>ئەم ڕاپۆرتە داشبۆردی تێدایە</ReportContainsDashboards>
     <ReportSnapshot>ڕاپۆرتکردنی وێنە</ReportSnapshot>
+    <RowNumber>ژمارەی ڕیز</RowNumber>
     <RowsCount>ژماردنی ڕیزەکان</RowsCount>
     <RunFieldsEditor>بژارکەری فیلدەکان ڕابکە</RunFieldsEditor>
     <RunFieldsEditorInfo>بژارکەری فیلدەکان ڕابکە بۆ گۆڕینی کارلێک لە هەر ستوونێکی خشتە.</RunFieldsEditorInfo>
@@ -949,12 +990,14 @@
     <SortZA>پۆلێنکردنی Z بۆ A</SortZA>
     <Sparklines>هێڵی درەوشانەوە</Sparklines>
     <StringFilters>فلتەرەکانی string</StringFilters>
+    <Subtotal>کۆی لاوەکی</Subtotal>
     <TransformationHint>کرتە بکە لەسەر سەرپەڕەی خشتە بۆ جێبەجێ کردنی پۆلێنکردن، فلتەرکردن یان گۆڕینی داتا. ئەم گۆڕانە تەنها بۆ داتای ئەم بڕگەیە جێبەجێ دەکرێت.</TransformationHint>
     <Trend>ئاڕاستە</Trend>
     <ViewEditCompilationNotice>ناتوانیت راپۆرتەکە بژار بکەیت کە تایبەتمەندی 'Report.CalculationMode' یەکسانە بە 'کۆکردنەوە' بەها. تکایە ئەو تایبەتمەندیە دیاریبکە بۆ بەهای 'لێکدانەوە' .</ViewEditCompilationNotice>
     <ViewEditCompilationTitle>دەستکاریکردن بەردەست نییە</ViewEditCompilationTitle>
     <ViewModeDesktop>دێسکتۆپ</ViewModeDesktop>
     <ViewModeMobile>مۆبایل</ViewModeMobile>
+    <WeightedAverage>ناوەندی کێشدار</WeightedAverage>
   </Dashboard>
   <Database>
     <Connection>پەیوەندی</Connection>
@@ -1157,8 +1200,10 @@
     <ErrorsList>لیستی هەڵەکان</ErrorsList>
     <FieldRequire>فیلد "{0}" پڕکردنەوەی پێویست.</FieldRequire>
     <FileNotFound>فایلی "{0}" نەدۆزرایەوە.</FileNotFound>
+    <FormsNotSupported>ڕاپۆرتەکانی فۆرمیان تێدایە پشتگیری ناکرێن.</FormsNotSupported>
     <IdentifierIsNotValid>پێناسی '{0}' دروست نیە.</IdentifierIsNotValid>
     <ImpossibleFindDataSource>ئەستەمە بۆ دۆزینەوەی سەرچاوەی داتاکە.</ImpossibleFindDataSource>
+    <LocalPathNotAllowed>ڕێگاکە دروست نییە. ڕێگا بۆ سەرچاوە ناوخۆییەکان ڕێگەپێدراو نییە.</LocalPathNotAllowed>
     <NameExists>ئۆبجێکتێک هەیە بەناوی '{0}'. ئۆبجێکتەکان پێویستە ناوی بێهاوتایان هەبێت.</NameExists>
     <NoServices>خزمەتگوزاریەکان لە '{0}' نادۆزرێنەوە</NoServices>
     <NotAssign>سەرچاوەی داتا دیاری نەکراوە.</NotAssign>
@@ -1166,11 +1211,18 @@
     <OneTableOfContentsAllowed>تەنها یەک پێکهاتەی 'خشتەی ناوەڕۆکەکان' دەتوانرێت لە راپۆرتێکدا بەکاربهێنرێت لە هەمان کاتدا.</OneTableOfContentsAllowed>
     <PrimaryColumnAction>ناتوانێت ئەم کردارە جێبەجێ بکات بۆ ستوونی سەرەکی '{0}'.</PrimaryColumnAction>
     <RelationsNotFound>پەیوەندیەکان نەدۆزرایەوە.</RelationsNotFound>
+    <ReportCannotBeRendered>ناتوانرێت ڕاپۆرتەکە ڕێندەر بکرێت.</ReportCannotBeRendered>
     <ReportCannotBeSaveDueToErrors>ڕاپۆرت ناتوانرێت پاشەکەوت بکرێت بەهۆی بوونی هەڵەوە.</ReportCannotBeSaveDueToErrors>
+    <ServerResponseEmpty>سێرڤەر وەڵامێکی بەتاڵی گەڕاندەوە.</ServerResponseEmpty>
+    <ServerResponseNotRead>ناتوانرێت وەڵامی سێرڤەر بخوێنرێتەوە.</ServerResponseNotRead>
     <ServiceNotFound>خزمەتگوزاری '{0}' نەدۆزرایەوە.</ServiceNotFound>
     <SpreadsheetsNotSupported>خشتە ئەلیکترۆنییەکان بەردەست نین: ئەسێمبڵی "Stimulsoft.Spreadsheet" بار نەکراوە.</SpreadsheetsNotSupported>
+    <UnexpectedError>هەڵەیەکی چاوەڕواننەکراو ڕوویدا. تکایە دووبارە هەوڵ بدە.</UnexpectedError>
+    <WebsiteUnavailable>ماڵپەڕەکە بەشێوەیەکی کاتی بەردەست نییە.</WebsiteUnavailable>
+    <WebsiteUpdating>نوێکردنەوە بەردەوامە...</WebsiteUpdating>
   </Errors>
   <ExceptionProvider>
+    <Analysis>شیکاری {0}</Analysis>
     <Assemblies>ئەسێمبڵی</Assemblies>
     <BackupsKeptFor30Days>ئەو پاڵپشتانەی ئێستا نایانگەڕێنیتەوە، بۆ ماوەی 30 ڕۆژ هەڵدەگیرێن.</BackupsKeptFor30Days>
     <ClickIgnore>کرتە بکە لەسەر 'پشتگوێ خستنی' بۆ سڕینەوەی هەموو فایلە پاشەکەوتکراوەکانی خۆکار.</ClickIgnore>
@@ -1806,10 +1858,13 @@
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
     <AccessToken>تۆکن ڕێپێدان</AccessToken>
+    <AccessTokenError>نەتوانرا تۆکنی ڕێپێدان بەدەست بهێنرێت.</AccessTokenError>
     <AccountKey>کلیلی هەژمار</AccountKey>
     <AccountName>ناوی هەژمار</AccountName>
     <AnyoneWithTheLink>هەر کەسێک بە بەستەرەکە</AnyoneWithTheLink>
+    <AttachDatabaseFile>هاوپێچکردنی فایلی داتابەیس</AttachDatabaseFile>
     <AuthorizationCode>کۆدی ڕێگەپێدان</AuthorizationCode>
+    <AuthorizationCodeError>نەتوانرا کۆدی ڕێگەپێدان بەدەست بهێنرێت.</AuthorizationCodeError>
     <BlankAppsDatabase>داتابەیسی بەتاڵی Apps</BlankAppsDatabase>
     <BlobContentType>جۆری ناوەڕۆکی blob</BlobContentType>
     <BlobName>ناوی blob</BlobName>
@@ -1824,10 +1879,12 @@
     <DB2Edit>گۆڕانکاری لە پەیوەندی IBM DB2</DB2Edit>
     <DB2New>زیادکردنی پەیوەندی IBM DB2</DB2New>
     <EditConnection>گۆڕانکاری پەیوەندی {0}</EditConnection>
+    <ExpiresInMinutes>لە {0} خولەکدا بەسەردەچێت</ExpiresInMinutes>
     <Favorites>دڵخوازەکان</Favorites>
     <FirebirdEdit>گۆڕانکاری لە پەیوەندی Firebird</FirebirdEdit>
     <FirebirdNew>زیادکردنی پەیوەندی Firebird</FirebirdNew>
     <FirstRowIsHeader>ڕیزی یەکەم سەرپەڕە</FirstRowIsHeader>
+    <FreeTables>خشتە ئازادەکان</FreeTables>
     <GeneralAccess>دەستگەیشتنی گشتی</GeneralAccess>
     <GetAuthorizationCode>کۆدی ڕێگەپێدان بەدەست بهێنە</GetAuthorizationCode>
     <GetTokens>دەستخستنی تۆکن</GetTokens>
@@ -1840,6 +1897,7 @@
     <InsertSampleConnectionString>هێڵی گرێدانی نمونە دابنێ</InsertSampleConnectionString>
     <JsonEdit>گۆڕانکاری لە داتای JSON</JsonEdit>
     <JsonNew>زیادکردنی داتای JSON</JsonNew>
+    <LogicalName>ناوی لۆژیکی</LogicalName>
     <MySQLEdit>گۆڕانکاری لە پەیوەندی MySQL</MySQLEdit>
     <MySQLNew>زیادکردنی پەیوەندی MySQL</MySQLNew>
     <NewConnection>زیادکردنی پەیوەندی {0}</NewConnection>
@@ -1865,12 +1923,16 @@
     <RecentConnections>ئەم دواییە</RecentConnections>
     <RedirectUrl> ئاڕاستەکردنی URL</RedirectUrl>
     <RefreshAccessToken>نوێکردنەوەی تۆکنی چوونەژوورەوە</RefreshAccessToken>
+    <RefreshAccessTokenError>نەتوانرا تۆکنی ڕێپێدان نوێ بکرێتەوە.</RefreshAccessTokenError>
     <RefreshToken>نوێکردنەوەی تۆکن</RefreshToken>
     <RelationDirection>ئاڕاستەی پەیوەندی</RelationDirection>
     <ReportConnections>ڕاپۆرتکردنی پەیوەندییەکان</ReportConnections>
     <Restricted>سناوردار کراو</Restricted>
     <RetrievingListOfDatabases>گەڕاندنەوەی لیستی داتابەیسەکان...</RetrievingListOfDatabases>
+    <SaveMyPassword>ووشەی نهێنیم هەڵبگرە</SaveMyPassword>
     <SelectData>دیاریکردنی داتا</SelectData>
+    <SelectOrEnterDatabaseName>ناوی داتابەیس دیاریبکە یان بینووسە</SelectOrEnterDatabaseName>
+    <Server>سێرڤەر</Server>
     <ServiceAccountKeyFile>خزمەتگوزاری کلیلی فایلی هەژمار</ServiceAccountKeyFile>
     <SpreadsheetId>ناسنامەی سپرێدشیت</SpreadsheetId>
     <SqlCeEdit>گۆڕانکاری لە پەیوەندی SQLServerCE</SqlCeEdit>
@@ -1887,7 +1949,9 @@
     <Unpin>ناخێگیرکردن</Unpin>
     <UseBearerAuthentication>بەکارهێنانی ڕەسەنایەتی bearer</UseBearerAuthentication>
     <UseOwnClientID>بەکارهێنانی "ناسنامەی بەکارهێنەر" و "نهێنی بەکارهێنەر"</UseOwnClientID>
+    <UseSqlAuthentication>بەکارهێنانی ڕەسەنایەتی SQL</UseSqlAuthentication>
     <UseToken>بەکارهێنانی تۆکن</UseToken>
+    <UseWindowsAuthentication>بەکارهێنانی ڕەسەنایەتی Windows</UseWindowsAuthentication>
     <VistaDBEdit>گۆڕانکاری لە پەیوەندی VistaDB</VistaDBEdit>
     <VistaDBNew>زیادکردنی پەیوەندی VistaDB</VistaDBNew>
     <XmlEdit>گۆڕانکاری لە داتای XML</XmlEdit>
@@ -1989,10 +2053,32 @@
     <QueryNew>کیوری نوێ</QueryNew>
     <QueryText>دەقی کیوری</QueryText>
     <QueryTimeout>کاتی کیوری تەواوبوو</QueryTimeout>
+    <RelationDifferentCounts>ژمارەی ستوونەکانی باوان لەگەڵ ژمارەی ستوونەکانی نەوە یەک ناگرێتەوە.</RelationDifferentCounts>
+    <RelationDifferentDataSets>سەرچاوەی داتای باوان '{0}' و سەرچاوەی داتای نەوە '{1}' لە هەمان DataSet دا نین، بۆیە ناتوانرێت لەم پەیوەندییەدا بەکاربهێنرێن. تایبەتمەندیی "هەموو داتاکان خەزن بکە" ی ڕاپۆرتەکە هەڵبکە بۆ ئەوەی بخرێنە یەک DataSet.</RelationDifferentDataSets>
+    <RelationDifferentTypes>جۆری '{0}' ی ستوونی '{1}' لەگەڵ جۆری '{2}' ی ستوونی '{3}' یەک ناگرێتەوە.</RelationDifferentTypes>
     <RelationEdit>گۆڕانکاری لە پەیوەندیەکەدا</RelationEdit>
     <RelationNew>پەیوەندی نوێ</RelationNew>
+    <ResourceAddAlias>زیادکردنی لەقەب: ئەو ناوەی لە فەرهەنگی داتادا پیشان دەدرێت</ResourceAddAlias>
+    <ResourceAliasHint>لە فەرهەنگی داتادا پیشان دەدرێت</ResourceAliasHint>
+    <ResourceChooseSource>یان دیاریبکە لە کوێوە وەریبگریت</ResourceChooseSource>
+    <ResourceCreateDataSource>دروستکردنی سەرچاوەی داتا لەم فایلە</ResourceCreateDataSource>
     <ResourceEdit>گۆڕانکاری لە سەرچاوە دا</ResourceEdit>
+    <ResourceFontError>فایلی فۆنتەکە نادروستە</ResourceFontError>
+    <ResourceFormats>فایلی داتا، وێنە، فۆنت، ڕاپۆرت، دۆکیومێنتی PDF و Word، نووسینی زۆر</ResourceFormats>
+    <ResourceImageError>ناتوانرێت وێنەکە پیشان بدرێت</ResourceImageError>
+    <ResourceLargeFile>فایلی گەورە: {0} بۆ تێمپلەیتی ڕاپۆرت زیاد دەکات.</ResourceLargeFile>
+    <ResourceNameFromFile>ناوەکە لە ناوی فایلەکە وەردەگیرێت</ResourceNameFromFile>
+    <ResourceNameInUse>ئەم ناوە پێشتر بوونی هەیە.</ResourceNameInUse>
     <ResourceNew>سەرچاوەی نوێ</ResourceNew>
+    <ResourceUseData>ئەمە پێشبینینە. بۆ گۆڕینی داتاکە، فایلەکە بگۆڕە.</ResourceUseData>
+    <ResourceUseDocument>ئەگەر "بەردەستە لە بەشی پیشاندان" هەڵکرابێت، خوێنەران دەتوانن دۆکیومێنتەکە بکەنەوە و هەڵیبگرن.</ResourceUseDocument>
+    <ResourceUseEditableData>ئەمە پێشبینینە. بۆ گۆڕینی داتاکە کرتە لەسەر "گۆڕانکاری" بکە.</ResourceUseEditableData>
+    <ResourceUseFont>{0} بۆ لیستی فۆنتی پێکهاتەکانی دەق زیاد دەکات.</ResourceUseFont>
+    <ResourceUseGis>داتاکە لە ڕاپۆرتەکەدا هەڵدەگیرێت و لەکاتی ڕێندەرکردنی ڕاپۆرتەکەدا دەخوێنرێتەوە.</ResourceUseGis>
+    <ResourceUseImage>لە پێکهاتەکانی ڕەسمدا یان وەک وەتەرمارکی پەڕە بەکاری بهێنە.</ResourceUseImage>
+    <ResourceUseMap>لە پێکهاتەکانی نەخشەدا بەکاری بهێنە.</ResourceUseMap>
+    <ResourceUseReport>لە پێکهاتەی ڕاپۆرتی لاوەکیدا بەکاری بهێنە. پارامیتەرەکان تەنها بۆ .mrt و .mrz کار دەکەن.</ResourceUseReport>
+    <ResourceUseRichText>لە پێکهاتەی نووسینی زۆردا بەکاری بهێنە. هێشتا دەتوانیت لەوێ دەقەکە بگۆڕیت.</ResourceUseRichText>
     <RetrieveColumns>گەڕاندنەوەی ستوونەکان</RetrieveColumns>
     <RetrieveColumnsAllowRun>ڕێگەدان بە جێبەجێکردنی StoredProc</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>گەڕاندنەوەی ستوونەکان و پارامیتەرەکان</RetrieveColumnsAndParameters>
@@ -2145,6 +2231,7 @@
     <ZToA>ی بۆ ئ</ZToA>
   </FormEditing>
   <FormFormatEditor>
+    <AbbreviationDescription>کورتکردنەوەی ژمارە گەورەکان: 1.2K، 3.4M، 5.6B</AbbreviationDescription>
     <Accounting>ژمێریاری دارایی</Accounting>
     <AccountingDescription>فۆرماتەکانی ژمێریاری دارایی هێماکانی دراو و خاڵە دەییەکان لە ستوونێکدا ڕێک دەخەن.</AccountingDescription>
     <AlignCenterAcrossSelection>ناوەڕاست بە درێژایی دیاریکراو</AlignCenterAcrossSelection>
@@ -2162,6 +2249,7 @@
     <CurrencySymbol>هێمای دراو</CurrencySymbol>
     <Custom>خواستیار</Custom>
     <CustomDescription>کۆدی فۆرماتی ژمارە بنووسە و یەکێک لە کۆدە هەبووەکان وەک خاڵی دەستپێک بەکاربهێنە.</CustomDescription>
+    <CustomMaskHint>ماسکێک بنووسە یان لە لیستەکە یەکێک دیاریبکە.</CustomMaskHint>
     <Date>بەروار</Date>
     <DateDescription>فۆرماتەکانی بەروار ژمارە زنجیرەییەکانی بەروار و کات وەک بەهای بەروار پیشان دەدەن. ئەو فۆرماتانەی بەروار کە بە ئەستێرە (*) دەست پێدەکەن، بەپێی گۆڕانکارییەکانی ڕێکخستنە هەرێمییەکانی بەروار و کاتی سیستەمی کارپێکردن دەگۆڕێن.</DateDescription>
     <DateTimeFormat>فۆرماتی کات و بەروار</DateTimeFormat>
@@ -2191,6 +2279,8 @@
     <JapaneseNumerals>ژمارەی ژاپۆنی</JapaneseNumerals>
     <JustifyDistributed>ڕێکخستنی دوولایەنەی دابەشکراو</JustifyDistributed>
     <Locale>ناوچە (شوێن)</Locale>
+    <LocalFormatsDescription>ئەو فۆرماتانەی نیشانەی "لۆکاڵی" یان هەیە، ڕێکبەندە لۆکاڵیەکانی ئەو کۆمپیوتەرە بەکاردەهێنن کە ڕاپۆرتەکە پیشان دەدات.</LocalFormatsDescription>
+    <LocalMark>لۆکاڵی</LocalMark>
     <MobilePhoneNumber>ژمارەی مۆبایل</MobilePhoneNumber>
     <nameFalse>هيڵە</nameFalse>
     <nameNo>نەخێر</nameNo>
@@ -2201,6 +2291,7 @@
     <NegativeInRed>نەرێنی بە سوور</NegativeInRed>
     <NegativeNumbers>ژمارە نەرێنییەکان</NegativeNumbers>
     <NegativePattern>شێوازی نەرێنی</NegativePattern>
+    <NoFormatDescription>بەهاکان وەک خۆیان و بەبێ فۆرماتکردن پیشان دەدرێن. هیچ شتێک بۆ ڕێکخستن نییە.</NoFormatDescription>
     <Number>ژمارە</Number>
     <NumberDescription>ژمارە بۆ پیشاندانی گشتی ژمارەکان بەکاردێت. دراو و ژمێریاری دارایی فۆرماتکردنی تایبەت بۆ بەهای دارایی پێشکەش دەکەن.</NumberDescription>
     <Percentage>ڕێژەی سەدی</Percentage>
@@ -2217,6 +2308,9 @@
     <Properties>خاسیەتەکان</Properties>
     <ResidentRegistrationNumber>ژمارەی تۆماری نیشتەجێبوون</ResidentRegistrationNumber>
     <Sample>نموونە</Sample>
+    <SampleLarge>گەورە</SampleLarge>
+    <SampleNegative>نەرێنی</SampleNegative>
+    <SamplePositive>ئەرێنی</SamplePositive>
     <SampleText>تێکستی نموونەیی</SampleText>
     <Scientific>زانستی</Scientific>
     <SocialSecurityNumber>ژمارەی دەستەبەری کۆمەڵایەتی</SocialSecurityNumber>
@@ -2684,6 +2778,7 @@
     <Save>هەڵگرتنی ستایل</Save>
     <Style>ستایل</Style>
     <StyleCollectionsNotFound>کۆلێکشنی ستایلەکان نەدۆزرایەوە.</StyleCollectionsNotFound>
+    <StyleFromComponent>شێواز لەسەر بنەمای فۆرماتکردنی پێکهاتەی '{0}'</StyleFromComponent>
     <title>دیزاینەری ستیال</title>
   </FormStyleDesigner>
   <FormSystemTextEditor>
@@ -2795,6 +2890,8 @@
     <ReportWizard>ویزاردی ڕاپۆرت</ReportWizard>
     <ServiceSelectForm>خزمەتگوزاری دیاریبکە</ServiceSelectForm>
     <SqlExpressionsForm>دەربڕینەکانی SQL</SqlExpressionsForm>
+    <StringCollectionEditor>دەستکاریکەری کۆکراوەی دەقەکان</StringCollectionEditor>
+    <StringCollectionInfo>دەقەکانی کۆکراوەکە بنووسە (هەر یەکەیان لە هێڵێکدا)</StringCollectionInfo>
     <SubReportPageSelectForm>پەڕەی ڕاپۆرتی لاوەکی دیاریبکە</SubReportPageSelectForm>
     <TextEditorForm>ئیدیتەری دەق</TextEditorForm>
     <ViewDataForm>پیشاندانی داتا</ViewDataForm>
@@ -3372,6 +3469,7 @@
     <PdfACompliance>پەیڕەوکردنی ستانداردی PDF/A بۆ ئەرشیفکردنی درێژخایەنی دۆکیومێنتەکان.</PdfACompliance>
     <PdfUniversalAccessibility>پەیڕەوکردنی ستانداردی PDF/UA بۆ دۆکیومێنتی گونجاو بۆ هەمووان.</PdfUniversalAccessibility>
     <Print>چاپکردنی ڕاپۆرتەکە.</Print>
+    <ProtectionPassword>وشەی نهێنی پێویستە بۆ دەستکاریکردنی لاپەڕەکانی دۆکیومێنتەکە.</ProtectionPassword>
     <PutFeedPageCode>دەستپێکردنی هەر لاپەڕەیەک لە شیتێکی نوێ بە پیتی پەڕەگۆڕین.</PutFeedPageCode>
     <RangePages>مەودای لاپەڕەکان: یەک لاپەڕە، لیستێک کە بە فاریزە جیاکراوەتەوە، یان مەودایەک بە خەتێکی کورت، بۆ نموونە 1,3,5-12.</RangePages>
     <RangePagesField>ئەو پەڕانەی هەناردە دەکرێن: بۆ هەموو پەڕەکان خانەکە بەتاڵ بهێڵەوە، یان پەڕە و مەوداکان بە فاریزە جیا بکەرەوە، بۆ نموونە 1, 3, 5-12. دوگمەی «ئێستا» پەڕەی ئێستا دادەنێت.</RangePagesField>
@@ -3577,6 +3675,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>کاتی داواکردن بۆ پرسیارەکانی SQL لە کاتی داواکردنی دیزاینەری راپۆرتەکە تێدەپەڕێت. دانانی کاتی داواکاری بۆ پێکهاتەی دیزاینەر لە کەمتر لە {0} چرکە.</ChangeRequestTimeout>
+    <ColumnValueInvalidFormat>فۆرماتی ئەو بەهایەی لە ستوونی '{0}' دا نووسراوە نادروستە.</ColumnValueInvalidFormat>
     <Copied>کۆپی کرا</Copied>
     <DatabaseAlreadyExists>داتابەیس پێشتر هەیە</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>داتابەیسێک بەم ناوە پێشتر هەیە. دەتەوێت خشتەی بۆ زیاد بکەیت؟</DatabaseAlreadyExistsAddTables>
@@ -3593,6 +3692,7 @@
     <RenderingWillOccurInTheInterpretationMode>لە کاتی بینینی راپۆرتی هاوبەشکراو، نمایشکردنەکە لە دۆخی لێکدانەوەدا ڕوو دەدات.</RenderingWillOccurInTheInterpretationMode>
     <ResourceCannotBeDeleted>ناتوانرێت سەرچاوەی "{0}" بسڕدرێتەوە، چونکە لە ڕاپۆرتەکەدا بەکاردێت.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>پێش کردنەوەی بەستەرەکە دەسەڵاتی راپۆرتەکە هەڵبگرە.</SaveAccessBeforeOpeningLink>
+    <ServerConnectionClosed>پەیوەندیی ڕاپۆرتەکە بە سێرڤەرەوە چیتر چالاک نییە. ڕاپۆرتەکە دووبارە بکەرەوە یان "هەڵگرتن وەك" بەکاربهێنە.</ServerConnectionClosed>
     <ShareURLOfTheItemHasBeenUpdated>بەشی URL ی بەندەکە نوێکرایەوە.</ShareURLOfTheItemHasBeenUpdated>
     <ShareYourReportYouShouldSave>بۆ هاوبەشکردنی راپۆرتەکەت پێویستە راپۆرتەکە خەزن بکەیت Stimulsoft Cloud.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>گۆڕینی نێوان مۆدەکان دەبێتە هۆی لەدەستدانی گۆڕانکاریەکان. دەتەوێت بەردەوام بیت؟</SwitchingBetweenModes>
@@ -3631,6 +3731,7 @@
     <ActivationWrongAccountType>جۆری ئەژمێرەکەت ڕێگە نادات چالاک بکرێت لە Stimulsoft Server.</ActivationWrongAccountType>
     <AITokensExhausted>تۆکەنەکانت کۆتایییان هات. تکایە پەیوەندی بکە بە بەشی فرۆشتنی ئێمە لە sales@stimulsoft.com.</AITokensExhausted>
     <Alert>ئاگادارکردنەوە</Alert>
+    <AllRightsReserved>هەموو مافەکان پارێزراون</AllRightsReserved>
     <AuthAccountAlreadyExists>ئەژمێرەکە لەگەڵ ئەم ناوی بەکارهێنەرە (ئیمەیڵ) پێشتر بوونی هەیە. بۆ هاوبەشکردنی بە ئەژمێری {0}، تکایە وشەی نهێنی ئەژمێری Stimulsoft بەکاربێنە.</AuthAccountAlreadyExists>
     <AuthAccountCantBeUsedNow>ئێستا ناتوانیت هەژمارەکەت بەکاربهێنیت.</AuthAccountCantBeUsedNow>
     <AuthAccountIsNotActivated>هەژمارەکەت هێشتا چالاک نەکراوە. تکایە پەیڕەوی ئەو ڕێنماییانە بکە کە نێردراوە بۆ ئیمەیڵ لەکاتی تۆمارکردن.</AuthAccountIsNotActivated>
@@ -3756,6 +3857,7 @@
     <OutOfRange>لە دەرەوەی مەودا ("{0}")</OutOfRange>
     <ParsingCommandException>هەڵە ڕویدا لە کاتی ئەنجامدانی پڕۆسەی فەرمانەکانی ناو XML دیاریکراو: {0}</ParsingCommandException>
     <PleaseLogin>تکایە چوونەژوورەوە بە بەکارهێنانی بڕواپێدانەکانی ئەژمێری Stimulsoft یان تۆمارکردنی ئەژمێرێکی نوێ پێش بڵاوکردنەوەی راپۆرت.</PleaseLogin>
+    <PleaseLoginBeforeOpening>پێش کردنەوەی ڕاپۆرت، بە هەژماری Stimulsoft ی خۆت بچۆرە ژوورەوە یان هەژمارێکی نوێ تۆمار بکە.</PleaseLoginBeforeOpening>
     <PropertyValueIsNotValid>بەهای خاسیەتەکە دروست نیە</PropertyValueIsNotValid>
     <PurchaseSubscriptionBeforeTrialEnds>بەشداریکردنێک بکڕە یان کلیلی مۆڵەتەکەت زیاد بکە بۆ بەرنامەکە بۆ ئەوەی دوای ماوەی تاقیکردنەوە بەردەوام بیت لە بەکارهێنانی بەرهەمەکانی Stimulsoft.</PurchaseSubscriptionBeforeTrialEnds>
     <PurchaseSubscriptionDesignerTrialEnds>بەشداریکردنێک بکڕە بۆ ئەوەی دوای ماوەی تاقیکردنەوە بەردەوام بیت لە بەکارهێنانی بەرهەمەکانی Stimulsoft.</PurchaseSubscriptionDesignerTrialEnds>
@@ -4801,6 +4903,8 @@
     <StiStyleConditionTypeComponentType>جۆری پێکهاتە</StiStyleConditionTypeComponentType>
     <StiStyleConditionTypeLocation>شوێن</StiStyleConditionTypeLocation>
     <StiStyleConditionTypePlacement>دانان</StiStyleConditionTypePlacement>
+    <StiSummaryCalculationModeArithmeticMean>ناوەندی ژمێرەیی</StiSummaryCalculationModeArithmeticMean>
+    <StiSummaryCalculationModeExpression>دەربڕین</StiSummaryCalculationModeExpression>
     <StiSummaryValuesAllValues>هەموو بەهاکان</StiSummaryValuesAllValues>
     <StiSummaryValuesSkipNulls>بەتاڵەکان بپەڕێنە</StiSummaryValuesSkipNulls>
     <StiSummaryValuesSkipZerosAndNulls>سفرەکان و بەتاڵەکان بپەڕێنە</StiSummaryValuesSkipZerosAndNulls>
@@ -5235,6 +5339,7 @@
     <CustomFonts>فۆنتە تایبەتمەندەکان</CustomFonts>
     <CustomFormat>فۆرماتی تایبەتمەند</CustomFormat>
     <CutPieList>بڕینی لیستی بازنەیی</CutPieList>
+    <DashboardFunctions>فەنکشنەکانی داشبۆرد</DashboardFunctions>
     <Data>داتا</Data>
     <DataAdapter>ئەداپتەری داتا</DataAdapter>
     <DataAdapters>ئەداپتەرەکانی داتا</DataAdapters>
@@ -6054,6 +6159,7 @@
     <Summaries>پوختەکان</Summaries>
     <Summary>پوختە</Summary>
     <SummaryAlignment>تەرازبەندی پوختە</SummaryAlignment>
+    <SummaryCalculationMode>دۆخی ژماردنی پوختە</SummaryCalculationMode>
     <SummaryExpression>پوختەی دەربڕین</SummaryExpression>
     <SummarySortDirection>پوختەی ئاڕاستەی ڕێکخستن</SummarySortDirection>
     <SummaryType>جۆری پوختە</SummaryType>
@@ -6286,6 +6392,7 @@
     <CriteriaSortOrder>ڕیزکردن بەپێی</CriteriaSortOrder>
     <CriteriaSortType>جۆری ڕیزکردن</CriteriaSortType>
     <Database>داتابەیس</Database>
+    <DataSourceNotSupported>ئەم جۆرە سەرچاوەی داتایە پشتگیری دروستکەری کیوری ناکات.</DataSourceNotSupported>
     <DataSourceProperties>تایبەتمەندیەکانی سەرچاوەی داتا</DataSourceProperties>
     <DialectDontSupportDatabases>سێرڤەرەکە پشتگیری کیوری ناکات لەگەڵ ئۆبجێکتانەی کە لە داتابەیسێکی ترەوەیە.</DialectDontSupportDatabases>
     <DialectDontSupportSchemas>سێرڤەرەکە پشتگیری schemas ناکات.</DialectDontSupportSchemas>
@@ -6344,6 +6451,7 @@
     <qnDataWritingResponsibility>تۆ بەرپرسیارێتی ئەوە هەڵدەگریت کە دەنووسرێت. ڕێگە بە نووسین بدرێت؟</qnDataWritingResponsibility>
     <qnDeleteAll>دەتەوێت هەموو کاڵاکان بسڕیتەوە؟</qnDeleteAll>
     <qnDeleteAllSchedulers>دەتەوێت هەموو خشتەکان بسڕیتەوە؟</qnDeleteAllSchedulers>
+    <qnDeleteColumn>ئایا دڵنیایت لەوەی دەتەوێت ستوونی دیاریکراوی '{0}' بسڕیتەوە؟</qnDeleteColumn>
     <qnDeleteInvitation>دەتەوێت بانگهێشتنامەی {0} بسڕیتەوە؟</qnDeleteInvitation>
     <qnDeleteInvitationDescription>بەستەری ناو ئیمەیڵی بانگهێشتنامەکە چیتر کار ناکات. هەر کاتێک بتەوێت دەتوانیت بانگهێشتنامەیەکی نوێ بنێریت.</qnDeleteInvitationDescription>
     <qnDeleteScheduler>دەتەوێت خشتەی "{0}" بسڕیتەوە؟</qnDeleteScheduler>
@@ -6378,6 +6486,7 @@
     <DoYouWantTo>دەتەوێت</DoYouWantTo>
     <LastWeek>هەفتەی ڕابردوو</LastWeek>
     <LocalDisk>دیسکی ناوخۆیی ({0})</LocalDisk>
+    <MessageFolderNotAvailable>لە ئێستادا ئەم فۆڵدەرە بەردەست نییە. لەوانەیە پەیوەندیت پێوەی نەبێت یان فۆڵدەرەکە چیتر بوونی نەبێت.</MessageFolderNotAvailable>
     <MessageInvalidFolderName>ناوی فۆڵدەرەکە نادروستە.</MessageInvalidFolderName>
     <MessageThatNameAlreadyExists>ئەم ناوە پێشتر بوونی هەیە. تکایە ناوێکی تر بەکاربێنە.</MessageThatNameAlreadyExists>
     <MoreLocations>شوێنی زیاتر →</MoreLocations>
@@ -6579,7 +6688,9 @@
   </ReportInfo>
   <ReportOpen>
     <Browse>گەڕان</Browse>
+    <DatabasesAndDocuments>داتابەیس و دۆکیومێنتەکان</DatabasesAndDocuments>
     <Import>هاوردەکردن</Import>
+    <ReportTools>ئامرازەکانی ڕاپۆرت</ReportTools>
   </ReportOpen>
   <Scheduler>
     <ActionRunReport>ڕەنکردنی ڕاپۆرت</ActionRunReport>
@@ -6908,11 +7019,14 @@
     <CustomCategory>پۆلێنی کەستم</CustomCategory>
     <EditCode>دەستکاریکردنی کۆد</EditCode>
     <EditWithBlockly>دەستکاریکردن لەگەڵ Blockly</EditWithBlockly>
+    <FunctionExecuted>میتۆد جێبەجێ کرا</FunctionExecuted>
+    <InterpretationModeInfo>ئەم ڕاپۆرتە دۆخی لێکدانەوە بەکاردەهێنێت کە تێیدا فەنکشنەکانی کۆدیان تێدایە کار ناکەن. دۆخی سکریپت بگۆڕە بۆ "بلۆکەکان".</InterpretationModeInfo>
     <LanguageBlockly>Blockly: دروستکەرانی ڕاپۆرت لە هەموو پلاتفۆرمەکان.</LanguageBlockly>
     <LanguageCSharp>C#: دروستکەرانی ڕاپۆرت بۆ .NET Framework و .NET و JavaScript.</LanguageCSharp>
     <LanguageJS>JS: دروستکەرانی ڕاپۆرت بۆ JavaScript و PHP و Python.</LanguageJS>
     <LanguagesIntroduction>جەستەی فانکشن بەپێی زمانی سکریپتی ڕاپۆرت جێبەجێ دەکرێت. ئەم ڕاپۆرتە {0} بەکاردەهێنێت.</LanguagesIntroduction>
     <LanguageVB>VB: تەنها دروستکەری ڕاپۆرت بۆ .NET Framework، لە دۆخی ژماردنی پۆلێنکردن.</LanguageVB>
+    <Result>ئەنجام: {0}</Result>
     <ReturnType>جۆری گەڕانەوە</ReturnType>
     <Script>سکریپت</Script>
     <ScriptMode>دۆخی سکریپت</ScriptMode>
@@ -6936,6 +7050,24 @@
     <AIGeneratedReport>ڕاپۆرتی بەرهەمهێنراوی ژیری دەستکرد</AIGeneratedReport>
     <AIWizard>ویزاردی ژیری دەستکرد</AIWizard>
     <Apps>Apps</Apps>
+    <AppsChooseOption>دیاریبکە چۆن داتابەیسە نوێیەکە دروست بکرێت</AppsChooseOption>
+    <AppsCompleted>داتابەیس و خشتەکان دروستکران. کرتە لەسەر "تەواوکردن" بکە بۆ دروستکردنی ڕاپۆرتێک کە بە داتابەیسەکەوە بەستراوە.</AppsCompleted>
+    <AppsCompletedWithoutExamples>داتابەیس و خشتەکان دروستکران، بەڵام نەتوانرا داتای نموونە هاوردە بکرێت. کرتە لەسەر "تەواوکردن" بکە بۆ دروستکردنی ڕاپۆرتێک کە بە داتابەیسەکەوە بەستراوە.</AppsCompletedWithoutExamples>
+    <AppsCreateManuallyDescription>خشتە، خانە و پێکهاتەی تایبەت بە خۆت دیاریبکە</AppsCreateManuallyDescription>
+    <AppsCreatingDatabase>دروستکردنی داتابەیسی '{0}'...</AppsCreatingDatabase>
+    <AppsCreatingTable>دروستکردنی خشتەی '{0}'...</AppsCreatingTable>
+    <AppsDatabase>داتابەیسی Apps</AppsDatabase>
+    <AppsDescribeActivity>بواری چالاکییەکەت باس بکە، پێکهاتەی داتابەیسەکەت بۆ دیاری دەکرێت:</AppsDescribeActivity>
+    <AppsExampleDataError>داتای نموونەی ئەم خشتانە هاوردە نەکرا: {0}. {1}</AppsExampleDataError>
+    <AppsGenerateTablesError>نەتوانرا خشتەکان بەپێی داواکارییەکەت دروست بکرێن. ئەرکەکەت بە شێوەیەکی تر باس بکە.</AppsGenerateTablesError>
+    <AppsGeneratingStructure>دروستکردنی پێکهاتەی داتابەیس...</AppsGeneratingStructure>
+    <AppsImportFilesDescription>داتاکانت بار بکە، ئێمە خشتەکانت بۆ دروست دەکەین</AppsImportFilesDescription>
+    <AppsImportingExampleData>هاوردەکردنی داتای نموونە بۆ خشتەی '{0}'...</AppsImportingExampleData>
+    <AppsImportingTable>هاوردەکردنی خشتەی '{0}': {1}%</AppsImportingTable>
+    <AppsImportTableCompleted>خشتەی '{0}' هاوردە کرا.</AppsImportTableCompleted>
+    <AppsImportTableError>نەتوانرا خشتەی '{0}' هاوردە بکرێت.</AppsImportTableError>
+    <AppsTablesAlreadyExist>ئەم خشتانە پێشتر لە داتابەیسەکەدا هەن: {0}. بۆ بەردەوامبوون ناویان بگۆڕە.</AppsTablesAlreadyExist>
+    <AppsUseAIDescription>داتابەیسەکەت بە زمانی ئاسایی باس بکە</AppsUseAIDescription>
     <BlankDashboard>داشبۆردی بەتاڵ</BlankDashboard>
     <BlankForm>فۆرمی بەتاڵ</BlankForm>
     <BlankReport>ڕاپۆرتی بەتاڵ</BlankReport>
@@ -6947,6 +7079,7 @@
     <ButtonNext>&amp;داتر &gt;</ButtonNext>
     <ColumnsOrder>ڕیزبەندی ستوونەکان</ColumnsOrder>
     <Company>کۆمپانیا</Company>
+    <ContactName>ناوی کەسی پەیوەندی</ContactName>
     <CountOf>{0} لە {1}</CountOf>
     <CreateDataManually>دروستکردنی داتا بە دەست</CreateDataManually>
     <Custom>خواستیار</Custom>
@@ -7065,7 +7198,7 @@
     <Reset>&amp;دووبارە ڕێک بخەوە</Reset>
     <Results>ئەنجامەکان</Results>
     <RunWizard>ڕەنکردنی ویزارد</RunWizard>
-    <SampleData>داتای نموونە.</SampleData>
+    <SampleData>داتای نموونە</SampleData>
     <SearchAllTypes>گەڕان لە هەموو جۆرەکاندا</SearchAllTypes>
     <SearchTryOtherWords>وشەی تر تاقی بکەرەوە یان ڕێنووسەکە بپشکنە.</SearchTryOtherWords>
     <SelectColumns>ئەستوونەکان دیاریبکە</SelectColumns>
@@ -7086,11 +7219,13 @@
     <SuggestionFailed>ژیری دەستکرد نەیتوانی ستوون پێشنیار بکات.</SuggestionFailed>
     <SuggestWithAI>پێشنیارکردن بە ژیری دەستکرد</SuggestWithAI>
     <TablesLinked>خشتەکان چۆن بەستراون</TablesLinked>
+    <ThankYouNote>دەقی سوپاسگوزاری</ThankYouNote>
     <Themes>ڕووکارەکان</Themes>
     <title>ڕاپۆرتی نوێ</title>
     <Totals>کۆی گشتیەکان</Totals>
     <UseDemoData>بەکارهێنانی داتای نمایشی</UseDemoData>
     <UsingReportWizard>بەکارهێنانی ویزاردی ڕاپۆرت</UsingReportWizard>
+    <Website>ماڵپەڕ</Website>
     <Where>مەرج</Where>
     <Wizard>ویزارد</Wizard>
     <YouHaveNotOpenedAnyReportRecently>تۆ بەم دواییانە هیچ راپۆرتێکت نەکردۆتەوە. بۆ گەڕان بۆ ڕاپۆرتێک، دەست پێبکە بە کرتە کردن لەسەر کردنەوەی فایلی بەردەست.</YouHaveNotOpenedAnyReportRecently>
