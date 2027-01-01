@@ -141,7 +141,7 @@
     <StiGroupHeaderSummaryExpressionCheckShort>Недопустимая функция в выражении</StiGroupHeaderSummaryExpressionCheckShort>
     <StiGrowToHeightOverlappingLong>У компонента '{0}' значение свойства GrowToHeight равно true. При построении отчета этот компонент может перекрыть один или несколько нижележащих компонентов.</StiGrowToHeightOverlappingLong>
     <StiGrowToHeightOverlappingShort>Возможно перекрытие компонентов</StiGrowToHeightOverlappingShort>
-    <StiInsufficientTextHeightForOneLineCheckLong>Высота текстового компонента '{0}' слишком мала даже для одной строки текста. Это может вызвать проблемы с экспортом в некоторые форматы, а также с печатью в Web. Рекомендуется увеличить высоту или установить свойство Может расти в значение Да.</StiInsufficientTextHeightForOneLineCheckLong>
+    <StiInsufficientTextHeightForOneLineCheckLong>Высота текстового компонента '{0}' слишком мала даже для одной строки текста. Это может вызвать проблемы с экспортом в некоторые форматы, а также с печатью в вебе. Рекомендуется увеличить высоту или установить свойство Может расти в значение Да.</StiInsufficientTextHeightForOneLineCheckLong>
     <StiInsufficientTextHeightForOneLineCheckShort>Недостаточно высоты для одной строки</StiInsufficientTextHeightForOneLineCheckShort>
     <StiIsFirstPageIsLastPageDoublePassCheckLong>Системные переменные IsFirstPage, IsFirstPageThrough, IsLastPage, IsLastPageThrough при одном проходе выдают некорректные результаты. Требуется задать значение свойства NumberOfPass равное DoublePass.</StiIsFirstPageIsLastPageDoublePassCheckLong>
     <StiIsFirstPageIsLastPageDoublePassCheckShort>В отчете используются системные переменные, которые требуют два прохода</StiIsFirstPageIsLastPageDoublePassCheckShort>
@@ -222,7 +222,7 @@
     <StiDifferentAmountOfKeysInDataRelationCheckShort>Неверное количество ключей</StiDifferentAmountOfKeysInDataRelationCheckShort>
     <StiKeysInAbsentDataRelationCheckLong>У связи '{0}' не указаны ключи. Такая связь не будет создана при построении отчета.</StiKeysInAbsentDataRelationCheckLong>
     <StiKeysInAbsentDataRelationCheckShort>Нет ключей</StiKeysInAbsentDataRelationCheckShort>
-    <StiKeysNotFoundRelationCheckLong>Следующие колонки: '{1}', которые были указаны как ключи у связи '{0}', не найдены в Parent или Child источниках данных связи. Данная связь не может быть создана во время построения отчета.</StiKeysNotFoundRelationCheckLong>
+    <StiKeysNotFoundRelationCheckLong>Следующие колонки: '{1}', которые были указаны как ключи у связи '{0}', не найдены в parent или child источниках данных связи. Данная связь не может быть создана во время построения отчета.</StiKeysNotFoundRelationCheckLong>
     <StiKeysNotFoundRelationCheckShort>Не найден ключ связи</StiKeysNotFoundRelationCheckShort>
     <StiKeysTypesMismatchDataRelationCheckLong>Типы колонок '{1}', которые указаны как ключи для связи '{0}', не совпадают. Такая связь не может быть создана во время построения отчета.</StiKeysTypesMismatchDataRelationCheckLong>
     <StiKeysTypesMismatchDataRelationCheckShort>Типы ключей у связи не совпадают</StiKeysTypesMismatchDataRelationCheckShort>
@@ -383,7 +383,7 @@
     <FormAction>Действие над формой</FormAction>
     <FrameworkType>Тип фреймворка</FrameworkType>
     <FrameworkVersion>Версия фреймворка</FrameworkVersion>
-    <FullScreenViewer>Отобразить вьювер на все окно Web-браузера</FullScreenViewer>
+    <FullScreenViewer>Отобразить вьювер на все окно веб-браузера</FullScreenViewer>
     <FullScreenViewerToolTip>Вьювер с отчётом будет отображён на всём доступном пространстве окна браузера.</FullScreenViewerToolTip>
     <GetLibrariesFrom>Подключить библиотеки Stimulsoft из {0}</GetLibrariesFrom>
     <GetLibrariesFromToolTip>Все необходимые библиотеки и скрипты будут подключены из репозитория, иначе будут скопированы в проект и подключены напрямую.</GetLibrariesFromToolTip>
@@ -712,7 +712,7 @@
     <Zoom>Значение для умножения на размер штрихкода.</Zoom>
   </StiBarCode>
   <StiBarCodeTypeService>
-    <AddClearZone>Значение определяет, будет ли показана Clear Zone.</AddClearZone>
+    <AddClearZone>Значение определяет, будет ли показана clear zone.</AddClearZone>
     <AspectRatio>Значение, которое устанавливает соотношение размеров между горизонтальной и вертикальной сторонами штрихкода.</AspectRatio>
     <AutoDataColumns>Значение определяет, что количество колонок будет рассчитано автоматически.</AutoDataColumns>
     <AutoDataRows>Значение определяет, что количество строк будет рассчитано автоматически.</AutoDataRows>
@@ -731,7 +731,7 @@
     <PrintVerticalBars>Значение определяет, будут ли напечатаны вертикальные секции.</PrintVerticalBars>
     <Ratio>Значение определяет, пропорции WideToNarrow.</Ratio>
     <RatioY>Вертикальная пропорция штрихкода. Значение должно быть между 2 и 5.</RatioY>
-    <ShowQuietZoneIndicator>Значение определяет, будет ли показан Quiet Zone Indicator.</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Значение определяет, будет ли показан quiet zone indicator.</ShowQuietZoneIndicator>
     <Space>Расстояние между элементами штрихкода.</Space>
     <SupplementCode>Дополнительный компонент штрихкода.</SupplementCode>
     <SupplementType>Тип дополнительного кода.</SupplementType>
@@ -1137,7 +1137,7 @@
     <Font>Шрифт, используемый для отображения текста в элементе управления.</Font>
     <ForeColor>Цвет текста, который используется в этом компоненте.</ForeColor>
     <GetBookmarkEvent>Срабатывает при получении Bookmark для компонента.</GetBookmarkEvent>
-    <GetDrillDownReportEvent>Срабатывает, когда требуется получить отчет для операции Drill-Down.</GetDrillDownReportEvent>
+    <GetDrillDownReportEvent>Срабатывает, когда требуется получить отчет для операции drill-down.</GetDrillDownReportEvent>
     <GetHyperlinkEvent>Срабатывает при получении Hyperlink для компонента.</GetHyperlinkEvent>
     <GetTagEvent>Срабатывает при получении Tag для компонента.</GetTagEvent>
     <GetToolTipEvent>Срабатывает при получении ToolTip для компонента.</GetToolTipEvent>
@@ -1229,7 +1229,7 @@
     <SortDirection>Направление сортировки.</SortDirection>
     <SortType>Тип сортировки.</SortType>
     <Summary>Тип суммирования значений.</Summary>
-    <SummaryForFieldsInExpression>Если установлено True, то сначала вычисляется сумма для полей в выражении, а затем вычисляется выражение, иначе вычисляется сумма для всего выражения.</SummaryForFieldsInExpression>
+    <SummaryForFieldsInExpression>Если установлено true, то сначала вычисляется сумма для полей в выражении, а затем вычисляется выражение, иначе вычисляется сумма для всего выражения.</SummaryForFieldsInExpression>
     <SummaryValues>Значение, которое определяет, как будут суммироваться нулевые значения.</SummaryValues>
     <UseStyleOfSummaryInColumnTotal>Значение определяет, что стиль итоговой ячейки будет использован в итоге колонки.</UseStyleOfSummaryInColumnTotal>
     <UseStyleOfSummaryInRowTotal>Значение определяет, что стиль итоговой ячейки будет использован в итоге ряда.</UseStyleOfSummaryInRowTotal>
@@ -1303,7 +1303,7 @@
     <PrintIfDetailEmpty>Значение определяет, что если деталь пустая, то мастер данные должны печататься в любом случае.</PrintIfDetailEmpty>
     <PrintOnAllPages>Значение определяет, что компонент печатается на всех страницах.</PrintOnAllPages>
     <RenderingEvent>Возникает при начале построения ряда данных.</RenderingEvent>
-    <ResetDataSource>Значение определяет, что необходимо сбрасывать позицию Data Source в начало, перед подготовкой для построения.</ResetDataSource>
+    <ResetDataSource>Значение определяет, что необходимо сбрасывать позицию data source в начало, перед подготовкой для построения.</ResetDataSource>
     <RightToLeft>Направление колонки по горизонтали.</RightToLeft>
     <SkipCells>Количество ячеек, которые остаются пустыми в начале колонок, например уже использованные этикетки листа. При направлении 'Вниз затем вправо' задайте 'Минимальное количество строк в колонке' равным количеству рядов на странице.</SkipCells>
   </StiDataBand>
@@ -1457,7 +1457,7 @@
     <SizeMode>Свойство определяет, как изменить размер последнего ряда на странице.</SizeMode>
   </StiEmptyBand>
   <StiFIMBarCodeType>
-    <AddClearZone>Добавлять поля Clear Zone или нет.</AddClearZone>
+    <AddClearZone>Добавлять поля clear zone или нет.</AddClearZone>
     <Height>Коэффициент высоты штрихкода.</Height>
     <Module>Толщина наиболее узкого штриха.</Module>
   </StiFIMBarCodeType>
@@ -1645,7 +1645,7 @@
     <File>Путь к файлу, который содержит изображение.</File>
     <GetImageDataEvent>Возникает, при получении изображения для компонента.</GetImageDataEvent>
     <GetImageURLEvent>Возникает, при получении URL изображения для компонента.</GetImageURLEvent>
-    <GlobalizedName>Значение, которое используется как ключ для Globalization Manager.</GlobalizedName>
+    <GlobalizedName>Значение, которое используется как ключ для globalization manager.</GlobalizedName>
     <Image>Изображение.</Image>
     <ImageData>Выражение для заполнения свойства изображения компонента.</ImageData>
     <ImageRotation>Значение определяет, как повернуть изображение перед выводом.</ImageRotation>
@@ -1659,18 +1659,18 @@
     <PositiveColor>Свойство определяет цвет, который будет использоваться для значения отклонения, которое больше нуля.</PositiveColor>
   </StiIndicatorStyle>
   <StiInteraction>
-    <AllowSeries>Значение определяет, что операция Drill-Down может быть выполнена для рядов.</AllowSeries>
-    <AllowSeriesElements>Значение определяет, что операция Drill-Down может быть выполнена для отдельных элементов рядов.</AllowSeriesElements>
+    <AllowSeries>Значение определяет, что операция drill-down может быть выполнена для рядов.</AllowSeries>
+    <AllowSeriesElements>Значение определяет, что операция drill-down может быть выполнена для отдельных элементов рядов.</AllowSeriesElements>
     <Bookmark>Выражение для заполнения закладки компонента.</Bookmark>
-    <DrillDownEnabled>Значение определяет, что операция Drill-Down может быть выполнена.</DrillDownEnabled>
-    <DrillDownMode>Режим открытия Drill-Down страниц.</DrillDownMode>
-    <DrillDownPage>Страница для операции Drill-Down.</DrillDownPage>
+    <DrillDownEnabled>Значение определяет, что операция drill-down может быть выполнена.</DrillDownEnabled>
+    <DrillDownMode>Режим открытия drill-down страниц.</DrillDownMode>
+    <DrillDownPage>Страница для операции drill-down.</DrillDownPage>
     <DrillDownParameter1>Первый параметр drill-down.</DrillDownParameter1>
     <DrillDownParameter2>Второй параметр drill-down.</DrillDownParameter2>
     <DrillDownParameter3>Третий параметр drill-down.</DrillDownParameter3>
     <DrillDownParameter4>Четвертый параметр drill-down.</DrillDownParameter4>
     <DrillDownParameter5>Пятый параметр drill-down.</DrillDownParameter5>
-    <DrillDownReport>Путь к отчету для операции Drill-Down.</DrillDownReport>
+    <DrillDownReport>Путь к отчету для операции drill-down.</DrillDownReport>
     <Hyperlink>Выражение для заполнения гиперссылки компонента.</Hyperlink>
     <SortingColumn>Колонка, по которой данные должны быть пересортированы во вьювере отчетов.</SortingColumn>
     <SortingEnabled>Значение определяет, разрешена ли пересортировка данных во вьювере отчетов с помощью данного компонента.</SortingEnabled>
@@ -2050,7 +2050,7 @@
     <FullConvertExpression>Значение определяет, что необходимо полностью конвертировать выражение в формат RTF. Полное преобразование выражений замедляет построение отчета.</FullConvertExpression>
     <Margins>Границы текста (слева, справа, сверху, снизу).</Margins>
     <WordWrap>Перенос текста.</WordWrap>
-    <Wysiwyg>Значение, которое определяет, что будет использоваться Wysiwyg режим отображения компонента.</Wysiwyg>
+    <Wysiwyg>Значение, которое определяет, что будет использоваться WYSIWYG режим отображения компонента.</Wysiwyg>
   </StiRichText>
   <StiRichTextBoxControl>
     <Text>Текущий текст в RichTextBox.</Text>
@@ -2128,11 +2128,11 @@
     <YAxis>Ось Y для рядов, на которой будет выведено строковое представление аргументов.</YAxis>
   </StiSeries>
   <StiSeriesInteraction>
-    <AllowSeries>Значение определяет, что операция Drill-Down может быть выполнена для ряда в целом, а не только для отдельных элементов ряда.</AllowSeries>
-    <AllowSeriesElements>Значение определяет, что операция Drill-Down может быть выполнена для отдельных элементов.</AllowSeriesElements>
-    <DrillDownEnabled>Значение определяет, что операция Drill-Down может быть выполнена.</DrillDownEnabled>
-    <DrillDownPage>Страница для операции Drill-Down.</DrillDownPage>
-    <DrillDownReport>Путь к отчету для операции Drill-Down.</DrillDownReport>
+    <AllowSeries>Значение определяет, что операция drill-down может быть выполнена для ряда в целом, а не только для отдельных элементов ряда.</AllowSeries>
+    <AllowSeriesElements>Значение определяет, что операция drill-down может быть выполнена для отдельных элементов.</AllowSeriesElements>
+    <DrillDownEnabled>Значение определяет, что операция drill-down может быть выполнена.</DrillDownEnabled>
+    <DrillDownPage>Страница для операции drill-down.</DrillDownPage>
+    <DrillDownReport>Путь к отчету для операции drill-down.</DrillDownReport>
     <Hyperlink>Выражение для заполнения гиперссылки компонента.</Hyperlink>
     <HyperlinkDataColumn>Наименование колонки, которая содержит значение гиперссылки.</HyperlinkDataColumn>
     <ListOfHyperlinks>Выражение для заполнения списка гиперссылок. Пример: 1;2;3</ListOfHyperlinks>
@@ -2199,7 +2199,7 @@
   </StiSimpleBorder>
   <StiSimpleText>
     <GetValueEvent>Срабатывает, когда текст подготавливается для построения.</GetValueEvent>
-    <GlobalizedName>Значение, которое используется как ключ для Globalization Manager.</GlobalizedName>
+    <GlobalizedName>Значение, которое используется как ключ для globalization manager.</GlobalizedName>
     <HideZeros>Значение определяет, что не нужно показывать нули.</HideZeros>
     <LinesOfUnderline>Значение определяет, что необходимо подчеркивать строки.</LinesOfUnderline>
     <MaxNumberOfLines>Максимальное количество линий, которые определяют ограничение растягивания по высоте.</MaxNumberOfLines>
