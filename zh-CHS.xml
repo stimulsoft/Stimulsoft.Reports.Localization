@@ -532,11 +532,13 @@
     <EnterUserNameToLogin>输入用户名（电子邮件）以登录</EnterUserNameToLogin>
     <ExecutionError>执行错误</ExecutionError>
     <ExpiredDate>到期日期</ExpiredDate>
+    <ExpiresNever>永不过期</ExpiresNever>
     <FileStorageWindowTitleEdit>编辑文件存储</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>新文件存储</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>编辑文件夹</FolderWindowTitleEdit>
     <FolderWindowTitleNew>新文件夹</FolderWindowTitleNew>
     <ForExample>例如</ForExample>
+    <GenerateNewLink>生成新链接</GenerateNewLink>
     <GroupBoxAttachedItems>附加项目</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>注册即表示您同意条款</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>已有账户</HyperlinkAlreadyHaveAccount>
@@ -720,13 +722,13 @@
     <WizardExcelDescription>使用Excel数据新建报表.</WizardExcelDescription>
     <WizardJsonDescription>使用JSON数据新建报表.</WizardJsonDescription>
     <WizardPrivateShare>禁止访问</WizardPrivateShare>
-    <WizardPrivateShareDescription>对项目的外部访问受到限制.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>任何人都无法打开此链接</WizardPrivateShareDescription>
     <WizardPublicShare>公共访问</WizardPublicShare>
-    <WizardPublicShareDescription>任何拥有此链接的人都可以访问此项目。</WizardPublicShareDescription>
+    <WizardPublicShareDescription>任何拥有此链接的人都可以打开它</WizardPublicShareDescription>
     <WizardRegisteredShare>授权访问</WizardRegisteredShare>
     <WizardRegisteredShareDescription>仅对任何工作区的注册用户进行外部访问.</WizardRegisteredShareDescription>
     <WizardTeamShare>团队访问</WizardTeamShare>
-    <WizardTeamShareDescription>仅供一个工作空间的用户进行外部访问</WizardTeamShareDescription>
+    <WizardTeamShareDescription>仅您工作空间的成员可以打开此链接</WizardTeamShareDescription>
     <WizardXmlDescription>使用XML数据创建报表.</WizardXmlDescription>
     <YourPlan>您的计划</YourPlan>
   </Cloud>
@@ -3548,6 +3550,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL查询的请求超时超过报表设计器的请求超时。将设计器组件的请求超时设置为不小于超过{0}秒。</ChangeRequestTimeout>
+    <Copied>已复制</Copied>
     <DatabaseAlreadyExists>数据库已存在</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>已存在同名数据库。是否要向其中添加表？</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>此函数将数据源转换为{0}。要成功检索数据，所有表名和列名都必须匹配。查询将不会被转换。您想继续吗?</DatabaseTypeChangeWarning>
@@ -6331,6 +6334,8 @@
     <qnDeleteUser>您是否想要删除用户 {0}?</qnDeleteUser>
     <qnDeleteUserDescription>该用户将从团队中移除，并且无法再以 {0} 的身份登录。</qnDeleteUserDescription>
     <qnDictionaryNew>您是否想要创建新的字典?</qnDictionaryNew>
+    <qnGenerateNewLink>要生成新链接吗？</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>当前的链接、嵌入代码和二维码将立即失效。</qnGenerateNewLinkDescription>
     <qnLanguageNew>您已经改变报表语言。这将导致新的报表代码生成。 您是否确定要保存当前语言?</qnLanguageNew>
     <qnPageDelete>您是否想要删除页面?</qnPageDelete>
     <qnRemove>您是否想要移除?</qnRemove>

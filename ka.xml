@@ -532,11 +532,13 @@
     <EnterUserNameToLogin>შესვლისთვის შეიყვანეთ user name (email).</EnterUserNameToLogin>
     <ExecutionError>გაშვების შეცდომა</ExecutionError>
     <ExpiredDate>ვადის გასვლის თარიღი</ExpiredDate>
+    <ExpiresNever>არასოდეს</ExpiresNever>
     <FileStorageWindowTitleEdit>ფაილების საცავის რედაქტირება</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>ახალი ფაილების საცავის შექმნა</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>საქაღალდის რედაქტირება</FolderWindowTitleEdit>
     <FolderWindowTitleNew>ახალი საქაღალდე</FolderWindowTitleNew>
     <ForExample>მაგალითად</ForExample>
+    <GenerateNewLink>ახალი ბმულის გენერირება</GenerateNewLink>
     <GroupBoxAttachedItems>მიმაგრებული ელემენტები</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>რეგისტრაციით თქვენ ეთანხმებით პირობებს.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>უკვე გაქვთ ანგარიში</HyperlinkAlreadyHaveAccount>
@@ -721,13 +723,13 @@
     <WizardExcelDescription>ახალი რეპორტის შექმნა Excel-ის მონაცემებით.</WizardExcelDescription>
     <WizardJsonDescription>ახალი რეპორტის შექმნა JSON-ის მონაცემებით.</WizardJsonDescription>
     <WizardPrivateShare>წვდომის გარეშე</WizardPrivateShare>
-    <WizardPrivateShareDescription>გარე წვდომა ამ ელემენტთან აკრძალულია.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>ბმულის გახსნა არავის შეუძლია</WizardPrivateShareDescription>
     <WizardPublicShare>საჯარო წვდომა</WizardPublicShare>
-    <WizardPublicShareDescription>ამ ელემენტზე წვდომა აქვს ყველას, ვისაც ბმული აქვს.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>ბმულის გახსნა შეუძლია ყველას, ვისაც ის აქვს</WizardPublicShareDescription>
     <WizardRegisteredShare>ავტორიზირებული წვდომა</WizardRegisteredShare>
     <WizardRegisteredShareDescription>გარე წვდომა ნებადართულია რეგისტრირებული მომხმარებლისთვის ნებისმიერი სამუშაო სივრციდან.</WizardRegisteredShareDescription>
     <WizardTeamShare>ჯგუფური წვდომა</WizardTeamShare>
-    <WizardTeamShareDescription>გარე წვდომა ერთი სამუშაო სივრცის მომხმარებლებისათვის.</WizardTeamShareDescription>
+    <WizardTeamShareDescription>ბმულის გახსნა შეუძლიათ მხოლოდ თქვენი სამუშაო სივრცის წევრებს</WizardTeamShareDescription>
     <WizardXmlDescription>ახალი რეპორტის შექმნა XML-ის მონაცემებით.</WizardXmlDescription>
     <YourPlan>თქვენი გეგმა</YourPlan>
   </Cloud>
@@ -3571,6 +3573,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL მოთხვნათა შესრულების დრო აჭარბებს რეპორტების დიზაინერში მითითებულ მაქსიმალურ დროს. გთხოვთ დიზაინერში მიუთითოთ არანაკლებ {0} წამისა.</ChangeRequestTimeout>
+    <Copied>დაკოპირდა</Copied>
     <DatabaseAlreadyExists>მონაცემთა ბაზა უკვე არსებობს</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>ამ სახელის მქონე მონაცემთა ბაზა უკვე არსებობს. გსურთ მასში ცხრილების დამატება?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>ეს ფუნქცია გარდაქმნის მონაცემთა წყაროს {0}. მონაცემთა წარმატებული მიღებისთვის ყველა ცხრილი და სვეტების სახელები უნდა იყოს იდენტური. მოთხოვნები არ იქნება გარდაქმნილი. ნამდვილად გსურთ გაგრძელება?</DatabaseTypeChangeWarning>
@@ -6413,6 +6416,8 @@
     <qnDeleteUser>გნებავთ მომხმარებლის {0} წაშლა?</qnDeleteUser>
     <qnDeleteUserDescription>მომხმარებელი წაიშლება გუნდიდან და ვეღარ შეძლებს შესვლას, როგორც {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>გნებავთ ახალი ლექსიკონის შექმნა?</qnDictionaryNew>
+    <qnGenerateNewLink>დაგენერირდეს ახალი ბმული?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>მიმდინარე ბმული, ჩაშენებული კოდი და QR კოდი დაუყოვნებლივ შეწყვეტს მუშაობას.</qnGenerateNewLinkDescription>
     <qnLanguageNew>თქვენ შეცვალეთ რეპორტის ენა. უნდა დაგენერირდეს ახალი კოდი. გნებავთ ცვლილებების შენახვა?</qnLanguageNew>
     <qnPageDelete>გნებავთ გვერდის წაშლა?</qnPageDelete>
     <qnRemove>გნებავთ წაშლა?</qnRemove>

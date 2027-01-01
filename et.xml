@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>Sisselogimiseks sisestage kasutajanimi (e-post).</EnterUserNameToLogin>
     <ExecutionError>Täitmisviga</ExecutionError>
     <ExpiredDate>Aegumiskuupäev</ExpiredDate>
+    <ExpiresNever>Mitte kunagi</ExpiresNever>
     <FileStorageWindowTitleEdit>Redigeeri failisalvestust</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>Uus failisalvestus</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>Redigeeri kausta</FolderWindowTitleEdit>
     <FolderWindowTitleNew>Uus kaust</FolderWindowTitleNew>
     <ForExample>Näiteks</ForExample>
+    <GenerateNewLink>Genereeri uus link</GenerateNewLink>
     <GroupBoxAttachedItems>Manustatud üksused</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>Registreerudes nõustute tingimustega.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>Mul on juba konto</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Loo aruanne Exceli andmetega.</WizardExcelDescription>
     <WizardJsonDescription>Loo aruanne JSON-andmetega.</WizardJsonDescription>
     <WizardPrivateShare>Juurdepääs puudub</WizardPrivateShare>
-    <WizardPrivateShareDescription>Väline juurdepääs üksusele on piiratud.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>Keegi ei saa linki avada</WizardPrivateShareDescription>
     <WizardPublicShare>Avalik juurdepääs</WizardPublicShare>
-    <WizardPublicShareDescription>Sellele üksusele pääseb ligi igaüks, kellel on link.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>Lingi saab avada igaüks, kellel see on</WizardPublicShareDescription>
     <WizardRegisteredShare>Autoriseeritud juurdepääs</WizardRegisteredShare>
     <WizardRegisteredShareDescription>Väline juurdepääs ainult registreeritud kasutajatele mis tahes tööruumist.</WizardRegisteredShareDescription>
     <WizardTeamShare>Meeskonna juurdepääs</WizardTeamShare>
-    <WizardTeamShareDescription>Väline juurdepääs ainult ühe tööruumi kasutajatele.</WizardTeamShareDescription>
+    <WizardTeamShareDescription>Linki saavad avada ainult teie tööruumi liikmed</WizardTeamShareDescription>
     <WizardXmlDescription>Loo aruanne XML-andmetega.</WizardXmlDescription>
     <YourPlan>Teie pakett</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL-päringute ajalõpp ületab aruande kujundaja päringu ajalõpu. Määrake kujundaja komponendi päringu ajalõpuks vähemalt {0} sekundit.</ChangeRequestTimeout>
+    <Copied>Kopeeritud</Copied>
     <DatabaseAlreadyExists>Andmebaas on juba olemas</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Selle nimega andmebaas on juba olemas. Kas soovite sellesse tabeleid lisada?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>See funktsioon teisendab andmeallika tüübiks {0}. Andmete edukaks hankimiseks peavad kõigi tabelite ja veergude nimed ühtima. Päringuid ei teisendata. Kas soovite jätkata?</DatabaseTypeChangeWarning>
@@ -6318,6 +6321,8 @@
     <qnDeleteUser>Kas kustutada kasutaja {0}?</qnDeleteUser>
     <qnDeleteUserDescription>Kasutaja eemaldatakse meeskonnast ega saa enam sisse logida kasutajana {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>Kas soovite luua uue sõnastiku?</qnDictionaryNew>
+    <qnGenerateNewLink>Kas genereerida uus link?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>Praegune link, manustamiskood ja QR-kood lakkavad kohe töötamast.</qnGenerateNewLinkDescription>
     <qnLanguageNew>Muutsite aruande keelt. See toob kaasa uue aruandekoodi genereerimise. Kas olete kindel, et soovite uue keele salvestada?</qnLanguageNew>
     <qnPageDelete>Kas soovite lehekülje kustutada?</qnPageDelete>
     <qnRemove>Kas soovite eemaldada?</qnRemove>

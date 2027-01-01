@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>Pro přihlášení zadejte uživatelské jméno (e-mail).</EnterUserNameToLogin>
     <ExecutionError>Chyba při spuštění</ExecutionError>
     <ExpiredDate>Datum vypršení</ExpiredDate>
+    <ExpiresNever>Nikdy</ExpiresNever>
     <FileStorageWindowTitleEdit>Upravit úložiště souborů</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>Nové úložiště souborů</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>Upravit složku</FolderWindowTitleEdit>
     <FolderWindowTitleNew>Nová složka</FolderWindowTitleNew>
     <ForExample>Například</ForExample>
+    <GenerateNewLink>Generovat nový odkaz</GenerateNewLink>
     <GroupBoxAttachedItems>Připojené položky</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>Registrací souhlasíte s podmínkami.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>Již mám účet</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Vytvořit report s daty z Excelu.</WizardExcelDescription>
     <WizardJsonDescription>Vytvořit report s daty JSON.</WizardJsonDescription>
     <WizardPrivateShare>Bez přístupu</WizardPrivateShare>
-    <WizardPrivateShareDescription>Externí přístup k položce je omezen.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>Odkaz nemůže otevřít nikdo</WizardPrivateShareDescription>
     <WizardPublicShare>Veřejný přístup</WizardPublicShare>
-    <WizardPublicShareDescription>K této položce má přístup každý, kdo má odkaz.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>Odkaz může otevřít každý, kdo ho má</WizardPublicShareDescription>
     <WizardRegisteredShare>Autorizovaný přístup</WizardRegisteredShare>
     <WizardRegisteredShareDescription>Externí přístup pouze pro registrované uživatele z jakéhokoli pracovního prostoru.</WizardRegisteredShareDescription>
     <WizardTeamShare>Týmový přístup</WizardTeamShare>
-    <WizardTeamShareDescription>Externí přístup pouze pro uživatele jednoho pracovního prostoru.</WizardTeamShareDescription>
+    <WizardTeamShareDescription>Odkaz mohou otevřít pouze členové vašeho pracovního prostoru</WizardTeamShareDescription>
     <WizardXmlDescription>Vytvořit report s daty XML.</WizardXmlDescription>
     <YourPlan>Váš plán</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Časový limit požadavků pro SQL dotazy překračuje časový limit požadavků návrháře reportů. Nastavte časový limit požadavků komponenty návrháře na hodnotu nejméně {0} sekund.</ChangeRequestTimeout>
+    <Copied>Zkopírováno</Copied>
     <DatabaseAlreadyExists>Databáze již existuje</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Databáze s tímto názvem již existuje. Chcete do ní přidat tabulky?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>Tato funkce převede datový zdroj na {0}. Pro úspěšné získání dat se musí shodovat všechny názvy tabulek a sloupců. Dotazy nebudou převedeny. Chcete pokračovat?</DatabaseTypeChangeWarning>
@@ -6315,6 +6318,8 @@ E-mail byl odeslán na adresu "{0}". Obsahuje odkaz pro potvrzení vaší regist
     <qnDeleteUser>Smazat uživatele {0}?</qnDeleteUser>
     <qnDeleteUserDescription>Uživatel bude odebrán z týmu a už se nebude moci přihlásit jako {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>Chcete vytvořit nový slovník?</qnDictionaryNew>
+    <qnGenerateNewLink>Vygenerovat nový odkaz?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>Aktuální odkaz, kód pro vložení a QR kód okamžitě přestanou fungovat.</qnGenerateNewLinkDescription>
     <qnLanguageNew>Změnil(a) jste jazyk sestavy. Povede to k novému generování kódu sestavy. Jste si jistý(á), že chcete uložit nový jazyk?</qnLanguageNew>
     <qnPageDelete>Chcete smazat stránku?</qnPageDelete>
     <qnRemove>Skutečně odstranit?</qnRemove>

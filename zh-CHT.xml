@@ -532,11 +532,13 @@
     <EnterUserNameToLogin>輸入使用者名稱（電子郵件）以登入。</EnterUserNameToLogin>
     <ExecutionError>執行錯誤</ExecutionError>
     <ExpiredDate>到期日</ExpiredDate>
+    <ExpiresNever>永不過期</ExpiresNever>
     <FileStorageWindowTitleEdit>編輯檔案儲存</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>新增檔案儲存體</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>編輯資料夾</FolderWindowTitleEdit>
     <FolderWindowTitleNew>新增資料夾</FolderWindowTitleNew>
     <ForExample>例如</ForExample>
+    <GenerateNewLink>產生新連結</GenerateNewLink>
     <GroupBoxAttachedItems>附加項目</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>註冊即表示您同意條款。</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>已經有帳戶</HyperlinkAlreadyHaveAccount>
@@ -720,13 +722,13 @@
     <WizardExcelDescription>使用 Excel 資料建立報表。</WizardExcelDescription>
     <WizardJsonDescription>使用 JSON 資料建立報表。</WizardJsonDescription>
     <WizardPrivateShare>無存取權限</WizardPrivateShare>
-    <WizardPrivateShareDescription>此項目的外部存取受到限制。</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>任何人都無法開啟此連結</WizardPrivateShareDescription>
     <WizardPublicShare>公開存取</WizardPublicShare>
-    <WizardPublicShareDescription>任何擁有此連結的人都可以存取此項目。</WizardPublicShareDescription>
+    <WizardPublicShareDescription>任何擁有此連結的人都可以開啟它</WizardPublicShareDescription>
     <WizardRegisteredShare>授權存取</WizardRegisteredShare>
     <WizardRegisteredShareDescription>僅限任何工作區的已註冊使用者進行外部存取。</WizardRegisteredShareDescription>
     <WizardTeamShare>團隊存取</WizardTeamShare>
-    <WizardTeamShareDescription>僅限單一工作區的使用者進行外部存取。</WizardTeamShareDescription>
+    <WizardTeamShareDescription>只有您工作區的成員可以開啟此連結</WizardTeamShareDescription>
     <WizardXmlDescription>使用 XML 資料建立報表。</WizardXmlDescription>
     <YourPlan>您的方案</YourPlan>
   </Cloud>
@@ -3546,6 +3548,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL 查詢的要求逾時超過報表設計器的要求逾時。請將設計器元件的要求逾時設定為不少於 {0} 秒。</ChangeRequestTimeout>
+    <Copied>已複製</Copied>
     <DatabaseAlreadyExists>資料庫已存在</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>已存在同名資料庫。是否要向其中新增資料表？</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>此功能會將資料來源轉換為 {0}。若要成功擷取資料，所有表格與欄名稱必須相符。查詢將不會被轉換。要繼續嗎？</DatabaseTypeChangeWarning>
@@ -6316,6 +6319,8 @@
     <qnDeleteUser>您是否想要刪除使用者 {0}?</qnDeleteUser>
     <qnDeleteUserDescription>該使用者將從團隊中移除，且無法再以 {0} 的身分登入。</qnDeleteUserDescription>
     <qnDictionaryNew>您是否想要創建新的字典?</qnDictionaryNew>
+    <qnGenerateNewLink>要產生新連結嗎？</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>目前的連結、內嵌程式碼和 QR 碼將立即失效。</qnGenerateNewLinkDescription>
     <qnLanguageNew>您已經改變報表語言。這將導致新的報表代碼生成。 您是否確定要保存當前語言?</qnLanguageNew>
     <qnPageDelete>您是否想要刪除頁面?</qnPageDelete>
     <qnRemove>您是否想要移除?</qnRemove>

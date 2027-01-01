@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>Ange användarnamn (e-post) för att logga in.</EnterUserNameToLogin>
     <ExecutionError>Körningsfel</ExecutionError>
     <ExpiredDate>Utgångsdatum</ExpiredDate>
+    <ExpiresNever>Aldrig</ExpiresNever>
     <FileStorageWindowTitleEdit>Redigera fillagring</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>Ny fillagring</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>Redigera mapp</FolderWindowTitleEdit>
     <FolderWindowTitleNew>Ny mapp</FolderWindowTitleNew>
     <ForExample>Till exempel</ForExample>
+    <GenerateNewLink>Generera ny länk</GenerateNewLink>
     <GroupBoxAttachedItems>Bifogade objekt</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>Genom att registrera dig godkänner du villkoren.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>Har du redan ett konto</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Skapa en rapport med Excel-data.</WizardExcelDescription>
     <WizardJsonDescription>Skapa en rapport med JSON-data.</WizardJsonDescription>
     <WizardPrivateShare>Ingen åtkomst</WizardPrivateShare>
-    <WizardPrivateShareDescription>Extern åtkomst till objektet är begränsad.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>Ingen kan öppna länken</WizardPrivateShareDescription>
     <WizardPublicShare>Offentlig åtkomst</WizardPublicShare>
-    <WizardPublicShareDescription>Alla som har länken har åtkomst till det här objektet.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>Alla som har länken kan öppna den</WizardPublicShareDescription>
     <WizardRegisteredShare>Auktoriserad åtkomst</WizardRegisteredShare>
     <WizardRegisteredShareDescription>Extern åtkomst endast för registrerade användare från valfri arbetsyta.</WizardRegisteredShareDescription>
     <WizardTeamShare>Teamåtkomst</WizardTeamShare>
-    <WizardTeamShareDescription>Extern åtkomst endast för användare i en arbetsyta.</WizardTeamShareDescription>
+    <WizardTeamShareDescription>Endast medlemmar i din arbetsyta kan öppna länken</WizardTeamShareDescription>
     <WizardXmlDescription>Skapa en rapport med XML-data.</WizardXmlDescription>
     <YourPlan>Din plan</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Tidsgränsen för SQL-frågor överskrider tidsgränsen för rapportdesignern. Ställ in tidsgränsen för designerkomponenten till minst {0} sekunder.</ChangeRequestTimeout>
+    <Copied>Kopierat</Copied>
     <DatabaseAlreadyExists>Databasen finns redan</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Det finns redan en databas med det här namnet. Vill du lägga till tabeller i den?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>Den här funktionen konverterar datakällan till {0}. För att data ska kunna hämtas korrekt måste alla tabell- och kolumnnamn stämma överens. Frågor konverteras inte. Vill du fortsätta?</DatabaseTypeChangeWarning>
@@ -6315,6 +6318,8 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <qnDeleteUser>Vill du radera användaren {0}?</qnDeleteUser>
     <qnDeleteUserDescription>Användaren tas bort från teamet och kan inte längre logga in som {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>Vill du skapa en ny ordbok?</qnDictionaryNew>
+    <qnGenerateNewLink>Vill du generera en ny länk?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>Den nuvarande länken, inbäddningskoden och QR-koden slutar fungera direkt.</qnGenerateNewLinkDescription>
     <qnLanguageNew>Du har ändrat rapportens språk. Det betyder att en ny rapport kommer att genereras. Är du säker på att du vill spara det nya språket?</qnLanguageNew>
     <qnPageDelete>Vill du radera sida?</qnPageDelete>
     <qnRemove>Vill du radera?</qnRemove>

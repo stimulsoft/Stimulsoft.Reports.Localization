@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>लॉग इन करने के लिए उपयोगकर्ता नाम (ईमेल) दर्ज करें।</EnterUserNameToLogin>
     <ExecutionError>निष्पादन त्रुटि</ExecutionError>
     <ExpiredDate>समाप्ति तिथि</ExpiredDate>
+    <ExpiresNever>कभी नहीं</ExpiresNever>
     <FileStorageWindowTitleEdit>फ़ाइल संग्रहण संपादित करें</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>नया फ़ाइल संग्रहण</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>फ़ोल्डर संपादित करें</FolderWindowTitleEdit>
     <FolderWindowTitleNew>नया फ़ोल्डर</FolderWindowTitleNew>
     <ForExample>उदाहरण के लिए</ForExample>
+    <GenerateNewLink>नया लिंक उत्पन्न करें</GenerateNewLink>
     <GroupBoxAttachedItems>संलग्न आइटम</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>पंजीकरण करके आप शर्तों से सहमत होते हैं।</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>पहले से खाता है</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Excel डेटा के साथ एक रिपोर्ट बनाएँ।</WizardExcelDescription>
     <WizardJsonDescription>JSON डेटा के साथ एक रिपोर्ट बनाएँ।</WizardJsonDescription>
     <WizardPrivateShare>कोई पहुँच नहीं</WizardPrivateShare>
-    <WizardPrivateShareDescription>आइटम तक बाहरी पहुँच प्रतिबंधित है।</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>कोई भी लिंक नहीं खोल सकता</WizardPrivateShareDescription>
     <WizardPublicShare>सार्वजनिक पहुँच</WizardPublicShare>
-    <WizardPublicShareDescription>जिसके पास भी लिंक है, वह इस आइटम को एक्सेस कर सकता है।</WizardPublicShareDescription>
+    <WizardPublicShareDescription>जिसके पास भी लिंक है, वह इसे खोल सकता है</WizardPublicShareDescription>
     <WizardRegisteredShare>अधिकृत पहुँच</WizardRegisteredShare>
     <WizardRegisteredShareDescription>केवल किसी भी कार्यक्षेत्र से पंजीकृत उपयोगकर्ताओं के लिए बाहरी पहुँच।</WizardRegisteredShareDescription>
     <WizardTeamShare>टीम पहुँच</WizardTeamShare>
-    <WizardTeamShareDescription>केवल एक कार्यक्षेत्र के उपयोगकर्ताओं के लिए बाहरी पहुँच।</WizardTeamShareDescription>
+    <WizardTeamShareDescription>केवल आपके कार्यक्षेत्र के सदस्य लिंक खोल सकते हैं</WizardTeamShareDescription>
     <WizardXmlDescription>XML डेटा के साथ एक रिपोर्ट बनाएँ।</WizardXmlDescription>
     <YourPlan>आपकी योजना</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQL क्वेरी के लिए अनुरोध टाइमआउट रिपोर्ट डिज़ाइनर के अनुरोध टाइमआउट से अधिक है। डिज़ाइनर घटक के लिए अनुरोध टाइमआउट को कम से कम {0} सेकंड पर सेट करें।</ChangeRequestTimeout>
+    <Copied>कॉपी किया गया</Copied>
     <DatabaseAlreadyExists>डेटाबेस पहले से मौजूद है</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>इस नाम का डेटाबेस पहले से मौजूद है। क्या आप इसमें तालिकाएँ जोड़ना चाहते हैं?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>सावधान रहें। यह फ़ंक्शन डेटा स्रोत को {0} में बदल देता है। डेटा को सफलतापूर्वक प्राप्त करने के लिए, सभी तालिका और कॉलम नाम मेल खाने चाहिए। क्वेरी परिवर्तित नहीं होंगी। क्या आप आगे बढ़ना चाहते हैं?</DatabaseTypeChangeWarning>
@@ -6318,6 +6321,8 @@
     <qnDeleteUser>क्या आप उपयोगकर्ता {0} को हटाना चाहते हैं?</qnDeleteUser>
     <qnDeleteUserDescription>उपयोगकर्ता को टीम से हटा दिया जाएगा और वह अब {0} के रूप में लॉग इन नहीं कर पाएगा।</qnDeleteUserDescription>
     <qnDictionaryNew>क्या आप नया शब्दकोश बनाना चाहते हैं?</qnDictionaryNew>
+    <qnGenerateNewLink>नया लिंक उत्पन्न करें?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>मौजूदा लिंक, एम्बेड कोड और QR कोड तुरंत काम करना बंद कर देंगे।</qnGenerateNewLinkDescription>
     <qnLanguageNew>आपने रिपोर्ट की भाषा बदल दी है। इससे नए रिपोर्ट कोड का निर्माण होगा। क्या आप निश्चित हैं कि आप नई भाषा सहेजना चाहते हैं?</qnLanguageNew>
     <qnPageDelete>क्या आप पेज हटाना चाहते हैं?</qnPageDelete>
     <qnRemove>क्या आप हटाना चाहते हैं?</qnRemove>

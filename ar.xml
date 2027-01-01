@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>أدخل اسم المستخدم (البريد الإلكتروني) لتسجيل الدخول.</EnterUserNameToLogin>
     <ExecutionError>خطأ في التنفيذ</ExecutionError>
     <ExpiredDate>تاريخ انتهاء الصلاحية</ExpiredDate>
+    <ExpiresNever>أبدًا</ExpiresNever>
     <FileStorageWindowTitleEdit>تحرير مخزن الملفات</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>مخزن ملفات جديد</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>تحرير مجلد</FolderWindowTitleEdit>
     <FolderWindowTitleNew>مجلد جديد</FolderWindowTitleNew>
     <ForExample>مثال</ForExample>
+    <GenerateNewLink>إنشاء رابط جديد</GenerateNewLink>
     <GroupBoxAttachedItems>عناصر مرفقة</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>بتسجيلك فأنت توافق على الشروط.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>لديك حساب</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>إنشاء تقرير مع بيانات Excel.</WizardExcelDescription>
     <WizardJsonDescription>إنشاء تقرير مع بيانات JSON.</WizardJsonDescription>
     <WizardPrivateShare>لا يوجد وصول</WizardPrivateShare>
-    <WizardPrivateShareDescription>الوصول الخارجي إلى العنصر مقيد</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>لا يمكن لأي شخص فتح الرابط</WizardPrivateShareDescription>
     <WizardPublicShare>وصول عام</WizardPublicShare>
-    <WizardPublicShareDescription>يمكن لأي شخص لديه الرابط الوصول إلى هذا العنصر.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>يمكن لأي شخص لديه الرابط فتحه</WizardPublicShareDescription>
     <WizardRegisteredShare>وصول مصرح به</WizardRegisteredShare>
     <WizardRegisteredShareDescription>وصول خارجي للمستخدمين المسجلين فقط من أي مساحة عمل</WizardRegisteredShareDescription>
     <WizardTeamShare>وصول الفريق</WizardTeamShare>
-    <WizardTeamShareDescription>وصول خارجي لمستخدمي مساحة عمل واحدة فقط</WizardTeamShareDescription>
+    <WizardTeamShareDescription>يمكن لأعضاء مساحة عملك فقط فتح الرابط</WizardTeamShareDescription>
     <WizardXmlDescription>إنشاء تقرير مع بيانات XML.</WizardXmlDescription>
     <YourPlan>خطتك</YourPlan>
   </Cloud>
@@ -3553,6 +3555,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>مهلة الطلب لاستعلامات SQL تتجاوز مهلة الطلب في مصمم التقارير. اضبط مهلة الطلب لمكون المصمم على ما لا يقل عن {0} ثانية.</ChangeRequestTimeout>
+    <Copied>تم النسخ</Copied>
     <DatabaseAlreadyExists>قاعدة البيانات موجودة بالفعل</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>توجد بالفعل قاعدة بيانات بهذا الاسم. هل تريد إضافة جداول إليها؟</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>تحوّل هذه الوظيفة مصدر البيانات إلى {0}. لاسترداد البيانات بنجاح، يجب أن تتطابق جميع أسماء الجداول والأعمدة. لن يتم تحويل الاستعلامات. هل تريد المتابعة؟</DatabaseTypeChangeWarning>
@@ -6344,6 +6347,8 @@
     <qnDeleteUser>هل تريد حذف المستخدم {0}؟</qnDeleteUser>
     <qnDeleteUserDescription>ستتم إزالة المستخدم من الفريق ولن يتمكن بعد ذلك من تسجيل الدخول باسم {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>هل تريد إنشاء قاموس جديد؟</qnDictionaryNew>
+    <qnGenerateNewLink>هل تريد إنشاء رابط جديد؟</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>سيتوقف الرابط الحالي ورمز التضمين ورمز QR عن العمل فورًا.</qnGenerateNewLinkDescription>
     <qnLanguageNew>لقد غيرت لغة التقرير. سيؤدي ذلك إلى إنشاء كود جديد للتقرير. هل أنت متأكد من أنك تريد حفظ اللغة الجديدة؟</qnLanguageNew>
     <qnPageDelete>هل تريد حذف الصفحة؟</qnPageDelete>
     <qnRemove>هل تريد الإزالة؟</qnRemove>

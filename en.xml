@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>Enter user name (email) to log in.</EnterUserNameToLogin>
     <ExecutionError>Execution error</ExecutionError>
     <ExpiredDate>Expiration date</ExpiredDate>
+    <ExpiresNever>Never</ExpiresNever>
     <FileStorageWindowTitleEdit>Edit file storage</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>New file storage</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>Edit folder</FolderWindowTitleEdit>
     <FolderWindowTitleNew>New folder</FolderWindowTitleNew>
     <ForExample>For example</ForExample>
+    <GenerateNewLink>Generate new link</GenerateNewLink>
     <GroupBoxAttachedItems>Attached items</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>By registering you agree to Terms.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>Already have an account</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Create a report with Excel data.</WizardExcelDescription>
     <WizardJsonDescription>Create a report with JSON data.</WizardJsonDescription>
     <WizardPrivateShare>No access</WizardPrivateShare>
-    <WizardPrivateShareDescription>External access to the item is restricted</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>No one can open the link</WizardPrivateShareDescription>
     <WizardPublicShare>Public access</WizardPublicShare>
-    <WizardPublicShareDescription>Anyone with the link can access this item.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>Anyone with the link can open it</WizardPublicShareDescription>
     <WizardRegisteredShare>Authorized access</WizardRegisteredShare>
     <WizardRegisteredShareDescription>External access only for registered users from any workspace</WizardRegisteredShareDescription>
     <WizardTeamShare>Team access</WizardTeamShare>
-    <WizardTeamShareDescription>External access for users of one workspace only</WizardTeamShareDescription>
+    <WizardTeamShareDescription>Only members of your workspace can open the link</WizardTeamShareDescription>
     <WizardXmlDescription>Create a report with XML data.</WizardXmlDescription>
     <YourPlan>Your plan</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>The request timeout for SQL queries exceeds the request timeout of the report designer. Set the request timeout for the designer component to no less than {0} seconds.</ChangeRequestTimeout>
+    <Copied>Copied</Copied>
     <DatabaseAlreadyExists>Database already exists</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>A database with this name already exists. Do you want to add tables to it?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>This function converts the data source to {0}. To retrieve data, all table and column names must match. Queries will not be converted. Do you want to proceed?</DatabaseTypeChangeWarning>
@@ -6318,6 +6321,8 @@
     <qnDeleteUser>Delete user {0}?</qnDeleteUser>
     <qnDeleteUserDescription>The user will be removed from the team and will no longer be able to log in as {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>Do you want to create new dictionary?</qnDictionaryNew>
+    <qnGenerateNewLink>Generate a new link?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>The current link, embed code and QR code will stop working right away.</qnGenerateNewLinkDescription>
     <qnLanguageNew>You have changed the language of the report. This will lead to the generation of new report code. Are you certain you want to save the new language?</qnLanguageNew>
     <qnPageDelete>Do you want to delete page?</qnPageDelete>
     <qnRemove>Do you want to remove?</qnRemove>

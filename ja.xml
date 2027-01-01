@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>ユーザー名（メールアドレス）を入力し、ログインします。</EnterUserNameToLogin>
     <ExecutionError>実行エラー</ExecutionError>
     <ExpiredDate>有効期限</ExpiredDate>
+    <ExpiresNever>無期限</ExpiresNever>
     <FileStorageWindowTitleEdit>ファイルストレージの編集</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>新規ファイルストレージ</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>フォルダの編集</FolderWindowTitleEdit>
     <FolderWindowTitleNew>新規フォルダ</FolderWindowTitleNew>
     <ForExample>例えば</ForExample>
+    <GenerateNewLink>新しいリンクを生成</GenerateNewLink>
     <GroupBoxAttachedItems>付属品</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>登録することにより、利用規約に同意します。</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>すでにアカウントを持っている</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Excelデータを使用してレポートを作成します。</WizardExcelDescription>
     <WizardJsonDescription>JSONデータを使用してレポートを作成します。</WizardJsonDescription>
     <WizardPrivateShare>アクセスなし</WizardPrivateShare>
-    <WizardPrivateShareDescription>アイテムへの外部アクセスは制限されています。</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>誰もリンクを開けません</WizardPrivateShareDescription>
     <WizardPublicShare>パブリック・アクセス</WizardPublicShare>
-    <WizardPublicShareDescription>リンクを知っている全員がこのアイテムにアクセスできます。</WizardPublicShareDescription>
+    <WizardPublicShareDescription>リンクを知っている全員が開けます</WizardPublicShareDescription>
     <WizardRegisteredShare>認可されたアクセス</WizardRegisteredShare>
     <WizardRegisteredShareDescription>任意のワークスペースから登録されたユーザーのみの外部アクセス。</WizardRegisteredShareDescription>
     <WizardTeamShare>チームアクセス</WizardTeamShare>
-    <WizardTeamShareDescription>1つのワークスペースのユーザーのみの外部アクセス</WizardTeamShareDescription>
+    <WizardTeamShareDescription>ワークスペースのメンバーのみがリンクを開けます</WizardTeamShareDescription>
     <WizardXmlDescription>XMLデータを含むレポートを作成します。</WizardXmlDescription>
     <YourPlan>あなたのプラン</YourPlan>
   </Cloud>
@@ -3546,6 +3548,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>SQLクエリの要求タイムアウトが、レポートデザイナの要求タイムアウトを超えています。 デザイナー部品の要求タイムアウトを{0}秒以上に設定します。</ChangeRequestTimeout>
+    <Copied>コピーしました</Copied>
     <DatabaseAlreadyExists>データベースは既に存在します</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>この名前のデータベースは既に存在します。テーブルを追加しますか？</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>この関数はデータソースを{0}に変換します。データを正常に取得するには、すべてのテーブル名と列名が一致する必要があります。クエリは変換されません。続行しますか？</DatabaseTypeChangeWarning>
@@ -6320,6 +6323,8 @@
     <qnDeleteUser>ユーザー {0} を削除しますか？</qnDeleteUser>
     <qnDeleteUserDescription>ユーザーはチームから削除され、{0} としてログインできなくなります。</qnDeleteUserDescription>
     <qnDictionaryNew>新規辞書を作成しますか？</qnDictionaryNew>
+    <qnGenerateNewLink>新しいリンクを生成しますか？</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>現在のリンク、埋め込みコード、QRコードはすぐに使用できなくなります。</qnGenerateNewLinkDescription>
     <qnLanguageNew>レポートの言語を変更しました。 これにより、新規レポートコードが生成されます。 あなたは新規言語を保存したいと思いますか？</qnLanguageNew>
     <qnPageDelete>ページを削除しますか？</qnPageDelete>
     <qnRemove>削除しますか？</qnRemove>

@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>Для входа введите user name (email).</EnterUserNameToLogin>
     <ExecutionError>Ошибка запуска</ExecutionError>
     <ExpiredDate>Дата истечения срока</ExpiredDate>
+    <ExpiresNever>Бессрочно</ExpiresNever>
     <FileStorageWindowTitleEdit>Редактирование хранилища файлов</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>Создание хранилища файлов</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>Изменение параметров папки</FolderWindowTitleEdit>
     <FolderWindowTitleNew>Новая папка</FolderWindowTitleNew>
     <ForExample>Например</ForExample>
+    <GenerateNewLink>Создать новую ссылку</GenerateNewLink>
     <GroupBoxAttachedItems>Прикрепленные элементы</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>Регистрируясь, Вы соглашаетесь с условиями</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>Уже есть аккаунт</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Создание отчета с Excel данными.</WizardExcelDescription>
     <WizardJsonDescription>Создание отчета с JSON данными.</WizardJsonDescription>
     <WizardPrivateShare>Нет доступа</WizardPrivateShare>
-    <WizardPrivateShareDescription>Внешний доступ к элементу закрыт.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>Никто не может открыть ссылку</WizardPrivateShareDescription>
     <WizardPublicShare>Публичный доступ</WizardPublicShare>
-    <WizardPublicShareDescription>Доступ к этому элементу есть у всех, у кого есть ссылка.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>Открыть ссылку может любой, у кого она есть</WizardPublicShareDescription>
     <WizardRegisteredShare>Авторизированный доступ</WizardRegisteredShare>
     <WizardRegisteredShareDescription>Внешний доступ только для зарегистрированных пользователей из любого рабочего пространства.</WizardRegisteredShareDescription>
     <WizardTeamShare>Командный доступ</WizardTeamShare>
-    <WizardTeamShareDescription>Внешний доступ для пользователей одного рабочего пространства.</WizardTeamShareDescription>
+    <WizardTeamShareDescription>Открыть ссылку могут только участники вашего рабочего пространства</WizardTeamShareDescription>
     <WizardXmlDescription>Создание отчета с XML данными.</WizardXmlDescription>
     <YourPlan>Ваш план</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Время ожидания для SQL запросов превышает время ожидания запросов дизайнера. Установите время ожидания запросов дизайнера не менее {0} секунд.</ChangeRequestTimeout>
+    <Copied>Скопировано</Copied>
     <DatabaseAlreadyExists>База данных уже существует</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>База данных с таким именем уже существует. Добавить в нее таблицы?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>Эта функция преобразует источник данных в {0}. Для успешного получения данных все имена таблиц и колонок должны совпадать. Запросы не будут преобразованы. Вы хотите продолжить?</DatabaseTypeChangeWarning>
@@ -6315,6 +6318,8 @@
     <qnDeleteUser>Удалить пользователя {0}?</qnDeleteUser>
     <qnDeleteUserDescription>Пользователь будет удален из команды и больше не сможет войти как {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>Создать новый словарь?</qnDictionaryNew>
+    <qnGenerateNewLink>Создать новую ссылку?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>Текущая ссылка, код встраивания и QR-код сразу перестанут работать.</qnGenerateNewLinkDescription>
     <qnLanguageNew>Вы изменили язык отчета, это приведет к генерации нового кода отчета. Вы уверены, что хотите сохранить новый язык?</qnLanguageNew>
     <qnPageDelete>Вы действительно хотите удалить страницу?</qnPageDelete>
     <qnRemove>Вы действительно хотите удалить?</qnRemove>

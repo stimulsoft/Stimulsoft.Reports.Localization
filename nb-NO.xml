@@ -531,11 +531,13 @@
     <EnterUserNameToLogin>Skriv inn brukernavn (e-post) for å logge inn.</EnterUserNameToLogin>
     <ExecutionError>Eksekveringsfeil</ExecutionError>
     <ExpiredDate>Utløpsdato</ExpiredDate>
+    <ExpiresNever>Aldri</ExpiresNever>
     <FileStorageWindowTitleEdit>Rediger fillagring</FileStorageWindowTitleEdit>
     <FileStorageWindowTitleNew>Ny fillagring</FileStorageWindowTitleNew>
     <FolderWindowTitleEdit>Rediger mappe</FolderWindowTitleEdit>
     <FolderWindowTitleNew>Ny mappe</FolderWindowTitleNew>
     <ForExample>For eksempel</ForExample>
+    <GenerateNewLink>Generer ny lenke</GenerateNewLink>
     <GroupBoxAttachedItems>Tilknyttede elementer</GroupBoxAttachedItems>
     <HyperlinkAgreeToTerms>Ved å registrere deg, aksepterer du vilkårene.</HyperlinkAgreeToTerms>
     <HyperlinkAlreadyHaveAccount>Har allerede konto</HyperlinkAlreadyHaveAccount>
@@ -719,13 +721,13 @@
     <WizardExcelDescription>Lag en rapport med Excel-data.</WizardExcelDescription>
     <WizardJsonDescription>Lag en rapport med JSON-data.</WizardJsonDescription>
     <WizardPrivateShare>Ingen adgang</WizardPrivateShare>
-    <WizardPrivateShareDescription>Ekstern adgang til elementet er begrenset.</WizardPrivateShareDescription>
+    <WizardPrivateShareDescription>Ingen kan åpne lenken</WizardPrivateShareDescription>
     <WizardPublicShare>Allmenn adgang</WizardPublicShare>
-    <WizardPublicShareDescription>Alle som har lenken, har tilgang til dette elementet.</WizardPublicShareDescription>
+    <WizardPublicShareDescription>Alle som har lenken, kan åpne den</WizardPublicShareDescription>
     <WizardRegisteredShare>Autorisert adgang</WizardRegisteredShare>
     <WizardRegisteredShareDescription>Ekstern adgang kun for registrerte brukere fra alle arbeidsområder.</WizardRegisteredShareDescription>
     <WizardTeamShare>Teamtilgang</WizardTeamShare>
-    <WizardTeamShareDescription>Ekstern tilgang for brukere av ett arbeidsområde.</WizardTeamShareDescription>
+    <WizardTeamShareDescription>Bare medlemmer av arbeidsområdet ditt kan åpne lenken</WizardTeamShareDescription>
     <WizardXmlDescription>Lag en rapport med XML-data.</WizardXmlDescription>
     <YourPlan>Din plan</YourPlan>
   </Cloud>
@@ -3545,6 +3547,7 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Spørrings-tidsavbruddet for SQL-spørringer overskrider spørrings-tidsavbruddet for rapportdesigneren. Sett spørrings-tidsavbruddet for designer komponenten til minst {0} sekunder.</ChangeRequestTimeout>
+    <Copied>Kopiert</Copied>
     <DatabaseAlreadyExists>Databasen finnes allerede</DatabaseAlreadyExists>
     <DatabaseAlreadyExistsAddTables>Det finnes allerede en database med dette navnet. Vil du legge til tabeller i den?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>Denne funksjonen konverterer datakilden til {0}. For å hente data må alle tabell- og kolonnenavn samsvare. Spørringer konverteres ikke. Vil du fortsette?</DatabaseTypeChangeWarning>
@@ -6315,6 +6318,8 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <qnDeleteUser>Vil du slette brukeren {0}?</qnDeleteUser>
     <qnDeleteUserDescription>Brukeren fjernes fra teamet og kan ikke lenger logge inn som {0}.</qnDeleteUserDescription>
     <qnDictionaryNew>Vil du lage ny ordbok?</qnDictionaryNew>
+    <qnGenerateNewLink>Vil du generere en ny lenke?</qnGenerateNewLink>
+    <qnGenerateNewLinkDescription>Den gjeldende lenken, innbyggingskoden og QR-koden slutter å virke med en gang.</qnGenerateNewLinkDescription>
     <qnLanguageNew>Du har endret rapportens språk. En ny rapport vil bli generert. Er du sikker på at du vil lagre det nye språket?</qnLanguageNew>
     <qnPageDelete>Vil du slette siden?</qnPageDelete>
     <qnRemove>Vil du fjerne?</qnRemove>
