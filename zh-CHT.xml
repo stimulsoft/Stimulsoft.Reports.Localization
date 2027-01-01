@@ -244,6 +244,7 @@
     <Yes>是(&amp;Y)</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>加入圖表元素</AddChartElement>
     <AddCondition>添加條件(&amp;A)</AddCondition>
     <AddConstantLine>新增固定線</AddConstantLine>
     <AddFilter>添加過濾(&amp;A)</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>加入趨勢線</AddTrendLine>
     <Area>面積圖</Area>
     <Axes>座標</Axes>
+    <AxisLabelRange>座標軸標籤範圍</AxisLabelRange>
+    <AxisLabels>座標軸標籤</AxisLabels>
     <AxisReverse>反轉</AxisReverse>
     <AxisTitle>座標軸標題</AxisTitle>
     <AxisTitles>座標軸標題</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>盒鬚圖</BoxAndWhisker>
     <Bubble>泡泡圖</Bubble>
     <Candlestick>K 線圖</Candlestick>
+    <ChangeColors>變更顏色</ChangeColors>
     <ChartConditionsCollectionForm>條件</ChartConditionsCollectionForm>
+    <ChartDataRange>圖表資料範圍</ChartDataRange>
+    <ChartDesign>圖表設計</ChartDesign>
     <ChartEditorForm>圖表編輯器</ChartEditorForm>
     <ChartFiltersCollectionForm>過濾</ChartFiltersCollectionForm>
+    <ChartLayouts>圖表版面配置</ChartLayouts>
     <ChartNoData>請選取包含圖表資料的儲存格。</ChartNoData>
     <ChartStockOrder>若要建立股票圖，請依下列順序排列資料：最高價、最低價、收盤價。開盤價可以放在這些價格之前。請使用日期或股票名稱做為標籤。</ChartStockOrder>
     <ChartTitle>圖表標題</ChartTitle>
@@ -272,14 +279,18 @@
     <ClusteredBar>簇狀條形圖
 </ClusteredBar>
     <ClusteredColumn>簇狀直條圖</ClusteredColumn>
+    <Colorful>彩色</Colorful>
     <Column>直條圖</Column>
     <Common>一般</Common>
+    <ConnectDataPoints>以線條連接資料點</ConnectDataPoints>
     <ConstantLine>固定線</ConstantLine>
     <ConstantLinesEditorForm>固定線編輯器</ConstantLinesEditorForm>
     <DataColumns>數據列</DataColumns>
     <DataLabels>資料標籤</DataLabels>
+    <DataRangeTooComplex>資料範圍過於複雜，無法顯示。如果選取新的範圍，它將取代「序列」面板中的所有序列。</DataRangeTooComplex>
     <Decrease>減少</Decrease>
     <Doughnut>圓環圖</Doughnut>
+    <EditSeries>編輯序列</EditSeries>
     <Financial>財務</Financial>
     <Flow>流向圖</Flow>
     <FullStackedArea>全堆積面積圖</FullStackedArea>
@@ -291,6 +302,7 @@
     <Funnel>漏斗圖</Funnel>
     <FunnelWeightedSlices>加權切片漏斗圖</FunnelWeightedSlices>
     <Gantt>甘特圖</Gantt>
+    <Gaps>間距</Gaps>
     <GridInterlaced>隔行</GridInterlaced>
     <GridLines>格線</GridLines>
     <GridLinesMajorHorizontal>主要水平格線</GridLinesMajorHorizontal>
@@ -298,7 +310,10 @@
     <GridLinesMinorHorizontal>次要水平格線</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>次要垂直格線</GridLinesMinorVertical>
     <Heatmap>熱度圖</Heatmap>
+    <HiddenAndEmptyCells>隱藏和空白儲存格</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>隱藏和空白儲存格設定</HiddenAndEmptyCellSettings>
     <Histogram>直方圖</Histogram>
+    <HorizontalAxisLabels>水平(類別)軸標籤</HorizontalAxisLabels>
     <Increase>增加</Increase>
     <LabelAlignment>對齊方式</LabelAlignment>
     <LabelAlignmentHorizontal>水準</LabelAlignmentHorizontal>
@@ -317,7 +332,7 @@
     <LabelsAbove>上方</LabelsAbove>
     <LabelsBelow>下方</LabelsBelow>
     <LabelsCenter>居中</LabelsCenter>
-    <LabelSeriesName>Series 名稱</LabelSeriesName>
+    <LabelSeriesName>序列名稱</LabelSeriesName>
     <LabelsInside>之內</LabelsInside>
     <LabelsInsideBase>基點之內</LabelsInsideBase>
     <LabelsInsideEnd>頂點之內</LabelsInsideEnd>
@@ -339,13 +354,17 @@
     <LabelValueType>值類型</LabelValueType>
     <LabelVertical>垂直</LabelVertical>
     <LabelVisible>可見</LabelVisible>
+    <LayoutNumber>版面配置 {0}</LayoutNumber>
     <Legend>圖例</Legend>
+    <LegendEntries>圖例項目(序列)</LegendEntries>
     <LegendSpacing>間距</LegendSpacing>
     <Line>折線圖</Line>
     <ListOfValues>列列表</ListOfValues>
     <ListOfXValues>X 值清單</ListOfXValues>
     <ListOfYValues>Y 值清單</ListOfYValues>
     <Marker>標記</Marker>
+    <Monochromatic>單色</Monochromatic>
+    <MoveChart>移動圖表</MoveChart>
     <MoveConstantLineDown>下移固定線</MoveConstantLineDown>
     <MoveConstantLineUp>上移固定線</MoveConstantLineUp>
     <MoveSeriesDown>下移序列</MoveSeriesDown>
@@ -363,6 +382,7 @@
     <Pie>圓形圖</Pie>
     <Polar>極座標</Polar>
     <PolarStacked>極座標堆疊</PolarStacked>
+    <QuickLayout>快速版面配置</QuickLayout>
     <Radar>雷達圖</Radar>
     <RadarArea>雷達區域圖</RadarArea>
     <RadarColumn>雷達直條圖</RadarColumn>
@@ -381,10 +401,18 @@
     <Scatter>向量圖</Scatter>
     <ScatterLine>向量直線</ScatterLine>
     <ScatterSpline>向量曲線</ScatterSpline>
+    <SelectDataSource>選擇資料源</SelectDataSource>
     <Series>序列</Series>
+    <SeriesBubbleSize>序列泡泡大小</SeriesBubbleSize>
     <SeriesColorsCollectionForm>序列顏色</SeriesColorsCollectionForm>
     <SeriesEditorForm>序列編輯器</SeriesEditorForm>
     <Serieses>序列</Serieses>
+    <SeriesName>序列名稱</SeriesName>
+    <SeriesValues>序列值</SeriesValues>
+    <SeriesXValues>序列 X 值</SeriesXValues>
+    <SeriesYValues>序列 Y 值</SeriesYValues>
+    <ShowDataInHiddenCells>顯示隱藏列與欄中的資料</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>空白儲存格顯示為</ShowEmptyCellsAs>
     <SparklinesArea>區域</SparklinesArea>
     <SparklinesColumn>欄</SparklinesColumn>
     <SparklinesLine>線條</SparklinesLine>
@@ -407,6 +435,7 @@
     <Style>樣式</Style>
     <Sunburst>放射環狀圖</Sunburst>
     <Surface>曲面</Surface>
+    <SwitchRowColumn>切換列/欄</SwitchRowColumn>
     <Treemap>矩形式樹狀圖</Treemap>
     <TrendLinesEditorForm>趨勢線編輯器</TrendLinesEditorForm>
     <Waterfall>瀑布圖</Waterfall>

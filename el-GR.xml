@@ -244,6 +244,7 @@
     <Yes>&amp;Ναι</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Προσθήκη στοιχείου διαγράμματος</AddChartElement>
     <AddCondition>&amp;Προσθήκη συνθήκης</AddCondition>
     <AddConstantLine>Προσθήκη συνεχόμενης γραμμής</AddConstantLine>
     <AddFilter>&amp;Προσθήκη φίλτρου</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Προσθήκη γραμμής τάσης (trend line)</AddTrendLine>
     <Area>Εμβαδόν</Area>
     <Axes>Άξονες</Axes>
+    <AxisLabelRange>Περιοχή ετικετών άξονα</AxisLabelRange>
+    <AxisLabels>Ετικέτες άξονα</AxisLabels>
     <AxisReverse>Αναστροφή</AxisReverse>
     <AxisTitle>Τίτλος άξονα</AxisTitle>
     <AxisTitles>Τίτλοι αξόνων</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Θηκόγραμμα</BoxAndWhisker>
     <Bubble>Φούσκα</Bubble>
     <Candlestick>Κηροπήγιο</Candlestick>
+    <ChangeColors>Αλλαγή χρωμάτων</ChangeColors>
     <ChartConditionsCollectionForm>Συνθήκες</ChartConditionsCollectionForm>
+    <ChartDataRange>Περιοχή δεδομένων διαγράμματος</ChartDataRange>
+    <ChartDesign>Σχεδίαση διαγράμματος</ChartDesign>
     <ChartEditorForm>Επεξεργασία διαγράμματος</ChartEditorForm>
     <ChartFiltersCollectionForm>Φίλτρα</ChartFiltersCollectionForm>
+    <ChartLayouts>Διατάξεις διαγράμματος</ChartLayouts>
     <ChartNoData>Επιλέξτε τα κελιά με τα δεδομένα του διαγράμματος.</ChartNoData>
     <ChartStockOrder>Για να δημιουργήσετε διάγραμμα μετοχών, διατάξτε τα δεδομένα με την εξής σειρά: υψηλότερη τιμή, χαμηλότερη τιμή, τιμή κλεισίματος. Πριν από αυτές μπορεί να υπάρχει η τιμή ανοίγματος. Χρησιμοποιήστε ημερομηνίες ή ονόματα μετοχών ως ετικέτες.</ChartStockOrder>
     <ChartTitle>Τίτλος διαγράμματος</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Αυτόματη περιστροφή</CheckBoxAutoRotation>
     <ClusteredBar>Ομαδοποιημένη ράβδος</ClusteredBar>
     <ClusteredColumn>Ομαδοποιημένη στήλη</ClusteredColumn>
+    <Colorful>Πολύχρωμα</Colorful>
     <Column>Στήλη</Column>
     <Common>Κοινά</Common>
+    <ConnectDataPoints>Σύνδεση σημείων δεδομένων με γραμμή</ConnectDataPoints>
     <ConstantLine>Συνεχής γραμμή</ConstantLine>
     <ConstantLinesEditorForm>Μονάδα επεξεργασίας συνεχών γραμμών</ConstantLinesEditorForm>
     <DataColumns>Στήλες δεδομένων</DataColumns>
     <DataLabels>Ετικέτες δεδομένων</DataLabels>
+    <DataRangeTooComplex>Η περιοχή δεδομένων είναι πολύ σύνθετη για να εμφανιστεί. Αν επιλέξετε νέα περιοχή, θα αντικαταστήσει όλες τις σειρές στο πλαίσιο Σειρές δεδομένων.</DataRangeTooComplex>
     <Decrease>Μείωση</Decrease>
     <Doughnut>Ντόνατ</Doughnut>
+    <EditSeries>Επεξεργασία σειράς</EditSeries>
     <Financial>Οικονομικά</Financial>
     <Flow>Ροή</Flow>
     <FullStackedArea>Πλήρως στοιβαγμένη περιοχή</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Χωνί</Funnel>
     <FunnelWeightedSlices>Χωνί με βεβαρημένες λωρίδες</FunnelWeightedSlices>
     <Gantt>Διάγραμμα Gantt</Gantt>
+    <Gaps>Κενά</Gaps>
     <GridInterlaced>Πεπλεγμένες</GridInterlaced>
     <GridLines>Γραμμές πλέγματος</GridLines>
     <GridLinesMajorHorizontal>Κύριες οριζόντιες</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Δευτερεύουσες οριζόντιες</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Δευτερεύουσες κατακόρυφες</GridLinesMinorVertical>
     <Heatmap>Χάρτης θερμότητας</Heatmap>
+    <HiddenAndEmptyCells>Κρυφά και κενά κελιά</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Ρυθμίσεις κρυφών και κενών κελιών</HiddenAndEmptyCellSettings>
     <Histogram>Ιστόγραμμα</Histogram>
+    <HorizontalAxisLabels>Ετικέτες οριζόντιου άξονα (κατηγορία)</HorizontalAxisLabels>
     <Increase>Αύξηση</Increase>
     <LabelAlignment>Στοίχιση</LabelAlignment>
     <LabelAlignmentHorizontal>Οριζόντια</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Τύπος τιμής</LabelValueType>
     <LabelVertical>Κάθετα</LabelVertical>
     <LabelVisible>Ορατό</LabelVisible>
+    <LayoutNumber>Διάταξη {0}</LayoutNumber>
     <Legend>Λεζάντα</Legend>
+    <LegendEntries>Καταχωρήσεις λεζάντας (σειρές)</LegendEntries>
     <LegendSpacing>Διάκενο</LegendSpacing>
     <Line>Γραμμή</Line>
     <ListOfValues>Λίστα από στήλες</ListOfValues>
     <ListOfXValues>Λίστα τιμών Χ</ListOfXValues>
     <ListOfYValues>Λίστα τιμών Y</ListOfYValues>
     <Marker>Σημάδι</Marker>
+    <Monochromatic>Μονοχρωματικά</Monochromatic>
+    <MoveChart>Μετακίνηση διαγράμματος</MoveChart>
     <MoveConstantLineDown>Μετακίνηση συνεχούς γραμμής κάτω</MoveConstantLineDown>
     <MoveConstantLineUp>Μετακίνηση συνεχούς γραμμής πάνω</MoveConstantLineUp>
     <MoveSeriesDown>Μετακίνηση σειράς δεδομένων κάτω</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Πίτα</Pie>
     <Polar>Πολικό</Polar>
     <PolarStacked>Πολικό στοιβαγμένο</PolarStacked>
+    <QuickLayout>Γρήγορη διάταξη</QuickLayout>
     <Radar>Ραντάρ</Radar>
     <RadarArea>Ραντάρ με εμβαδόν</RadarArea>
     <RadarColumn>Ραντάρ με στήλες</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Γράφημα διασποράς</Scatter>
     <ScatterLine>Γράφημα διασποράς με γραμμές</ScatterLine>
     <ScatterSpline>Γράφημα διασποράς με spline</ScatterSpline>
+    <SelectDataSource>Επιλογή πηγής δεδομένων</SelectDataSource>
     <Series>Σειρά δεδομένων</Series>
+    <SeriesBubbleSize>Μέγεθος φυσαλίδων σειράς</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Χρώματα σειράς</SeriesColorsCollectionForm>
     <SeriesEditorForm>Φόρμα επεξεργασίας σειράς δεδομένων</SeriesEditorForm>
     <Serieses>Σειρές δεδομένων</Serieses>
+    <SeriesName>Όνομα σειράς</SeriesName>
+    <SeriesValues>Τιμές σειράς</SeriesValues>
+    <SeriesXValues>Τιμές X σειράς</SeriesXValues>
+    <SeriesYValues>Τιμές Y σειράς</SeriesYValues>
+    <ShowDataInHiddenCells>Εμφάνιση δεδομένων σε κρυφές γραμμές και στήλες</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Εμφάνιση κενών κελιών ως</ShowEmptyCellsAs>
     <SparklinesArea>Επιφάνεια</SparklinesArea>
     <SparklinesColumn>Στήλη</SparklinesColumn>
     <SparklinesLine>Γραμμή</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Μορφή</Style>
     <Sunburst>Ηλιακές ακτίνες</Sunburst>
     <Surface>Επιφάνεια</Surface>
+    <SwitchRowColumn>Εναλλαγή γραμμής/στήλης</SwitchRowColumn>
     <Treemap>Δενδρικός χάρτης</Treemap>
     <TrendLinesEditorForm>Επεξεργασία γραμμών τάσεων</TrendLinesEditorForm>
     <Waterfall>Καταρράκτης</Waterfall>

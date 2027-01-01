@@ -222,7 +222,7 @@
     <Remove>Fjern</Remove>
     <RemoveAll>Fjern alle</RemoveAll>
     <Rename>Gi nytt navn</Rename>
-    <RestoreDefaults>Gjenopprett standardinstillinger</RestoreDefaults>
+    <RestoreDefaults>Gjenopprett standardinnstillinger</RestoreDefaults>
     <Reverse>Reverser</Reverse>
     <Save>Lagre</Save>
     <SaveCopy>Lagre en kopi</SaveCopy>
@@ -244,6 +244,7 @@
     <Yes>&amp;Ja</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Legg til diagramelement</AddChartElement>
     <AddCondition>&amp;Legg til betingelse</AddCondition>
     <AddConstantLine>Legg til konstant linje</AddConstantLine>
     <AddFilter>&amp;Legg til filter</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Legg til trendlinje</AddTrendLine>
     <Area>Område</Area>
     <Axes>Akser</Axes>
+    <AxisLabelRange>Område for akseetiketter</AxisLabelRange>
+    <AxisLabels>Akseetiketter</AxisLabels>
     <AxisReverse>Reverser</AxisReverse>
     <AxisTitle>Aksetittel</AxisTitle>
     <AxisTitles>Aksetitler</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Boks og værhår</BoxAndWhisker>
     <Bubble>Boble</Bubble>
     <Candlestick>Stearinlys</Candlestick>
+    <ChangeColors>Endre farger</ChangeColors>
     <ChartConditionsCollectionForm>Betingelser</ChartConditionsCollectionForm>
+    <ChartDataRange>Diagrammets dataområde</ChartDataRange>
+    <ChartDesign>Diagramutforming</ChartDesign>
     <ChartEditorForm>Diagram editor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filter</ChartFiltersCollectionForm>
+    <ChartLayouts>Diagramoppsett</ChartLayouts>
     <ChartNoData>Merk cellene med dataene for diagrammet.</ChartNoData>
     <ChartStockOrder>Hvis du vil lage et aksjediagram, ordner du dataene i denne rekkefølgen: høyeste kurs, laveste kurs, sluttkurs. Åpningskursen kan stå foran dem. Bruk datoer eller aksjenavn som etiketter.</ChartStockOrder>
     <ChartTitle>Diagramtittel</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Automatisk rotasjon</CheckBoxAutoRotation>
     <ClusteredBar>Samlet linje</ClusteredBar>
     <ClusteredColumn>Samlet kolonne</ClusteredColumn>
+    <Colorful>Fargerike</Colorful>
     <Column>Kolonne</Column>
     <Common>Felles</Common>
+    <ConnectDataPoints>Koble datapunkter med linje</ConnectDataPoints>
     <ConstantLine>Konstant linje</ConstantLine>
     <ConstantLinesEditorForm>Redigere konstante linjer</ConstantLinesEditorForm>
     <DataColumns>Datakolonner</DataColumns>
     <DataLabels>Dataetiketter</DataLabels>
+    <DataRangeTooComplex>Dataområdet er for komplekst til å vises. Hvis du velger et nytt område, erstatter det alle seriene i panelet Serie.</DataRangeTooComplex>
     <Decrease>Reduksjon</Decrease>
     <Doughnut>Smultring</Doughnut>
+    <EditSeries>Rediger serie</EditSeries>
     <Financial>Finans</Financial>
     <Flow>Flyt</Flow>
     <FullStackedArea>Fullstablet område</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Trakt</Funnel>
     <FunnelWeightedSlices>Traktvektede sektorer</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Mellomrom</Gaps>
     <GridInterlaced>Sammenflettet</GridInterlaced>
     <GridLines>Rutelinjer</GridLines>
     <GridLinesMajorHorizontal>Horisontale hovedlinjer</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Mindre horisontale linjer</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Mindre vertikale linjer</GridLinesMinorVertical>
     <Heatmap>Varmekart</Heatmap>
+    <HiddenAndEmptyCells>Skjulte og tomme celler</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Innstillinger for skjulte og tomme celler</HiddenAndEmptyCellSettings>
     <Histogram>Histogram</Histogram>
+    <HorizontalAxisLabels>Etiketter for horisontal akse (kategori)</HorizontalAxisLabels>
     <Increase>Økning</Increase>
     <LabelAlignment>Oppstilling</LabelAlignment>
     <LabelAlignmentHorizontal>Horisontal</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Verditype</LabelValueType>
     <LabelVertical>Vertikal</LabelVertical>
     <LabelVisible>Synling</LabelVisible>
+    <LayoutNumber>Oppsett {0}</LayoutNumber>
     <Legend>Legende</Legend>
+    <LegendEntries>Legendeoppføringer (serier)</LegendEntries>
     <LegendSpacing>Avstand</LegendSpacing>
     <Line>Linje</Line>
     <ListOfValues>Kolonneliste</ListOfValues>
     <ListOfXValues>Liste over X-verdier</ListOfXValues>
     <ListOfYValues>Liste over Y-verdier</ListOfYValues>
     <Marker>Markør</Marker>
+    <Monochromatic>Monokrome</Monochromatic>
+    <MoveChart>Flytt diagram</MoveChart>
     <MoveConstantLineDown>Flytt konstant linje ned</MoveConstantLineDown>
     <MoveConstantLineUp>Flytt konstant linje opp</MoveConstantLineUp>
     <MoveSeriesDown>Flytt serie ned</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Pai</Pie>
     <Polar>Polar</Polar>
     <PolarStacked>Polar stablet</PolarStacked>
+    <QuickLayout>Hurtigoppsett</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Radarområde</RadarArea>
     <RadarColumn>Radarkolonne</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Spre</Scatter>
     <ScatterLine>Spre linje</ScatterLine>
     <ScatterSpline>Spre spline</ScatterSpline>
+    <SelectDataSource>Velg datakilde</SelectDataSource>
     <Series>Serie</Series>
+    <SeriesBubbleSize>Boblestørrelse for serien</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Seriefarger</SeriesColorsCollectionForm>
     <SeriesEditorForm>Rediger serie</SeriesEditorForm>
     <Serieses>Serie</Serieses>
+    <SeriesName>Serienavn</SeriesName>
+    <SeriesValues>Serieverdier</SeriesValues>
+    <SeriesXValues>X-verdier for serien</SeriesXValues>
+    <SeriesYValues>Y-verdier for serien</SeriesYValues>
+    <ShowDataInHiddenCells>Vis data i skjulte rader og kolonner</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Vis tomme celler som</ShowEmptyCellsAs>
     <SparklinesArea>Område</SparklinesArea>
     <SparklinesColumn>Kolonne</SparklinesColumn>
     <SparklinesLine>Linje</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Stil</Style>
     <Sunburst>Solstråle</Sunburst>
     <Surface>Overflate</Surface>
+    <SwitchRowColumn>Bytt rad/kolonne</SwitchRowColumn>
     <Treemap>Trekart</Treemap>
     <TrendLinesEditorForm>Trendlinjer redigering</TrendLinesEditorForm>
     <Waterfall>Vannfall</Waterfall>
@@ -1269,7 +1298,7 @@
     <labelUserPassword>Brukerpassord</labelUserPassword>
     <Modified>Endret</Modified>
     <MonochromeDitheringType>Ditheringmetode</MonochromeDitheringType>
-    <MoreSettings>Flere instillinger</MoreSettings>
+    <MoreSettings>Flere innstillinger</MoreSettings>
     <MultipleFiles>Én fil per side</MultipleFiles>
     <NoMoreThan>Ikke mer enn</NoMoreThan>
     <OpenAfterExport>Åpne etter eksportering</OpenAfterExport>
@@ -1294,7 +1323,7 @@
     <Scale>Skala</Scale>
     <SelectCertificate>Velg et sertifikat</SelectCertificate>
     <Separator>Separator</Separator>
-    <Settings>Instillinger</Settings>
+    <Settings>Innstillinger</Settings>
     <Sheets>Ark</Sheets>
     <ShowOnlyCheckedFormats>Vis bare merkede formater i visningen</ShowOnlyCheckedFormats>
     <SimpleMonochrome>Monokrom (enkel)</SimpleMonochrome>
@@ -1306,7 +1335,7 @@
     <SystemDefaultEncoding>Systemstandard</SystemDefaultEncoding>
     <TextDocuments>Tekstdokumenter</TextDocuments>
     <TiffCompressionScheme>TIFF-komprimeringsskjema</TiffCompressionScheme>
-    <title>Eksporter instillinger</title>
+    <title>Eksportinnstillinger</title>
     <TxtBorderType>Kanttype</TxtBorderType>
     <TxtBorderTypeDouble>Unicode-dobbel</TxtBorderTypeDouble>
     <TxtBorderTypeSimple>Enkel</TxtBorderTypeSimple>
@@ -1335,8 +1364,8 @@
     <CalcFiles>OpenDocument Calc-filer (*.ods)|*.ods</CalcFiles>
     <ConditionsFiles>Stimulsoft-betingelser (*.stc)|*.stc</ConditionsFiles>
     <CsvFiles>CSV-filer (*.csv)|*.csv</CsvFiles>
-    <DataSetXmlData>DataSet XML data (*.xml)|*.xml</DataSetXmlData>
-    <DataSetXmlSchema>DataSet XML schema (*.xsd)|*.xsd</DataSetXmlSchema>
+    <DataSetXmlData>XML-data for DataSet (*.xml)|*.xml</DataSetXmlData>
+    <DataSetXmlSchema>XML-skjema for DataSet (*.xsd)|*.xsd</DataSetXmlSchema>
     <DbfFiles>DBF-filer (*.dbf)|*.dbf</DbfFiles>
     <DictionaryFiles>Files dictionary (*.dct)|*.dct</DictionaryFiles>
     <DifFiles>DIF-filer (*.dif)|*.dif</DifFiles>
@@ -1453,7 +1482,7 @@
     <RemoveSort>&amp;Fjern sortering</RemoveSort>
     <SortBy>Sorter etter</SortBy>
     <ThenBy>Deretter</ThenBy>
-    <title>Datainstilling</title>
+    <title>Datainnstilling</title>
   </FormBand>
   <FormBorderEditor>
     <AllSides>Alle sider</AllSides>
@@ -2202,22 +2231,22 @@
     <title>Format</title>
     <UseAbbreviation>Bruk forkortelse</UseAbbreviation>
     <UseGroupSeparator>Bruk gruppeseparator</UseGroupSeparator>
-    <UseLocalSetting>Bruk lokale instillinger</UseLocalSetting>
+    <UseLocalSetting>Bruk lokale innstillinger</UseLocalSetting>
   </FormFormatEditor>
   <FormGlobalizationEditor>
-    <AddCulture>&amp;Legg til språkinstilling</AddCulture>
+    <AddCulture>&amp;Legg til språkinnstilling</AddCulture>
     <AutoLocalizeReportOnRun>Automatisk språktilpassing ved rapportgenerering</AutoLocalizeReportOnRun>
     <CreateNewCulture>for å skape den nye kulturen</CreateNewCulture>
-    <GetCulture>Hent språkinstillinger fra rapport</GetCulture>
+    <GetCulture>Hent språkinnstillinger fra rapport</GetCulture>
     <ImportComplete>Informasjonen ble importert.</ImportComplete>
     <ImportIncorrectColumns>Feil antall kolonner.</ImportIncorrectColumns>
     <ImportIncorrectFormat>Filen inneholder ikke nødvendig informasjon, eller formatet på globaliseringsdataene er feil.</ImportIncorrectFormat>
     <ImportIncorrectRows>Feil antall rader.</ImportIncorrectRows>
     <ImportPropertyColumnNotFound>Kolonnen 'Property' ble ikke funnet i filen.</ImportPropertyColumnNotFound>
-    <qnGetCulture>Vil du virkelig hente språkinstillinger fra rapport og overskrive gjeldene instillinger?</qnGetCulture>
-    <qnSetCulture>Vil du virkelig lagre språkinstillinger til rapportkompoenter?</qnSetCulture>
-    <RemoveCulture>&amp;Fjern språkinstillinger</RemoveCulture>
-    <SetCulture>Lagre språkinstillinger til rapport</SetCulture>
+    <qnGetCulture>Vil du virkelig hente språkinnstillinger fra rapport og overskrive gjeldende innstillinger?</qnGetCulture>
+    <qnSetCulture>Vil du virkelig lagre språkinnstillinger til rapportkomponenter?</qnSetCulture>
+    <RemoveCulture>&amp;Fjern språkinnstillinger</RemoveCulture>
+    <SetCulture>Lagre språkinnstillinger til rapport</SetCulture>
     <title>Globaliseringsredigering</title>
   </FormGlobalizationEditor>
   <FormImageEditor>
@@ -2363,10 +2392,10 @@
     <GridMode>Rutenettmodus</GridMode>
     <GridSize>Rutenettstørrelse</GridSize>
     <GridSizeDescription>Hver enhet beholder sitt eget trinn. Enhet for gjeldende rapport: {0}.</GridSizeDescription>
-    <groupAutoSaveOptions>Instillinger for autolagring</groupAutoSaveOptions>
+    <groupAutoSaveOptions>Innstillinger for autolagring</groupAutoSaveOptions>
     <groupColorScheme>Vennligst velg fargeskjema for GUI</groupColorScheme>
     <groupGridDrawingOptions>Alternativer for tegning av rutenett</groupGridDrawingOptions>
-    <groupGridOptions>Instillinger for rutenett</groupGridOptions>
+    <groupGridOptions>Innstillinger for rutenett</groupGridOptions>
     <groupGridSize>Rutenettstørrelse</groupGridSize>
     <groupMainOptions>Hovedvalg for rapportdesigner</groupMainOptions>
     <groupMarkersStyle>Markørstil</groupMarkersStyle>
@@ -2430,7 +2459,7 @@
     <StorageNote>«{0}» fjerner filene med en gang. «{1}» henter dem ikke tilbake.</StorageNote>
     <StorageTotal>lagret av designeren på denne datamaskinen</StorageTotal>
     <Theme>Tema</Theme>
-    <title>Instillinger</title>
+    <title>Innstillinger</title>
     <UseComponentColor>Bruk komponentfarge for fylling</UseComponentColor>
     <UseLastFormat>Sist brukte format</UseLastFormat>
     <UseLastFormatDescription>En ny tekstkomponent får tekstformatet som ble brukt sist.</UseLastFormatDescription>
@@ -2575,7 +2604,7 @@
     <labelReportCacheMode>Rapportens cache modus</labelReportCacheMode>
     <ReportChanged>Rapport endret:</ReportChanged>
     <ReportCreated>Rapport laget:</ReportCreated>
-    <title>Rapportinstillinger</title>
+    <title>Rapportinnstillinger</title>
     <UseDoublePass>Bruk dobbelpassering</UseDoublePass>
   </FormReportSetup>
   <FormRichTextEditor>
@@ -2811,7 +2840,7 @@
     <StatusBar>Statuslinje</StatusBar>
     <Thumbnails>Miniatyrbilde</Thumbnails>
     <title>Visning</title>
-    <titlePageSettings>Sideinstillinger</titlePageSettings>
+    <titlePageSettings>Sideinnstillinger</titlePageSettings>
     <Toolbar>Verktøylinje</Toolbar>
     <VerScrollBar>Vertikal scrollbar</VerScrollBar>
     <ViewMode>Visningsmodus</ViewMode>
@@ -2924,7 +2953,7 @@
     <cust_mnu_addremove>&amp;Legg til eller fjern knapper</cust_mnu_addremove>
     <cust_mnu_cust>Tilpass...</cust_mnu_cust>
     <cust_mnu_reset>Tilbakestill linje</cust_mnu_reset>
-    <cust_mnu_tooltip>Linjeinstillinger</cust_mnu_tooltip>
+    <cust_mnu_tooltip>Linjeinnstillinger</cust_mnu_tooltip>
     <cust_msg_delete>Er du sikker på at du vil slette verktøylinjen &lt;barname&gt;?</cust_msg_delete>
     <cust_pm_begingroup>Begynn gruppe</cust_pm_begingroup>
     <cust_pm_delete>Slett</cust_pm_delete>
@@ -2934,7 +2963,7 @@
     <cust_pm_styimagetext>Bilde og tekst (alltid)</cust_pm_styimagetext>
     <cust_pm_stytextonly>Bare tekst (alltid)</cust_pm_stytextonly>
     <cust_tab_commands>Kommandoer</cust_tab_commands>
-    <cust_tab_options>Instillinger</cust_tab_options>
+    <cust_tab_options>Innstillinger</cust_tab_options>
     <cust_tab_toolbar_alignment>Verktøylinjejustering</cust_tab_toolbar_alignment>
     <cust_tab_toolbars>Verktøylinjer</cust_tab_toolbars>
     <mdisysmenu_close>Lukk</mdisysmenu_close>
@@ -3165,10 +3194,10 @@
     <menuGlobalizationStrings>Rediger globaliseringsstrengene.</menuGlobalizationStrings>
     <menuHelpAboutProgramm>Hent informasjon om versjonen til rapportgeneratoren og .NET.</menuHelpAboutProgramm>
     <menuHomePage>Gå til produktets hjemmeside.</menuHomePage>
-    <menuPageOptions>Velg grunnleggende parametere for gjeldende side. Alle instillinger for siden kan endres ved hjelp av egenskapspanelet.</menuPageOptions>
+    <menuPageOptions>Velg grunnleggende parametere for gjeldende side. Alle innstillinger for siden kan endres ved hjelp av egenskapspanelet.</menuPageOptions>
     <menuPagesManager>Kjør sidebehandler. Den gjør det mulig å flytte, slette og lage nye sider.</menuPagesManager>
     <menuPreviewSettings>Endre innstillingene for forhåndsvisning.</menuPreviewSettings>
-    <menuPrint>Velg en printer, antall kopier og andre printerinstillinger.</menuPrint>
+    <menuPrint>Velg en printer, antall kopier og andre printerinnstillinger.</menuPrint>
     <menuPrintPreview>Forhåndsvis en rapport før utskrift.</menuPrintPreview>
     <menuPrintQuick>Skriv ut en rapport direkte til standardprinteren. Utskriftsdialog vises ikke.</menuPrintQuick>
     <menuReportOptions>Endre rapportalternativene.</menuReportOptions>
@@ -3498,7 +3527,7 @@
     <menuView>&amp;Visning</menuView>
     <menuViewAlignToGrid>Juster til rutenett</menuViewAlignToGrid>
     <menuViewNormal>&amp;Normal</menuViewNormal>
-    <menuViewOptions>Instillinger</menuViewOptions>
+    <menuViewOptions>Innstillinger</menuViewOptions>
     <menuViewPageBreakPreview>Forhåndsvis &amp;sideskift</menuViewPageBreakPreview>
     <menuViewQuickInfo>Hurtiginformasjon</menuViewQuickInfo>
     <menuViewQuickInfoNone>Ingen</menuViewQuickInfoNone>
@@ -3948,7 +3977,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Needle>Nål</Needle>
     <NeedleCategory>Viser</NeedleCategory>
     <OnlineMapCategory>Online-kart</OnlineMapCategory>
-    <OptionsCategory>Instillinger</OptionsCategory>
+    <OptionsCategory>Innstillinger</OptionsCategory>
     <PageAdditionalCategory>Ekstra side</PageAdditionalCategory>
     <PageCategory>Side</PageCategory>
     <PageColumnBreakCategory>Side- og kolonneskift</PageColumnBreakCategory>
@@ -5017,7 +5046,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <AllowUserValues>Tillat brukerverdier</AllowUserValues>
     <AllowUseTextBrush>Tillat tekstbørste</AllowUseTextBrush>
     <AllowUseTextFormat>Tillat å bruke tekstformat</AllowUseTextFormat>
-    <AllowUseTextOptions>Tillat bruk av tekstinstillinger</AllowUseTextOptions>
+    <AllowUseTextOptions>Tillat bruk av tekstinnstillinger</AllowUseTextOptions>
     <AllowUseTitle>Tillat bruk av tittel</AllowUseTitle>
     <AllowUseVertAlignment>Tillat vertikal justering</AllowUseVertAlignment>
     <AllowUsingAsSqlParameter>Tillat å bruke som SQL-parameter</AllowUsingAsSqlParameter>
@@ -5178,7 +5207,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <CompanyPrefix>Firmaprefiks</CompanyPrefix>
     <ComponentStyle>Komponentstil</ComponentStyle>
     <Condition>Vilkår</Condition>
-    <ConditionOptions>Instillinger for vilkår</ConditionOptions>
+    <ConditionOptions>Innstillinger for vilkår</ConditionOptions>
     <Conditions>Betingelser</Conditions>
     <ConnectionString>Tilkoblingsstreng</ConnectionString>
     <ConnectOnStart>Koble til ved start</ConnectOnStart>
@@ -5263,11 +5292,11 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <DrillDownEnabled>Drill-down aktivert</DrillDownEnabled>
     <DrillDownMode>Neddrillingsmodus</DrillDownMode>
     <DrillDownPage>Drill-down side</DrillDownPage>
-    <DrillDownParameter1>Drill-down parameter 1</DrillDownParameter1>
-    <DrillDownParameter2>Drill-down parameter 2</DrillDownParameter2>
-    <DrillDownParameter3>Drill-down parameter 3</DrillDownParameter3>
-    <DrillDownParameter4>Drill-down parameter 4</DrillDownParameter4>
-    <DrillDownParameter5>Drill-down parameter 5</DrillDownParameter5>
+    <DrillDownParameter1>Drill-ned-parameter 1</DrillDownParameter1>
+    <DrillDownParameter2>Drill-ned-parameter 2</DrillDownParameter2>
+    <DrillDownParameter3>Drill-ned-parameter 3</DrillDownParameter3>
+    <DrillDownParameter4>Drill-ned-parameter 4</DrillDownParameter4>
+    <DrillDownParameter5>Drill-ned-parameter 5</DrillDownParameter5>
     <DrillDownParameters>Drill-ned-parametere</DrillDownParameters>
     <DrillDownReport>Drill-down rapport</DrillDownReport>
     <DropDownAlign>Dropdown justering</DropDownAlign>
@@ -5704,7 +5733,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <Opacity>Gjennomsiktighet</Opacity>
     <OpenValues>Initielle verdier</OpenValues>
     <Operation>Operasjon</Operation>
-    <Options>Instillinger</Options>
+    <Options>Innstillinger</Options>
     <Options3D>3D-alternativer</Options3D>
     <Orientation>Orientasjon</Orientation>
     <OthersText>Andre-tekst</OthersText>
@@ -5758,13 +5787,13 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <PreferredRowHeight>Foretrukket radhøyde</PreferredRowHeight>
     <PreventIntersection>Forhindre kryssning</PreventIntersection>
     <PreviewMode>Forhåndsvisning</PreviewMode>
-    <PreviewSettings>Instillinger for forhåndsvisning</PreviewSettings>
+    <PreviewSettings>Innstillinger for forhåndsvisning</PreviewSettings>
     <PrimaryKey>Primærnøkkel</PrimaryKey>
     <Printable>Utskrivbar</Printable>
     <PrintAtBottom>Skriv ut på bunn</PrintAtBottom>
     <PrintDialogType>Utskriftsdialogtype</PrintDialogType>
     <PrinterName>Skrivernavn</PrinterName>
-    <PrinterSettings>Skriverinstillinger</PrinterSettings>
+    <PrinterSettings>Skriverinnstillinger</PrinterSettings>
     <PrintHeadersFootersFromPreviousPage>Skriv ut topp- og bunntekst fra forrige side</PrintHeadersFootersFromPreviousPage>
     <PrintIfDetailEmpty>Skriv ut om detaljer er tomme</PrintIfDetailEmpty>
     <PrintIfEmpty>Skriv ut om tom</PrintIfEmpty>
@@ -6056,7 +6085,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <TextFont>Tekstskrift</TextFont>
     <TextFormat>Tekstformat</TextFormat>
     <TextOnly>Bare tekst</TextOnly>
-    <TextOptions>Tekstinstillinger</TextOptions>
+    <TextOptions>Tekstinnstillinger</TextOptions>
     <TextPlacement>Tekstplassering</TextPlacement>
     <TextQuality>Tekstkvalitet</TextQuality>
     <TextRightToLeft>Tekst høyre til venstre</TextRightToLeft>
@@ -6849,7 +6878,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ToolbarStyle>Stil</ToolbarStyle>
     <ToolbarTextFormat>Tekstformat</ToolbarTextFormat>
     <ToolbarTools>Verktøy</ToolbarTools>
-    <ToolbarViewOptions>Visningsinstillinger</ToolbarViewOptions>
+    <ToolbarViewOptions>Visningsinnstillinger</ToolbarViewOptions>
     <ToolbarWatermarkImage>Bilde for vannmerke</ToolbarWatermarkImage>
     <ToolbarWatermarkText>Tekst for vannmerke</ToolbarWatermarkText>
     <UnmergeCells>Opphev sammenslåing av celler</UnmergeCells>
@@ -6936,7 +6965,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <infoDataSources>Velg datakilder fra de tilgjengelige. Den først valgte blir master datakilden.</infoDataSources>
     <infoFilters>Filtrer data for din rapport</infoFilters>
     <infoGroups>Velg kolonner som er nødvendig å gruppere.</infoGroups>
-    <infoLabelSettings>Angi instillinger for etiketter.</infoLabelSettings>
+    <infoLabelSettings>Angi innstillinger for etiketter.</infoLabelSettings>
     <infoLanguages>Velg rapport-kultur.</infoLanguages>
     <infoLayout>Spesifiser rapportens utforming.</infoLayout>
     <infoRelation>Velg en datarelasjon fra de tilgjengelige.</infoRelation>
@@ -6997,7 +7026,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <LabelQuietZones>Stillesoner</LabelQuietZones>
     <LabelReadyToPrint>Etiketter: {0}, ark: {1}</LabelReadyToPrint>
     <LabelReport>Etikettrapport</LabelReport>
-    <LabelSettings>Etikettinstillinger</LabelSettings>
+    <LabelSettings>Etikettinnstillinger</LabelSettings>
     <LabelSheetHint>Klikk på en etikett for å se nærmere på den.</LabelSheetHint>
     <LabelSize>Størrelse</LabelSize>
     <LabelStartHere>Utskriften starter her</LabelStartHere>

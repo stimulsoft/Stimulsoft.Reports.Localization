@@ -244,6 +244,7 @@
     <Yes>&amp;بەڵێ</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>زیادکردنی توخمی نەخشە</AddChartElement>
     <AddCondition>&amp;زیادکردنی ئەگەر</AddCondition>
     <AddConstantLine>زیادکردنی هەڵەی نەگۆڕ</AddConstantLine>
     <AddFilter>&amp;زیادکردنی فلتەر</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>زیادکردنی ئاڕاستە</AddTrendLine>
     <Area>ناوچە</Area>
     <Axes>تەوەرەکان</Axes>
+    <AxisLabelRange>مەودای لەیبڵەکانی تەوەرە</AxisLabelRange>
+    <AxisLabels>لەیبڵەکانی تەوەرە</AxisLabels>
     <AxisReverse>پێچەوانە</AxisReverse>
     <AxisTitle>ناونیشانی تەوەرە</AxisTitle>
     <AxisTitles>ناونیشانەکانی تەوەرە</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>بۆکس و سمێڵ</BoxAndWhisker>
     <Bubble>گڵۆپ</Bubble>
     <Candlestick>شێوە مۆمی</Candlestick>
+    <ChangeColors>گۆڕینی ڕەنگەکان</ChangeColors>
     <ChartConditionsCollectionForm>ئەگەرەکان</ChartConditionsCollectionForm>
+    <ChartDataRange>مەودای داتای نەخشە</ChartDataRange>
+    <ChartDesign>دیزاینی نەخشە</ChartDesign>
     <ChartEditorForm>دەستکاریکەری نەخشە</ChartEditorForm>
     <ChartFiltersCollectionForm>فلتەر</ChartFiltersCollectionForm>
+    <ChartLayouts>لەیئاوتەکانی نەخشە</ChartLayouts>
     <ChartNoData>ئەو خانانە دیاری بکە کە داتای نەخشەکەیان تێدایە.</ChartNoData>
     <ChartStockOrder>بۆ دروستکردنی نەخشەی پشکەکان، داتاکە بەم ڕیزبەندییە ڕێک بخە: بەرزترین نرخ، نزمترین نرخ، نرخی داخستن. دەکرێت نرخی کردنەوە لە پێشیانەوە بێت. بەروار یان ناوی پشکەکان وەک پلێت بەکاربهێنە.</ChartStockOrder>
     <ChartTitle>ناونیشانی نەخشە</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>خولانەوەی خۆکار</CheckBoxAutoRotation>
     <ClusteredBar>شریتی کۆمەڵکراو</ClusteredBar>
     <ClusteredColumn>ئەستوونی کۆمەڵکراو</ClusteredColumn>
+    <Colorful>ڕەنگاوڕەنگ</Colorful>
     <Column>ئەستوون</Column>
     <Common>باو</Common>
+    <ConnectDataPoints>بەستنەوەی خاڵەکانی داتا بە هێڵ</ConnectDataPoints>
     <ConstantLine>هێڵی نەگۆڕ</ConstantLine>
     <ConstantLinesEditorForm>دەستکاریکەری هێڵە نەگۆڕەکان</ConstantLinesEditorForm>
     <DataColumns>ستوونەکانی داتا</DataColumns>
     <DataLabels>پلێتەکانی داتا</DataLabels>
+    <DataRangeTooComplex>مەودای داتا زۆر ئاڵۆزە و ناتوانرێت پیشان بدرێت. ئەگەر مەودایەکی نوێ دیاری بکرێت، جێی هەموو زنجیرەکانی پانێڵی زنجیرەکان دەگرێتەوە.</DataRangeTooComplex>
     <Decrease>کەمبوونەوە</Decrease>
     <Doughnut>دۆنات</Doughnut>
+    <EditSeries>دەستکاریکردنی زنجیرە</EditSeries>
     <Financial>دارایی</Financial>
     <Flow>ڕەوت</Flow>
     <FullStackedArea>ڕووبەری تەواو-لەسەر یەک دانراو</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>ڕەحەتی</Funnel>
     <FunnelWeightedSlices>پارچەی کێشداری ڕەحەتی</FunnelWeightedSlices>
     <Gantt>گانت</Gantt>
+    <Gaps>بۆشاییەکان</Gaps>
     <GridInterlaced>بەستراوە</GridInterlaced>
     <GridLines>هێڵی شەبەکە</GridLines>
     <GridLinesMajorHorizontal>ئاسۆیی سەرەکی</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>ئاسۆیی لاوەکی</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>ستوونی لاوەکی</GridLinesMinorVertical>
     <Heatmap>خەریتەی گەرمی</Heatmap>
+    <HiddenAndEmptyCells>خانە شاراوە و بەتاڵەکان</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>ڕێکخستنەکانی خانە شاراوە و بەتاڵەکان</HiddenAndEmptyCellSettings>
     <Histogram>هیستۆگرام</Histogram>
+    <HorizontalAxisLabels>لەیبڵەکانی تەوەرەی ئاسۆیی (پۆلێنکردن)</HorizontalAxisLabels>
     <Increase>زیادبوون</Increase>
     <LabelAlignment>ڕێکخستن</LabelAlignment>
     <LabelAlignmentHorizontal>ئاسۆیی</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>جۆری بەها</LabelValueType>
     <LabelVertical>ستوونی</LabelVertical>
     <LabelVisible>بینراو</LabelVisible>
+    <LayoutNumber>لەیئاوتی {0}</LayoutNumber>
     <Legend>شیکردنەوە</Legend>
+    <LegendEntries>بڕگەکانی شیکردنەوە (زنجیرەکان)</LegendEntries>
     <LegendSpacing>بۆشایی</LegendSpacing>
     <Line>هێڵ</Line>
     <ListOfValues>لیستی بەهاکان</ListOfValues>
     <ListOfXValues>لیستی نرخی X</ListOfXValues>
     <ListOfYValues>لیستی نرخی Y</ListOfYValues>
     <Marker>نیشانکەر</Marker>
+    <Monochromatic>یەکڕەنگ</Monochromatic>
+    <MoveChart>جوولاندنی نەخشە</MoveChart>
     <MoveConstantLineDown>گواستنەوەی هێڵی نەگۆڕ بۆ خوارەوە</MoveConstantLineDown>
     <MoveConstantLineUp>گواستنەوەی هێڵی نەگۆڕ بۆ سەرەوە</MoveConstantLineUp>
     <MoveSeriesDown>گواستنەوەی زنجیرە بۆ خوارەوە</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>پای</Pie>
     <Polar>جەمسەری</Polar>
     <PolarStacked>جەمسەری کەڵەکەبوو</PolarStacked>
+    <QuickLayout>لەیئاوتی خێرا</QuickLayout>
     <Radar>ڕادار</Radar>
     <RadarArea>ناوچەی ڕادار</RadarArea>
     <RadarColumn>ستوونی ڕادار</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>پەرشوبڵاو</Scatter>
     <ScatterLine>هێڵی پەرشوبڵاو</ScatterLine>
     <ScatterSpline>پەرشوبڵاوی سپلاین</ScatterSpline>
+    <SelectDataSource>دیاریکردنی سەرچاوەی داتا</SelectDataSource>
     <Series>زنجیرە</Series>
+    <SeriesBubbleSize>قەبارەی بڵقی زنجیرە</SeriesBubbleSize>
     <SeriesColorsCollectionForm>ڕەنگەکانی زنجیرە</SeriesColorsCollectionForm>
     <SeriesEditorForm>بژارکەری زنجیرە</SeriesEditorForm>
     <Serieses>زنجیرەکان</Serieses>
+    <SeriesName>ناوی زنجیرە</SeriesName>
+    <SeriesValues>نرخەکانی زنجیرە</SeriesValues>
+    <SeriesXValues>نرخەکانی X ی زنجیرە</SeriesXValues>
+    <SeriesYValues>نرخەکانی Y ی زنجیرە</SeriesYValues>
+    <ShowDataInHiddenCells>پیشاندانی داتا لە ڕیز و ستوونە شاراوەکان</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>پیشاندانی خانە بەتاڵەکان وەک</ShowEmptyCellsAs>
     <SparklinesArea>ناوچە</SparklinesArea>
     <SparklinesColumn>ستوون</SparklinesColumn>
     <SparklinesLine>هێڵ</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>ستایل</Style>
     <Sunburst>تیشکی خۆر</Sunburst>
     <Surface>ڕووی دەرەوە</Surface>
+    <SwitchRowColumn>گۆڕینەوەی ڕیز/ستوون</SwitchRowColumn>
     <Treemap>نەخشەی دار</Treemap>
     <TrendLinesEditorForm>دەستکاریکەری هێڵەکانی ئاراستە</TrendLinesEditorForm>
     <Waterfall>تاڤگە</Waterfall>
@@ -3807,7 +3836,7 @@
     <Download>داگرتن</Download>
     <DownloadAll>داگرتنی هەموو</DownloadAll>
     <DownloadAndInstall>داگرتن و دابەزاندن</DownloadAndInstall>
-    <DownloadDataAdapter>داگرتنی data adapter</DownloadDataAdapter>
+    <DownloadDataAdapter>داگرتنی ئەداپتەری داتا</DownloadDataAdapter>
     <Downloads>داگرتنەکان:</Downloads>
     <IAccept>ڕازیم</IAccept>
     <IDecline>ڕەتی دەکەمەوە</IDecline>
@@ -3819,7 +3848,7 @@
     <ReportAbuse>ڕاپۆرتی خراپ بەکارهێنان</ReportAbuse>
     <RetrievingInformation>گەڕاندنەوەی زانیاری...</RetrievingInformation>
     <Tags>تاگەکان:</Tags>
-    <Title>Data adapter لە NuGet</Title>
+    <Title>ئەداپتەری داتا لە NuGet</Title>
     <ViewLicense>بینینی مۆڵەت</ViewLicense>
   </NuGet>
   <Panels>
@@ -5207,8 +5236,8 @@
     <CustomFormat>فۆرماتی تایبەتمەند</CustomFormat>
     <CutPieList>بڕینی لیستی بازنەیی</CutPieList>
     <Data>داتا</Data>
-    <DataAdapter>Data adapter</DataAdapter>
-    <DataAdapters>Data adapters</DataAdapters>
+    <DataAdapter>ئەداپتەری داتا</DataAdapter>
+    <DataAdapters>ئەداپتەرەکانی داتا</DataAdapters>
     <DataBarCondition>Data bar پەیوەندی</DataBarCondition>
     <DataBarsNegative>ستوونەکانی داتای نیگاتیڤ</DataBarsNegative>
     <DataBarsOverlapped>ستوونەکانی داتای تێکچوون</DataBarsOverlapped>

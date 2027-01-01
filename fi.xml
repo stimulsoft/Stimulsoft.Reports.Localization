@@ -244,6 +244,7 @@
     <Yes>&amp;Kyllä</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Lisää kaavion osa</AddChartElement>
     <AddCondition>&amp;Lisää ehto</AddCondition>
     <AddConstantLine>Lisää vakioviiva</AddConstantLine>
     <AddFilter>&amp;Lisää suodatin</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Lisää trendiviiva</AddTrendLine>
     <Area>Alue</Area>
     <Axes>Akselit</Axes>
+    <AxisLabelRange>Akselin arvo-otsikoiden alue</AxisLabelRange>
+    <AxisLabels>Akselin arvo-otsikot</AxisLabels>
     <AxisReverse>Käänteinen</AxisReverse>
     <AxisTitle>Akselin otsikko</AxisTitle>
     <AxisTitles>Akselien otsikot</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Laatikko-jana</BoxAndWhisker>
     <Bubble>Kupla</Bubble>
     <Candlestick>Kynttilä</Candlestick>
+    <ChangeColors>Muuta värejä</ChangeColors>
     <ChartConditionsCollectionForm>Ehdot</ChartConditionsCollectionForm>
+    <ChartDataRange>Kaavion tietoalue</ChartDataRange>
+    <ChartDesign>Kaavion rakenne</ChartDesign>
     <ChartEditorForm>Kaavioeditori</ChartEditorForm>
     <ChartFiltersCollectionForm>Suodattimet</ChartFiltersCollectionForm>
+    <ChartLayouts>Kaavion asettelut</ChartLayouts>
     <ChartNoData>Valitse solut, joissa on kaavion tiedot.</ChartNoData>
     <ChartStockOrder>Jos haluat luoda pörssikaavion, järjestä tiedot näin: ylin kurssi, alin kurssi, päätöskurssi. Avauskurssi voi olla ennen niitä. Käytä otsikoina päivämääriä tai osakkeiden nimiä.</ChartStockOrder>
     <ChartTitle>Kaavion otsikko</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Automaattinen kierto</CheckBoxAutoRotation>
     <ClusteredBar>Ryhmitelty palkki</ClusteredBar>
     <ClusteredColumn>Ryhmitelty pylväs</ClusteredColumn>
+    <Colorful>Värikäs</Colorful>
     <Column>Pylväs</Column>
     <Common>Yleiset</Common>
+    <ConnectDataPoints>Yhdistä arvopisteet viivalla</ConnectDataPoints>
     <ConstantLine>Vakioviiva</ConstantLine>
     <ConstantLinesEditorForm>Vakioviivaeditori</ConstantLinesEditorForm>
     <DataColumns>Tietosarakkeet</DataColumns>
     <DataLabels>Arvo-otsikot</DataLabels>
+    <DataRangeTooComplex>Tietoalue on liian monimutkainen näytettäväksi. Jos valitset uuden alueen, se korvaa kaikki Sarjat-paneelin sarjat.</DataRangeTooComplex>
     <Decrease>Vähennys</Decrease>
     <Doughnut>Rengas</Doughnut>
+    <EditSeries>Muokkaa sarjaa</EditSeries>
     <Financial>Rahoitus</Financial>
     <Flow>Virtaus</Flow>
     <FullStackedArea>100 % pinottu alue</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Suppilo</Funnel>
     <FunnelWeightedSlices>Painotettu suppilo</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Välit</Gaps>
     <GridInterlaced>Raidoitus</GridInterlaced>
     <GridLines>Ruudukkoviivat</GridLines>
     <GridLinesMajorHorizontal>Vaakasuuntaiset pääviivat</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Vaakasuuntaiset aliviivat</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Pystysuuntaiset aliviivat</GridLinesMinorVertical>
     <Heatmap>Lämpökartta</Heatmap>
+    <HiddenAndEmptyCells>Piilotetut ja tyhjät solut</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Piilotettujen ja tyhjien solujen asetukset</HiddenAndEmptyCellSettings>
     <Histogram>Histogrammi</Histogram>
+    <HorizontalAxisLabels>Vaaka-akselin (luokka) arvo-otsikot</HorizontalAxisLabels>
     <Increase>Lisäys</Increase>
     <LabelAlignment>Tasaus</LabelAlignment>
     <LabelAlignmentHorizontal>Vaaka</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Arvon tyyppi</LabelValueType>
     <LabelVertical>Pysty</LabelVertical>
     <LabelVisible>Näkyvissä</LabelVisible>
+    <LayoutNumber>Asettelu {0}</LayoutNumber>
     <Legend>Selite</Legend>
+    <LegendEntries>Selitteen merkinnät (sarjat)</LegendEntries>
     <LegendSpacing>Välistys</LegendSpacing>
     <Line>Viiva</Line>
     <ListOfValues>Arvoluettelo</ListOfValues>
     <ListOfXValues>X-arvoluettelo</ListOfXValues>
     <ListOfYValues>Y-arvoluettelo</ListOfYValues>
     <Marker>Merkki</Marker>
+    <Monochromatic>Yksivärinen</Monochromatic>
+    <MoveChart>Siirrä kaavio</MoveChart>
     <MoveConstantLineDown>Siirrä vakioviiva alas</MoveConstantLineDown>
     <MoveConstantLineUp>Siirrä vakioviiva ylös</MoveConstantLineUp>
     <MoveSeriesDown>Siirrä sarja alas</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Ympyrä</Pie>
     <Polar>Napa</Polar>
     <PolarStacked>Pinottu napa</PolarStacked>
+    <QuickLayout>Pika-asettelu</QuickLayout>
     <Radar>Säde</Radar>
     <RadarArea>Sädealue</RadarArea>
     <RadarColumn>Sädepylväs</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Piste</Scatter>
     <ScatterLine>Piste ja viiva</ScatterLine>
     <ScatterSpline>Piste ja käyrä</ScatterSpline>
+    <SelectDataSource>Valitse tietolähde</SelectDataSource>
     <Series>Sarja</Series>
+    <SeriesBubbleSize>Sarjan kuplakoko</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Sarjojen värit</SeriesColorsCollectionForm>
     <SeriesEditorForm>Sarjaeditori</SeriesEditorForm>
     <Serieses>Sarjat</Serieses>
+    <SeriesName>Sarjan nimi</SeriesName>
+    <SeriesValues>Sarjan arvot</SeriesValues>
+    <SeriesXValues>Sarjan X-arvot</SeriesXValues>
+    <SeriesYValues>Sarjan Y-arvot</SeriesYValues>
+    <ShowDataInHiddenCells>Näytä piilotettujen rivien ja sarakkeiden tiedot</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Näytä tyhjät solut muodossa</ShowEmptyCellsAs>
     <SparklinesArea>Alue</SparklinesArea>
     <SparklinesColumn>Pylväs</SparklinesColumn>
     <SparklinesLine>Viiva</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Tyyli</Style>
     <Sunburst>Aurinkokaavio</Sunburst>
     <Surface>Pinta</Surface>
+    <SwitchRowColumn>Vaihda rivi/sarake</SwitchRowColumn>
     <Treemap>Puukartta</Treemap>
     <TrendLinesEditorForm>Trendiviivaeditori</TrendLinesEditorForm>
     <Waterfall>Vesiputous</Waterfall>

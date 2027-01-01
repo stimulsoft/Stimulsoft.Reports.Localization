@@ -244,6 +244,7 @@
     <Yes>是</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>添加图表元素</AddChartElement>
     <AddCondition>添加条件(&amp;A)</AddCondition>
     <AddConstantLine>添加恒定线</AddConstantLine>
     <AddFilter>添加过滤(&amp;A)</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>添加趋势线</AddTrendLine>
     <Area>面积图</Area>
     <Axes>坐标</Axes>
+    <AxisLabelRange>坐标轴标签区域</AxisLabelRange>
+    <AxisLabels>坐标轴标签</AxisLabels>
     <AxisReverse>反转</AxisReverse>
     <AxisTitle>坐标轴标题</AxisTitle>
     <AxisTitles>坐标轴标题</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>箱线</BoxAndWhisker>
     <Bubble>气泡图</Bubble>
     <Candlestick>烛台图</Candlestick>
+    <ChangeColors>更改颜色</ChangeColors>
     <ChartConditionsCollectionForm>条件</ChartConditionsCollectionForm>
+    <ChartDataRange>图表数据区域</ChartDataRange>
+    <ChartDesign>图表设计</ChartDesign>
     <ChartEditorForm>图表编辑器</ChartEditorForm>
     <ChartFiltersCollectionForm>过滤</ChartFiltersCollectionForm>
+    <ChartLayouts>图表布局</ChartLayouts>
     <ChartNoData>请选择包含图表数据的单元格。</ChartNoData>
     <ChartStockOrder>若要创建股票图，请按以下顺序排列数据：最高价、最低价、收盘价。开盘价可以放在它们之前。请使用日期或股票名称作为标签。</ChartStockOrder>
     <ChartTitle>图表标题</ChartTitle>
@@ -272,14 +279,18 @@
     <ClusteredBar>簇状条形图
 </ClusteredBar>
     <ClusteredColumn>簇状柱形图</ClusteredColumn>
+    <Colorful>彩色</Colorful>
     <Column>柱形图</Column>
     <Common>通用类</Common>
+    <ConnectDataPoints>用直线连接数据点</ConnectDataPoints>
     <ConstantLine>恒定线</ConstantLine>
     <ConstantLinesEditorForm>恒定线编辑器</ConstantLinesEditorForm>
     <DataColumns>数据列</DataColumns>
     <DataLabels>数据标签</DataLabels>
+    <DataRangeTooComplex>数据区域过于复杂，无法显示。如果选择新的区域，它将替换“序列”面板中的所有序列。</DataRangeTooComplex>
     <Decrease>减少</Decrease>
     <Doughnut>圆环图</Doughnut>
+    <EditSeries>编辑序列</EditSeries>
     <Financial>金融类</Financial>
     <Flow>流向图</Flow>
     <FullStackedArea>全堆积面积图</FullStackedArea>
@@ -291,6 +302,7 @@
     <Funnel>漏斗图</Funnel>
     <FunnelWeightedSlices>漏斗加权切片</FunnelWeightedSlices>
     <Gantt>甘特图</Gantt>
+    <Gaps>间隔</Gaps>
     <GridInterlaced>隔行</GridInterlaced>
     <GridLines>网格线</GridLines>
     <GridLinesMajorHorizontal>主要水平网格线</GridLinesMajorHorizontal>
@@ -298,7 +310,10 @@
     <GridLinesMinorHorizontal>次要水平网格线</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>次要垂直网格线</GridLinesMinorVertical>
     <Heatmap>热图</Heatmap>
+    <HiddenAndEmptyCells>隐藏单元格和空单元格</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>隐藏单元格和空单元格设置</HiddenAndEmptyCellSettings>
     <Histogram>柱状图</Histogram>
+    <HorizontalAxisLabels>水平(类别)轴标签</HorizontalAxisLabels>
     <Increase>增加</Increase>
     <LabelAlignment>对齐方式</LabelAlignment>
     <LabelAlignmentHorizontal>水平</LabelAlignmentHorizontal>
@@ -317,7 +332,7 @@
     <LabelsAbove>上方</LabelsAbove>
     <LabelsBelow>下方</LabelsBelow>
     <LabelsCenter>居中</LabelsCenter>
-    <LabelSeriesName>Series 名称</LabelSeriesName>
+    <LabelSeriesName>序列名称</LabelSeriesName>
     <LabelsInside>之内</LabelsInside>
     <LabelsInsideBase>基点之内</LabelsInsideBase>
     <LabelsInsideEnd>顶点之内</LabelsInsideEnd>
@@ -339,13 +354,17 @@
     <LabelValueType>值类型</LabelValueType>
     <LabelVertical>垂直</LabelVertical>
     <LabelVisible>可见</LabelVisible>
+    <LayoutNumber>布局 {0}</LayoutNumber>
     <Legend>图例</Legend>
+    <LegendEntries>图例项(序列)</LegendEntries>
     <LegendSpacing>间距</LegendSpacing>
     <Line>折线图</Line>
     <ListOfValues>列列表</ListOfValues>
     <ListOfXValues>X值列表</ListOfXValues>
     <ListOfYValues>Y值列表</ListOfYValues>
     <Marker>标记</Marker>
+    <Monochromatic>单色</Monochromatic>
+    <MoveChart>移动图表</MoveChart>
     <MoveConstantLineDown>下移恒定线</MoveConstantLineDown>
     <MoveConstantLineUp>上移恒定线</MoveConstantLineUp>
     <MoveSeriesDown>下移序列</MoveSeriesDown>
@@ -363,6 +382,7 @@
     <Pie>饼图</Pie>
     <Polar>极坐标</Polar>
     <PolarStacked>堆叠极坐标</PolarStacked>
+    <QuickLayout>快速布局</QuickLayout>
     <Radar>雷达图</Radar>
     <RadarArea>雷达面积图</RadarArea>
     <RadarColumn>雷达条形图</RadarColumn>
@@ -381,10 +401,18 @@
     <Scatter>矢量图</Scatter>
     <ScatterLine>矢量直线</ScatterLine>
     <ScatterSpline>矢量曲线</ScatterSpline>
+    <SelectDataSource>选择数据源</SelectDataSource>
     <Series>序列</Series>
+    <SeriesBubbleSize>序列气泡大小</SeriesBubbleSize>
     <SeriesColorsCollectionForm>序列颜色</SeriesColorsCollectionForm>
     <SeriesEditorForm>序列编辑器</SeriesEditorForm>
     <Serieses>序列</Serieses>
+    <SeriesName>序列名称</SeriesName>
+    <SeriesValues>序列值</SeriesValues>
+    <SeriesXValues>序列 X 值</SeriesXValues>
+    <SeriesYValues>序列 Y 值</SeriesYValues>
+    <ShowDataInHiddenCells>显示隐藏行列中的数据</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>空单元格显示为</ShowEmptyCellsAs>
     <SparklinesArea>区域</SparklinesArea>
     <SparklinesColumn>列</SparklinesColumn>
     <SparklinesLine>行</SparklinesLine>
@@ -407,6 +435,7 @@
     <Style>样式</Style>
     <Sunburst>射线图</Sunburst>
     <Surface>表面</Surface>
+    <SwitchRowColumn>切换行/列</SwitchRowColumn>
     <Treemap>树状图</Treemap>
     <TrendLinesEditorForm>趋势线编辑器</TrendLinesEditorForm>
     <Waterfall>瀑布图</Waterfall>
@@ -4568,7 +4597,7 @@
     <StiMarkerTypeStar5>五角星</StiMarkerTypeStar5>
     <StiMarkerTypeStar6>六角星</StiMarkerTypeStar6>
     <StiMarkerTypeStar7>七角星</StiMarkerTypeStar7>
-    <StiMarkerTypeStar8>Star 8</StiMarkerTypeStar8>
+    <StiMarkerTypeStar8>八角星</StiMarkerTypeStar8>
     <StiMarkerTypeTriangle>三角形</StiMarkerTypeTriangle>
     <StiNavigatorButtonVisibilityCancel>取消</StiNavigatorButtonVisibilityCancel>
     <StiNavigatorButtonVisibilityDelete>删除</StiNavigatorButtonVisibilityDelete>

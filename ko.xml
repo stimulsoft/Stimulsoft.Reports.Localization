@@ -244,6 +244,7 @@
     <Yes>예(&amp;Y)</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>차트 요소 추가</AddChartElement>
     <AddCondition>조건을 추가(&amp;A)</AddCondition>
     <AddConstantLine>제한선을 추가(&amp;A)</AddConstantLine>
     <AddFilter>필터 추가(&amp;A)</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>추세 라인 추가</AddTrendLine>
     <Area>영역</Area>
     <Axes>축</Axes>
+    <AxisLabelRange>축 라벨 범위</AxisLabelRange>
+    <AxisLabels>축 라벨</AxisLabels>
     <AxisReverse>역</AxisReverse>
     <AxisTitle>축 제목</AxisTitle>
     <AxisTitles>축 제목</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>봉차트</BoxAndWhisker>
     <Bubble>버블</Bubble>
     <Candlestick>캔들</Candlestick>
+    <ChangeColors>색상 변경</ChangeColors>
     <ChartConditionsCollectionForm>조건</ChartConditionsCollectionForm>
+    <ChartDataRange>차트 데이터 범위</ChartDataRange>
+    <ChartDesign>차트 디자인</ChartDesign>
     <ChartEditorForm>차트 편집기</ChartEditorForm>
     <ChartFiltersCollectionForm>필터</ChartFiltersCollectionForm>
+    <ChartLayouts>차트 레이아웃</ChartLayouts>
     <ChartNoData>차트에 사용할 데이터가 있는 셀을 선택하십시오.</ChartNoData>
     <ChartStockOrder>주가 차트를 만들려면 데이터를 고가, 저가, 종가 순서로 배치하십시오. 그 앞에 시가를 둘 수 있습니다. 라벨로는 날짜나 종목 이름을 사용하십시오.</ChartStockOrder>
     <ChartTitle>차트 제목</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>자동 회전</CheckBoxAutoRotation>
     <ClusteredBar>클러스터 된 막대</ClusteredBar>
     <ClusteredColumn>클러스터 된 열</ClusteredColumn>
+    <Colorful>다양한 색상</Colorful>
     <Column>열</Column>
     <Common>일반</Common>
+    <ConnectDataPoints>선으로 데이터 요소 연결</ConnectDataPoints>
     <ConstantLine>상수 선</ConstantLine>
     <ConstantLinesEditorForm>상수 선 편집기</ConstantLinesEditorForm>
     <DataColumns>데이터 열</DataColumns>
     <DataLabels>데이터 라벨</DataLabels>
+    <DataRangeTooComplex>데이터 범위가 너무 복잡하여 표시할 수 없습니다. 새 범위를 선택하면 시리즈 패널의 모든 시리즈가 바뀝니다.</DataRangeTooComplex>
     <Decrease>감소</Decrease>
     <Doughnut>도넛</Doughnut>
+    <EditSeries>시리즈 편집</EditSeries>
     <Financial>금융</Financial>
     <Flow>흐름</Flow>
     <FullStackedArea>전체 스택 영역</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>필터</Funnel>
     <FunnelWeightedSlices>판넬 가중 슬라이스</FunnelWeightedSlices>
     <Gantt>간트</Gantt>
+    <Gaps>여백</Gaps>
     <GridInterlaced>인터레이스</GridInterlaced>
     <GridLines>눈금 선</GridLines>
     <GridLinesMajorHorizontal>주 가로 눈금선</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>보조 가로 눈금선</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>보조 세로 눈금선</GridLinesMinorVertical>
     <Heatmap>히트맵</Heatmap>
+    <HiddenAndEmptyCells>숨겨진 셀과 빈 셀</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>숨겨진 셀과 빈 셀 설정</HiddenAndEmptyCellSettings>
     <Histogram>히스토그램</Histogram>
+    <HorizontalAxisLabels>가로(카테고리) 축 라벨</HorizontalAxisLabels>
     <Increase>증가</Increase>
     <LabelAlignment>정렬</LabelAlignment>
     <LabelAlignmentHorizontal>가로</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>값 유형</LabelValueType>
     <LabelVertical>수직</LabelVertical>
     <LabelVisible>보기</LabelVisible>
+    <LayoutNumber>레이아웃 {0}</LayoutNumber>
     <Legend>범례</Legend>
+    <LegendEntries>범례 항목(시리즈)</LegendEntries>
     <LegendSpacing>간격</LegendSpacing>
     <Line>라인</Line>
     <ListOfValues>값 목록</ListOfValues>
     <ListOfXValues>X 값 목록</ListOfXValues>
     <ListOfYValues>Y 값 목록</ListOfYValues>
     <Marker>마커</Marker>
+    <Monochromatic>단색</Monochromatic>
+    <MoveChart>차트 이동</MoveChart>
     <MoveConstantLineDown>특정 행을 아래로 이동</MoveConstantLineDown>
     <MoveConstantLineUp>특정 행을 위로 이동</MoveConstantLineUp>
     <MoveSeriesDown>시리즈를 아래로 이동</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>파이</Pie>
     <Polar>극좌표</Polar>
     <PolarStacked>누적 극좌표</PolarStacked>
+    <QuickLayout>빠른 레이아웃</QuickLayout>
     <Radar>레이더</Radar>
     <RadarArea>레이더 영역</RadarArea>
     <RadarColumn>레이더 열</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>XY(분산형)</Scatter>
     <ScatterLine>분산형 라인</ScatterLine>
     <ScatterSpline>분산형 스플라인</ScatterSpline>
+    <SelectDataSource>데이터 소스 선택</SelectDataSource>
     <Series>시리즈</Series>
+    <SeriesBubbleSize>시리즈 버블 크기</SeriesBubbleSize>
     <SeriesColorsCollectionForm>시리즈의 색상</SeriesColorsCollectionForm>
     <SeriesEditorForm>시리즈 편집기</SeriesEditorForm>
     <Serieses>시리즈</Serieses>
+    <SeriesName>시리즈 이름</SeriesName>
+    <SeriesValues>시리즈 값</SeriesValues>
+    <SeriesXValues>시리즈 X 값</SeriesXValues>
+    <SeriesYValues>시리즈 Y 값</SeriesYValues>
+    <ShowDataInHiddenCells>숨겨진 행과 열의 데이터 표시</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>빈 셀 표시 형식</ShowEmptyCellsAs>
     <SparklinesArea>영역</SparklinesArea>
     <SparklinesColumn>컬럼</SparklinesColumn>
     <SparklinesLine>라인</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>스타일</Style>
     <Sunburst>선버스트</Sunburst>
     <Surface>서피스</Surface>
+    <SwitchRowColumn>행/열 전환</SwitchRowColumn>
     <Treemap>트리맵</Treemap>
     <TrendLinesEditorForm>추세 라인 편집기r</TrendLinesEditorForm>
     <Waterfall>폭포차트</Waterfall>

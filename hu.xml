@@ -244,6 +244,7 @@
     <Yes>&amp;Igen</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Diagramelem hozzáadása</AddChartElement>
     <AddCondition>&amp;Feltétel hozzáadás</AddCondition>
     <AddConstantLine>Állandó vonal hozzáadás</AddConstantLine>
     <AddFilter>&amp;Szűrés hozzáadás</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Trendvonal felvétele</AddTrendLine>
     <Area>Terület</Area>
     <Axes>Tengelyek</Axes>
+    <AxisLabelRange>Tengelyfeliratok tartománya</AxisLabelRange>
+    <AxisLabels>Tengelyfeliratok</AxisLabels>
     <AxisReverse>Fordított</AxisReverse>
     <AxisTitle>Tengelycím</AxisTitle>
     <AxisTitles>Tengelycímek</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Doboz</BoxAndWhisker>
     <Bubble>Buborék</Bubble>
     <Candlestick>Japán gyertya</Candlestick>
+    <ChangeColors>Színek módosítása</ChangeColors>
     <ChartConditionsCollectionForm>Feltételek</ChartConditionsCollectionForm>
+    <ChartDataRange>Diagram adattartománya</ChartDataRange>
+    <ChartDesign>Diagramtervezés</ChartDesign>
     <ChartEditorForm>Diagram szerkesztő</ChartEditorForm>
     <ChartFiltersCollectionForm>Szűrők</ChartFiltersCollectionForm>
+    <ChartLayouts>Diagramelrendezések</ChartLayouts>
     <ChartNoData>Jelölje ki a diagram adatait tartalmazó cellákat.</ChartNoData>
     <ChartStockOrder>Árfolyamdiagram létrehozásához a következő sorrendbe rendezze az adatokat: legmagasabb ár, legalacsonyabb ár, záró ár. Ezek előtt szerepelhet a nyitó ár. Címkeként használjon dátumokat vagy részvényneveket.</ChartStockOrder>
     <ChartTitle>Diagramcím</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Automatikus forgatás</CheckBoxAutoRotation>
     <ClusteredBar>Csoportosított sáv</ClusteredBar>
     <ClusteredColumn>Csoportosított oszlop</ClusteredColumn>
+    <Colorful>Színes</Colorful>
     <Column>Oszlop</Column>
     <Common>Általános</Common>
+    <ConnectDataPoints>Adatpontok összekötése vonallal</ConnectDataPoints>
     <ConstantLine>Állandó vonal</ConstantLine>
     <ConstantLinesEditorForm>Állandó vonal szerkesztő</ConstantLinesEditorForm>
     <DataColumns>Adat oszlop</DataColumns>
     <DataLabels>Adatcímkék</DataLabels>
+    <DataRangeTooComplex>Az adattartomány túl összetett a megjelenítéshez. Új tartomány kijelölésekor az a Sorozat panel összes sorozatát lecseréli.</DataRangeTooComplex>
     <Decrease>Csökkenés</Decrease>
     <Doughnut>Fánk</Doughnut>
+    <EditSeries>Sorozat szerkesztése</EditSeries>
     <Financial>Pénzügyi</Financial>
     <Flow>Folyam</Flow>
     <FullStackedArea>100%-ig halmozott terület</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Tölcsér</Funnel>
     <FunnelWeightedSlices>Tölcsér súlyozott szeletekkel</FunnelWeightedSlices>
     <Gantt>Négyzetek</Gantt>
+    <Gaps>Rések</Gaps>
     <GridInterlaced>Váltakozó</GridInterlaced>
     <GridLines>Rács vonal</GridLines>
     <GridLinesMajorHorizontal>Vízszintes fővonalak</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Vízszintes segédvonalak</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Függőleges segédvonalak</GridLinesMinorVertical>
     <Heatmap>Hőtérkép</Heatmap>
+    <HiddenAndEmptyCells>Rejtett és üres cellák</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Rejtett és üres cellák beállításai</HiddenAndEmptyCellSettings>
     <Histogram>Hisztogram</Histogram>
+    <HorizontalAxisLabels>Vízszintes (kategória) tengely feliratai</HorizontalAxisLabels>
     <Increase>Növekedés</Increase>
     <LabelAlignment>Igazítás</LabelAlignment>
     <LabelAlignmentHorizontal>Vízszintes</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Érték típus</LabelValueType>
     <LabelVertical>Függőleges</LabelVertical>
     <LabelVisible>Látható</LabelVisible>
+    <LayoutNumber>{0}. elrendezés</LayoutNumber>
     <Legend>Jelmagyarázat</Legend>
+    <LegendEntries>Jelmagyarázat bejegyzései (sorozatok)</LegendEntries>
     <LegendSpacing>Térköz</LegendSpacing>
     <Line>Vonal</Line>
     <ListOfValues>Értékek listája</ListOfValues>
     <ListOfXValues>X értékek listája</ListOfXValues>
     <ListOfYValues>Y értékek listája</ListOfYValues>
     <Marker>Mutató</Marker>
+    <Monochromatic>Egyszínű</Monochromatic>
+    <MoveChart>Diagram áthelyezése</MoveChart>
     <MoveConstantLineDown>Állandó vonalat mozgatás lefelé</MoveConstantLineDown>
     <MoveConstantLineUp>Állandó vonalat mozgatás felfelé</MoveConstantLineUp>
     <MoveSeriesDown>Sorozat mozgatás lefelé</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Torta</Pie>
     <Polar>Poláris</Polar>
     <PolarStacked>Halmozott poláris</PolarStacked>
+    <QuickLayout>Gyors elrendezés</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Radar terület</RadarArea>
     <RadarColumn>Radar oszlop</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Szórt</Scatter>
     <ScatterLine>Szórt vonal</ScatterLine>
     <ScatterSpline>Szórt spline</ScatterSpline>
+    <SelectDataSource>Válassz adatforrást</SelectDataSource>
     <Series>Sorozat</Series>
+    <SeriesBubbleSize>Sorozat buborékmérete</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Sorozat színek</SeriesColorsCollectionForm>
     <SeriesEditorForm>Sorozat szerkesztő</SeriesEditorForm>
     <Serieses>Sorozat</Serieses>
+    <SeriesName>Sorozat neve</SeriesName>
+    <SeriesValues>Sorozat értékei</SeriesValues>
+    <SeriesXValues>Sorozat X értékei</SeriesXValues>
+    <SeriesYValues>Sorozat Y értékei</SeriesYValues>
+    <ShowDataInHiddenCells>Rejtett sorok és oszlopok adatainak megjelenítése</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Üres cellák megjelenítése mint</ShowEmptyCellsAs>
     <SparklinesArea>Terület</SparklinesArea>
     <SparklinesColumn>Oszlop</SparklinesColumn>
     <SparklinesLine>Vonal</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Stílus</Style>
     <Sunburst>Gyűrű</Sunburst>
     <Surface>Felület</Surface>
+    <SwitchRowColumn>Sor/oszlop felcserélése</SwitchRowColumn>
     <Treemap>Fatérkép</Treemap>
     <TrendLinesEditorForm>Trendvonal szerkesztő</TrendLinesEditorForm>
     <Waterfall>Vízesés</Waterfall>

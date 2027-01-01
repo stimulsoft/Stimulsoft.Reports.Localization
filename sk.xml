@@ -244,6 +244,7 @@
     <Yes>&amp;Ano</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Pridať prvok grafu</AddChartElement>
     <AddCondition>&amp;Pridať podmienku</AddCondition>
     <AddConstantLine>Pridať čiaru konštanty</AddConstantLine>
     <AddFilter>&amp;Pridať filter</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Pridať čiaru trendu</AddTrendLine>
     <Area>Oblasť</Area>
     <Axes>Osi</Axes>
+    <AxisLabelRange>Rozsah štítkov osi</AxisLabelRange>
+    <AxisLabels>Štítky osi</AxisLabels>
     <AxisReverse>Prevrátiť</AxisReverse>
     <AxisTitle>Názov osi</AxisTitle>
     <AxisTitles>Názvy osí</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Škatuľový</BoxAndWhisker>
     <Bubble>Bublinkový</Bubble>
     <Candlestick>Sviečkový</Candlestick>
+    <ChangeColors>Zmeniť farby</ChangeColors>
     <ChartConditionsCollectionForm>Podmienky</ChartConditionsCollectionForm>
+    <ChartDataRange>Rozsah údajov grafu</ChartDataRange>
+    <ChartDesign>Návrh grafu</ChartDesign>
     <ChartEditorForm>Editor grafov</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtre</ChartFiltersCollectionForm>
+    <ChartLayouts>Rozmiestnenia grafu</ChartLayouts>
     <ChartNoData>Vyberte bunky s údajmi pre graf.</ChartNoData>
     <ChartStockOrder>Ak chcete vytvoriť burzový graf, usporiadajte údaje v tomto poradí: najvyššia cena, najnižšia cena, záverečná cena. Pred nimi môže byť uvedená otváracia cena. Ako štítky použite dátumy alebo názvy akcií.</ChartStockOrder>
     <ChartTitle>Názov grafu</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Autorotácia</CheckBoxAutoRotation>
     <ClusteredBar>Skladaný pruhový</ClusteredBar>
     <ClusteredColumn>Skladaný stĺpcový</ClusteredColumn>
+    <Colorful>Farebné</Colorful>
     <Column>Stĺpcový</Column>
     <Common>Spoločné</Common>
+    <ConnectDataPoints>Spojiť údajové body čiarou</ConnectDataPoints>
     <ConstantLine>Čiara konštanty</ConstantLine>
     <ConstantLinesEditorForm>Editor čiary konštanty</ConstantLinesEditorForm>
     <DataColumns>Dátové stĺpce</DataColumns>
     <DataLabels>Štítky údajov</DataLabels>
+    <DataRangeTooComplex>Rozsah údajov je príliš zložitý a nedá sa zobraziť. Ak vyberiete nový rozsah, nahradí všetky rady na paneli Rady.</DataRangeTooComplex>
     <Decrease>Pokles</Decrease>
     <Doughnut>Výsekový</Doughnut>
+    <EditSeries>Upraviť rad</EditSeries>
     <Financial>Finančný</Financial>
     <Flow>Tok</Flow>
     <FullStackedArea>Súčtová oblasť</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Lievik</Funnel>
     <FunnelWeightedSlices>Lievikový graf</FunnelWeightedSlices>
     <Gantt>Ganttov diagram</Gantt>
+    <Gaps>Medzery</Gaps>
     <GridInterlaced>Prekladane</GridInterlaced>
     <GridLines>Čiary mriežky</GridLines>
     <GridLinesMajorHorizontal>Hlavné vodorovné</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Vedľajšie vodorovné</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Vedľajšie zvislé</GridLinesMinorVertical>
     <Heatmap>Teplotná mapa</Heatmap>
+    <HiddenAndEmptyCells>Skryté a prázdne bunky</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Nastavenia skrytých a prázdnych buniek</HiddenAndEmptyCellSettings>
     <Histogram>Histogram</Histogram>
+    <HorizontalAxisLabels>Štítky vodorovnej osi (kategórie)</HorizontalAxisLabels>
     <Increase>Nárast</Increase>
     <LabelAlignment>Zarovnanie</LabelAlignment>
     <LabelAlignmentHorizontal>Vodorovne</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Typ hodnoty</LabelValueType>
     <LabelVertical>Zvisle</LabelVertical>
     <LabelVisible>Viditeľnosť</LabelVisible>
+    <LayoutNumber>Rozmiestnenie {0}</LayoutNumber>
     <Legend>Legenda</Legend>
+    <LegendEntries>Položky legendy (rady)</LegendEntries>
     <LegendSpacing>Rozstup</LegendSpacing>
     <Line>Čiara</Line>
     <ListOfValues>Zoznam stĺpcov</ListOfValues>
     <ListOfXValues>Zoznam X hodnôt</ListOfXValues>
     <ListOfYValues>Zoznam Y hodnôt</ListOfYValues>
     <Marker>Značka</Marker>
+    <Monochromatic>Monochromatické</Monochromatic>
+    <MoveChart>Presunúť graf</MoveChart>
     <MoveConstantLineDown>Posunúť čiaru konštanty nadol</MoveConstantLineDown>
     <MoveConstantLineUp>Posunúť čiaru konštanty nahor</MoveConstantLineUp>
     <MoveSeriesDown>Posunúť rad dolu</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Koláč</Pie>
     <Polar>Polárny</Polar>
     <PolarStacked>Polárny skladaný</PolarStacked>
+    <QuickLayout>Rýchle rozmiestnenie</QuickLayout>
     <Radar>Radarový</Radar>
     <RadarArea>Radarová plocha</RadarArea>
     <RadarColumn>Radar stĺpec</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Rozptyl</Scatter>
     <ScatterLine>Čiara rozptylu</ScatterLine>
     <ScatterSpline>Rozptylový spline</ScatterSpline>
+    <SelectDataSource>Vybrať dátový zdroj</SelectDataSource>
     <Series>Rad</Series>
+    <SeriesBubbleSize>Veľkosť bublín radu</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Farby radov</SeriesColorsCollectionForm>
     <SeriesEditorForm>Editor radov</SeriesEditorForm>
     <Serieses>Rady</Serieses>
+    <SeriesName>Názov radu</SeriesName>
+    <SeriesValues>Hodnoty radu</SeriesValues>
+    <SeriesXValues>Hodnoty X radu</SeriesXValues>
+    <SeriesYValues>Hodnoty Y radu</SeriesYValues>
+    <ShowDataInHiddenCells>Zobraziť údaje v skrytých riadkoch a stĺpcoch</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Zobraziť prázdne bunky ako</ShowEmptyCellsAs>
     <SparklinesArea>Plocha</SparklinesArea>
     <SparklinesColumn>Stĺpec</SparklinesColumn>
     <SparklinesLine>Čiara</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Štýl</Style>
     <Sunburst>Lúčový graf</Sunburst>
     <Surface>Povrch</Surface>
+    <SwitchRowColumn>Zameniť riadok/stĺpec</SwitchRowColumn>
     <Treemap>Stromová mapa</Treemap>
     <TrendLinesEditorForm>Editor trendových spojníc</TrendLinesEditorForm>
     <Waterfall>Vodopádový</Waterfall>

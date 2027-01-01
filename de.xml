@@ -25,9 +25,9 @@
     <EmailOptions>E-Mail Optionen</EmailOptions>
     <FirstPage>Erste Seite</FirstPage>
     <Hours>Stunden</Hours>
-    <LabelFrom>Aus</LabelFrom>
+    <LabelFrom>Von</LabelFrom>
     <LabelSelectExportFormat>Wählen Sie das Format für Speichern des Berichtes aus</LabelSelectExportFormat>
-    <LabelTo>Nach</LabelTo>
+    <LabelTo>Bis</LabelTo>
     <LastPage>Letzte Seite</LastPage>
     <Loading>Ladevorgang läuft...</Loading>
     <Message>Nachricht</Message>
@@ -244,6 +244,7 @@
     <Yes>&amp;Ja</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Diagrammelement hinzufügen</AddChartElement>
     <AddCondition>&amp;Bedingung hinzufügen</AddCondition>
     <AddConstantLine>Konstante Linie hinzufügen</AddConstantLine>
     <AddFilter>&amp;Filter hinzufügen</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Trendlinie hinzufügen</AddTrendLine>
     <Area>Fläche</Area>
     <Axes>Achsen</Axes>
+    <AxisLabelRange>Achsenbeschriftungsbereich</AxisLabelRange>
+    <AxisLabels>Achsenbeschriftungen</AxisLabels>
     <AxisReverse>Vertauschen</AxisReverse>
     <AxisTitle>Achsentitel</AxisTitle>
     <AxisTitles>Achsentitel</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Box-Plot</BoxAndWhisker>
     <Bubble>Blase</Bubble>
     <Candlestick>Kerzen</Candlestick>
+    <ChangeColors>Farben ändern</ChangeColors>
     <ChartConditionsCollectionForm>Bedingungen</ChartConditionsCollectionForm>
+    <ChartDataRange>Diagrammdatenbereich</ChartDataRange>
+    <ChartDesign>Diagrammentwurf</ChartDesign>
     <ChartEditorForm>Diagramm-Editor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filter</ChartFiltersCollectionForm>
+    <ChartLayouts>Diagrammlayouts</ChartLayouts>
     <ChartNoData>Wählen Sie die Zellen mit den Daten für das Diagramm aus.</ChartNoData>
     <ChartStockOrder>Um ein Kursdiagramm zu erstellen, ordnen Sie die Daten in dieser Reihenfolge an: Höchstkurs, Tiefstkurs, Schlusskurs. Der Eröffnungskurs kann davor stehen. Verwenden Sie Datumsangaben oder Aktiennamen als Beschriftungen.</ChartStockOrder>
     <ChartTitle>Diagrammtitel</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Auto-Rotation</CheckBoxAutoRotation>
     <ClusteredBar>Gruppierte Balken</ClusteredBar>
     <ClusteredColumn>Gruppierte Säulen</ClusteredColumn>
+    <Colorful>Farbig</Colorful>
     <Column>Säulen</Column>
     <Common>Allgemein</Common>
+    <ConnectDataPoints>Datenpunkte mit einer Linie verbinden</ConnectDataPoints>
     <ConstantLine>Konstante Linie</ConstantLine>
     <ConstantLinesEditorForm>Konstante Linie Editor</ConstantLinesEditorForm>
     <DataColumns>Datenspalten</DataColumns>
     <DataLabels>Datenbeschriftungen</DataLabels>
+    <DataRangeTooComplex>Der Datenbereich ist zu komplex, um angezeigt zu werden. Wenn ein neuer Bereich ausgewählt wird, ersetzt er alle Reihen in der Leiste Reihen.</DataRangeTooComplex>
     <Decrease>Abnahme</Decrease>
     <Doughnut>Ring</Doughnut>
+    <EditSeries>Reihe bearbeiten</EditSeries>
     <Financial>Finanzen</Financial>
     <Flow>Fluss</Flow>
     <FullStackedArea>Gestapelte Fläche(100%)</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Trichter</Funnel>
     <FunnelWeightedSlices>Trichter gewichtete Scheiben</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Lücken</Gaps>
     <GridInterlaced>Alternierend</GridInterlaced>
     <GridLines>Raster-Linien</GridLines>
     <GridLinesMajorHorizontal>Horizontale Hauptlinien</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Horizontale Hilfslinien</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Vertikale Hilfslinien</GridLinesMinorVertical>
     <Heatmap>Heatmap</Heatmap>
+    <HiddenAndEmptyCells>Ausgeblendete und leere Zellen</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Einstellungen für ausgeblendete und leere Zellen</HiddenAndEmptyCellSettings>
     <Histogram>Histogramm</Histogram>
+    <HorizontalAxisLabels>Beschriftungen der Kategorieachse</HorizontalAxisLabels>
     <Increase>Zunahme</Increase>
     <LabelAlignment>Ausrichtung</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontal</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Werttyp</LabelValueType>
     <LabelVertical>Vertikal</LabelVertical>
     <LabelVisible>Sichtbar</LabelVisible>
+    <LayoutNumber>Layout {0}</LayoutNumber>
     <Legend>Legende</Legend>
+    <LegendEntries>Legendeneinträge (Reihen)</LegendEntries>
     <LegendSpacing>Abstand</LegendSpacing>
     <Line>Linie</Line>
     <ListOfValues>Liste der Werte</ListOfValues>
     <ListOfXValues>Die Liste der X-Werte</ListOfXValues>
     <ListOfYValues>Die Liste der Y-Werte</ListOfYValues>
     <Marker>Marker</Marker>
+    <Monochromatic>Monochrom</Monochromatic>
+    <MoveChart>Diagramm verschieben</MoveChart>
     <MoveConstantLineDown>Konstante Linie nach unten</MoveConstantLineDown>
     <MoveConstantLineUp>Konstante Linie nach oben</MoveConstantLineUp>
     <MoveSeriesDown>Reihen nach unten</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Kreis</Pie>
     <Polar>Polar</Polar>
     <PolarStacked>Gestapeltes Polardiagramm</PolarStacked>
+    <QuickLayout>Schnelllayout</QuickLayout>
     <Radar>Netz</Radar>
     <RadarArea>Netz Fläche</RadarArea>
     <RadarColumn>Netz Spalte</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Scatter</Scatter>
     <ScatterLine>Scatter Line</ScatterLine>
     <ScatterSpline>Scatter Spline</ScatterSpline>
+    <SelectDataSource>Datenquelle auswählen</SelectDataSource>
     <Series>Reihen</Series>
+    <SeriesBubbleSize>Blasengröße der Reihe</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Farben für Reihen</SeriesColorsCollectionForm>
     <SeriesEditorForm>Reihen Editor</SeriesEditorForm>
     <Serieses>Reihen</Serieses>
+    <SeriesName>Reihenname</SeriesName>
+    <SeriesValues>Reihenwerte</SeriesValues>
+    <SeriesXValues>X-Werte der Reihe</SeriesXValues>
+    <SeriesYValues>Y-Werte der Reihe</SeriesYValues>
+    <ShowDataInHiddenCells>Daten in ausgeblendeten Zeilen und Spalten anzeigen</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Leere Zellen anzeigen als</ShowEmptyCellsAs>
     <SparklinesArea>Gebiet</SparklinesArea>
     <SparklinesColumn>Spalte</SparklinesColumn>
     <SparklinesLine>Linie</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Stil</Style>
     <Sunburst>Sunburst-Diagramm</Sunburst>
     <Surface>Oberfläche</Surface>
+    <SwitchRowColumn>Zeile/Spalte wechseln</SwitchRowColumn>
     <Treemap>Treemap</Treemap>
     <TrendLinesEditorForm>Trendlinien-Editor</TrendLinesEditorForm>
     <Waterfall>Wasserfall</Waterfall>
@@ -549,7 +578,7 @@
     <Invite>Einladen</Invite>
     <LabelAddCloudFolder>Verbinden Sie Ihren Stimulsoft Cloud-Ordner mit Berichten und Dashboards.</LabelAddCloudFolder>
     <LabelAddFolder>Fügen Sie Ihren lokalen Ordner mit Berichten und Dashboards hinzu.</LabelAddFolder>
-    <labelCollectionName>Sammlung Name</labelCollectionName>
+    <labelCollectionName>Name der Sammlung</labelCollectionName>
     <LabelCreated>Erstellt:</LabelCreated>
     <LabelCreateFolder>Eine neue Kategorie, in der Sie andere Elemente platzieren können, erstellen.</LabelCreateFolder>
     <LabelCreateNewDashboard>Neues Dashboard erstellen.</LabelCreateNewDashboard>
@@ -748,10 +777,10 @@
     <StiCrossColumn>Kreuz Spalte</StiCrossColumn>
     <StiCrossColumnTotal>Kreuz Spalte Gesamt</StiCrossColumnTotal>
     <StiCrossDataBand>Kreuzdaten</StiCrossDataBand>
-    <StiCrossFooterBand>Kreuzdaten Fuß</StiCrossFooterBand>
-    <StiCrossGroupFooterBand>Kreuz Gruppenfuß</StiCrossGroupFooterBand>
-    <StiCrossGroupHeaderBand>Kreuz Gruppenkopf</StiCrossGroupHeaderBand>
-    <StiCrossHeaderBand>Kreuzdaten Kopf</StiCrossHeaderBand>
+    <StiCrossFooterBand>Kreuzdatenfuß</StiCrossFooterBand>
+    <StiCrossGroupFooterBand>Kreuz-Gruppenfuß</StiCrossGroupFooterBand>
+    <StiCrossGroupHeaderBand>Kreuz-Gruppenkopf</StiCrossGroupHeaderBand>
+    <StiCrossHeaderBand>Kreuzdatenkopf</StiCrossHeaderBand>
     <StiCrossRow>Kreuz Zeile</StiCrossRow>
     <StiCrossRowTotal>Kreuz Zeile Gesamt</StiCrossRowTotal>
     <StiCrossSummary>Kreuz Zelle</StiCrossSummary>
@@ -820,11 +849,11 @@
     <StiZipCode>PLZ</StiZipCode>
   </Components>
   <CustomMapWindow>
-    <CheckedAll>Alles ausgewählt</CheckedAll>
+    <CheckedAll>Alle auswählen</CheckedAll>
     <HideText>Text ausblenden</HideText>
     <KeysChangePosition>Die Tasten (links, oben, rechts, unten)werden für die Veränderung der Textposition verwendet</KeysChangePosition>
     <KeysChangeSize>Shift + Tasten (links, oben, rechts, unten) werden für die Veränderung von Größe des Textbereiches</KeysChangeSize>
-    <UncheckedAll>Alles abgewählt</UncheckedAll>
+    <UncheckedAll>Alle abwählen</UncheckedAll>
   </CustomMapWindow>
   <Dashboard>
     <AddRange>Bereich hinzufügen</AddRange>
@@ -855,7 +884,7 @@
     <DateFilters>Datumsfilter</DateFilters>
     <Dimension>Dimension</Dimension>
     <Dimensions>Dimensionen</Dimensions>
-    <DragDropBlocks>Ziehen und ablegen die Blöcke aus der Leiste</DragDropBlocks>
+    <DragDropBlocks>Blöcke aus der Leiste ziehen und ablegen</DragDropBlocks>
     <DragDropData>Daten ziehen &amp; ablegen</DragDropData>
     <DragDropDataFromDictionary>Daten aus dem Wörterbuch ziehen und ablegen</DragDropDataFromDictionary>
     <DrillDown>Drill-Down</DrillDown>
@@ -906,7 +935,7 @@
     <ReportSnapshot>Berichtsschnappschuss</ReportSnapshot>
     <RowsCount>Reihenanzahl</RowsCount>
     <RunFieldsEditor>Feldereditor ausführen</RunFieldsEditor>
-    <RunFieldsEditorInfo>Feldereditor ausführen, um die Interaktion jeder Tabellenspalte verändern.</RunFieldsEditorInfo>
+    <RunFieldsEditorInfo>Feldereditor ausführen, um die Interaktion jeder Tabellenspalte zu ändern.</RunFieldsEditorInfo>
     <SelectAll>(Alles auswählen)</SelectAll>
     <ShowAllValue>(Alle) Werte anzeigen</ShowAllValue>
     <ShowAsPercentages>Zeigen als Prozentsätze</ShowAsPercentages>
@@ -1790,7 +1819,7 @@
     <CreateAppsDatabaseWithAI>Apps-Datenbank mit AI erstellen</CreateAppsDatabaseWithAI>
     <DashboardConnections>Dashboard-Verbindung</DashboardConnections>
     <DatabaseSecret>Datenbank-Geheimnis</DatabaseSecret>
-    <DatasetId>Dataset ID</DatasetId>
+    <DatasetId>Dataset-ID</DatasetId>
     <DB2Edit>IBM DB2 Verbindung ändern</DB2Edit>
     <DB2New>Neue IBM DB2 Verbindung</DB2New>
     <EditConnection>{0} Verbindung bearbeiten</EditConnection>
@@ -1830,9 +1859,9 @@
     <Pin>Anheften</Pin>
     <PostgreSQLEdit>PostgreSQL-Verbindung ändern</PostgreSQLEdit>
     <PostgreSQLNew>Neue PostgreSQL-Verbindung</PostgreSQLNew>
-    <ProjectId>Projekt ID</ProjectId>
-    <PromptUserNameAndPassword>Benutzer und Password abfragen</PromptUserNameAndPassword>
-    <RecentConnections>Letzte Verbindungen</RecentConnections>
+    <ProjectId>Projekt-ID</ProjectId>
+    <PromptUserNameAndPassword>Benutzer und Passwort abfragen</PromptUserNameAndPassword>
+    <RecentConnections>Zuletzt verwendet</RecentConnections>
     <RedirectUrl>Umleitungs-URL</RedirectUrl>
     <RefreshAccessToken>Zugangstoken aktualisieren</RefreshAccessToken>
     <RefreshToken>Token aktualisieren</RefreshToken>
@@ -2360,7 +2389,7 @@
     <Grid>Raster</Grid>
     <GridDots>Punkte</GridDots>
     <GridLines>Linien</GridLines>
-    <GridMode>Raster Anzeige-Modus</GridMode>
+    <GridMode>Raster-Anzeigemodus</GridMode>
     <GridSize>Rastergröße einstellen</GridSize>
     <GridSizeDescription>Jede Einheit behält ihre eigene Schrittweite. Einheit des aktuellen Berichts: {0}.</GridSizeDescription>
     <groupAutoSaveOptions>Automatisches Speichern: Optionen</groupAutoSaveOptions>
@@ -2660,7 +2689,7 @@
     <Condition>Bedingung</Condition>
     <LabelDataBand>Datenband</LabelDataBand>
     <LabelDataColumn>Datenspalte</LabelDataColumn>
-    <LabelShowInsteadNullValues>Anzeigen stattdessen Leerwerte</LabelShowInsteadNullValues>
+    <LabelShowInsteadNullValues>Anstelle von Leerwerten anzeigen</LabelShowInsteadNullValues>
     <LabelSummaryFunction>Gesamt-Funktion</LabelSummaryFunction>
     <pageExpression>Ausdruck</pageExpression>
     <pageSummary>Gesamt</pageSummary>
@@ -2756,7 +2785,7 @@
     <EventEditorForm>Ereignisse-Editor</EventEditorForm>
     <ExpressionEditorForm>Ausdruck-Editor</ExpressionEditorForm>
     <GroupConditionForm>Gruppe</GroupConditionForm>
-    <InteractionDrillDownPageSelectForm>Drill-Down Seite</InteractionDrillDownPageSelectForm>
+    <InteractionDrillDownPageSelectForm>Drill-Down-Seite</InteractionDrillDownPageSelectForm>
     <MasterComponentSelectForm>Master-Komponente auswählen</MasterComponentSelectForm>
     <PageAddForm>Seite hinzufügen</PageAddForm>
     <PageSizeForm>Seitengröße</PageSizeForm>
@@ -3461,7 +3490,7 @@
     <menuFileReportSave>Bericht &amp;speichern</menuFileReportSave>
     <menuFileReportSaveAs>Bericht speichern &amp;unter...</menuFileReportSaveAs>
     <menuFileReportSaveAsToGoogleDocs>Bericht nach Google Docs speichern...</menuFileReportSaveAsToGoogleDocs>
-    <menuFileReportSetup>Ei&amp;genschaften...</menuFileReportSetup>
+    <menuFileReportSetup>Bericht ein&amp;richten...</menuFileReportSetup>
     <menuFileReportWizardNew>Neuer Bericht &amp;Assistent...</menuFileReportWizardNew>
     <menuFileSave>&amp;Speichern</menuFileSave>
     <menuFileSaveAs>Speichern unter...</menuFileSaveAs>
@@ -3526,7 +3555,7 @@
     <IndividualMapsOnly>Nur für individuelle Karten</IndividualMapsOnly>
     <KeyValuesMatchHint>Die Schlüsselwerte müssen genau mit den Schlüsseln der Karte übereinstimmen, zum Beispiel {0}.</KeyValuesMatchHint>
     <LinkDataForm>Datenverbindung</LinkDataForm>
-    <MapEditorForm>Karte-Editor</MapEditorForm>
+    <MapEditorForm>Karten-Editor</MapEditorForm>
     <MapTypeGroupDescription>Regionen derselben Gruppe haben eine gemeinsame Farbe und eine Gesamtsumme.</MapTypeGroupDescription>
     <MapTypeHeatmapDescription>Regionen werden vom niedrigsten bis zum höchsten Wert abgestuft eingefärbt.</MapTypeHeatmapDescription>
     <MapTypeHeatmapWithGroupDescription>Regionen werden gruppiert und innerhalb jeder Gruppe nach Wert abgestuft eingefärbt.</MapTypeHeatmapWithGroupDescription>
@@ -3540,7 +3569,7 @@
   </Map>
   <MathFormula>
     <Alphabets>Alphabete</Alphabets>
-    <Arrows>Pfeilen</Arrows>
+    <Arrows>Pfeile</Arrows>
     <Formulas>Formeln</Formulas>
     <Maths>Mathematik</Maths>
     <Operators>Operatoren</Operators>
@@ -3564,7 +3593,7 @@
     <ResourceCannotBeDeleted>Die Ressource "{0}" kann nicht gelöscht werden, weil sie im Bericht verwendet wird.</ResourceCannotBeDeleted>
     <SaveAccessBeforeOpeningLink>Speichern Sie den Zugriff auf den Bericht, bevor Sie den Link öffnen.</SaveAccessBeforeOpeningLink>
     <ShareURLOfTheItemHasBeenUpdated>Die URL-Adresse des Elementes ist aktualisiert.</ShareURLOfTheItemHasBeenUpdated>
-    <ShareYourReportYouShouldSave>Um den Bericht freizugeben, sollen Sie den Bericht in Stimulsoft Cloud speichern.</ShareYourReportYouShouldSave>
+    <ShareYourReportYouShouldSave>Um den Bericht freizugeben, speichern Sie ihn in Stimulsoft Cloud.</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Umschaltung zwischen Modi führt zum Verlust von Veränderungen. Wollen Sie fortfahren?</SwitchingBetweenModes>
     <SwitchParametersOrientation>Bitte, ändern Sie den Wert der Eigenschaft des Berichtes 'Orientierung-Parameter' auf '{0}', um diese Kategorie auf der Parameter-Leiste anzuzeigen.</SwitchParametersOrientation>
     <TextRegistrationSuccessfully>Nur noch ein Schritt, um Ihre Registrierung abzuschließen.
@@ -3932,7 +3961,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ImageAdditionalCategory>Bild (weitere)</ImageAdditionalCategory>
     <ImageCategory>Bild</ImageCategory>
     <IndicatorCategory>Indikator</IndicatorCategory>
-    <InterlacingCategory>Verflechtung</InterlacingCategory>
+    <InterlacingCategory>Alternierung</InterlacingCategory>
     <LabelsCategory>Beschriftungen</LabelsCategory>
     <LegendCategory>Legende</LegendCategory>
     <LinearScaleBarCategory>Lineare Skala</LinearScaleBarCategory>
@@ -4309,7 +4338,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <StiColumnShape3DBox>Rechteck</StiColumnShape3DBox>
     <StiColumnShape3DPartialPyramid>Teilpyramide</StiColumnShape3DPartialPyramid>
     <StiColumnShape3DPyramid>Pyramide</StiColumnShape3DPyramid>
-    <StiColumnTypeProcessingCastToColumnType>Zum Spalte-Typen durchbringen</StiColumnTypeProcessingCastToColumnType>
+    <StiColumnTypeProcessingCastToColumnType>In Spaltentyp umwandeln</StiColumnTypeProcessingCastToColumnType>
     <StiColumnTypeProcessingLeaveUnprocessed>Unverarbeitet lassen</StiColumnTypeProcessingLeaveUnprocessed>
     <StiCompilationAccessAllow>Erlauben</StiCompilationAccessAllow>
     <StiCompilationAccessAsk>Fragen</StiCompilationAccessAsk>
@@ -4877,7 +4906,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <GetCutPieListEvent>Ringdiagramm-Ereignis</GetCutPieListEvent>
     <GetDataUrlEvent>Daten URL lesen</GetDataUrlEvent>
     <GetDisplayCrossValueEvent>Kreuz-Anzeigewert lesen</GetDisplayCrossValueEvent>
-    <GetDrillDownReportEvent>Drill-Down Bericht</GetDrillDownReportEvent>
+    <GetDrillDownReportEvent>Drill-Down-Bericht</GetDrillDownReportEvent>
     <GetExcelSheetEvent>Excel-Datenblatt lesen</GetExcelSheetEvent>
     <GetExcelValueEvent>Excel-Wert lesen</GetExcelValueEvent>
     <GetHyperlinkEvent>Hyperlink lesen</GetHyperlinkEvent>
@@ -4982,7 +5011,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <AcceptsTab>Tabs akzeptieren</AcceptsTab>
     <Action>Aktion</Action>
     <Actual>Aktuell</Actual>
-    <AddClearZone>Leeres Bereich hinzufügen</AddClearZone>
+    <AddClearZone>Leeren Bereich hinzufügen</AddClearZone>
     <Advanced>Fortgeschritten</Advanced>
     <AggregateFunction>Aggregatfunktion</AggregateFunction>
     <AggregateFunctions>Aggregatfunktionen</AggregateFunctions>
@@ -4994,7 +5023,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <AllowApplyBrushNegative>Pinsel für negative Werte verwenden</AllowApplyBrushNegative>
     <AllowApplyColorNegative>Farbe für negative Werte verwenden</AllowApplyColorNegative>
     <AllowApplyLineColor>Linienfarbe erlauben</AllowApplyLineColor>
-    <AllowApplyStyle>Angewendete Stil</AllowApplyStyle>
+    <AllowApplyStyle>Stil anwenden zulassen</AllowApplyStyle>
     <AllowCleanSignature>Erlauben, die Unterschrift zu leeren</AllowCleanSignature>
     <AllowExpressions>Ausdrücke zulassen</AllowExpressions>
     <AllowHtmlTags>HTML-Tags auswerten</AllowHtmlTags>
@@ -5055,7 +5084,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <AutoSeriesKeyDataColumn>Auto-Reihen Schlüssel-Datenspalte</AutoSeriesKeyDataColumn>
     <AutoSeriesTitleDataColumn>Datenspalte mit Titel der Auto-Reihen</AutoSeriesTitleDataColumn>
     <AutoWidth>Auto-Breite</AutoWidth>
-    <AutoWidthType>Auto-Breite</AutoWidthType>
+    <AutoWidthType>Typ der Auto-Breite</AutoWidthType>
     <AvailableInTheViewer>Verfügbar im Viewer</AvailableInTheViewer>
     <AxisLabelsColor>Beschriftungsfarbe</AxisLabelsColor>
     <AxisLineColor>Linienfarbe</AxisLineColor>
@@ -5090,7 +5119,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <BreakIfLessThan>Unterbrechen, wenn weniger als</BreakIfLessThan>
     <Brush>Pinsel</Brush>
     <BrushNegative>Pinsel für negative Werte</BrushNegative>
-    <BrushType>Pinsel Type</BrushType>
+    <BrushType>Pinseltyp</BrushType>
     <BubbleBackColor>Rückseite-Farbe der Blase</BubbleBackColor>
     <BubbleBorderColor>Grenze-Farbe der Blase</BubbleBorderColor>
     <BubbleScale>Blasen-Maßstab</BubbleScale>
@@ -5109,7 +5138,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Cancel>Abbrechen</Cancel>
     <CanGrow>Kann wachsen</CanGrow>
     <CanShrink>Kann schrumpfen</CanShrink>
-    <CastToColumnType>Zum Spalte-Typen durchbringen</CastToColumnType>
+    <CastToColumnType>In Spaltentyp umwandeln</CastToColumnType>
     <Categories>Kategorien</Categories>
     <Category>Kategorie</Category>
     <CategoryAxis>Kategorienachse</CategoryAxis>
@@ -5156,7 +5185,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <CollapseGroupFooter>Gruppenfuß zusammenklappen</CollapseGroupFooter>
     <CollapsingEnabled>Zusammenklappen aktivieren</CollapsingEnabled>
     <Collate>Seiten-Sortierung</Collate>
-    <CollectionName>Sammlung Name</CollectionName>
+    <CollectionName>Name der Sammlung</CollectionName>
     <Color>Farbe</Color>
     <ColorDataColumn>Farbdatenspalte</ColorDataColumn>
     <ColorEach>Jeden färben</ColorEach>
@@ -5239,7 +5268,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <DefaultNamespace>Standardnamespace</DefaultNamespace>
     <DefaultSettings>Standardeinstellungen</DefaultSettings>
     <DependentColumn>Abhängige Spalte</DependentColumn>
-    <DependentValue>Abhängiger Werte</DependentValue>
+    <DependentValue>Abhängiger Wert</DependentValue>
     <Description>Beschreibung</Description>
     <Destination>Bestimmungsort</Destination>
     <DetectUrls>URL-Adressen ermitteln</DetectUrls>
@@ -5262,15 +5291,15 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <DrawLine>Linie zeichnen</DrawLine>
     <DrillDown>Drill-Down</DrillDown>
     <DrillDownEnabled>Drill-Down aktivieren</DrillDownEnabled>
-    <DrillDownMode>Drill-Down Modus</DrillDownMode>
-    <DrillDownPage>Drill-Down Seite</DrillDownPage>
-    <DrillDownParameter1>Drill-Down Parameter 1</DrillDownParameter1>
-    <DrillDownParameter2>Drill-Down Parameter 2</DrillDownParameter2>
-    <DrillDownParameter3>Drill-Down Parameter 3</DrillDownParameter3>
-    <DrillDownParameter4>Drill-Down Parameter 4</DrillDownParameter4>
-    <DrillDownParameter5>Drill-Down Parameter 5</DrillDownParameter5>
-    <DrillDownParameters>Drill-Down Parameter</DrillDownParameters>
-    <DrillDownReport>Detailbereich</DrillDownReport>
+    <DrillDownMode>Drill-Down-Modus</DrillDownMode>
+    <DrillDownPage>Drill-Down-Seite</DrillDownPage>
+    <DrillDownParameter1>Drill-Down-Parameter 1</DrillDownParameter1>
+    <DrillDownParameter2>Drill-Down-Parameter 2</DrillDownParameter2>
+    <DrillDownParameter3>Drill-Down-Parameter 3</DrillDownParameter3>
+    <DrillDownParameter4>Drill-Down-Parameter 4</DrillDownParameter4>
+    <DrillDownParameter5>Drill-Down-Parameter 5</DrillDownParameter5>
+    <DrillDownParameters>Drill-Down-Parameter</DrillDownParameters>
+    <DrillDownReport>Drill-Down-Bericht</DrillDownReport>
     <DropDownAlign>DropDown-Liste ausrichten</DropDownAlign>
     <DropDownStyle>DropDown-Listen-Stil</DropDownStyle>
     <DropDownWidth>DropDown-Listen-Breite</DropDownWidth>
@@ -5488,11 +5517,11 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Input>Eingabe</Input>
     <Insert>Einfügen</Insert>
     <Interaction>Interaktion</Interaction>
-    <InterlacedBrush>Interlaced Pinsel</InterlacedBrush>
-    <InterlacingHor>Interlacing horizontal</InterlacingHor>
-    <InterlacingHorBrush>Verflechtung horizontales Pinsels</InterlacingHorBrush>
-    <InterlacingVert>Interlacing vertikal</InterlacingVert>
-    <InterlacingVertBrush>Verflechtung vertikales Pinsels</InterlacingVertBrush>
+    <InterlacedBrush>Alternierender Pinsel</InterlacedBrush>
+    <InterlacingHor>Horizontale Alternierung</InterlacingHor>
+    <InterlacingHorBrush>Pinsel der horizontalen Alternierung</InterlacingHorBrush>
+    <InterlacingVert>Vertikale Alternierung</InterlacingVert>
+    <InterlacingVertBrush>Pinsel der vertikalen Alternierung</InterlacingVertBrush>
     <Interpolation>Interpolation</Interpolation>
     <InvertIfNegative>Invertieren, falls negativ</InvertIfNegative>
     <IsReversed>Ist reserviert</IsReversed>
@@ -5501,7 +5530,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ItemHeight>Elementen-Höhe</ItemHeight>
     <Items>Elemente</Items>
     <JoinType>Beitrittsmodus</JoinType>
-    <KeepChildTogether>Untergebene zusammenhalten</KeepChildTogether>
+    <KeepChildTogether>Untergeordnete zusammenhalten</KeepChildTogether>
     <KeepCrossTabTogether>Kreuztabelle zusammenhalten</KeepCrossTabTogether>
     <KeepDetails>Details zusammenhalten</KeepDetails>
     <KeepDetailsTogether>Details zusammenhalten</KeepDetailsTogether>
@@ -5539,7 +5568,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LaTexExpression>LaTeX-Ausdruck</LaTexExpression>
     <Latitude>Breitengrad</Latitude>
     <Layout>Layout</Layout>
-    <Left>Linksbündig</Left>
+    <Left>Links</Left>
     <LeftSide>Linksseitig</LeftSide>
     <Legend>Legende</Legend>
     <LegendBorderColor>Randfarbe</LegendBorderColor>
@@ -5698,7 +5727,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <OnClick>Beim Klicken</OnClick>
     <OnDataManipulation>Bei der Datenmanipulation</OnDataManipulation>
     <OnePointZoom>Ein-Punkt-Zoom</OnePointZoom>
-    <OnHover>Bei der Berührung</OnHover>
+    <OnHover>Beim Überfahren</OnHover>
     <OnlineMapAdminLevel>Verwaltungsebene</OnlineMapAdminLevel>
     <OnlyText>Nur Text</OnlyText>
     <OnSelect>Bei der Auswahl</OnSelect>
@@ -5792,7 +5821,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <RadialBarEmptyBrush>Pinsel radialer leeren Leiste</RadialBarEmptyBrush>
     <Radius>Radius</Radius>
     <RadiusMode>Radius-Modus</RadiusMode>
-    <Range>Seitenbereich</Range>
+    <Range>Bereich</Range>
     <RangeColorMode>Bereichfarbe-Modus</RangeColorMode>
     <RangeFrom>Von</RangeFrom>
     <RangeMode>Bereich-Modus</RangeMode>
@@ -5854,7 +5883,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <RowHeadersVisible>Zeilenköpfe sichtbar</RowHeadersVisible>
     <RowHeaderWidth>Zeilenkopf-Breite</RowHeaderWidth>
     <Rows>Reihen</Rows>
-    <RowsPerPage>Reihen per Seite</RowsPerPage>
+    <RowsPerPage>Reihen pro Seite</RowsPerPage>
     <Rule>Regel</Rule>
     <Scale>Maßstab</Scale>
     <ScaleHor>Skalierung horizontal</ScaleHor>
@@ -5920,7 +5949,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ShowBubble>Blasen anzeigen</ShowBubble>
     <ShowCategory>Kategorie anzeigen</ShowCategory>
     <ShowDialog>Dialog anzeigen</ShowDialog>
-    <ShowEdgeValues>Werte an den Ränder anzeigen</ShowEdgeValues>
+    <ShowEdgeValues>Werte an den Rändern anzeigen</ShowEdgeValues>
     <ShowHyperlink>Hyperlink anzeigen</ShowHyperlink>
     <ShowImageBehind>Bild dahinter anzeigen</ShowImageBehind>
     <ShowInLegend>In Legende anzeigen</ShowInLegend>
@@ -5937,11 +5966,11 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ShowOutline>Umriss anzeigen</ShowOutline>
     <ShowPercents>Prozente anzeigen</ShowPercents>
     <ShowPlacemark>Ortsmarke anzeigen</ShowPlacemark>
-    <ShowQuietZoneIndicator>Zeigen Ruhezone Indikator</ShowQuietZoneIndicator>
+    <ShowQuietZoneIndicator>Ruhezonen-Indikator anzeigen</ShowQuietZoneIndicator>
     <ShowQuietZones>Quiet Zone anzeigen</ShowQuietZones>
     <ShowScrollBar>Scrollbalken anzeigen</ShowScrollBar>
     <ShowSelectAll>Zeigen Alles auswählen</ShowSelectAll>
-    <ShowSeriesLabels>Datenreihen Beschriftung anzeigen</ShowSeriesLabels>
+    <ShowSeriesLabels>Reihenbeschriftungen anzeigen</ShowSeriesLabels>
     <ShowSeriesName>Reihennamen anzeigen</ShowSeriesName>
     <ShowShadow>Schatten anzeigen</ShowShadow>
     <ShowTotal>Gesamt anzeigen</ShowTotal>
@@ -5951,7 +5980,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ShowXAxis>X Achse anzeigen</ShowXAxis>
     <ShowYAxis>Y Achse anzeigen</ShowYAxis>
     <ShowZeros>0-Werte anzeigen</ShowZeros>
-    <ShrinkFontToFit>Schrift verkleinern um reinzupassen</ShrinkFontToFit>
+    <ShrinkFontToFit>Schrift zum Einpassen verkleinern</ShrinkFontToFit>
     <ShrinkFontToFitMinimumSize>Minimale Schriftgröße beim Verkleinern</ShrinkFontToFitMinimumSize>
     <ShrinkToFit>Schrumpfen, um zu fassen.</ShrinkToFit>
     <Side>Seite</Side>
@@ -6003,7 +6032,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Step>Schritt</Step>
     <Stop>Beenden</Stop>
     <StopBeforePage>Anhalten nach der Seite</StopBeforePage>
-    <StopBeforePrint>Anhalten nach</StopBeforePrint>
+    <StopBeforePrint>Vor dem Druck anhalten</StopBeforePrint>
     <StoreImagesInResources>Bilder in Ressourcen ablegen</StoreImagesInResources>
     <StreetAddress>Straße-Adresse</StreetAddress>
     <Stretch>Strecken</Stretch>
@@ -6011,7 +6040,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Strikeout>Durchgestrichen</Strikeout>
     <StripBrush>Streifen-Pinsel</StripBrush>
     <Strips>Streifen</Strips>
-    <Stroke>Gestrichen</Stroke>
+    <Stroke>Kontur</Stroke>
     <StructuredAppendPosition>Strukturierte Append-Position </StructuredAppendPosition>
     <StructuredAppendTotal> Strukturierte Append-Endsumme </StructuredAppendTotal>
     <Style>Format</Style>
@@ -6111,7 +6140,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <Totals>Endsummen</Totals>
     <TrackColor>Trackfarbe</TrackColor>
     <TransparentColor>Transparentfarbe</TransparentColor>
-    <TrendLine>Trend Linie</TrendLine>
+    <TrendLine>Trendlinie</TrendLine>
     <TrendLineColor>Farbe</TrendLineColor>
     <TrendLineName>Name der Trendlinie</TrendLineName>
     <TrendLines>Trendlinien</TrendLines>
@@ -6380,7 +6409,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ClickAddToCreateNewAction>Klicken Sie auf „Hinzufügen“, um zu definieren, was beim Eintreten dieses Ereignisses geschehen soll (z. B. einen Bildschirm anzeigen oder einen Wert ändern).</ClickAddToCreateNewAction>
     <ClickForMoreDetails>Klicken, um weitere Informationen zu erhalten</ClickForMoreDetails>
     <ClickHereToCreateNewCondition>für Erstellen von neuer Bedingung</ClickHereToCreateNewCondition>
-    <ClickHereToCreateNewField>für Erstellen vom neuen Feld</ClickHereToCreateNewField>
+    <ClickHereToCreateNewField>um ein neues Feld zu erstellen</ClickHereToCreateNewField>
     <ClickHereToCreateNewFilter>um neuen Filter zu erstellen</ClickHereToCreateNewFilter>
     <CollapseAll>Alle Ebenen reduzieren</CollapseAll>
     <Collection>Sammlung</Collection>
@@ -6436,7 +6465,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LabelBackground>Hintergrund</LabelBackground>
     <LabelCategory>Kategorie</LabelCategory>
     <LabelCentimeters>Zentimeter</LabelCentimeters>
-    <LabelCollectionName>Sammlung Name</LabelCollectionName>
+    <LabelCollectionName>Name der Sammlung</LabelCollectionName>
     <LabelColor>Farbe</LabelColor>
     <LabelCountData>Anzahl Elementen</LabelCountData>
     <LabelDataBand>Datenband</LabelDataBand>
@@ -6474,7 +6503,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <NotAssigned>Nicht zugewiesen</NotAssigned>
     <Null>Null</Null>
     <Obsoleted>Veraltet</Obsoleted>
-    <Office2010Back>Rückgängig</Office2010Back>
+    <Office2010Back>Zurück</Office2010Back>
     <PageNofM>Seite {0} von {1}</PageNofM>
     <Phone>Telefon</Phone>
     <PreparingReport>Bericht vorbereiten</PreparingReport>
@@ -6539,7 +6568,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
   <ReportInfo>
     <CheckIssuesAdditionalDescription>Prüfen Sie die Fehler und finden die Unrichtigkeiten.</CheckIssuesAdditionalDescription>
     <EncryptWithPassword>Mit Passwort verschlüsseln</EncryptWithPassword>
-    <EncryptWithPasswordAdditionalDescription>Stellen Sie ein Passwort ein, um die unberechtigte Benutzung den Bericht zu verhindern.</EncryptWithPasswordAdditionalDescription>
+    <EncryptWithPasswordAdditionalDescription>Legen Sie ein Passwort fest, um unberechtigten Zugriff auf den Bericht zu verhindern.</EncryptWithPasswordAdditionalDescription>
     <EncryptWithPasswordDescription>Den Bericht schützen</EncryptWithPasswordDescription>
     <Info>Info</Info>
     <ReportOptions>Berichtsoptionen</ReportOptions>
@@ -6850,7 +6879,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <ToolbarStyle>Stile</ToolbarStyle>
     <ToolbarTextFormat>Textformat</ToolbarTextFormat>
     <ToolbarTools>Toolbox</ToolbarTools>
-    <ToolbarViewOptions>Vorschau Optionen</ToolbarViewOptions>
+    <ToolbarViewOptions>Vorschau-Optionen</ToolbarViewOptions>
     <ToolbarWatermarkImage>Wasserzeichen-Bild</ToolbarWatermarkImage>
     <ToolbarWatermarkText>Wasserzeichen-Text</ToolbarWatermarkText>
     <UnmergeCells>Zellverbund aufheben</UnmergeCells>
@@ -6986,7 +7015,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LabelDots>Punkte</LabelDots>
     <LabelHeight>Höhe</LabelHeight>
     <LabelHorizontalGap>Horizontaler Zwischenraum</LabelHorizontalGap>
-    <LabelLabelType>Etiketten Type</LabelLabelType>
+    <LabelLabelType>Etikettentyp</LabelLabelType>
     <LabelLeftMargin>Linker Rand</LabelLeftMargin>
     <LabelNumberOfColumns>Spaltenanzahl</LabelNumberOfColumns>
     <LabelNumberOfRows>Zeilenanzahl</LabelNumberOfRows>
@@ -6997,7 +7026,7 @@ Sie enthält den Link zur Bestätigung Ihrer Registrierung. Um Ihre Registrierun
     <LabelPrintTestPage>Testseite drucken</LabelPrintTestPage>
     <LabelQuietZones>Ruhezonen</LabelQuietZones>
     <LabelReadyToPrint>Etiketten: {0}, Bögen: {1}</LabelReadyToPrint>
-    <LabelReport>Bericht mit Beschriftungen</LabelReport>
+    <LabelReport>Etikettenbericht</LabelReport>
     <LabelSettings>Einstellungen für Beschriftungen</LabelSettings>
     <LabelSheetHint>Klicken Sie auf ein Etikett, um es zu prüfen.</LabelSheetHint>
     <LabelSize>Größe</LabelSize>

@@ -244,6 +244,7 @@
     <Yes>&amp;Ano</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Přidat prvek grafu</AddChartElement>
     <AddCondition>&amp;Přidat podmínku</AddCondition>
     <AddConstantLine>Přidat konstantní čáru</AddConstantLine>
     <AddFilter>&amp;Přidat filtr</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Přidat čáru trendu</AddTrendLine>
     <Area>Oblast</Area>
     <Axes>Osy</Axes>
+    <AxisLabelRange>Oblast popisků osy</AxisLabelRange>
+    <AxisLabels>Popisky osy</AxisLabels>
     <AxisReverse>Obrácený</AxisReverse>
     <AxisTitle>Název osy</AxisTitle>
     <AxisTitles>Názvy os</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Krabicový graf</BoxAndWhisker>
     <Bubble>Bublinový</Bubble>
     <Candlestick>Svícový</Candlestick>
+    <ChangeColors>Změnit barvy</ChangeColors>
     <ChartConditionsCollectionForm>Podmínky</ChartConditionsCollectionForm>
+    <ChartDataRange>Oblast dat grafu</ChartDataRange>
+    <ChartDesign>Návrh grafu</ChartDesign>
     <ChartEditorForm>Editor grafů</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtry</ChartFiltersCollectionForm>
+    <ChartLayouts>Rozvržení grafu</ChartLayouts>
     <ChartNoData>Vyberte buňky s daty pro graf.</ChartNoData>
     <ChartStockOrder>Chcete-li vytvořit akciový graf, uspořádejte data v tomto pořadí: nejvyšší cena, nejnižší cena, zavírací cena. Před nimi může být uvedena otevírací cena. Jako popisky použijte kalendářní data nebo názvy akcií.</ChartStockOrder>
     <ChartTitle>Název grafu</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Automatické otočení</CheckBoxAutoRotation>
     <ClusteredBar>Seskupený pruhový</ClusteredBar>
     <ClusteredColumn>Seskupený sloupcový</ClusteredColumn>
+    <Colorful>Barevné</Colorful>
     <Column>Sloupcový</Column>
     <Common>Obecné</Common>
+    <ConnectDataPoints>Spojit datové body čárou</ConnectDataPoints>
     <ConstantLine>Konstantní čára</ConstantLine>
     <ConstantLinesEditorForm>Editor konstantních čar</ConstantLinesEditorForm>
     <DataColumns>Datové sloupce</DataColumns>
     <DataLabels>Popisky dat</DataLabels>
+    <DataRangeTooComplex>Oblast dat je příliš složitá a nelze ji zobrazit. Pokud vyberete novou oblast, nahradí všechny řady na panelu Řady.</DataRangeTooComplex>
     <Decrease>Pokles</Decrease>
     <Doughnut>Prstencový</Doughnut>
+    <EditSeries>Upravit řadu</EditSeries>
     <Financial>Finanční</Financial>
     <Flow>Tok</Flow>
     <FullStackedArea>Vrstvová oblast</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Trychtýřový</Funnel>
     <FunnelWeightedSlices>Trychtýřový s váženými řezy</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Mezery</Gaps>
     <GridInterlaced>Prokládaný</GridInterlaced>
     <GridLines>Rastrové čáry</GridLines>
     <GridLinesMajorHorizontal>Hlavní vodorovné</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Vedlejší vodorovné</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Vedlejší svislé</GridLinesMinorVertical>
     <Heatmap>Teplotní mapa</Heatmap>
+    <HiddenAndEmptyCells>Skryté a prázdné buňky</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Nastavení skrytých a prázdných buněk</HiddenAndEmptyCellSettings>
     <Histogram>Histogram</Histogram>
+    <HorizontalAxisLabels>Popisky vodorovné osy (kategorie)</HorizontalAxisLabels>
     <Increase>Nárůst</Increase>
     <LabelAlignment>Zarovnání</LabelAlignment>
     <LabelAlignmentHorizontal>Vodorovně</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Typ hodnoty</LabelValueType>
     <LabelVertical>Svisle</LabelVertical>
     <LabelVisible>Viditelný</LabelVisible>
+    <LayoutNumber>Rozvržení {0}</LayoutNumber>
     <Legend>Legenda</Legend>
+    <LegendEntries>Položky legendy (řady)</LegendEntries>
     <LegendSpacing>Mezery</LegendSpacing>
     <Line>Čára</Line>
     <ListOfValues>Seznam hodnot</ListOfValues>
     <ListOfXValues>Seznam hodnot X</ListOfXValues>
     <ListOfYValues>Seznam hodnot Y</ListOfYValues>
     <Marker>Značka</Marker>
+    <Monochromatic>Monochromatické</Monochromatic>
+    <MoveChart>Přesunout graf</MoveChart>
     <MoveConstantLineDown>Posunout konstantní čáru dolů</MoveConstantLineDown>
     <MoveConstantLineUp>Posunout konstantní čáru nahoru</MoveConstantLineUp>
     <MoveSeriesDown>Posunout řadu dolů</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Koláč</Pie>
     <Polar>Polární</Polar>
     <PolarStacked>Polární součtový</PolarStacked>
+    <QuickLayout>Rychlé rozvržení</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Radarová oblast</RadarArea>
     <RadarColumn>Radarový sloupcový</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Rozptyl</Scatter>
     <ScatterLine>Čára s rozptylem</ScatterLine>
     <ScatterSpline>Křivka s rozptylem</ScatterSpline>
+    <SelectDataSource>Vybrat datový zdroj</SelectDataSource>
     <Series>Řada</Series>
+    <SeriesBubbleSize>Velikost bublin řady</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Barvy řad</SeriesColorsCollectionForm>
     <SeriesEditorForm>Editor řad</SeriesEditorForm>
     <Serieses>Řady</Serieses>
+    <SeriesName>Název řady</SeriesName>
+    <SeriesValues>Hodnoty řady</SeriesValues>
+    <SeriesXValues>Hodnoty X řady</SeriesXValues>
+    <SeriesYValues>Hodnoty Y řady</SeriesYValues>
+    <ShowDataInHiddenCells>Zobrazit data ve skrytých řádcích a sloupcích</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Zobrazit prázdné buňky jako</ShowEmptyCellsAs>
     <SparklinesArea>Oblast</SparklinesArea>
     <SparklinesColumn>Sloupcový</SparklinesColumn>
     <SparklinesLine>Čára</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Styl</Style>
     <Sunburst>Paprskový</Sunburst>
     <Surface>Povrchový</Surface>
+    <SwitchRowColumn>Zaměnit řádek/sloupec</SwitchRowColumn>
     <Treemap>Stromová mapa</Treemap>
     <TrendLinesEditorForm>Editor čar trendu</TrendLinesEditorForm>
     <Waterfall>Vodopádový</Waterfall>
@@ -2749,7 +2778,7 @@
     <DataAdapterServiceSelectForm>Vybrat typ dat</DataAdapterServiceSelectForm>
     <DataRelationSelectForm>Vybrat datový vztah</DataRelationSelectForm>
     <DataSetName>Zadat jméno DataSetu</DataSetName>
-    <DataSourceSelectForm>Vybrat datový zdoj</DataSourceSelectForm>
+    <DataSourceSelectForm>Vybrat datový zdroj</DataSourceSelectForm>
     <DataSourcesNewForm>Nový datový zdroj</DataSourcesNewForm>
     <DataStoreViewerForm>Prohlížeč datového úložiště</DataStoreViewerForm>
     <DesignerApplication>Designer reportů</DesignerApplication>

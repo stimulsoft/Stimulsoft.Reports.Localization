@@ -244,6 +244,7 @@
     <Yes>&amp;Jah</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Lisa diagrammielement</AddChartElement>
     <AddCondition>&amp;Lisa tingimus</AddCondition>
     <AddConstantLine>Lisa konstantne joon</AddConstantLine>
     <AddFilter>&amp;Lisa filter</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Lisa trendijoon</AddTrendLine>
     <Area>Pindala</Area>
     <Axes>Teljed</Axes>
+    <AxisLabelRange>Teljesiltide vahemik</AxisLabelRange>
+    <AxisLabels>Teljesildid</AxisLabels>
     <AxisReverse>Pööra ümber</AxisReverse>
     <AxisTitle>Telje pealkiri</AxisTitle>
     <AxisTitles>Telgede pealkirjad</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Karp-vurrud</BoxAndWhisker>
     <Bubble>Mull</Bubble>
     <Candlestick>Küünal</Candlestick>
+    <ChangeColors>Muuda värve</ChangeColors>
     <ChartConditionsCollectionForm>Tingimused</ChartConditionsCollectionForm>
+    <ChartDataRange>Diagrammi andmevahemik</ChartDataRange>
+    <ChartDesign>Diagrammi kujundus</ChartDesign>
     <ChartEditorForm>Diagrammiredaktor</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtrid</ChartFiltersCollectionForm>
+    <ChartLayouts>Diagrammi paigutused</ChartLayouts>
     <ChartNoData>Valige lahtrid, milles on diagrammi andmed.</ChartNoData>
     <ChartStockOrder>Aktsiadiagrammi loomiseks paigutage andmed järgmises järjekorras: kõrgeim hind, madalaim hind, sulgemishind. Nende ees võib olla avamishind. Kasutage siltidena kuupäevi või aktsiate nimesid.</ChartStockOrder>
     <ChartTitle>Diagrammi pealkiri</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Automaatne pööramine</CheckBoxAutoRotation>
     <ClusteredBar>Rühmitatud tulp</ClusteredBar>
     <ClusteredColumn>Rühmitatud sammas</ClusteredColumn>
+    <Colorful>Värviline</Colorful>
     <Column>Sammas</Column>
     <Common>Üldine</Common>
+    <ConnectDataPoints>Ühenda andmepunktid joonega</ConnectDataPoints>
     <ConstantLine>Konstantne joon</ConstantLine>
     <ConstantLinesEditorForm>Konstantsete joonte redaktor</ConstantLinesEditorForm>
     <DataColumns>Andmeveerud</DataColumns>
     <DataLabels>Andmesildid</DataLabels>
+    <DataRangeTooComplex>Andmevahemik on kuvamiseks liiga keeruline. Uue vahemiku valimisel asendab see kõik seeriad paneelil Seeriad.</DataRangeTooComplex>
     <Decrease>Vähenemine</Decrease>
     <Doughnut>Sõõrik</Doughnut>
+    <EditSeries>Redigeeri seeriat</EditSeries>
     <Financial>Finants</Financial>
     <Flow>Voog</Flow>
     <FullStackedArea>Täielikult virnastatud pindala</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Lehter</Funnel>
     <FunnelWeightedSlices>Kaalutud viiludega lehter</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Vahed</Gaps>
     <GridInterlaced>Vahelduv</GridInterlaced>
     <GridLines>Ruudujooned</GridLines>
     <GridLinesMajorHorizontal>Horisontaalsed põhijooned</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Horisontaalsed abijooned</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Vertikaalsed abijooned</GridLinesMinorVertical>
     <Heatmap>Soojuskaart</Heatmap>
+    <HiddenAndEmptyCells>Peidetud ja tühjad lahtrid</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Peidetud ja tühjade lahtrite sätted</HiddenAndEmptyCellSettings>
     <Histogram>Histogramm</Histogram>
+    <HorizontalAxisLabels>Horisontaaltelje (kategooria) sildid</HorizontalAxisLabels>
     <Increase>Suurenemine</Increase>
     <LabelAlignment>Joondus</LabelAlignment>
     <LabelAlignmentHorizontal>Horisontaalne</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Väärtuse tüüp</LabelValueType>
     <LabelVertical>Vertikaalne</LabelVertical>
     <LabelVisible>Nähtav</LabelVisible>
+    <LayoutNumber>Paigutus {0}</LayoutNumber>
     <Legend>Legend</Legend>
+    <LegendEntries>Legendi kirjed (seeriad)</LegendEntries>
     <LegendSpacing>Vahe</LegendSpacing>
     <Line>Joon</Line>
     <ListOfValues>Väärtuste loend</ListOfValues>
     <ListOfXValues>X-väärtuste loend</ListOfXValues>
     <ListOfYValues>Y-väärtuste loend</ListOfYValues>
     <Marker>Marker</Marker>
+    <Monochromatic>Ühevärviline</Monochromatic>
+    <MoveChart>Teisalda diagramm</MoveChart>
     <MoveConstantLineDown>Liiguta konstantne joon alla</MoveConstantLineDown>
     <MoveConstantLineUp>Liiguta konstantne joon üles</MoveConstantLineUp>
     <MoveSeriesDown>Liiguta seeria alla</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Sektor</Pie>
     <Polar>Polaarne</Polar>
     <PolarStacked>Virnastatud polaarne</PolarStacked>
+    <QuickLayout>Kiirpaigutus</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Radari pindala</RadarArea>
     <RadarColumn>Radari sammas</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Hajuvus</Scatter>
     <ScatterLine>Hajuvusjoon</ScatterLine>
     <ScatterSpline>Hajuvussplain</ScatterSpline>
+    <SelectDataSource>Vali andmeallikas</SelectDataSource>
     <Series>Seeria</Series>
+    <SeriesBubbleSize>Seeria mulli suurus</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Seeria värvid</SeriesColorsCollectionForm>
     <SeriesEditorForm>Seeriaredaktor</SeriesEditorForm>
     <Serieses>Seeria</Serieses>
+    <SeriesName>Seeria nimi</SeriesName>
+    <SeriesValues>Seeria väärtused</SeriesValues>
+    <SeriesXValues>Seeria X-väärtused</SeriesXValues>
+    <SeriesYValues>Seeria Y-väärtused</SeriesYValues>
+    <ShowDataInHiddenCells>Kuva andmed peidetud ridades ja veergudes</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Kuva tühjad lahtrid kui</ShowEmptyCellsAs>
     <SparklinesArea>Pindala</SparklinesArea>
     <SparklinesColumn>Sammas</SparklinesColumn>
     <SparklinesLine>Joon</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Stiil</Style>
     <Sunburst>Päikesekiir</Sunburst>
     <Surface>Pind</Surface>
+    <SwitchRowColumn>Vaheta rida/veerg</SwitchRowColumn>
     <Treemap>Puukaart</Treemap>
     <TrendLinesEditorForm>Trendijoonte redaktor</TrendLinesEditorForm>
     <Waterfall>Kosk</Waterfall>

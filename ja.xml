@@ -25,9 +25,9 @@
     <EmailOptions>メールオプション</EmailOptions>
     <FirstPage>１ページ目</FirstPage>
     <Hours>時間</Hours>
-    <LabelFrom>From</LabelFrom>
+    <LabelFrom>開始</LabelFrom>
     <LabelSelectExportFormat>レポートを保存する形式を選択します。</LabelSelectExportFormat>
-    <LabelTo>To</LabelTo>
+    <LabelTo>終了</LabelTo>
     <LastPage>最後のページ</LastPage>
     <Loading>読み込んでいます...</Loading>
     <Message>メッセージ</Message>
@@ -244,6 +244,7 @@
     <Yes>&amp;はい</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>グラフ要素を追加</AddChartElement>
     <AddCondition>&amp;条件を追加</AddCondition>
     <AddConstantLine>&amp;定数線を追加</AddConstantLine>
     <AddFilter>&amp;フィルターの追加</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>トレンドラインを追加</AddTrendLine>
     <Area>エリア</Area>
     <Axes>軸</Axes>
+    <AxisLabelRange>軸ラベルの範囲</AxisLabelRange>
+    <AxisLabels>軸ラベル</AxisLabels>
     <AxisReverse>逆</AxisReverse>
     <AxisTitle>軸タイトル</AxisTitle>
     <AxisTitles>軸タイトル</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>箱とヒゲ</BoxAndWhisker>
     <Bubble>バブル</Bubble>
     <Candlestick>ローソク足</Candlestick>
+    <ChangeColors>色の変更</ChangeColors>
     <ChartConditionsCollectionForm>条件</ChartConditionsCollectionForm>
+    <ChartDataRange>グラフデータの範囲</ChartDataRange>
+    <ChartDesign>グラフのデザイン</ChartDesign>
     <ChartEditorForm>グラフエディタ</ChartEditorForm>
     <ChartFiltersCollectionForm>フィルタ</ChartFiltersCollectionForm>
+    <ChartLayouts>グラフのレイアウト</ChartLayouts>
     <ChartNoData>グラフにするデータが入っているセルを選択してください。</ChartNoData>
     <ChartStockOrder>株価チャートを作成するには、高値、安値、終値の順にデータを並べてください。その前に始値を置くこともできます。ラベルには日付または銘柄名を使用してください。</ChartStockOrder>
     <ChartTitle>グラフタイトル</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>自動回転</CheckBoxAutoRotation>
     <ClusteredBar>クラスターバー</ClusteredBar>
     <ClusteredColumn>クラスターカラム</ClusteredColumn>
+    <Colorful>カラフル</Colorful>
     <Column>カラム</Column>
     <Common>共通</Common>
+    <ConnectDataPoints>データ要素を線で結ぶ</ConnectDataPoints>
     <ConstantLine>定数線</ConstantLine>
     <ConstantLinesEditorForm>定数線分エディタ</ConstantLinesEditorForm>
     <DataColumns>データ列</DataColumns>
     <DataLabels>データラベル</DataLabels>
+    <DataRangeTooComplex>データ範囲が複雑すぎて表示できません。新しい範囲を選択すると、「シリーズ」パネルのすべてのシリーズが置き換えられます。</DataRangeTooComplex>
     <Decrease>減少</Decrease>
     <Doughnut>ドーナツ</Doughnut>
+    <EditSeries>シリーズの編集</EditSeries>
     <Financial>財務</Financial>
     <Flow>フロー</Flow>
     <FullStackedArea>フルスタックエリア</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>フィルター</Funnel>
     <FunnelWeightedSlices>ファンネル加重スライス</FunnelWeightedSlices>
     <Gantt>ガント</Gantt>
+    <Gaps>ギャップ</Gaps>
     <GridInterlaced>インターレース</GridInterlaced>
     <GridLines>グリッド線</GridLines>
     <GridLinesMajorHorizontal>横方向の主グリッド線</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>横方向の補助グリッド線</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>縦方向の補助グリッド線</GridLinesMinorVertical>
     <Heatmap>ヒートマップ</Heatmap>
+    <HiddenAndEmptyCells>非表示および空白のセル</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>非表示および空白のセルの設定</HiddenAndEmptyCellSettings>
     <Histogram>ヒストグラム</Histogram>
+    <HorizontalAxisLabels>水平 (カテゴリ) 軸ラベル</HorizontalAxisLabels>
     <Increase>増加</Increase>
     <LabelAlignment>アライメント</LabelAlignment>
     <LabelAlignmentHorizontal>水平</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>値のタイプ</LabelValueType>
     <LabelVertical>垂直</LabelVertical>
     <LabelVisible>表示</LabelVisible>
+    <LayoutNumber>レイアウト {0}</LayoutNumber>
     <Legend>凡例</Legend>
+    <LegendEntries>凡例項目 (シリーズ)</LegendEntries>
     <LegendSpacing>間隔</LegendSpacing>
     <Line>ライン</Line>
     <ListOfValues>値のリスト</ListOfValues>
     <ListOfXValues>X値のリスト</ListOfXValues>
     <ListOfYValues>Y値のリスト</ListOfYValues>
     <Marker>マーカー</Marker>
+    <Monochromatic>モノクロ</Monochromatic>
+    <MoveChart>グラフの移動</MoveChart>
     <MoveConstantLineDown>一定の行を下に移動</MoveConstantLineDown>
     <MoveConstantLineUp>一定の行を上に移動</MoveConstantLineUp>
     <MoveSeriesDown>シリーズを下に移動</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>パイ</Pie>
     <Polar>ポーラー</Polar>
     <PolarStacked>積み上げポーラー</PolarStacked>
+    <QuickLayout>クイックレイアウト</QuickLayout>
     <Radar>レーダー</Radar>
     <RadarArea>レーダーエリア</RadarArea>
     <RadarColumn>レーダー列</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>散布</Scatter>
     <ScatterLine>散布ライン</ScatterLine>
     <ScatterSpline>散布スプライン</ScatterSpline>
+    <SelectDataSource>データソースの選択</SelectDataSource>
     <Series>シリーズ</Series>
+    <SeriesBubbleSize>シリーズのバブルサイズ</SeriesBubbleSize>
     <SeriesColorsCollectionForm>シリーズの色</SeriesColorsCollectionForm>
     <SeriesEditorForm>シリーズエディタ</SeriesEditorForm>
     <Serieses>シリーズ</Serieses>
+    <SeriesName>シリーズ名</SeriesName>
+    <SeriesValues>シリーズの値</SeriesValues>
+    <SeriesXValues>シリーズのX値</SeriesXValues>
+    <SeriesYValues>シリーズのY値</SeriesYValues>
+    <ShowDataInHiddenCells>非表示の行と列のデータを表示</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>空白セルの表示方法</ShowEmptyCellsAs>
     <SparklinesArea>エリア</SparklinesArea>
     <SparklinesColumn>カラム</SparklinesColumn>
     <SparklinesLine>ライン</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>スタイル</Style>
     <Sunburst>サンバースト</Sunburst>
     <Surface>サーフェス</Surface>
+    <SwitchRowColumn>行/列の切り替え</SwitchRowColumn>
     <Treemap>ツリー図</Treemap>
     <TrendLinesEditorForm>トレンドラインエディター</TrendLinesEditorForm>
     <Waterfall>ウォーターフォール</Waterfall>
@@ -4954,16 +4983,16 @@
     <NarrowHorizontal>狭い水平</NarrowHorizontal>
     <NarrowVertical>狭い縦</NarrowVertical>
     <OutlinedDiamond>ダイヤモンドの輪郭</OutlinedDiamond>
-    <Percent05>Percent05</Percent05>
+    <Percent05>パーセンテージ05</Percent05>
     <Percent10>パーセンテージ10</Percent10>
     <Percent20>パーセンテージ20</Percent20>
-    <Percent25>Percent25</Percent25>
+    <Percent25>パーセンテージ25</Percent25>
     <Percent30>パーセンテージ30</Percent30>
     <Percent40>パーセンテージ40</Percent40>
     <Percent50>パーセンテージ50</Percent50>
     <Percent60>パーセント60</Percent60>
     <Percent70>パーセント70</Percent70>
-    <Percent75>Percent75</Percent75>
+    <Percent75>パーセンテージ75</Percent75>
     <Percent80>パーセンテージ80</Percent80>
     <Percent90>パーセント90</Percent90>
     <Plaid>チェック</Plaid>

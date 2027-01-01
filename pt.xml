@@ -244,6 +244,7 @@
     <Yes>&amp;Sim</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Adicionar elemento de gráfico</AddChartElement>
     <AddCondition>&amp;Adicionar condição</AddCondition>
     <AddConstantLine>Adicionar linha constante</AddConstantLine>
     <AddFilter>&amp;Adicionar filtro</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Adicionar linha de tendência</AddTrendLine>
     <Area>Área</Area>
     <Axes>Eixos</Axes>
+    <AxisLabelRange>Intervalo de etiquetas do eixo</AxisLabelRange>
+    <AxisLabels>Etiquetas do eixo</AxisLabels>
     <AxisReverse>Reverso</AxisReverse>
     <AxisTitle>Título do eixo</AxisTitle>
     <AxisTitles>Títulos dos eixos</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Caixa e bigodes</BoxAndWhisker>
     <Bubble>Bolha</Bubble>
     <Candlestick>Velas</Candlestick>
+    <ChangeColors>Alterar cores</ChangeColors>
     <ChartConditionsCollectionForm>Condições</ChartConditionsCollectionForm>
+    <ChartDataRange>Intervalo de dados do gráfico</ChartDataRange>
+    <ChartDesign>Estrutura do gráfico</ChartDesign>
     <ChartEditorForm>Editor de gráficos</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtros</ChartFiltersCollectionForm>
+    <ChartLayouts>Layouts do gráfico</ChartLayouts>
     <ChartNoData>Selecione as células com os dados para o gráfico.</ChartNoData>
     <ChartStockOrder>Para criar um gráfico de cotações, organize os dados por esta ordem: preço máximo, preço mínimo, preço de fecho. O preço de abertura pode vir antes destes. Utilize datas ou nomes de ações como etiquetas.</ChartStockOrder>
     <ChartTitle>Título do gráfico</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Rotação automática</CheckBoxAutoRotation>
     <ClusteredBar>Barra agrupada</ClusteredBar>
     <ClusteredColumn>Coluna agrupada</ClusteredColumn>
+    <Colorful>Colorido</Colorful>
     <Column>Coluna</Column>
     <Common>Comum</Common>
+    <ConnectDataPoints>Conectar os pontos de dados com uma linha</ConnectDataPoints>
     <ConstantLine>Linha constante</ConstantLine>
     <ConstantLinesEditorForm>Editor de linha constante</ConstantLinesEditorForm>
     <DataColumns>Colunas de dados</DataColumns>
     <DataLabels>Etiquetas de dados</DataLabels>
+    <DataRangeTooComplex>O intervalo de dados é demasiado complexo para ser apresentado. Se for selecionado um novo intervalo, este substituirá todas as séries no painel Séries.</DataRangeTooComplex>
     <Decrease>Diminuição</Decrease>
     <Doughnut>Anel</Doughnut>
+    <EditSeries>Editar série</EditSeries>
     <Financial>Financeira</Financial>
     <Flow>Fluxo</Flow>
     <FullStackedArea>Área full-stacked</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Funil</Funnel>
     <FunnelWeightedSlices>Fatias do funil ponderadas</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Espaços</Gaps>
     <GridInterlaced>Entrelaçado</GridInterlaced>
     <GridLines>Linhas da grelha</GridLines>
     <GridLinesMajorHorizontal>Principais horizontais</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Secundárias horizontais</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Secundárias verticais</GridLinesMinorVertical>
     <Heatmap>Mapa de calor</Heatmap>
+    <HiddenAndEmptyCells>Células ocultas e vazias</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Definições de células ocultas e vazias</HiddenAndEmptyCellSettings>
     <Histogram>Histograma</Histogram>
+    <HorizontalAxisLabels>Etiquetas do eixo horizontal (categoria)</HorizontalAxisLabels>
     <Increase>Aumento</Increase>
     <LabelAlignment>Alinhamento</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontal</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Tipo de valor</LabelValueType>
     <LabelVertical>Vertical</LabelVertical>
     <LabelVisible>Visível</LabelVisible>
+    <LayoutNumber>Layout {0}</LayoutNumber>
     <Legend>Legenda</Legend>
+    <LegendEntries>Entradas da legenda (séries)</LegendEntries>
     <LegendSpacing>Espaçamento</LegendSpacing>
     <Line>Linha</Line>
     <ListOfValues>Lista de valores</ListOfValues>
     <ListOfXValues>Lista de valores de X</ListOfXValues>
     <ListOfYValues>Lista de valores de Y</ListOfYValues>
     <Marker>Marcador</Marker>
+    <Monochromatic>Monocromático</Monochromatic>
+    <MoveChart>Mover gráfico</MoveChart>
     <MoveConstantLineDown>Mover linha constante para baixo</MoveConstantLineDown>
     <MoveConstantLineUp>Mover linha constante para cima</MoveConstantLineUp>
     <MoveSeriesDown>Mover séries para baixo</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Circular</Pie>
     <Polar>Polar</Polar>
     <PolarStacked>Polar empilhado</PolarStacked>
+    <QuickLayout>Layout rápido</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Área radar</RadarArea>
     <RadarColumn>Coluna radar</RadarColumn>
@@ -373,17 +393,25 @@
     <RemoveConstantLine>Remover linha constante</RemoveConstantLine>
     <RemoveFilter>&amp;Remover filtro</RemoveFilter>
     <RemoveSeries>&amp;Remover séries</RemoveSeries>
-    <RemoveStrip>Remover strip</RemoveStrip>
+    <RemoveStrip>Remover faixa</RemoveStrip>
     <Ribbon>Friso</Ribbon>
     <RunChartWizard>Executar &amp;assistente de gráficos</RunChartWizard>
     <Sankey>Sankey</Sankey>
     <Scatter>Dispersão</Scatter>
     <ScatterLine>Linha de dispersão</ScatterLine>
     <ScatterSpline>Dispersão spline</ScatterSpline>
+    <SelectDataSource>Selecione a origem dos dados</SelectDataSource>
     <Series>Séries</Series>
+    <SeriesBubbleSize>Tamanho das bolhas da série</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Cores das séries</SeriesColorsCollectionForm>
     <SeriesEditorForm>Editor de séries</SeriesEditorForm>
     <Serieses>Séries</Serieses>
+    <SeriesName>Nome da série</SeriesName>
+    <SeriesValues>Valores da série</SeriesValues>
+    <SeriesXValues>Valores X da série</SeriesXValues>
+    <SeriesYValues>Valores Y da série</SeriesYValues>
+    <ShowDataInHiddenCells>Mostrar dados em linhas e colunas ocultas</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Mostrar células vazias como</ShowEmptyCellsAs>
     <SparklinesArea>Área</SparklinesArea>
     <SparklinesColumn>Coluna</SparklinesColumn>
     <SparklinesLine>Linha</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Estilo</Style>
     <Sunburst>Raio de sol</Sunburst>
     <Surface>Superfície</Surface>
+    <SwitchRowColumn>Trocar linha/coluna</SwitchRowColumn>
     <Treemap>Treemap</Treemap>
     <TrendLinesEditorForm>Editor linha tendencial</TrendLinesEditorForm>
     <Waterfall>Cascata</Waterfall>

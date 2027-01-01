@@ -244,6 +244,7 @@
     <Yes>&amp;हाँ</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>चार्ट तत्व जोड़ें</AddChartElement>
     <AddCondition>&amp;शर्त जोड़ें</AddCondition>
     <AddConstantLine>स्थिर रेखा जोड़ें</AddConstantLine>
     <AddFilter>&amp;फ़िल्टर जोड़ें</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>ट्रेंड रेखा जोड़ें</AddTrendLine>
     <Area>क्षेत्र</Area>
     <Axes>अक्ष</Axes>
+    <AxisLabelRange>अक्ष लेबल रेंज</AxisLabelRange>
+    <AxisLabels>अक्ष लेबल</AxisLabels>
     <AxisReverse>उलटें</AxisReverse>
     <AxisTitle>अक्ष शीर्षक</AxisTitle>
     <AxisTitles>अक्ष शीर्षक</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>बॉक्स और व्हिस्कर</BoxAndWhisker>
     <Bubble>बबल</Bubble>
     <Candlestick>कैंडलस्टिक</Candlestick>
+    <ChangeColors>रंग बदलें</ChangeColors>
     <ChartConditionsCollectionForm>शर्तें</ChartConditionsCollectionForm>
+    <ChartDataRange>चार्ट डेटा रेंज</ChartDataRange>
+    <ChartDesign>चार्ट डिज़ाइन</ChartDesign>
     <ChartEditorForm>चार्ट संपादक</ChartEditorForm>
     <ChartFiltersCollectionForm>फ़िल्टर</ChartFiltersCollectionForm>
+    <ChartLayouts>चार्ट लेआउट</ChartLayouts>
     <ChartNoData>चार्ट के डेटा वाले सेल चुनें।</ChartNoData>
     <ChartStockOrder>स्टॉक चार्ट बनाने के लिए डेटा को इस क्रम में रखें: उच्चतम मूल्य, निम्नतम मूल्य, समापन मूल्य। इनसे पहले प्रारंभिक मूल्य आ सकता है। लेबल के रूप में दिनांक या स्टॉक के नाम उपयोग करें।</ChartStockOrder>
     <ChartTitle>चार्ट शीर्षक</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>स्वतः घुमाव</CheckBoxAutoRotation>
     <ClusteredBar>क्लस्टर्ड बार</ClusteredBar>
     <ClusteredColumn>क्लस्टर्ड कॉलम</ClusteredColumn>
+    <Colorful>रंगीन</Colorful>
     <Column>कॉलम</Column>
     <Common>सामान्य</Common>
+    <ConnectDataPoints>डेटा बिंदुओं को रेखा से जोड़ें</ConnectDataPoints>
     <ConstantLine>स्थिर रेखा</ConstantLine>
     <ConstantLinesEditorForm>स्थिर रेखा संपादक</ConstantLinesEditorForm>
     <DataColumns>डेटा कॉलम</DataColumns>
     <DataLabels>डेटा लेबल</DataLabels>
+    <DataRangeTooComplex>डेटा रेंज इतनी जटिल है कि उसे दिखाया नहीं जा सकता। यदि नई रेंज चुनी जाती है, तो वह शृंखला पैनल की सभी शृंखलाओं को बदल देगी।</DataRangeTooComplex>
     <Decrease>कमी</Decrease>
     <Doughnut>डोनट</Doughnut>
+    <EditSeries>शृंखला संपादित करें</EditSeries>
     <Financial>वित्तीय</Financial>
     <Flow>फ़्लो</Flow>
     <FullStackedArea>पूर्ण-स्टैक्ड क्षेत्र</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>फ़नल</Funnel>
     <FunnelWeightedSlices>फ़नल भारित स्लाइस</FunnelWeightedSlices>
     <Gantt>गैंट</Gantt>
+    <Gaps>अंतराल</Gaps>
     <GridInterlaced>इंटरलेस्ड</GridInterlaced>
     <GridLines>ग्रिड रेखाएँ</GridLines>
     <GridLinesMajorHorizontal>मुख्य क्षैतिज</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>गौण क्षैतिज</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>गौण लंबवत</GridLinesMinorVertical>
     <Heatmap>हीटमैप</Heatmap>
+    <HiddenAndEmptyCells>छिपे और खाली सेल</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>छिपे और खाली सेल की सेटिंग्स</HiddenAndEmptyCellSettings>
     <Histogram>हिस्टोग्राम</Histogram>
+    <HorizontalAxisLabels>क्षैतिज (श्रेणी) अक्ष लेबल</HorizontalAxisLabels>
     <Increase>वृद्धि</Increase>
     <LabelAlignment>संरेखण</LabelAlignment>
     <LabelAlignmentHorizontal>क्षैतिज</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>मान प्रकार</LabelValueType>
     <LabelVertical>लंबवत</LabelVertical>
     <LabelVisible>दृश्यमान</LabelVisible>
+    <LayoutNumber>लेआउट {0}</LayoutNumber>
     <Legend>लेजेंड</Legend>
+    <LegendEntries>लेजेंड प्रविष्टियाँ (शृंखला)</LegendEntries>
     <LegendSpacing>अंतराल</LegendSpacing>
     <Line>रेखा</Line>
     <ListOfValues>मानों की सूची</ListOfValues>
     <ListOfXValues>X मानों की सूची</ListOfXValues>
     <ListOfYValues>Y मानों की सूची</ListOfYValues>
     <Marker>मार्कर</Marker>
+    <Monochromatic>एकरंगी</Monochromatic>
+    <MoveChart>चार्ट स्थानांतरित करें</MoveChart>
     <MoveConstantLineDown>स्थिर रेखा नीचे ले जाएँ</MoveConstantLineDown>
     <MoveConstantLineUp>स्थिर रेखा ऊपर ले जाएँ</MoveConstantLineUp>
     <MoveSeriesDown>शृंखला नीचे ले जाएँ</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>पाई</Pie>
     <Polar>ध्रुवीय</Polar>
     <PolarStacked>ध्रुवीय स्टैक्ड</PolarStacked>
+    <QuickLayout>त्वरित लेआउट</QuickLayout>
     <Radar>रडार</Radar>
     <RadarArea>रडार क्षेत्र</RadarArea>
     <RadarColumn>रडार कॉलम</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>स्कैटर</Scatter>
     <ScatterLine>स्कैटर रेखा</ScatterLine>
     <ScatterSpline>स्कैटर स्प्लाइन</ScatterSpline>
+    <SelectDataSource>डेटा स्रोत चुनें</SelectDataSource>
     <Series>शृंखला</Series>
+    <SeriesBubbleSize>शृंखला बबल आकार</SeriesBubbleSize>
     <SeriesColorsCollectionForm>शृंखला रंग</SeriesColorsCollectionForm>
     <SeriesEditorForm>शृंखला संपादक</SeriesEditorForm>
     <Serieses>शृंखला</Serieses>
+    <SeriesName>शृंखला नाम</SeriesName>
+    <SeriesValues>शृंखला मान</SeriesValues>
+    <SeriesXValues>शृंखला X मान</SeriesXValues>
+    <SeriesYValues>शृंखला Y मान</SeriesYValues>
+    <ShowDataInHiddenCells>छिपी पंक्तियों और कॉलम का डेटा दिखाएँ</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>खाली सेल इस रूप में दिखाएँ</ShowEmptyCellsAs>
     <SparklinesArea>क्षेत्र</SparklinesArea>
     <SparklinesColumn>कॉलम</SparklinesColumn>
     <SparklinesLine>रेखा</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>शैली</Style>
     <Sunburst>सनबर्स्ट</Sunburst>
     <Surface>सतह</Surface>
+    <SwitchRowColumn>पंक्ति/कॉलम बदलें</SwitchRowColumn>
     <Treemap>ट्रीमैप</Treemap>
     <TrendLinesEditorForm>ट्रेंड रेखा संपादक</TrendLinesEditorForm>
     <Waterfall>वाटरफॉल</Waterfall>
@@ -4595,7 +4624,7 @@
     <StiOnlineMapLocationTypeAdminDivision2>प्रशासनिक प्रभाग 2</StiOnlineMapLocationTypeAdminDivision2>
     <StiOnlineMapLocationTypeAuto>स्वतः</StiOnlineMapLocationTypeAuto>
     <StiOnlineMapLocationTypeCountryRegion>देश/क्षेत्र</StiOnlineMapLocationTypeCountryRegion>
-    <StiOnlineMapLocationTypeNeighborhood>Neighborhood</StiOnlineMapLocationTypeNeighborhood>
+    <StiOnlineMapLocationTypeNeighborhood>मोहल्ला</StiOnlineMapLocationTypeNeighborhood>
     <StiOnlineMapLocationTypePopulatedPlace>आबादी वाला स्थान</StiOnlineMapLocationTypePopulatedPlace>
     <StiOnlineMapLocationTypePostcode1>पोस्टकोड 1</StiOnlineMapLocationTypePostcode1>
     <StiOnlineMapLocationTypePostcode2>पोस्टकोड 2</StiOnlineMapLocationTypePostcode2>

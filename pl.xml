@@ -244,6 +244,7 @@
     <Yes>&amp;Tak</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Dodaj element wykresu</AddChartElement>
     <AddCondition>&amp;Dodaj warunek</AddCondition>
     <AddConstantLine>Dodaj stałą linię</AddConstantLine>
     <AddFilter>&amp;Dodaj filtr</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Dodaj linię trendu</AddTrendLine>
     <Area>Obszar</Area>
     <Axes>Osie</Axes>
+    <AxisLabelRange>Zakres etykiet osi</AxisLabelRange>
+    <AxisLabels>Etykiety osi</AxisLabels>
     <AxisReverse>Odwróć</AxisReverse>
     <AxisTitle>Tytuł osi</AxisTitle>
     <AxisTitles>Tytuły osi</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Pudełko i wąsy</BoxAndWhisker>
     <Bubble>Bąbelkowy</Bubble>
     <Candlestick>Świece japońskie</Candlestick>
+    <ChangeColors>Zmień kolory</ChangeColors>
     <ChartConditionsCollectionForm>Warunki</ChartConditionsCollectionForm>
+    <ChartDataRange>Zakres danych wykresu</ChartDataRange>
+    <ChartDesign>Projekt wykresu</ChartDesign>
     <ChartEditorForm>Formularz edycji wykresu</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtry</ChartFiltersCollectionForm>
+    <ChartLayouts>Układy wykresu</ChartLayouts>
     <ChartNoData>Zaznacz komórki z danymi do wykresu.</ChartNoData>
     <ChartStockOrder>Aby utworzyć wykres giełdowy, ułóż dane w tej kolejności: cena najwyższa, cena najniższa, cena zamknięcia. Przed nimi może znajdować się cena otwarcia. Jako etykiet użyj dat lub nazw akcji.</ChartStockOrder>
     <ChartTitle>Tytuł wykresu</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Autorotacja</CheckBoxAutoRotation>
     <ClusteredBar>Klastrowy pas</ClusteredBar>
     <ClusteredColumn>Klastrowa kolumna</ClusteredColumn>
+    <Colorful>Kolorowe</Colorful>
     <Column>Kolumna</Column>
     <Common>Wspólny</Common>
+    <ConnectDataPoints>Połącz punkty danych linią</ConnectDataPoints>
     <ConstantLine>Stała linia</ConstantLine>
     <ConstantLinesEditorForm>Edytor stałych linii</ConstantLinesEditorForm>
     <DataColumns>Kolumny danych</DataColumns>
     <DataLabels>Etykiety danych</DataLabels>
+    <DataRangeTooComplex>Zakres danych jest zbyt złożony, aby można go było wyświetlić. Wybranie nowego zakresu spowoduje zastąpienie wszystkich serii w panelu Serie.</DataRangeTooComplex>
     <Decrease>Spadek</Decrease>
     <Doughnut>Pączek</Doughnut>
+    <EditSeries>Edytuj serię</EditSeries>
     <Financial>Finansowy/-a</Financial>
     <Flow>Przepływ</Flow>
     <FullStackedArea>W pełni skumulowany obszar</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Lejek (lub komin)</Funnel>
     <FunnelWeightedSlices>Warstwy ważone na wykresie typu lejkowego</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Odstępy</Gaps>
     <GridInterlaced>Z przeplotem</GridInterlaced>
     <GridLines>Linie siatki</GridLines>
     <GridLinesMajorHorizontal>Główne poziome</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Pomocnicze poziome</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Pomocnicze pionowe</GridLinesMinorVertical>
     <Heatmap>Mapa ciepła</Heatmap>
+    <HiddenAndEmptyCells>Ukryte i puste komórki</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Ustawienia ukrytych i pustych komórek</HiddenAndEmptyCellSettings>
     <Histogram>Histogram</Histogram>
+    <HorizontalAxisLabels>Etykiety osi poziomej (kategorii)</HorizontalAxisLabels>
     <Increase>Wzrost</Increase>
     <LabelAlignment>Wyrównanie</LabelAlignment>
     <LabelAlignmentHorizontal>Poziome</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Typ wartości</LabelValueType>
     <LabelVertical>Pionowe</LabelVertical>
     <LabelVisible>Widoczne</LabelVisible>
+    <LayoutNumber>Układ {0}</LayoutNumber>
     <Legend>Legenda</Legend>
+    <LegendEntries>Wpisy legendy (serie)</LegendEntries>
     <LegendSpacing>Odstępy</LegendSpacing>
     <Line>Linia</Line>
     <ListOfValues>Lista wartości</ListOfValues>
     <ListOfXValues>Lista wartości X</ListOfXValues>
     <ListOfYValues>Lista wartości Y</ListOfYValues>
     <Marker>Znacznik</Marker>
+    <Monochromatic>Monochromatyczne</Monochromatic>
+    <MoveChart>Przenieś wykres</MoveChart>
     <MoveConstantLineDown>Przesuń stałą linię w dół</MoveConstantLineDown>
     <MoveConstantLineUp>Przesuń stałą linię w górę</MoveConstantLineUp>
     <MoveSeriesDown>Przesuń serię w dół</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Wykres kołowy</Pie>
     <Polar>Wykres biegunowy</Polar>
     <PolarStacked>Wykres biegunowy skumulowany</PolarStacked>
+    <QuickLayout>Szybki układ</QuickLayout>
     <Radar>Radarowy</Radar>
     <RadarArea>Obszar radaru</RadarArea>
     <RadarColumn>Kolumna radaru</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Rozproszenie</Scatter>
     <ScatterLine>Rozproszona linia</ScatterLine>
     <ScatterSpline>Rozproszona krzywa</ScatterSpline>
+    <SelectDataSource>Wybierz źródło danych</SelectDataSource>
     <Series>Seria</Series>
+    <SeriesBubbleSize>Rozmiar bąbelków serii</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Seria kolorów</SeriesColorsCollectionForm>
     <SeriesEditorForm>Edytor serii</SeriesEditorForm>
     <Serieses>Serie</Serieses>
+    <SeriesName>Nazwa serii</SeriesName>
+    <SeriesValues>Wartości serii</SeriesValues>
+    <SeriesXValues>Wartości X serii</SeriesXValues>
+    <SeriesYValues>Wartości Y serii</SeriesYValues>
+    <ShowDataInHiddenCells>Pokaż dane w ukrytych wierszach i kolumnach</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Pokaż puste komórki jako</ShowEmptyCellsAs>
     <SparklinesArea>Obszar</SparklinesArea>
     <SparklinesColumn>Kolumna</SparklinesColumn>
     <SparklinesLine>Linia</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Styl</Style>
     <Sunburst>Sunburst</Sunburst>
     <Surface>Powierzchnia</Surface>
+    <SwitchRowColumn>Zamień wiersz/kolumnę</SwitchRowColumn>
     <Treemap>Mapa drzewa</Treemap>
     <TrendLinesEditorForm>Edytor linii trendów</TrendLinesEditorForm>
     <Waterfall>Wodospad</Waterfall>

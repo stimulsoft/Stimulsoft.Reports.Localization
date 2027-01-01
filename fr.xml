@@ -244,6 +244,7 @@
     <Yes>&amp;Oui</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Ajouter un élément de graphique</AddChartElement>
     <AddCondition>&amp;Ajouter condition</AddCondition>
     <AddConstantLine>Ajouter une ligne</AddConstantLine>
     <AddFilter>&amp;Ajouter filtre</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Ajouter une ligne de tendance</AddTrendLine>
     <Area>Surface</Area>
     <Axes>Axes</Axes>
+    <AxisLabelRange>Plage d'étiquettes de l'axe</AxisLabelRange>
+    <AxisLabels>Étiquettes de l'axe</AxisLabels>
     <AxisReverse>Inversé</AxisReverse>
     <AxisTitle>Titre de l'axe</AxisTitle>
     <AxisTitles>Titres des axes</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Boîte à moustache</BoxAndWhisker>
     <Bubble>Bulle</Bubble>
     <Candlestick>Chandelier</Candlestick>
+    <ChangeColors>Modifier les couleurs</ChangeColors>
     <ChartConditionsCollectionForm>Conditions</ChartConditionsCollectionForm>
+    <ChartDataRange>Plage de données du graphique</ChartDataRange>
+    <ChartDesign>Création de graphique</ChartDesign>
     <ChartEditorForm>Éditeur de graphique</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtres</ChartFiltersCollectionForm>
+    <ChartLayouts>Dispositions du graphique</ChartLayouts>
     <ChartNoData>Sélectionnez les cellules contenant les données du graphique.</ChartNoData>
     <ChartStockOrder>Pour créer un graphique boursier, organisez les données dans cet ordre : cours le plus élevé, cours le plus bas, cours de clôture. Le cours d'ouverture peut les précéder. Utilisez des dates ou des noms d'actions comme étiquettes.</ChartStockOrder>
     <ChartTitle>Titre du graphique</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Rotation auto</CheckBoxAutoRotation>
     <ClusteredBar>Barres groupées</ClusteredBar>
     <ClusteredColumn>Histogramme groupé</ClusteredColumn>
+    <Colorful>En couleur</Colorful>
     <Column>Histogramme</Column>
     <Common>Commun</Common>
+    <ConnectDataPoints>Relier les points de données par une ligne</ConnectDataPoints>
     <ConstantLine>Ligne</ConstantLine>
     <ConstantLinesEditorForm>Éditeur de ligne</ConstantLinesEditorForm>
     <DataColumns>Colonnes de données</DataColumns>
     <DataLabels>Étiquettes de données</DataLabels>
+    <DataRangeTooComplex>La plage de données est trop complexe pour être affichée. Si une nouvelle plage est sélectionnée, elle remplacera toutes les séries du panneau Séries.</DataRangeTooComplex>
     <Decrease>Diminution</Decrease>
     <Doughnut>Anneau</Doughnut>
+    <EditSeries>Modifier la série</EditSeries>
     <Financial>Financier</Financial>
     <Flow>Flux</Flow>
     <FullStackedArea>Surfaces empilées 100%</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Entonnoir</Funnel>
     <FunnelWeightedSlices>Funnel zones pondérées</FunnelWeightedSlices>
     <Gantt>Diagramme de Gantt</Gantt>
+    <Gaps>Vides</Gaps>
     <GridInterlaced>Entrelacées</GridInterlaced>
     <GridLines>Quadrillage</GridLines>
     <GridLinesMajorHorizontal>Horizontal principal</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Horizontal secondaire</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Vertical secondaire</GridLinesMinorVertical>
     <Heatmap>Carte thermique</Heatmap>
+    <HiddenAndEmptyCells>Cellules masquées et vides</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Paramètres des cellules masquées et vides</HiddenAndEmptyCellSettings>
     <Histogram>Histogramme</Histogram>
+    <HorizontalAxisLabels>Étiquettes de l'axe horizontal (catégorie)</HorizontalAxisLabels>
     <Increase>Augmentation</Increase>
     <LabelAlignment>Alignement</LabelAlignment>
     <LabelAlignmentHorizontal>Horizontal</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Type</LabelValueType>
     <LabelVertical>Vertical</LabelVertical>
     <LabelVisible>Visible</LabelVisible>
+    <LayoutNumber>Disposition {0}</LayoutNumber>
     <Legend>Légende</Legend>
+    <LegendEntries>Entrées de légende (séries)</LegendEntries>
     <LegendSpacing>Espacement</LegendSpacing>
     <Line>Ligne</Line>
     <ListOfValues>Liste des colonnes</ListOfValues>
     <ListOfXValues>Liste des valeurs X</ListOfXValues>
     <ListOfYValues>Liste des valeurs Y</ListOfYValues>
     <Marker>Marqueur</Marker>
+    <Monochromatic>Monochrome</Monochromatic>
+    <MoveChart>Déplacer le graphique</MoveChart>
     <MoveConstantLineDown>Déplacer la ligne vers le bas</MoveConstantLineDown>
     <MoveConstantLineUp>Déplacer la ligne vers le haut</MoveConstantLineUp>
     <MoveSeriesDown>Déplacer la série vers le bas</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Camembert</Pie>
     <Polar>Polar</Polar>
     <PolarStacked>Polar empilé</PolarStacked>
+    <QuickLayout>Disposition rapide</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Aire radar</RadarArea>
     <RadarColumn>Colonne radar</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Nuage de points</Scatter>
     <ScatterLine>Nuage de points reliés par une courbe</ScatterLine>
     <ScatterSpline>Nuage de points reliés par une courbe lissée</ScatterSpline>
+    <SelectDataSource>Sélectionner la source de données</SelectDataSource>
     <Series>Série</Series>
+    <SeriesBubbleSize>Taille des bulles de la série</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Couleurs des séries</SeriesColorsCollectionForm>
     <SeriesEditorForm>Éditeur de série</SeriesEditorForm>
     <Serieses>Séries</Serieses>
+    <SeriesName>Nom de la série</SeriesName>
+    <SeriesValues>Valeurs de la série</SeriesValues>
+    <SeriesXValues>Valeurs X de la série</SeriesXValues>
+    <SeriesYValues>Valeurs Y de la série</SeriesYValues>
+    <ShowDataInHiddenCells>Afficher les données des lignes et colonnes masquées</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Afficher les cellules vides comme</ShowEmptyCellsAs>
     <SparklinesArea>Zone</SparklinesArea>
     <SparklinesColumn>Colonne</SparklinesColumn>
     <SparklinesLine>Ligne</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Style</Style>
     <Sunburst>Rayons de soleil</Sunburst>
     <Surface>Surface</Surface>
+    <SwitchRowColumn>Intervertir ligne/colonne</SwitchRowColumn>
     <Treemap>Carte arborescente</Treemap>
     <TrendLinesEditorForm>Éditeur de courbe de tendance</TrendLinesEditorForm>
     <Waterfall>Cascade</Waterfall>

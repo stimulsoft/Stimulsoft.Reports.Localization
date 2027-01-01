@@ -244,6 +244,7 @@
     <Yes>&amp;Sí</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Afegeix un element de gràfic</AddChartElement>
     <AddCondition>&amp;Afegeix una condició</AddCondition>
     <AddConstantLine>Afegeix una línia fixa</AddConstantLine>
     <AddFilter>&amp;Afegeix un filtre</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Afegir una línia de tendència</AddTrendLine>
     <Area>Àrea</Area>
     <Axes>Eixos</Axes>
+    <AxisLabelRange>Rang d'etiquetes de l'eix</AxisLabelRange>
+    <AxisLabels>Etiquetes de l'eix</AxisLabels>
     <AxisReverse>Inverteix</AxisReverse>
     <AxisTitle>Títol de l'eix</AxisTitle>
     <AxisTitles>Títols dels eixos</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Caixa i bigotis</BoxAndWhisker>
     <Bubble>Bombolla</Bubble>
     <Candlestick>Espelma</Candlestick>
+    <ChangeColors>Canvia els colors</ChangeColors>
     <ChartConditionsCollectionForm>Condicions</ChartConditionsCollectionForm>
+    <ChartDataRange>Rang de dades del gràfic</ChartDataRange>
+    <ChartDesign>Disseny del gràfic</ChartDesign>
     <ChartEditorForm>Editor de gràfics</ChartEditorForm>
     <ChartFiltersCollectionForm>Filtres</ChartFiltersCollectionForm>
+    <ChartLayouts>Distribucions del gràfic</ChartLayouts>
     <ChartNoData>Seleccioneu les cel·les amb les dades per al gràfic.</ChartNoData>
     <ChartStockOrder>Per crear un gràfic de cotitzacions, organitzeu les dades en aquest ordre: preu màxim, preu mínim, preu de tancament. El preu d'obertura pot anar abans. Utilitzeu dates o noms d'accions com a etiquetes.</ChartStockOrder>
     <ChartTitle>Títol del gràfic</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Rotació automàtica</CheckBoxAutoRotation>
     <ClusteredBar>Barra composta</ClusteredBar>
     <ClusteredColumn>Columna composta</ClusteredColumn>
+    <Colorful>Multicolor</Colorful>
     <Column>Columna</Column>
     <Common>Comú</Common>
+    <ConnectDataPoints>Connecta els punts de dades amb una línia</ConnectDataPoints>
     <ConstantLine>Línia fixa</ConstantLine>
     <ConstantLinesEditorForm>Editor de línies fixes</ConstantLinesEditorForm>
     <DataColumns>Columnes de dades</DataColumns>
     <DataLabels>Etiquetes de dades</DataLabels>
+    <DataRangeTooComplex>El rang de dades és massa complex per mostrar-lo. Si seleccioneu un rang nou, substituirà totes les sèries del tauler Sèries.</DataRangeTooComplex>
     <Decrease>Disminució</Decrease>
     <Doughnut>Anell</Doughnut>
+    <EditSeries>Edita la sèrie</EditSeries>
     <Financial>Financer</Financial>
     <Flow>Flux</Flow>
     <FullStackedArea>Àrea apilada-total</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Embut</Funnel>
     <FunnelWeightedSlices>Funnel de segments ponderats</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Espais</Gaps>
     <GridInterlaced>Entrellaçat</GridInterlaced>
     <GridLines>Línies de reixeta</GridLines>
     <GridLinesMajorHorizontal>Principals horitzontals</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Secundàries horitzontals</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Secundàries verticals</GridLinesMinorVertical>
     <Heatmap>Heatmap</Heatmap>
+    <HiddenAndEmptyCells>Cel·les ocultes i buides</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Configuració de cel·les ocultes i buides</HiddenAndEmptyCellSettings>
     <Histogram>Histograma</Histogram>
+    <HorizontalAxisLabels>Etiquetes de l'eix horitzontal (categoria)</HorizontalAxisLabels>
     <Increase>Augment</Increase>
     <LabelAlignment>Alineament</LabelAlignment>
     <LabelAlignmentHorizontal>Horitzontal</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Tipus de valor</LabelValueType>
     <LabelVertical>Vertical</LabelVertical>
     <LabelVisible>Visible</LabelVisible>
+    <LayoutNumber>Distribució {0}</LayoutNumber>
     <Legend>Llegenda</Legend>
+    <LegendEntries>Entrades de la llegenda (sèries)</LegendEntries>
     <LegendSpacing>Espaiat</LegendSpacing>
     <Line>Línia</Line>
     <ListOfValues>Llista de columnes</ListOfValues>
     <ListOfXValues>Llista de valors X</ListOfXValues>
     <ListOfYValues>Llista de valors Y</ListOfYValues>
     <Marker>Marcador</Marker>
+    <Monochromatic>Monocromàtic</Monochromatic>
+    <MoveChart>Mou el gràfic</MoveChart>
     <MoveConstantLineDown>Mou línia fixa cap avall</MoveConstantLineDown>
     <MoveConstantLineUp>Mou línia fixa cap amunt</MoveConstantLineUp>
     <MoveSeriesDown>Mou sèrie cap avall</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Circular</Pie>
     <Polar>Polar</Polar>
     <PolarStacked>Polar apilat</PolarStacked>
+    <QuickLayout>Distribució ràpida</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Radar àrea</RadarArea>
     <RadarColumn>Columna de radar</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Dispersió</Scatter>
     <ScatterLine>Dispersió amb línies</ScatterLine>
     <ScatterSpline>Dispersió amb línies rectes</ScatterSpline>
+    <SelectDataSource>Seleccioneu la font de dades</SelectDataSource>
     <Series>Sèries</Series>
+    <SeriesBubbleSize>Mida de les bombolles de la sèrie</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Colors de sèries</SeriesColorsCollectionForm>
     <SeriesEditorForm>Editor de sèries</SeriesEditorForm>
     <Serieses>Sèries</Serieses>
+    <SeriesName>Nom de la sèrie</SeriesName>
+    <SeriesValues>Valors de la sèrie</SeriesValues>
+    <SeriesXValues>Valors X de la sèrie</SeriesXValues>
+    <SeriesYValues>Valors Y de la sèrie</SeriesYValues>
+    <ShowDataInHiddenCells>Mostra les dades de les files i columnes ocultes</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Mostra les cel·les buides com a</ShowEmptyCellsAs>
     <SparklinesArea>Àrea</SparklinesArea>
     <SparklinesColumn>Columna</SparklinesColumn>
     <SparklinesLine>Línia</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Estil</Style>
     <Sunburst>Sunburst</Sunburst>
     <Surface>Superfície</Surface>
+    <SwitchRowColumn>Canvia fila/columna</SwitchRowColumn>
     <Treemap>Treemap</Treemap>
     <TrendLinesEditorForm>Editor de línies de tendència</TrendLinesEditorForm>
     <Waterfall>Cascada</Waterfall>
@@ -1334,7 +1363,7 @@
     <BmpFiles>Arxius d’imatge BMP (*.bmp)|*.bmp</BmpFiles>
     <CalcFiles>Fitxers de càlcul OpenDocument (*.ods)|*.ods</CalcFiles>
     <ConditionsFiles>Condicions de Stimulsoft (*.stc)|*.stc</ConditionsFiles>
-    <CsvFiles>CSV files (*.csv)|*.csv</CsvFiles>
+    <CsvFiles>Fitxers CSV (*.csv)|*.csv</CsvFiles>
     <DataSetXmlData>Dades DataSet XML (*.xml)|*.xml</DataSetXmlData>
     <DataSetXmlSchema>Esquema XML (*.xsd)|*.xsd</DataSetXmlSchema>
     <DbfFiles>Fitxers DBF (*.dbf)|*.dbf</DbfFiles>

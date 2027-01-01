@@ -198,7 +198,7 @@
     <Duplicate>Dupliciraj</Duplicate>
     <EditAsData>Uredi kao podatke</EditAsData>
     <EditAsText>Uredi kao tekst</EditAsText>
-    <Export>Export</Export>
+    <Export>Eksportiraj</Export>
     <ForceDelete>Ipak obriši</ForceDelete>
     <Help>Pomoć</Help>
     <Install>Instaliraj</Install>
@@ -244,6 +244,7 @@
     <Yes>&amp;Da</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>Dodaj element grafikona</AddChartElement>
     <AddCondition>&amp;Dodaj uvjet</AddCondition>
     <AddConstantLine>Dodaj konstantnu liniju</AddConstantLine>
     <AddFilter>&amp;Dodaj filter</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>Dodaj liniju trenda</AddTrendLine>
     <Area>Područje</Area>
     <Axes>Osi</Axes>
+    <AxisLabelRange>Raspon labela osi</AxisLabelRange>
+    <AxisLabels>Labele osi</AxisLabels>
     <AxisReverse>Obrnuto</AxisReverse>
     <AxisTitle>Naslov osi</AxisTitle>
     <AxisTitles>Naslovi osi</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>Box i whisker</BoxAndWhisker>
     <Bubble>Balon</Bubble>
     <Candlestick>Svijećnjak</Candlestick>
+    <ChangeColors>Promijeni boje</ChangeColors>
     <ChartConditionsCollectionForm>Uvjeti</ChartConditionsCollectionForm>
+    <ChartDataRange>Raspon podataka grafikona</ChartDataRange>
+    <ChartDesign>Dizajn grafikona</ChartDesign>
     <ChartEditorForm>Editor grafikona</ChartEditorForm>
     <ChartFiltersCollectionForm>Filteri</ChartFiltersCollectionForm>
+    <ChartLayouts>Izgledi grafikona</ChartLayouts>
     <ChartNoData>Odaberite ćelije s podacima za grafikon.</ChartNoData>
     <ChartStockOrder>Da biste stvorili burzovni grafikon, rasporedite podatke ovim redoslijedom: najviša cijena, najniža cijena, zaključna cijena. Ispred njih može biti početna cijena. Kao oznake koristite datume ili nazive dionica.</ChartStockOrder>
     <ChartTitle>Naslov grafikona</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>Auto rotacija</CheckBoxAutoRotation>
     <ClusteredBar>Grupirani trakasti</ClusteredBar>
     <ClusteredColumn>Grupirani stupčasti</ClusteredColumn>
+    <Colorful>Šareno</Colorful>
     <Column>Stupčasti</Column>
     <Common>Zajedničko</Common>
+    <ConnectDataPoints>Poveži točke podataka linijom</ConnectDataPoints>
     <ConstantLine>Konstantne linije</ConstantLine>
     <ConstantLinesEditorForm>Editor konstantnih linija</ConstantLinesEditorForm>
     <DataColumns>Stupci podataka</DataColumns>
     <DataLabels>Oznake podataka</DataLabels>
+    <DataRangeTooComplex>Raspon podataka previše je složen za prikaz. Ako odaberete novi raspon, on će zamijeniti sve nizove na ploči Nizovi.</DataRangeTooComplex>
     <Decrease>Smanjenje</Decrease>
     <Doughnut>Prstenasti</Doughnut>
+    <EditSeries>Uredi niz</EditSeries>
     <Financial>Financijski</Financial>
     <Flow>Tok</Flow>
     <FullStackedArea>Složeni površinski</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>Lijevak</Funnel>
     <FunnelWeightedSlices>Funnel weighted odsječci</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
+    <Gaps>Razmaci</Gaps>
     <GridInterlaced>Prepleteno</GridInterlaced>
     <GridLines>Linije mreže</GridLines>
     <GridLinesMajorHorizontal>Glavne vodoravne</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>Sporedne vodoravne</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>Sporedne okomite</GridLinesMinorVertical>
     <Heatmap>Toplinska mapa</Heatmap>
+    <HiddenAndEmptyCells>Skrivene i prazne ćelije</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>Postavke skrivenih i praznih ćelija</HiddenAndEmptyCellSettings>
     <Histogram>Histogram</Histogram>
+    <HorizontalAxisLabels>Labele vodoravne osi (kategorije)</HorizontalAxisLabels>
     <Increase>Povećanje</Increase>
     <LabelAlignment>Poravnanje</LabelAlignment>
     <LabelAlignmentHorizontal>Vodoravno</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>Vrsta vrijednosti</LabelValueType>
     <LabelVertical>Okomito</LabelVertical>
     <LabelVisible>Vidljivo</LabelVisible>
+    <LayoutNumber>Izgled {0}</LayoutNumber>
     <Legend>Legenda</Legend>
+    <LegendEntries>Stavke legende (nizovi)</LegendEntries>
     <LegendSpacing>Razmak</LegendSpacing>
     <Line>Linijski</Line>
     <ListOfValues>Lista vrijednosti</ListOfValues>
     <ListOfXValues>Lista X vrijednosti</ListOfXValues>
     <ListOfYValues>Lista Y vrijednosti</ListOfYValues>
     <Marker>Marker</Marker>
+    <Monochromatic>Jednobojno</Monochromatic>
+    <MoveChart>Premjesti grafikon</MoveChart>
     <MoveConstantLineDown>Pomakni konstantnu liniju dolje</MoveConstantLineDown>
     <MoveConstantLineUp>Pomakni konstantnu liniju gore</MoveConstantLineUp>
     <MoveSeriesDown>Pomakni niz dolje</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>Tortni</Pie>
     <Polar>Polarni</Polar>
     <PolarStacked>Složeni polarni</PolarStacked>
+    <QuickLayout>Brzi izgled</QuickLayout>
     <Radar>Radar</Radar>
     <RadarArea>Radar područje</RadarArea>
     <RadarColumn>Radar kolona</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>Raspršeni</Scatter>
     <ScatterLine>Raspršeni linijski</ScatterLine>
     <ScatterSpline>Raspršeni klinasti</ScatterSpline>
+    <SelectDataSource>Odaberite izvor podataka</SelectDataSource>
     <Series>Nizovi</Series>
+    <SeriesBubbleSize>Veličina balona niza</SeriesBubbleSize>
     <SeriesColorsCollectionForm>Boje nizova</SeriesColorsCollectionForm>
     <SeriesEditorForm>Editor nizova</SeriesEditorForm>
     <Serieses>Nizovi</Serieses>
+    <SeriesName>Ime niza</SeriesName>
+    <SeriesValues>Vrijednosti niza</SeriesValues>
+    <SeriesXValues>X vrijednosti niza</SeriesXValues>
+    <SeriesYValues>Y vrijednosti niza</SeriesYValues>
+    <ShowDataInHiddenCells>Prikaži podatke u skrivenim recima i stupcima</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>Prikaži prazne ćelije kao</ShowEmptyCellsAs>
     <SparklinesArea>Područje</SparklinesArea>
     <SparklinesColumn>Stupac</SparklinesColumn>
     <SparklinesLine>Linija</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>Stil</Style>
     <Sunburst>Zrakasto</Sunburst>
     <Surface>Površina</Surface>
+    <SwitchRowColumn>Zamijeni redak/stupac</SwitchRowColumn>
     <Treemap>Mapa stabla</Treemap>
     <TrendLinesEditorForm>Uređivač linija trendova</TrendLinesEditorForm>
     <Waterfall>Vodopad</Waterfall>
@@ -2372,7 +2401,7 @@
     <groupGridSize>Veličina mreže</groupGridSize>
     <groupMainOptions>Glavne opcije za rad s dizajnerom</groupMainOptions>
     <groupMarkersStyle>Stil oznake</groupMarkersStyle>
-    <groupOptionsOfQuickInfo>Opcije za quick info</groupOptionsOfQuickInfo>
+    <groupOptionsOfQuickInfo>Opcije brzih informacija</groupOptionsOfQuickInfo>
     <groupPleaseSelectTypeOfGui>Molim, odaberite vrstu GUI-ja</groupPleaseSelectTypeOfGui>
     <groupReportDisplayOptions>Opcije prikaza izvještaja</groupReportDisplayOptions>
     <ItemsCount>Stavke: {0}</ItemsCount>
@@ -2383,7 +2412,7 @@
     <labelInfoGrid>Kako je mreža prikazana i korištena u izvještaju</labelInfoGrid>
     <labelInfoGui>Odaberite mod korištenja GUI-ja u dizajneru izvještaja</labelInfoGui>
     <labelInfoMain>Postavljanje osnovnih parametara dizajnera izvještaja</labelInfoMain>
-    <labelInfoQuickInfo>Quick info komponenata na stranici</labelInfoQuickInfo>
+    <labelInfoQuickInfo>Brze informacije o komponentama na stranici</labelInfoQuickInfo>
     <Libraries>Biblioteke</Libraries>
     <LibrariesDescription>Dodatne komponente i njihovi NuGet paketi.</LibrariesDescription>
     <LimitDataTo>Ograniči podatke na</LimitDataTo>
@@ -3503,7 +3532,7 @@
     <menuViewNormal>&amp;Normalno</menuViewNormal>
     <menuViewOptions>Opcije</menuViewOptions>
     <menuViewPageBreakPreview>Pretpregled prijeloma stranice</menuViewPageBreakPreview>
-    <menuViewQuickInfo>Quick info</menuViewQuickInfo>
+    <menuViewQuickInfo>Brze informacije</menuViewQuickInfo>
     <menuViewQuickInfoNone>Ništa</menuViewQuickInfoNone>
     <menuViewQuickInfoOverlay>Prikaži preko komponenti</menuViewQuickInfoOverlay>
     <menuViewQuickInfoShowAliases>Prikaži aliase</menuViewQuickInfoShowAliases>
@@ -3929,7 +3958,7 @@ Sadrži poveznicu za potvrdu vaše registracije. Kako bi dovršili registraciju 
     <DescriptionCategory>Opis</DescriptionCategory>
     <DesignCategory>Dizajn</DesignCategory>
     <DisplayCategory>Prikaz</DisplayCategory>
-    <EngineCategory>Engine</EngineCategory>
+    <EngineCategory>Mehanizam</EngineCategory>
     <ExportCategory>Eksport</ExportCategory>
     <ExportEventsCategory>Događaji eksporta</ExportEventsCategory>
     <FooterTableCategory>Tablica podnožja</FooterTableCategory>

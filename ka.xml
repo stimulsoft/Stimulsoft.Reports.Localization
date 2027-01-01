@@ -244,6 +244,7 @@
     <Yes>კი</Yes>
   </Buttons>
   <Chart>
+    <AddChartElement>დიაგრამის ელემენტის დამატება</AddChartElement>
     <AddCondition>პირობის დამატება</AddCondition>
     <AddConstantLine>მუდმივი ხაზის ჩამატება</AddConstantLine>
     <AddFilter>ფილტრის დამატება</AddFilter>
@@ -252,6 +253,8 @@
     <AddTrendLine>ტრენდის ხაზის დამატება</AddTrendLine>
     <Area>ფართობი</Area>
     <Axes>ღერძები</Axes>
+    <AxisLabelRange>ღერძის წარწერების დიაპაზონი</AxisLabelRange>
+    <AxisLabels>ღერძის წარწერები</AxisLabels>
     <AxisReverse>ღერძების შებრუნება</AxisReverse>
     <AxisTitle>ღერძის სათაური</AxisTitle>
     <AxisTitles>ღერძების სათაურები</AxisTitles>
@@ -261,9 +264,13 @@
     <BoxAndWhisker>ყუთი ულვაშებით</BoxAndWhisker>
     <Bubble>ბუშტი</Bubble>
     <Candlestick>იაპონური სანთელი</Candlestick>
+    <ChangeColors>ფერების შეცვლა</ChangeColors>
     <ChartConditionsCollectionForm>პირობები</ChartConditionsCollectionForm>
+    <ChartDataRange>დიაგრამის მონაცემთა დიაპაზონი</ChartDataRange>
+    <ChartDesign>დიაგრამის დიზაინი</ChartDesign>
     <ChartEditorForm>გრაფიკების რედაქტორი</ChartEditorForm>
     <ChartFiltersCollectionForm>ფილტრები</ChartFiltersCollectionForm>
+    <ChartLayouts>დიაგრამის განლაგებები</ChartLayouts>
     <ChartNoData>მონიშნეთ დიაგრამის მონაცემების შემცველი უჯრედები.</ChartNoData>
     <ChartStockOrder>საბირჟო დიაგრამის შესაქმნელად მონაცემები ამ თანმიმდევრობით განალაგეთ: უმაღლესი ფასი, უდაბლესი ფასი, დახურვის ფასი. მათ წინ შეიძლება მიეთითოს გახსნის ფასი. წარწერებად გამოიყენეთ თარიღები ან აქციების სახელები.</ChartStockOrder>
     <ChartTitle>დიაგრამის სათაური</ChartTitle>
@@ -271,14 +278,18 @@
     <CheckBoxAutoRotation>ავტომატური შემობრუნება</CheckBoxAutoRotation>
     <ClusteredBar>ხაზოვანი</ClusteredBar>
     <ClusteredColumn>ჰისტოგრამა</ClusteredColumn>
+    <Colorful>ფერადი</Colorful>
     <Column>ჰისტოგრამა</Column>
     <Common>ძირითადი</Common>
+    <ConnectDataPoints>მონაცემთა წერტილების შეერთება ხაზით</ConnectDataPoints>
     <ConstantLine>მუდმივი ხაზი</ConstantLine>
     <ConstantLinesEditorForm>მუდმივი ხაზების რედაქტორი</ConstantLinesEditorForm>
     <DataColumns>მონაცემთა სვეტები</DataColumns>
     <DataLabels>მონაცემების წარწერები</DataLabels>
+    <DataRangeTooComplex>მონაცემთა დიაპაზონი ძალიან რთულია საჩვენებლად. ახალი დიაპაზონის არჩევისას ის შეცვლის ყველა სერიას სერიების პანელზე.</DataRangeTooComplex>
     <Decrease>შემცირება</Decrease>
     <Doughnut>რგოლი</Doughnut>
+    <EditSeries>სერიის რედაქტირება</EditSeries>
     <Financial>ფინანსური</Financial>
     <Flow>ნაკადი</Flow>
     <FullStackedArea>ნორმირებული არე</FullStackedArea>
@@ -290,6 +301,7 @@
     <Funnel>ძაბრი</Funnel>
     <FunnelWeightedSlices>პროპორციული ძაბრი</FunnelWeightedSlices>
     <Gantt>განტი</Gantt>
+    <Gaps>შუალედები</Gaps>
     <GridInterlaced>მონაცვლეობა</GridInterlaced>
     <GridLines>დამხმარე ბადე</GridLines>
     <GridLinesMajorHorizontal>ძირითადი ჰორიზონტალური</GridLinesMajorHorizontal>
@@ -297,7 +309,10 @@
     <GridLinesMinorHorizontal>დამატებითი ჰორიზონტალური</GridLinesMinorHorizontal>
     <GridLinesMinorVertical>დამატებითი ვერტიკალური</GridLinesMinorVertical>
     <Heatmap>სითბური რუკა</Heatmap>
+    <HiddenAndEmptyCells>ფარული და ცარიელი უჯრედები</HiddenAndEmptyCells>
+    <HiddenAndEmptyCellSettings>ფარული და ცარიელი უჯრედების პარამეტრები</HiddenAndEmptyCellSettings>
     <Histogram>ჰისტოგრამა</Histogram>
+    <HorizontalAxisLabels>კატეგორიების ღერძის წარწერები</HorizontalAxisLabels>
     <Increase>ზრდა</Increase>
     <LabelAlignment>სწორება</LabelAlignment>
     <LabelAlignmentHorizontal>ჰორიზონტალური</LabelAlignmentHorizontal>
@@ -338,13 +353,17 @@
     <LabelValueType>მონაცემთა ტიპი</LabelValueType>
     <LabelVertical>ვერტიკალური</LabelVertical>
     <LabelVisible>გამოჩენა</LabelVisible>
+    <LayoutNumber>განლაგება {0}</LayoutNumber>
     <Legend>აღწერა</Legend>
+    <LegendEntries>აღწერის ელემენტები (სერიები)</LegendEntries>
     <LegendSpacing>დაშორება</LegendSpacing>
     <Line>ხაზი</Line>
     <ListOfValues>მნიშვნელობათა სია</ListOfValues>
     <ListOfXValues>X მნიშვნელობების ჩამონათვალი</ListOfXValues>
     <ListOfYValues>Y მნიშვნელობების ჩამონათვალი</ListOfYValues>
     <Marker>მარკერი</Marker>
+    <Monochromatic>ერთფეროვანი</Monochromatic>
+    <MoveChart>დიაგრამის გადაადგილება</MoveChart>
     <MoveConstantLineDown>მუდმივი ხაზის ქვევით ჩატანა</MoveConstantLineDown>
     <MoveConstantLineUp>მუდმივი ხაზის ზევით ატანა</MoveConstantLineUp>
     <MoveSeriesDown>რიგის ქვევით ჩატანა</MoveSeriesDown>
@@ -362,6 +381,7 @@
     <Pie>წრიული</Pie>
     <Polar>პოლარული</Polar>
     <PolarStacked>პოლარული დაგროვებით</PolarStacked>
+    <QuickLayout>სწრაფი განლაგება</QuickLayout>
     <Radar>რადარი</Radar>
     <RadarArea>რადარის ფართობი</RadarArea>
     <RadarColumn>რადარი სვეტებით</RadarColumn>
@@ -380,10 +400,18 @@
     <Scatter>გაფანტული</Scatter>
     <ScatterLine>ხაზოვანი გაფანტული</ScatterLine>
     <ScatterSpline>გლუვი ხაზოვანი დაფანტული</ScatterSpline>
+    <SelectDataSource>აირჩიეთ მონაცემთა წყარო</SelectDataSource>
     <Series>სერიები</Series>
+    <SeriesBubbleSize>სერიის ბუშტების ზომა</SeriesBubbleSize>
     <SeriesColorsCollectionForm>სერიების ფერები</SeriesColorsCollectionForm>
     <SeriesEditorForm>სერიების რედაქტორი</SeriesEditorForm>
     <Serieses>სერიები</Serieses>
+    <SeriesName>სერიის დასახელება</SeriesName>
+    <SeriesValues>სერიის მნიშვნელობები</SeriesValues>
+    <SeriesXValues>სერიის X მნიშვნელობები</SeriesXValues>
+    <SeriesYValues>სერიის Y მნიშვნელობები</SeriesYValues>
+    <ShowDataInHiddenCells>მონაცემების ჩვენება ფარულ სტრიქონებსა და სვეტებში</ShowDataInHiddenCells>
+    <ShowEmptyCellsAs>ცარიელი უჯრედების ჩვენება როგორც</ShowEmptyCellsAs>
     <SparklinesArea>ფართობი</SparklinesArea>
     <SparklinesColumn>სვეტი</SparklinesColumn>
     <SparklinesLine>ხაზი</SparklinesLine>
@@ -406,6 +434,7 @@
     <Style>სტილი</Style>
     <Sunburst>მზის სხივები</Sunburst>
     <Surface>ზედაპირი</Surface>
+    <SwitchRowColumn>სტრიქონის/სვეტის შენაცვლება</SwitchRowColumn>
     <Treemap>ხისებრი</Treemap>
     <TrendLinesEditorForm>ტრენდის ხაზის რედაქტორი</TrendLinesEditorForm>
     <Waterfall>ჩანჩქერი</Waterfall>
