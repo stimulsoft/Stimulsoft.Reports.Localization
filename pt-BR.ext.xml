@@ -1336,7 +1336,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>Um alias do parâmetro de dados.</Alias>
-    <Expression>Uma expressão da coluna calculada.</Expression>
+    <Expression>Uma expressão do parâmetro de dados.</Expression>
     <Name>Um nome do parâmetro de dados.</Name>
     <Size>Um tamanho do parâmetro.</Size>
     <Type>Um tipo do parâmetro de dados.</Type>
@@ -1601,8 +1601,8 @@
     <RenderingEvent>Ocorre quando uma linha de dados é renderizada.</RenderingEvent>
     <SortDirection>Direção de ordenação dos dados agrupados.</SortDirection>
     <SummaryExpression>A expressão de resumo usada para calcular os totais de resumo do grupo.</SummaryExpression>
-    <SummarySortDirection>A função usada para calcular os totais do grupo para a ordenação por totais.</SummarySortDirection>
-    <SummaryType>A direção de ordenação dos dados agrupados.</SummaryType>
+    <SummarySortDirection>A direção de ordenação dos dados agrupados.</SummarySortDirection>
+    <SummaryType>A função usada para calcular os totais do grupo para a ordenação por totais.</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>A cor dos espaços entre as linhas de hachura desenhadas por este pincel.</BackColor>
@@ -2030,7 +2030,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>Um valor indica que o sumário do relatório é impresso com os dados.</KeepReportSummaryTogether>
-    <PrintIfEmpty>Um valor indica que o rodapé é impresso na parte inferior de uma página.</PrintIfEmpty>
+    <PrintIfEmpty>Um valor que indica que o rodapé é impresso se os dados não estiverem presentes.</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>Um valor indica que a banda de título do relatório é impressa se os dados não estiverem presentes.</PrintIfEmpty>

@@ -1336,7 +1336,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>Un alias del parametro dati.</Alias>
-    <Expression>Un'espressione della colonna calcolata.</Expression>
+    <Expression>Un'espressione del parametro dati.</Expression>
     <Name>Un nome del parametro dati.</Name>
     <Size>Una dimensione del parametro.</Size>
     <Type>Un tipo del parametro dati.</Type>
@@ -1601,8 +1601,8 @@
     <RenderingEvent>Si verifica quando viene renderizzata una riga di dati.</RenderingEvent>
     <SortDirection>Direzione di ordinamento dei dati raggruppati.</SortDirection>
     <SummaryExpression>Ottiene o imposta l'espressione di riepilogo utilizzata per il calcolo dei totali di riepilogo del gruppo.</SummaryExpression>
-    <SummarySortDirection>Ottiene o imposta la funzione di calcolo dei totali del gruppo per l'ordinamento in base ai totali.</SummarySortDirection>
-    <SummaryType>Ottiene o imposta la direzione di ordinamento dei dati raggruppati.</SummaryType>
+    <SummarySortDirection>Ottiene o imposta la direzione di ordinamento dei dati raggruppati.</SummarySortDirection>
+    <SummaryType>Ottiene o imposta la funzione di calcolo dei totali del gruppo per l'ordinamento in base ai totali.</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>Il colore degli spazi tra le linee di tratteggio disegnate da questo pennello.</BackColor>
@@ -1849,7 +1849,7 @@
     <PageWidth>La larghezza totale della pagina.</PageWidth>
     <PaperSize>La dimensione della pagina.</PaperSize>
     <PaperSourceOfFirstPage>L'origine della carta per la prima pagina. Alcune stampanti non supportano questa funzionalità.</PaperSourceOfFirstPage>
-    <PaperSourceOfOtherPages>L'origine della carta per la prima pagina. Alcune stampanti non supportano questa funzionalità.</PaperSourceOfOtherPages>
+    <PaperSourceOfOtherPages>L'origine della carta per le altre pagine. Alcune stampanti non supportano questa funzionalità.</PaperSourceOfOtherPages>
     <PrintHeadersFootersFromPreviousPage>Un valore che indica che, su questa pagina, è necessario stampare le intestazioni e i piè di pagina della pagina precedente.</PrintHeadersFootersFromPreviousPage>
     <PrintOnPreviousPage>Un valore che indica che il rendering della pagina inizierà nello spazio libero della pagina precedente.</PrintOnPreviousPage>
     <RenderingEvent>Si verifica quando viene eseguito il rendering di una pagina.</RenderingEvent>
@@ -2030,7 +2030,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>Un valore che indica che il riepilogo del report viene stampato con i dati.</KeepReportSummaryTogether>
-    <PrintIfEmpty>Un valore che indica che il piè di pagina viene stampato in fondo a una pagina.</PrintIfEmpty>
+    <PrintIfEmpty>Un valore indica che il piè di pagina viene stampato anche se i dati non sono presenti.</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>Un valore che indica che la banda del titolo del report viene stampata se i dati non sono presenti.</PrintIfEmpty>

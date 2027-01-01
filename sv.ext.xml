@@ -1336,7 +1336,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>Ett alias för dataparametern.</Alias>
-    <Expression>Ett uttryck för den beräknade kolumnen.</Expression>
+    <Expression>Ett uttryck för dataparametern.</Expression>
     <Name>Ett namn på dataparametern.</Name>
     <Size>Storleken på parametern.</Size>
     <Type>En typ av dataparameter.</Type>
@@ -1601,8 +1601,8 @@
     <RenderingEvent>Inträffar när en datarad renderas.</RenderingEvent>
     <SortDirection>Sorteringsriktning för grupperade data.</SortDirection>
     <SummaryExpression>Hämtar eller anger sammanfattande uttryck som används för beräkning av gruppsammanfattningens summor.</SummaryExpression>
-    <SummarySortDirection>Hämtar eller anger funktionen för beräkning av en grupps summor för sortering efter summor.</SummarySortDirection>
-    <SummaryType>Hämtar eller anger sorteringsriktning för grupperade data.</SummaryType>
+    <SummarySortDirection>Hämtar eller anger sorteringsriktning för grupperade data.</SummarySortDirection>
+    <SummaryType>Hämtar eller anger funktionen för beräkning av en grupps summor för sortering efter summor.</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>Färgen på mellanrummen mellan skrafferingslinjerna som ritas av denna borste.</BackColor>
@@ -2031,7 +2031,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>Ett värde som anger att rapportsammanfattningen skrivs ut med data.</KeepReportSummaryTogether>
-    <PrintIfEmpty>Ett värde som visar att sidfoten skrivs ut längst ned på en sida.</PrintIfEmpty>
+    <PrintIfEmpty>Ett värde som anger att sidfoten skrivs ut om data inte finns.</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>Ett värde som anger att rapportens titelband skrivs ut om data inte finns.</PrintIfEmpty>

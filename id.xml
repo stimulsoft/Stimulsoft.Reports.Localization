@@ -660,7 +660,7 @@
     <Proxy>Proxy</Proxy>
     <PublishMessage>Untuk mempublikasikan laporan ini, Anda harus mengirimkannya ke layanan kami publish.stimulsoft.com</PublishMessage>
     <questionOpenThisFile>Anda yakin ingin membuka '{0}' ini?</questionOpenThisFile>
-    <questionOverrideItem>Anda yakin ingin mengecualikan '{0}' ini?</questionOverrideItem>
+    <questionOverrideItem>Anda yakin ingin menimpa '{0}' ini?</questionOverrideItem>
     <questionRemoveItem>Anda yakin ingin menghapus '{0}' ini?</questionRemoveItem>
     <RefreshList>Refresh daftar</RefreshList>
     <ReportDocumentFormatNotRecognized>Format dari '{0}' ini tidak dikenali sebagai format yang ditentukan.</ReportDocumentFormatNotRecognized>
@@ -1102,7 +1102,7 @@
     <WhoAreYou>Kamu siapa?</WhoAreYou>
     <WhoAreYouBeginnerDescription>Sangat cocok jika Anda baru pertama kali menjalankan desainer.</WhoAreYouBeginnerDescription>
     <WhoAreYouCreatorDescription>Sangat cocok untuk membuat laporan. Tersedia fungsi yang diperlukan untuk desain.</WhoAreYouCreatorDescription>
-    <WhoAreYouDeveloperDescription>Sangat cocok untuk membuat laporan. Fungsionalitas yang diperlukan untuk desain tersedia.</WhoAreYouDeveloperDescription>
+    <WhoAreYouDeveloperDescription>Sangat cocok untuk membuat aplikasi. Fungsionalitas lengkap untuk desain laporan dan penyematan komponen disertakan.</WhoAreYouDeveloperDescription>
   </Desktop>
   <Dialogs>
     <StiButtonControl>Tombol</StiButtonControl>
@@ -3766,7 +3766,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <AuthUserNameIsTooLong>Nama pengguna (email) terlalu panjang.</AuthUserNameIsTooLong>
     <AuthUserNameNotAssociatedWithYourAccount>Pengguna (email) {0} tidak terkait dengan akun {1} Anda.</AuthUserNameNotAssociatedWithYourAccount>
     <AuthUserNameOrPasswordIsNotCorrect>Username (email) atau password salah.</AuthUserNameOrPasswordIsNotCorrect>
-    <AuthUserNameShouldLookLikeAnEmailAddress>Username harus sama dengan alamat email.</AuthUserNameShouldLookLikeAnEmailAddress>
+    <AuthUserNameShouldLookLikeAnEmailAddress>Username harus berbentuk seperti alamat email.</AuthUserNameShouldLookLikeAnEmailAddress>
     <AuthWorkspaceNameAlreadyInUse>Nama workspace sudah digunakan.</AuthWorkspaceNameAlreadyInUse>
     <CertificateNotFound>Sertifikat tidak ditemukan.</CertificateNotFound>
     <CommandTimeOut>Waktu tunggu untuk memproses perintah telah berlalu.</CommandTimeOut>
@@ -3961,7 +3961,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
   </Panels>
   <Password>
     <gbPassword>Sedang mengenkripsi file</gbPassword>
-    <lbPasswordLoad>Masukkan kata kunci untuk membuka file</lbPasswordLoad>
+    <lbPasswordLoad>Masukkan kata sandi untuk membuka file</lbPasswordLoad>
     <lbPasswordSave>Kata kunci</lbPasswordSave>
     <PasswordNotEntered>Kata kunci belum dimasukkan</PasswordNotEntered>
     <StiLoadPasswordForm>Masukkan kata kunci</StiLoadPasswordForm>
@@ -6607,7 +6607,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <nameAssembly>Rakitan</nameAssembly>
     <NewFeatures>Fitur baru</NewFeatures>
     <No>Tidak</No>
-    <NoFixes>Ada perbaikan atau pembaruan untuk versi ini.</NoFixes>
+    <NoFixes>Tidak ada perbaikan atau pembaruan untuk versi ini.</NoFixes>
     <NoIssues>Tidak ada isu</NoIssues>
     <NoNewVersions>Tidak ada versi baru yang tersedia.</NoNewVersions>
     <NotAssigned>Tidak ditugaskan</NotAssigned>
@@ -6646,7 +6646,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ShowingDemoData>Menampilkan data demo</ShowingDemoData>
     <ShowOnParametersPanel>Tampilkan pada panel parameter</ShowOnParametersPanel>
     <Standard>Standar</Standard>
-    <StandardConfiguration>Properti object utama kecuali satu yang jarang digunakan.</StandardConfiguration>
+    <StandardConfiguration>Properti object utama kecuali yang jarang digunakan.</StandardConfiguration>
     <StiEmptyBrush>Kosong</StiEmptyBrush>
     <StiGlareBrush>Silau</StiGlareBrush>
     <StiGlassBrush>Kaca</StiGlassBrush>
@@ -6676,7 +6676,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <WhenValueIs>Ketika bernilai</WhenValueIs>
   </Report>
   <ReportInfo>
-    <CheckIssuesAdditionalDescription>Periksa laporan kesalahan dan menemukan ketidakakuratan di dalamnya.</CheckIssuesAdditionalDescription>
+    <CheckIssuesAdditionalDescription>Periksa laporan untuk mencari kesalahan dan menemukan ketidakakuratan di dalamnya.</CheckIssuesAdditionalDescription>
     <EncryptWithPassword>Enkripsi dengan password</EncryptWithPassword>
     <EncryptWithPasswordAdditionalDescription>Tetapkan kata sandi untuk mencegah pekerjaan yang tidak sah dengan laporan.</EncryptWithPasswordAdditionalDescription>
     <EncryptWithPasswordDescription>Lindungi document</EncryptWithPasswordDescription>
@@ -6881,29 +6881,29 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Column>Pada nomor kolom ini (mulai dari 1).</Column>
     <GroupLine>Pada nomer garis grup ini (mulai dari 1).</GroupLine>
     <IsFirstPage>Benar, jika, pada saat ini, halaman pertama laporan dicetak.</IsFirstPage>
-    <IsFirstPageThrough>Benar, jika, pada saat ini, halaman pertama laporan dicetak. Ketika menghitung IsFirstPageThrough, semua ResetPageNumber properti akan dihiraukan dan penomoran mulai dari awal laporan. Untuk perhitungan yang benar dari suatu variable ini dibutuhkan dua kali.</IsFirstPageThrough>
+    <IsFirstPageThrough>Benar, jika, pada saat ini, halaman pertama laporan dicetak. Ketika menghitung IsFirstPageThrough, semua properti ResetPageNumber akan diabaikan dan penomoran mulai dari awal laporan. Untuk perhitungan yang benar dari suatu variable ini dibutuhkan dua kali proses render.</IsFirstPageThrough>
     <IsLastPage>Benar, jika, pada saat ini, akhir halaman laporan dicetak. Untuk perhitungan yang benar dari suatu variable ini dibutuhkan dua kali.</IsLastPage>
-    <IsLastPageThrough>Benar, jika, pada saat ini, halaman terakhir dari laporan dicetak. Ketika perhitungan IsLastPageThrough, semua properti ResetPageNumber akan dihiraukan dan penomoran mulai dari awal laporan. Untuk perhitungan yang benar dari suatu variable ini dibutuhkan dua kali.</IsLastPageThrough>
+    <IsLastPageThrough>Benar, jika, pada saat ini, halaman terakhir dari laporan dicetak. Ketika perhitungan IsLastPageThrough, semua properti ResetPageNumber akan diabaikan dan penomoran mulai dari awal laporan. Untuk perhitungan yang benar dari suatu variable ini dibutuhkan dua kali proses render.</IsLastPageThrough>
     <Line>Pada nomer garis ini (mulai dari 1).</Line>
     <LineABC>Pada nomor alphabet yang sama pada garis nomor ini.</LineABC>
     <LineRoman>Pada garis nomor ini dalam nomer Roman.</LineRoman>
-    <LineThrough>Pada garis nomor ini (mulai dari 1). Ketika menghitung nomer, semua group akan dihiraukan dan perhitungan mulai dari permulaan pencetakan.</LineThrough>
+    <LineThrough>Mengembalikan nomor baris saat ini (dimulai dari 1). Ketika menghitung nomor, semua grup akan diabaikan dan penomoran mulai dari permulaan pencetakan.</LineThrough>
     <PageCopyNumber>Kembali ke nomor dari salinan halaman ini (dimulai dari 1).</PageCopyNumber>
     <PageLine>Mengembalikan nomor baris saat ini pada halaman (dimulai dari 1).</PageLine>
     <PageNofM>Menghasilkan format lokal, menunjukkan "Halaman N dari M" dimana N adalah nomor halaman ini dan M adalah TotalPageCount dari laporan.</PageNofM>
-    <PageNofMThrough>Menghasilkan format lokal, menunjukkan "Halaman N dari M" dimana N adalah nomor halaman ini dan M adalah TotalPageCount dari laporan. Ketika menghitung PageNofMThrough, semua properti ResetPageNumber akan dihiraukan dan penomoran akan dimulai dari awal laporan.</PageNofMThrough>
+    <PageNofMThrough>Menghasilkan format lokal, menunjukkan "Halaman N dari M" dimana N adalah nomor halaman ini dan M adalah TotalPageCount dari laporan. Ketika menghitung PageNofMThrough, semua properti ResetPageNumber akan diabaikan dan penomoran akan dimulai dari awal laporan.</PageNofMThrough>
     <PageNumber>Pada nomor halaman ini (mulai dari 1).</PageNumber>
-    <PageNumberThrough>Pada nomor halaman ini (mulai dari 1). Ketika menghitung nomor halaman, semua properti ResetPageNumber akan dihiraukan dan penomoren dimulai dari awal.</PageNumberThrough>
+    <PageNumberThrough>Mengembalikan nomor halaman saat ini (dimulai dari 1). Ketika menghitung PageNumberThrough, semua properti ResetPageNumber akan diabaikan dan penomoran dimulai dari awal laporan.</PageNumberThrough>
     <ReportAlias>Memperlihatkan nama laporan. Anda dapat merubah ReportAlias dengan bantuan dari ReportAlias properti dari laporan.</ReportAlias>
     <ReportAuthor>Memperlihatkan pembuat laporan. Anda dapat merubah ReportAuthor dengan bantuan ReportAuthor properti dari laporan.</ReportAuthor>
     <ReportChanged>Tanggal saat laporan dirubah.</ReportChanged>
     <ReportCreated>Tanggal saat laporan dibuat.</ReportCreated>
-    <ReportDescription>Memperlihatkan deskripsu dari laporan. Anda dapat merubah ReportName dengan bantuan dari ReportDescription properti dari laporan.</ReportDescription>
+    <ReportDescription>Memperlihatkan deskripsi dari laporan. Anda dapat merubah ReportDescription dengan bantuan dari ReportDescription properti dari laporan.</ReportDescription>
     <ReportName>Memperlihatkan nama laporan. Anda dapat merubah ReportName dengan bantuan dari ReportName properti dari laporan.</ReportName>
     <Time>Memperlihatkan waktu saat ini.</Time>
     <Today>Memperlihatkan tanggal saat ini.</Today>
     <TotalPageCount>Menghasilkan jumlah halaman pada laporan.</TotalPageCount>
-    <TotalPageCountThrough>Menghasilkan jumlah halaman pada laporan. Ketika menghitung TotalPageCountThrough, semua properti ResetPageNumber akan dihiraukan dan penomoran mulai dari awal laporan.</TotalPageCountThrough>
+    <TotalPageCountThrough>Menghasilkan jumlah halaman pada laporan. Ketika menghitung TotalPageCountThrough, semua properti ResetPageNumber akan diabaikan dan penomoran mulai dari awal laporan.</TotalPageCountThrough>
   </SystemVariables>
   <TableRibbon>
     <BuiltIn>Bawaan</BuiltIn>

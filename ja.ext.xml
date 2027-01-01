@@ -29,7 +29,7 @@
     <StiComponentStyleIsNotFoundOnComponentActionLong>ComponentStyleプロパティの値がクリアされます。</StiComponentStyleIsNotFoundOnComponentActionLong>
     <StiConditionEnabledIgnoredActionLong>Enabled をオフにする条件に Enabled の変更を許可し、コンポーネントを非表示にできるようにします。</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>コンポーネントをレポートから削除します。</StiDeleteComponentActionLong>
-    <StiDeleteConnectionActionLong>レポートを接続から削除します。</StiDeleteConnectionActionLong>
+    <StiDeleteConnectionActionLong>接続をレポートから削除します。</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>レポートからリレーションを削除します。</StiDeleteDataRelationActionLong>
     <StiDeleteDataSourceActionLong>レポートからデータソースを削除します。</StiDeleteDataSourceActionLong>
     <StiDeleteLostPointsActionLong>ページ上の失われたポイントをすべて削除する</StiDeleteLostPointsActionLong>
@@ -159,7 +159,7 @@
     <StiNegativeSizesOfComponentsCheckShort>コンポーネントの幅と高さに負の値があります</StiNegativeSizesOfComponentsCheckShort>
     <StiNoConditionAtGroupCheckLong>'{0}'コンポーネントに条件が設定されていません。それなしではグループ化は行われません</StiNoConditionAtGroupCheckLong>
     <StiNoConditionAtGroupCheckShort>グループの条件が設定されていません。</StiNoConditionAtGroupCheckShort>
-    <StiNoNameComponentCheckLong>コンポーネントに名前がありません。コンポーネントの名前を指定すると、レポートエンジンはレポートをコンパイルできなくなります。</StiNoNameComponentCheckLong>
+    <StiNoNameComponentCheckLong>コンポーネントに名前がありません。コンポーネントの名前が指定されていない場合、レポートエンジンはレポートをコンパイルできません。</StiNoNameComponentCheckLong>
     <StiNoNameComponentCheckShort>コンポーネントに名前がありません。</StiNoNameComponentCheckShort>
     <StiNoNamePageCheckLong>'{0}'インデックスを持つページの名前が指定されていません。ページの名前が指定されていない場合、レポートエンジンはレポートをコンパイルしません。</StiNoNamePageCheckLong>
     <StiNoNamePageCheckShort>ページに名前がありません。</StiNoNamePageCheckShort>
@@ -441,7 +441,7 @@
     <RegDataSynchronize>レポート辞書の同期化</RegDataSynchronize>
     <RegDataSynchronizeToolTip>データをレポートに接続した後、データディクショナリが同期されます。- データソース・列とそのタイプ・データリンク</RegDataSynchronizeToolTip>
     <ReplaceConnectionString>置換接続文字列</ReplaceConnectionString>
-    <ReplacePathToData>データをパスに置き換える</ReplacePathToData>
+    <ReplacePathToData>データへのパスを置き換える</ReplacePathToData>
     <ReportAction>レポートの処理</ReportAction>
     <ReportErrors>残念ながら、エラーのためこのレポートは公開できません。</ReportErrors>
     <SaveExportedPagesToArchive>全ページを1つのZIPアーカイブに保存</SaveExportedPagesToArchive>
@@ -850,7 +850,7 @@
     <Rotation>出力前にグラフを回転させる方法を示す値。</Rotation>
     <Series>シリーズのリスト</Series>
     <SeriesLabels>シリーズのラベル</SeriesLabels>
-    <Strips>グラフの設定を削除</Strips>
+    <Strips>グラフのストリップの設定</Strips>
     <Style>チャートのスタイル</Style>
     <Table>グラフ表の設定</Table>
     <Title>チャートのタイトル設定</Title>
@@ -1339,7 +1339,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>dataパラメータのエイリアス</Alias>
-    <Expression>計算列の式</Expression>
+    <Expression>データパラメータの式</Expression>
     <Name>データパラメータの名前</Name>
     <Size>パラメータのサイズ</Size>
     <Type>データパラメータの型</Type>
@@ -1611,8 +1611,8 @@
     <RenderingEvent>1行のデータをレンダリングするときに発生</RenderingEvent>
     <SortDirection>グループ化されたデータの方向のソート</SortDirection>
     <SummaryExpression>集計集計の計算に使用される集計式を取得または設定</SummaryExpression>
-    <SummarySortDirection>合計によるソートのグループ合計を計算する関数を取得または設定</SummarySortDirection>
-    <SummaryType>グループ化されたデータのソート方向を取得または設定</SummaryType>
+    <SummarySortDirection>グループ化されたデータのソート方向を取得または設定</SummarySortDirection>
+    <SummaryType>合計によるソートのグループ合計を計算する関数を取得または設定</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>このブラシによって描画されるハッチング線の間のスペースの色</BackColor>
@@ -1859,7 +1859,7 @@
     <PageWidth>ページの合計幅</PageWidth>
     <PaperSize>ページサイズ</PaperSize>
     <PaperSourceOfFirstPage>最初のページの給紙元。一部のプリンタはこの機能をサポートしていません。</PaperSourceOfFirstPage>
-    <PaperSourceOfOtherPages>最初のページの給紙元。一部のプリンタはこの機能をサポートしていません。</PaperSourceOfOtherPages>
+    <PaperSourceOfOtherPages>その他のページの給紙元。一部のプリンタはこの機能をサポートしていません。</PaperSourceOfOtherPages>
     <PrintHeadersFootersFromPreviousPage>このページで、前のページのヘッダーとフッターを印刷する必要があることを示す値</PrintHeadersFootersFromPreviousPage>
     <PrintOnPreviousPage>ページが前のページの空き領域にレンダリングされ始めることを示す値</PrintOnPreviousPage>
     <RenderingEvent>ページレンダリング時に発生</RenderingEvent>
@@ -2041,7 +2041,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>レポートサマリーにデータが印刷されていることを示す値</KeepReportSummaryTogether>
-    <PrintIfEmpty>フッターがページの下部に印刷されていることを示す値</PrintIfEmpty>
+    <PrintIfEmpty>データが存在しない場合にレポートサマリーが印刷されることを示す値</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>データが存在しない場合は、レポートタイトルバンドが印刷されることを示す値</PrintIfEmpty>

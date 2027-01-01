@@ -506,7 +506,7 @@
     <VertAlBottomOutside>&lt;b&gt;Visa förklaring nederst&lt;/b&gt;&lt;br&gt;Visa förklaring och justera nederst&lt;/br&gt;</VertAlBottomOutside>
     <VertAlCenter>&lt;b&gt;Förklaring för markering centrerat&lt;/b&gt;&lt;br&gt;Visa förklaring centrerat i grafen&lt;/br&gt;&lt;br&gt;utan att skala&lt;/br&gt;</VertAlCenter>
     <VertAlTop>&lt;b&gt;Förklaring för markering överst&lt;/b&gt;&lt;br&gt;Visa förklaring överst i grafen&lt;/br&gt;&lt;br&gt;utan att skala&lt;/br&gt;</VertAlTop>
-    <VertAlTopOutside>&lt;b&gt;Visa förklaring nederst&lt;/b&gt;&lt;br&gt;Visa förklaring och justera överst&lt;/br&gt;</VertAlTopOutside>
+    <VertAlTopOutside>&lt;b&gt;Visa förklaring överst&lt;/b&gt;&lt;br&gt;Visa förklaring och justera överst&lt;/br&gt;</VertAlTopOutside>
     <VerticalMajor>&lt;b&gt;Större&lt;/b&gt;&lt;br&gt;Visa vertikala stödlinjer för större enheter&lt;/br&gt;</VerticalMajor>
     <VerticalMajorMinor>&lt;b&gt;Större &amp;&amp; mindre stödlinjer&lt;/b&gt;&lt;br&gt;Visa vertikala stödlinjer för större och mindre steg&lt;/br&gt;</VerticalMajorMinor>
     <VerticalMinor>&lt;b&gt;Mindre&lt;/b&gt;&lt;br&gt;Visa vertikala stödlinjer för mindre steg&lt;/br&gt;</VerticalMinor>
@@ -2338,7 +2338,7 @@
     <ImportIncorrectRows>Felaktigt antal rader.</ImportIncorrectRows>
     <ImportPropertyColumnNotFound>Kolumnen 'Property' hittades inte i filen.</ImportPropertyColumnNotFound>
     <qnGetCulture>Vill du verkligen hämta språkinställningar från rapport och skriva över nuvarande inställningar?</qnGetCulture>
-    <qnSetCulture>Vill du verkligen spara språkinställningar till rapportkomponenter?</qnSetCulture>
+    <qnSetCulture>Vill du verkligen tillämpa språkinställningarna på rapportkomponenterna?</qnSetCulture>
     <RemoveCulture>&amp;Ta bort nationell inställning</RemoveCulture>
     <SetCulture>Spara språkinställningar till rapport</SetCulture>
     <title>Editor för nationella inställningar</title>
@@ -4013,8 +4013,8 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <AddContentRight>Lägg till fältet efter texten.</AddContentRight>
     <KeepSeparateComponent>Behåll fältet som en separat komponent.</KeepSeparateComponent>
     <LeaveComponent>Låt komponenten stå kvar där den är.</LeaveComponent>
-    <MoveLeftFreeSpace>Flyttar en kommentar till vänstra sidan av ett ledigt utrymme och ökar höjden på komponenten till samma som det lediga utrymmet.</MoveLeftFreeSpace>
-    <MoveRightFreeSpace>Flyttar en kommentar till högra sidan av ett ledigt utrymme och ökar höjden på komponenten till samma som det lediga utrymmet.</MoveRightFreeSpace>
+    <MoveLeftFreeSpace>Flyttar en komponent till vänstra sidan av ett ledigt utrymme och ökar höjden på komponenten till samma som det lediga utrymmet.</MoveLeftFreeSpace>
+    <MoveRightFreeSpace>Flyttar en komponent till högra sidan av ett ledigt utrymme och ökar höjden på komponenten till samma som det lediga utrymmet.</MoveRightFreeSpace>
     <ReplaceContent>Ersätt texten med fältet.</ReplaceContent>
   </PlacementComponent>
   <PromptForm>
@@ -6429,8 +6429,8 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <Remove>Ta bort</Remove>
     <RemoveBrackets>Ta bort hakparenteser</RemoveBrackets>
     <RunQueryBuilder>Kör konstruera fråga</RunQueryBuilder>
-    <SelectAllFromLeft>Ersätt alla från vänster</SelectAllFromLeft>
-    <SelectAllFromRight>Ersätt alla från höger</SelectAllFromRight>
+    <SelectAllFromLeft>Välj alla från vänster</SelectAllFromLeft>
+    <SelectAllFromRight>Välj alla från höger</SelectAllFromRight>
     <SwitchToDerivedTable>Byt till härledd tabell</SwitchToDerivedTable>
     <Tables>Tabeller</Tables>
     <UnexpectedTokenAt>Oväntat tecken "{0}" på rad {1}, pos {2}.</UnexpectedTokenAt>
@@ -6457,7 +6457,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <qnDictionaryNew>Vill du skapa en ny ordbok?</qnDictionaryNew>
     <qnGenerateNewLink>Vill du generera en ny länk?</qnGenerateNewLink>
     <qnGenerateNewLinkDescription>Den nuvarande länken slutar fungera direkt.</qnGenerateNewLinkDescription>
-    <qnLanguageNew>Du har ändrat rapportens språk. Det betyder att en ny rapport kommer att genereras. Är du säker på att du vill spara det nya språket?</qnLanguageNew>
+    <qnLanguageNew>Du har ändrat rapportens språk. Det betyder att ny rapportkod kommer att genereras. Är du säker på att du vill spara det nya språket?</qnLanguageNew>
     <qnPageDelete>Vill du radera sida?</qnPageDelete>
     <qnRemove>Vill du radera?</qnRemove>
     <qnRemoveService>Vill du radera tjänst?</qnRemoveService>
@@ -6707,7 +6707,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <GroupBoxFiles>Filer</GroupBoxFiles>
     <Host>Värd</Host>
     <HostAndPort>Värd och port</HostAndPort>
-    <Info>Windows Aktivitetshanterare används för att köra schemaläggare.</Info>
+    <Info>Schemaläggaren i Windows används för att köra schemaläggare.</Info>
     <LabelDaysOfWeek>Veckodagar</LabelDaysOfWeek>
     <LabelMessage>Meddelande</LabelMessage>
     <LabelResultName>Resultatnamn</LabelResultName>
@@ -6891,7 +6891,7 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <PageNofM>En lokaliserad sträng som visar "Sidan N av M" där N är nuvarande sidnummer och M är totala antalet sidor i rapporten.</PageNofM>
     <PageNofMThrough>En lokaliserad sträng som visar "Sidan N av M" där N är nuvarande sidonummer och M är totala antalet sidor i rapporten. När PageNofMThrough beräknas så ignoreras alla ResetPageNumber-egenskaper och numreringen startar från början av rapporten.</PageNofMThrough>
     <PageNumber>Nuvarande sidonummer (startar från 1).</PageNumber>
-    <PageNumberThrough>Nuvarande sidonummer (startar från 1). När PageNofMThrough beräknas så ignoreras alla ResetPageNumber-egenskaper och numreringen startar från början av rapporten.</PageNumberThrough>
+    <PageNumberThrough>Nuvarande sidonummer (startar från 1). När PageNumberThrough beräknas så ignoreras alla ResetPageNumber-egenskaper och numreringen startar från början av rapporten.</PageNumberThrough>
     <ReportAlias>Alias för en rapport. Du kan ändra rapportalias-variabeln med hjälp av ReportAlias-egenskapen i en rapport.</ReportAlias>
     <ReportAuthor>Författaren till en rapport. Du kan ändra författarvariabeln med hjälp av ReportAuthor-egenskapen i en rapport.</ReportAuthor>
     <ReportChanged>Datum då rapporten ändrades.</ReportChanged>
@@ -7098,15 +7098,15 @@ E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bek
     <groupWizards>Guider</groupWizards>
     <infoColumnsOrder>Arrangera kolumner i nödvändig ordning.</infoColumnsOrder>
     <infoCompanyInfo>Ange din företagsinformation.</infoCompanyInfo>
-    <infoDataSource>Ersätt en datakälla från tillgängliga.</infoDataSource>
-    <infoDataSources>Ersätt datakällor från tillgängliga.</infoDataSources>
+    <infoDataSource>Välj en datakälla bland de tillgängliga.</infoDataSource>
+    <infoDataSources>Välj datakällor bland de tillgängliga. Den först valda blir huvuddatakällan.</infoDataSources>
     <infoFilters>Filtrera data till din rapport</infoFilters>
-    <infoGroups>Ersätt kolumner som är nödvändiga att gruppera.</infoGroups>
+    <infoGroups>Välj de kolumner som data ska grupperas efter.</infoGroups>
     <infoLabelSettings>Ange inställningar för etikett.</infoLabelSettings>
     <infoLanguages>Välj rapportens kultur.</infoLanguages>
     <infoLayout>Ange rapportlayout.</infoLayout>
-    <infoRelation>Ersätt en datarelation från tillgängliga.</infoRelation>
-    <infoSelectColumns>Ersätt kolumner som används för att visa information.</infoSelectColumns>
+    <infoRelation>Välj en datarelation från tillgängliga.</infoRelation>
+    <infoSelectColumns>Välj kolumner som används för att visa information.</infoSelectColumns>
     <infoSelectTemplate>Välj en lämplig mall för dina behov.</infoSelectTemplate>
     <infoSort>Ange sortering av data. Du kan sortera omedelbart utifrån flera kolumner.</infoSort>
     <infoThemes>Välj tema till din rapport.</infoThemes>

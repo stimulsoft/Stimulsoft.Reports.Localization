@@ -1336,7 +1336,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>An alias of the data parameter.</Alias>
-    <Expression>An expression of the calculated column.</Expression>
+    <Expression>An expression of the data parameter.</Expression>
     <Name>A name of the data parameter.</Name>
     <Size>A size of the parameter.</Size>
     <Type>A type of the data parameter.</Type>
@@ -1601,8 +1601,8 @@
     <RenderingEvent>Occurs when a data row is rendered.</RenderingEvent>
     <SortDirection>Sorting direction of grouped data.</SortDirection>
     <SummaryExpression>The summary expression used to calculate group summary totals.</SummaryExpression>
-    <SummarySortDirection>The function used to calculate group totals for sorting by totals.</SummarySortDirection>
-    <SummaryType>The sorting direction of the grouped data.</SummaryType>
+    <SummarySortDirection>The sorting direction of the grouped data.</SummarySortDirection>
+    <SummaryType>The function used to calculate group totals for sorting by totals.</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>The color of spaces between the hatch lines drawn by this brush.</BackColor>
@@ -2030,7 +2030,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>A value indicates that the report summary is printed with data.</KeepReportSummaryTogether>
-    <PrintIfEmpty>A value indicates that the footer is printed at the bottom of a page.</PrintIfEmpty>
+    <PrintIfEmpty>A value indicates that the report summary band is printed if data is not present.</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>A value indicates that the report title band is printed if data is not present.</PrintIfEmpty>

@@ -29,7 +29,7 @@
     <StiComponentStyleIsNotFoundOnComponentActionLong>ComponentStyle 속성 값이 지워집니다.</StiComponentStyleIsNotFoundOnComponentActionLong>
     <StiConditionEnabledIgnoredActionLong>Enabled를 끄는 조건이 Enabled를 변경할 수 있도록 허용하여 구성 요소를 숨기게 합니다.</StiConditionEnabledIgnoredActionLong>
     <StiDeleteComponentActionLong>구성 요소를 보고서에서 제거합니다.</StiDeleteComponentActionLong>
-    <StiDeleteConnectionActionLong>보고서를 연결에서 제거합니다.</StiDeleteConnectionActionLong>
+    <StiDeleteConnectionActionLong>보고서에서 연결을 제거합니다.</StiDeleteConnectionActionLong>
     <StiDeleteDataRelationActionLong>보고서에서 관계를 제거합니다.</StiDeleteDataRelationActionLong>
     <StiDeleteDataSourceActionLong>보고서에서 데이터 소스를 제거합니다.</StiDeleteDataSourceActionLong>
     <StiDeleteLostPointsActionLong>페이지에서 잃어버린 포인트를 모두 삭제</StiDeleteLostPointsActionLong>
@@ -159,7 +159,7 @@
     <StiNegativeSizesOfComponentsCheckShort>컴퍼넌트의 폭과 높이에 음수 값이 있습니다</StiNegativeSizesOfComponentsCheckShort>
     <StiNoConditionAtGroupCheckLong>'{0}'구성 요소에 조건이 설정되어 있지 않습니다. 그것없이 그룹화되지 않습니다</StiNoConditionAtGroupCheckLong>
     <StiNoConditionAtGroupCheckShort>그룹의 조건이 설정되어 있지 않습니다.</StiNoConditionAtGroupCheckShort>
-    <StiNoNameComponentCheckLong>요소에 이름이 없습니다. 구성 요소의 이름을 지정하면 보고서 엔진 보고서를 컴파일 할 수 없습니다.</StiNoNameComponentCheckLong>
+    <StiNoNameComponentCheckLong>요소에 이름이 없습니다. 구성 요소의 이름을 지정하지 않으면 보고서 엔진이 보고서를 컴파일할 수 없습니다.</StiNoNameComponentCheckLong>
     <StiNoNameComponentCheckShort>요소에 이름이 없습니다.</StiNoNameComponentCheckShort>
     <StiNoNamePageCheckLong>'{0}'인덱스가있는 페이지의 이름이 지정되어 있지 않습니다. 페이지의 이름이 지정되지 않은 경우 보고서 엔진 보고서를 컴파일하지 않습니다.</StiNoNamePageCheckLong>
     <StiNoNamePageCheckShort>페이지에 이름이 없습니다.</StiNoNamePageCheckShort>
@@ -261,7 +261,7 @@
   </CheckGlobal>
   <CheckLicense>
     <StiLicenseTrialCheckLong>평가판 제품 평가 전용입니다. Stimulsoft를 사용하여 개발하거나 배포하려면 라이선스가 필요합니다.</StiLicenseTrialCheckLong>
-    <StiValidSubscriptioRequiredCheckLong>유효한 구독이 필요합니다. 사용 중인 제품을 업데이트하여 전체 버전의 Stimulsoft Designer를 사용하십시오.</StiValidSubscriptioRequiredCheckLong>
+    <StiValidSubscriptioRequiredCheckLong>유효한 구독이 필요합니다. 구독을 업데이트하여 모든 기능을 갖춘 버전의 Stimulsoft Designer를 사용하십시오.</StiValidSubscriptioRequiredCheckLong>
   </CheckLicense>
   <CheckPage>
     <StiLostPointsOnPageCheckLong>'{0}'페이지에서 잃어버린 점이 발견 : '{1}'점은 불가하며 다음의 원시적으로 사용됩니다 : 수직선 사각형 및 둥근 사각형. 포인트가 어떤 구성 요소와 일치하지 않는 경우는 그 점을 제거 할 수 있습니다.</StiLostPointsOnPageCheckLong>
@@ -302,7 +302,7 @@
     <StiMainPageMissingCheckLong>기본 페이지를 확인할 수 없어 보고서를 렌더링할 수 없습니다. SubReport 및 DrillDown의 페이지 참조를 확인하세요.</StiMainPageMissingCheckLong>
     <StiMainPageMissingCheckShort>기본 페이지가 없습니다</StiMainPageMissingCheckShort>
     <StiNetCoreCompilationModeCheckLong>Stimulsoft .NET Core 엔진이 컴파일 모드에서 이 보고서를 렌더링 할 수 없습니다. 보고서를 해석 모드로 변경하십시오.</StiNetCoreCompilationModeCheckLong>
-    <StiNetCoreCompilationModeCheckShort>이 보고서는 편집 모드입니다.</StiNetCoreCompilationModeCheckShort>
+    <StiNetCoreCompilationModeCheckShort>이 보고서는 컴파일 모드입니다.</StiNetCoreCompilationModeCheckShort>
     <StiResourcesFontsCheckLong>리소스 '{0}'에서 글꼴을 로드할 수 없습니다. 파일이 손상되었거나 지원되지 않는 형식입니다.</StiResourcesFontsCheckLong>
     <StiResourcesFontsCheckShort>글꼴을 불러오지 못했습니다</StiResourcesFontsCheckShort>
     <StiScriptExecutionErrorCheck2Long>'{2}' 구성 요소의 '{1}' 속성에서 스크립트 실행 오류가 발생했습니다.</StiScriptExecutionErrorCheck2Long>
@@ -849,7 +849,7 @@
     <Rotation>출력 전에 그래프를 회전시키는 방법을 나타내는 값.</Rotation>
     <Series>시리즈 목록</Series>
     <SeriesLabels>시리즈의 레이블</SeriesLabels>
-    <Strips>그래프 설정을 삭제</Strips>
+    <Strips>그래프의 스트립 설정</Strips>
     <Style>차트 스타일</Style>
     <Table>그래프 표 설정</Table>
     <Title>차트 제목 설정</Title>
@@ -1336,7 +1336,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>data 매개 변수의 별칭</Alias>
-    <Expression>계산 열 식</Expression>
+    <Expression>데이터 매개 변수의 식</Expression>
     <Name>데이터 매개 변수의 이름</Name>
     <Size>매개 변수의 크기</Size>
     <Type>데이터 파라미터의 형태</Type>
@@ -1606,8 +1606,8 @@
     <RenderingEvent>1 행을 렌더링 할 때 발생</RenderingEvent>
     <SortDirection>그룹화 된 데이터의 방향 정렬</SortDirection>
     <SummaryExpression>집계 집계 계산에 사용되는 집계 식을 가져 오거나 설정</SummaryExpression>
-    <SummarySortDirection>총 순으로 정렬 그룹 합계를 계산하는 함수를 가져 오거나 설정</SummarySortDirection>
-    <SummaryType>그룹화 된 데이터의 정렬 방향을 가져 오거나 설정</SummaryType>
+    <SummarySortDirection>그룹화 된 데이터의 정렬 방향을 가져 오거나 설정</SummarySortDirection>
+    <SummaryType>총 순으로 정렬 그룹 합계를 계산하는 함수를 가져 오거나 설정</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>이 브러쉬에 의해 그려지는 해치 선 사이의 공간의 색상</BackColor>
@@ -1854,7 +1854,7 @@
     <PageWidth>페이지의 총 폭</PageWidth>
     <PaperSize>페이지 크기</PaperSize>
     <PaperSourceOfFirstPage>첫 페이지의 급지 앞으로. 일부 프린터는이 기능을 지원하지 않습니다.</PaperSourceOfFirstPage>
-    <PaperSourceOfOtherPages>첫 페이지의 급지 앞으로. 일부 프린터는이 기능을 지원하지 않습니다.</PaperSourceOfOtherPages>
+    <PaperSourceOfOtherPages>다른 페이지의 용지 소스. 일부 프린터는 이 기능을 지원하지 않습니다.</PaperSourceOfOtherPages>
     <PrintHeadersFootersFromPreviousPage>이 페이지에서 이전 페이지의 머리글과 바닥 글을 인쇄 할 필요가있는 것을 나타내는 값</PrintHeadersFootersFromPreviousPage>
     <PrintOnPreviousPage>페이지가 이전의 공간에 렌더링 시작하는 것을 나타내는 값</PrintOnPreviousPage>
     <RenderingEvent>페이지 렌더링시 발생</RenderingEvent>
@@ -2036,7 +2036,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>보고서 요약 데이터가 인쇄되고 있는지를 나타내는 값</KeepReportSummaryTogether>
-    <PrintIfEmpty>바닥 글이 페이지의 하단에 인쇄되어있는 것을 나타내는 값</PrintIfEmpty>
+    <PrintIfEmpty>데이터가 존재하지 않는 경우 보고서 요약이 인쇄되는 것을 나타내는 값</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>데이터가 존재하지 않는 경우, 보고서 제목 밴드가 인쇄되는 것을 나타내는 값</PrintIfEmpty>

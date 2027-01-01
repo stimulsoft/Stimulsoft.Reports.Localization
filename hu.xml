@@ -658,13 +658,13 @@
     <PrivacyPolicy>Adatvédelmi nyilatkozatot</PrivacyPolicy>
     <Products>Termékek</Products>
     <Proxy>Proxy</Proxy>
-    <PublishMessage>A jelentés publikálásához meg kell rendelnie a szolgáltatásunkat publish.stimulsoft.com</PublishMessage>
+    <PublishMessage>A jelentés publikálásához küldje be a publish.stimulsoft.com oldalra</PublishMessage>
     <questionOpenThisFile>Biztos meg akarod nyitni ezt az elemet: '{0}'?</questionOpenThisFile>
     <questionOverrideItem>Biztos felül akarod írni ezt az elemet: '{0}'?</questionOverrideItem>
     <questionRemoveItem>Biztos el akarod távolítani ezt az elemet: '{0}'?</questionRemoveItem>
     <RefreshList>Lista frissítése</RefreshList>
-    <ReportDocumentFormatNotRecognized>A (z) '{0}' elem nem ismeretlen report formátumú.</ReportDocumentFormatNotRecognized>
-    <ReportTemplateFormatNotRecognized>A (z) '{0}' elem nem ismeretlen report sablon formátumú.</ReportTemplateFormatNotRecognized>
+    <ReportDocumentFormatNotRecognized>A(z) '{0}' elem formátuma nem ismerhető fel renderelt jelentésformátumként.</ReportDocumentFormatNotRecognized>
+    <ReportTemplateFormatNotRecognized>A(z) '{0}' elem formátuma nem ismerhető fel jelentéssablon-formátumként.</ReportTemplateFormatNotRecognized>
     <RequestChangesWhenSavingToCloud>Változtatások kérése felhőbe mentéskor</RequestChangesWhenSavingToCloud>
     <RibbonButtonAddRole>Szerepkör hozzáadása</RibbonButtonAddRole>
     <RibbonButtonAddUser>Felhasználót hozzád</RibbonButtonAddUser>
@@ -2089,7 +2089,7 @@
     <SkipSchemaWizard>Séma varázsló kihagyása</SkipSchemaWizard>
     <SortItems>Elemek rendezése</SortItems>
     <Synchronize>Szinkronizálás</Synchronize>
-    <SynchronizeHint>A szinkronizálás megtörtént az adattár és a szótár között.</SynchronizeHint>
+    <SynchronizeHint>Szinkronizálja az adattár és a szótár tartalmát.</SynchronizeHint>
     <TableEdit>Táblázat szerkesztése</TableEdit>
     <TableNew>Új táblázat</TableNew>
     <TextDropDataFileHere>Ejtse az adatfájlt ide</TextDropDataFileHere>
@@ -3673,7 +3673,7 @@
     <Operators>Operátorok</Operators>
   </MathFormula>
   <Messages>
-    <ChangeRequestTimeout>Az SQL lekérdezések iránti kérés időtúllépése meghaladja a jelentésmegjelenítő kérés időtúllépését. Állítsd be a megjelenítő komponens kérelmének időtúllépését legalább {0} másodpercre.</ChangeRequestTimeout>
+    <ChangeRequestTimeout>Az SQL lekérdezések időtúllépése meghaladja a jelentéstervező kérésének időtúllépését. Állítsd be a tervező komponens kérésének időtúllépését legalább {0} másodpercre.</ChangeRequestTimeout>
     <ColumnValueInvalidFormat>A(z) '{0}' oszlopban megadott érték formátuma érvénytelen.</ColumnValueInvalidFormat>
     <Copied>Másolva</Copied>
     <DatabaseAlreadyExists>Az adatbázis már létezik</DatabaseAlreadyExists>
@@ -3702,7 +3702,7 @@ Az emailt ide küldtük "{0}".
 Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztráció befejezéséhez kattintson az emailben kapott hiperhivatkozásra.</TextRegistrationSuccessfully>
     <ThisFieldIsNotSpecified>Ez a mező nem meghatározott.</ThisFieldIsNotSpecified>
     <ThisFunctionEmbedsAllReportDataToTheReport>Ez a függvény beágyazza az összes jelentésadatot a jelentés erőforrásaiba, és önállóvá teszi a jelentést. Az összes adatbeállítása megváltozik, és nem állítható vissza. Kérjük, először készítsen biztonsági másolatot a jelentésről. {0} Biztos indítható?</ThisFunctionEmbedsAllReportDataToTheReport>
-    <YouNeedToLoginFirstToStartUsingTheSoftware>Először be kell jelentkezni a szoftver használatához. Az alkalmazás be lesz zárva, ha befejezi a bejelentkezési űrlapot.</YouNeedToLoginFirstToStartUsingTheSoftware>
+    <YouNeedToLoginFirstToStartUsingTheSoftware>Először be kell jelentkezni a szoftver használatához. Az alkalmazás be lesz zárva, ha bezárja a bejelentkezési űrlapot.</YouNeedToLoginFirstToStartUsingTheSoftware>
   </Messages>
   <Notices>
     <AccessDenied>Hozzáférés megtagadva.</AccessDenied>
@@ -3940,7 +3940,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <IAccept>Elfogadom</IAccept>
     <IDecline>Nem fogadom el</IDecline>
     <LicenceFormDesc>A következő csomaghoz a licencfeltételek telepítés előtti elfogadása szükséges.</LicenceFormDesc>
-    <LicenceFormDesc1>Az "Elfogadom" gombra kattintva elfogadja az alábbi csomag licencfeltételeit. Ha nem fogadja el a licencfeltételekt, kattintson a "Nem fogadom el" gombra.</LicenceFormDesc1>
+    <LicenceFormDesc1>Az "Elfogadom" gombra kattintva elfogadja a fenti csomag licencfeltételeit. Ha nem fogadja el a licencfeltételeket, kattintson a "Nem fogadom el" gombra.</LicenceFormDesc1>
     <LicenceFormTitle>Licenc elfogadása</LicenceFormTitle>
     <License>Licenc:</License>
     <ProjectUrl>Projekt URL:</ProjectUrl>
@@ -5494,7 +5494,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <FooterPrintIfEmpty>Lábléc üresen is nyomtatódik</FooterPrintIfEmpty>
     <FooterPrintOn>Lábléc nyomtatódik</FooterPrintOn>
     <FooterPrintOnAllPages>Lábléc minden oldalon nyomtatódik</FooterPrintOnAllPages>
-    <FooterPrintOnEvenOddPages>Lábléc minden páratlanon nyomtatódik</FooterPrintOnEvenOddPages>
+    <FooterPrintOnEvenOddPages>Lábléc nyomtatása páros és páratlan oldalakon</FooterPrintOnEvenOddPages>
     <FooterRowsCount>Lábléc sorok száma</FooterRowsCount>
     <Footers>Lábléc</Footers>
     <ForeColor>Szín</ForeColor>
@@ -5547,7 +5547,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <HeaderPrintIfEmpty>Fejléc nyomtatás, ha üres</HeaderPrintIfEmpty>
     <HeaderPrintOn>Fejléc nyomtatása</HeaderPrintOn>
     <HeaderPrintOnAllPages>Fejléc nyomtatása minden oldalra.</HeaderPrintOnAllPages>
-    <HeaderPrintOnEvenOddPages>Fejléc nyomtatása, páratlan oldalra.</HeaderPrintOnEvenOddPages>
+    <HeaderPrintOnEvenOddPages>Fejléc nyomtatása páros és páratlan oldalakon.</HeaderPrintOnEvenOddPages>
     <HeaderRowsCount>Fejlécsorok száma</HeaderRowsCount>
     <Headers>Fejléc</Headers>
     <HeaderText>Fejléc szöveg</HeaderText>
@@ -6396,7 +6396,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <DialectDontSupportUnions>Ez a szerver nem támogatja az uniókat</DialectDontSupportUnions>
     <DialectDontSupportUnionsBrackets>Ez a szerver nem támogatja az unión belüli zárójeleket.</DialectDontSupportUnionsBrackets>
     <DialectDontSupportUnionsBracketsInSubQuery>Ez a szerver nem támogatja az unión belüli zárójeleket al lekérdezéseket.</DialectDontSupportUnionsBracketsInSubQuery>
-    <DialectDontSupportUnionsInSubQueries>Ez a szerver nem támogatja az unión belüli az allekérdezéseket.</DialectDontSupportUnionsInSubQueries>
+    <DialectDontSupportUnionsInSubQueries>Ez a szerver nem támogatja az uniókat az allekérdezésekben.</DialectDontSupportUnionsInSubQueries>
     <Edit>Szerkesztés</Edit>
     <EncloseWithBrackets>Zárójelet be kell zárni</EncloseWithBrackets>
     <Expressions>Kifejezések</Expressions>
@@ -6880,19 +6880,19 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Column>A jelenlegi oszlop száma (1-től kezdődik).</Column>
     <GroupLine>A jelenlegi csoport sor száma (1-től kezdődik).</GroupLine>
     <IsFirstPage>Igazzal tér vissza, ha a jelenlegi pillanatban, a jelentés első oldala nyomtatódik.</IsFirstPage>
-    <IsFirstPageThrough>Igazzal tér vissza, ha a jelenlegi pillanatban, a jelentés első oldala nyomtatódik. Amikor kalkulálódik az IsFirstPageThrough, a ResetPageNumber tulajdonság újraindítja a számozást a jelentés kezdetétől. Ezért szükséges a két menetes lekérés a korrekt értékhez.</IsFirstPageThrough>
+    <IsFirstPageThrough>Igazzal tér vissza, ha a jelenlegi pillanatban a jelentés első oldala nyomtatódik. Az IsFirstPageThrough kiszámításakor a ResetPageNumber tulajdonság figyelmen kívül marad, a számozás a jelentés elejétől kezdődik. A helyes értékhez két menet szükséges.</IsFirstPageThrough>
     <IsLastPage>Igazzal tér vissza, ha a jelenlegi pillanatban, a jelentés utolsó oldala nyomtatódik. Szükséges a két menetes lekérés a korrekt értékhez.</IsLastPage>
-    <IsLastPageThrough>Igazzal tér vissza, ha a jelenlegi pillanatban, a jelentés utolsó oldala nyomtatódik. Amikor kalkulálódik az IsFirstPageThrough, a ResetPageNumber tulajdonság újraindítja a számozást a jelentés kezdetétől. Ezért szükséges a két menetes lekérés a korrekt értékhez.</IsLastPageThrough>
+    <IsLastPageThrough>Igazzal tér vissza, ha a jelenlegi pillanatban a jelentés utolsó oldala nyomtatódik. Az IsLastPageThrough kiszámításakor a ResetPageNumber tulajdonság figyelmen kívül marad, a számozás a jelentés elejétől kezdődik. A helyes értékhez két menet szükséges.</IsLastPageThrough>
     <Line>Aktuális sorszám (1-től kezdődik).</Line>
     <LineABC>A sorszám betűjele.</LineABC>
     <LineRoman>A sorszám római számmal.</LineRoman>
-    <LineThrough>Sorszám (1-től kezdődik). A csoportok újraindítják a sorszámot.</LineThrough>
+    <LineThrough>Sorszám (1-től kezdődik). A számítás a csoportokat figyelmen kívül hagyja, a számozás a nyomtatás elejétől kezdődik.</LineThrough>
     <PageCopyNumber>A jelenlegi oldalból visszaad néhány másolatot (1-től kezdődik).</PageCopyNumber>
     <PageLine>Visszaadja az aktuális sor számát az oldalon (1-től kezdődik).</PageLine>
     <PageNofM>Nyelvileg lokalizáltan megjeleníti "Page N of M" ahol N az aktuális oldalszám M az össz oldalszám.</PageNofM>
-    <PageNofMThrough>Nyelvileg lokalizáltan megjeleníti "Page N of M" ahol N az aktuális oldalszám M az össz oldalszám. A ResetPageNumber újraindítja a számozást.</PageNofMThrough>
+    <PageNofMThrough>Nyelvileg lokalizáltan megjeleníti "Page N of M" ahol N az aktuális oldalszám M az össz oldalszám. A számítás a ResetPageNumber tulajdonságot figyelmen kívül hagyja, a számozás a jelentés elejétől kezdődik.</PageNofMThrough>
     <PageNumber>Aktuális oldalszám (1-től kezdődik).</PageNumber>
-    <PageNumberThrough>Aktuális oldalszám (1-től kezdődik). A ResetPageNumber újraindítja a számozást.</PageNumberThrough>
+    <PageNumberThrough>Aktuális oldalszám (1-től kezdődik). A számítás a ResetPageNumber tulajdonságot figyelmen kívül hagyja, a számozás a jelentés elejétől kezdődik.</PageNumberThrough>
     <ReportAlias>Jelentés aliasz neve. A jelentés tulajdonságnál tudod változtatni.</ReportAlias>
     <ReportAuthor>Jelentés készítője. A jelentés tulajdonságnál tudod változtatni.</ReportAuthor>
     <ReportChanged>Dátum amikor a jelentés megváltozott.</ReportChanged>
@@ -6902,7 +6902,7 @@ Egy hiperhivatkozást tartalmaz a regisztráció megerősítéséhez. A regisztr
     <Time>Aktuális idő.</Time>
     <Today>Aktuális dátum.</Today>
     <TotalPageCount>A jelentés össz oldalszáma.</TotalPageCount>
-    <TotalPageCountThrough>A jelentés össz oldalszáma. A ResetPageNumber újraindítja a számozást.</TotalPageCountThrough>
+    <TotalPageCountThrough>A jelentés össz oldalszáma. A számítás a ResetPageNumber tulajdonságot figyelmen kívül hagyja, a számozás a jelentés elejétől kezdődik.</TotalPageCountThrough>
   </SystemVariables>
   <TableRibbon>
     <BuiltIn>Beépít</BuiltIn>

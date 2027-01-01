@@ -667,7 +667,7 @@
   </StiAxisRange>
   <StiAxisTicks>
     <Length>Длина метки.</Length>
-    <LengthUnderLabels>Длина промежуточной метки, которая расположена под подписью оси.</LengthUnderLabels>
+    <LengthUnderLabels>Длина основной метки, которая расположена под подписью оси.</LengthUnderLabels>
     <MinorCount>Количество вспомогательных меток между двумя основными метками.</MinorCount>
     <MinorLength>Длина промежуточных меток.</MinorLength>
     <MinorVisible>Видимость промежуточных меток.</MinorVisible>
@@ -2037,7 +2037,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>Значение определяет, что итог отчета печатается с данными.</KeepReportSummaryTogether>
-    <PrintIfEmpty>Значение определяет, что итог печатается внизу страницы.</PrintIfEmpty>
+    <PrintIfEmpty>Значение определяет, что бенд итога отчета печатается, если данные отсутствуют.</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>Значение определяет, что бенд заголовка отчета печатается, если данные отсутствуют.</PrintIfEmpty>
@@ -2313,7 +2313,7 @@
   </StiText>
   <StiTextBoxControl>
     <AcceptsReturn>Значение определяет, будет ли происходить переход на новую строку при нажатии кнопки ENTER.</AcceptsReturn>
-    <AcceptsTab>Значение определяет, будет ли переключаться фокус на следующий компонент при нажатии клавиши TAB.</AcceptsTab>
+    <AcceptsTab>Значение определяет, будет ли нажатие клавиши TAB в многострочном текстовом поле вводить символ табуляции вместо перехода к следующему компоненту.</AcceptsTab>
     <MaxLength>Максимальное количество символов, которые пользователь может ввести в элементе управления TextBox.</MaxLength>
     <Multiline>Значение определяет, является ли это многострочным элементом управления TextBox.</Multiline>
     <PasswordChar>Символ используется для маскирования символов пароля в однострочном элементе управления TextBox.</PasswordChar>

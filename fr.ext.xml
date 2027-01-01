@@ -1336,7 +1336,7 @@
   </StiDataMatrixBarCodeType>
   <StiDataParameter>
     <Alias>Alias du paramètre de données.</Alias>
-    <Expression>Expression de la colonne calculée.</Expression>
+    <Expression>Expression du paramètre de données.</Expression>
     <Name>Nom du paramètre de données.</Name>
     <Size>Taille du paramètre.</Size>
     <Type>Type du paramètre de données.</Type>
@@ -1606,8 +1606,8 @@
     <RenderingEvent>Se produit quand une ligne de données est rendue.</RenderingEvent>
     <SortDirection>Sens de tri des données groupées.</SortDirection>
     <SummaryExpression>Définit ou obtient l'expression du résumé pour calculer les résumés totaux.</SummaryExpression>
-    <SummarySortDirection>Définit ou obtient le mode de calcul des totaux du groupe pour trier par totaux.</SummarySortDirection>
-    <SummaryType>Définit ou obtient le sens de tri des données groupées.</SummaryType>
+    <SummarySortDirection>Définit ou obtient le sens de tri des données groupées.</SummarySortDirection>
+    <SummaryType>Définit ou obtient le mode de calcul des totaux du groupe pour trier par totaux.</SummaryType>
   </StiGroupHeaderBand>
   <StiHatchBrush>
     <BackColor>Couleur des espaces entre les hachures.</BackColor>
@@ -2036,7 +2036,7 @@
   </StiReportControl>
   <StiReportSummaryBand>
     <KeepReportSummaryTogether>Une valeur indiquant que le résumé doit être imprimé avec les données.</KeepReportSummaryTogether>
-    <PrintIfEmpty>Une valeur indiquant que le pied doit être imprimé en bas de la page.</PrintIfEmpty>
+    <PrintIfEmpty>Valeur indiquant s'il faut imprimer le pied même s'il n'y a pas de données.</PrintIfEmpty>
   </StiReportSummaryBand>
   <StiReportTitleBand>
     <PrintIfEmpty>Une valeur indiquant que le titre doit être imprimé même s'il n'y a pas de données.</PrintIfEmpty>
