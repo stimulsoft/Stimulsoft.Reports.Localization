@@ -221,7 +221,7 @@
     <Print>Tlač</Print>
     <Publish>Publikovať</Publish>
     <QuickPrint>Okamžitá tlač</QuickPrint>
-    <Remove>Vybrať</Remove>
+    <Remove>Odstrániť</Remove>
     <RemoveAll>Odstrániť všetko</RemoveAll>
     <Rename>Premenovať</Rename>
     <RestoreDefaults>Obnoviť východiskové</RestoreDefaults>
@@ -294,12 +294,12 @@
     <EditSeries>Upraviť rad</EditSeries>
     <Financial>Finančný</Financial>
     <Flow>Tok</Flow>
-    <FullStackedArea>Súčtová oblasť</FullStackedArea>
+    <FullStackedArea>Vrstvová oblasť</FullStackedArea>
     <FullStackedBar>Vrstvový pruhový</FullStackedBar>
     <FullStackedColumn>Vrstvový stĺpcový</FullStackedColumn>
     <FullStackedLine>Vrstvový spojnicový</FullStackedLine>
-    <FullStackedSpline>Lúčový</FullStackedSpline>
-    <FullStackedSplineArea>Priestorový povrchový</FullStackedSplineArea>
+    <FullStackedSpline>Vrstvová krivka</FullStackedSpline>
+    <FullStackedSplineArea>Vrstvová oblasť krivky</FullStackedSplineArea>
     <Funnel>Lievik</Funnel>
     <FunnelWeightedSlices>Lievikový graf</FunnelWeightedSlices>
     <Gantt>Ganttov diagram</Gantt>
@@ -322,13 +322,13 @@
     <LabelAngle>Uhol</LabelAngle>
     <LabelArgumentDataColumn>Argument dátového stĺpca</LabelArgumentDataColumn>
     <LabelAutoRotation>Autorotácia</LabelAutoRotation>
-    <LabelCloseValueDataColumn>Koniec</LabelCloseValueDataColumn>
+    <LabelCloseValueDataColumn>Stĺpec hodnoty konca</LabelCloseValueDataColumn>
     <LabelEndValueDataColumn>Objem</LabelEndValueDataColumn>
     <LabelHighValueDataColumn>Maximum</LabelHighValueDataColumn>
     <LabelHorizontal>Vodorovne</LabelHorizontal>
     <LabelLowValueDataColumn>Minimum</LabelLowValueDataColumn>
     <LabelMinorCount>Vedľajší počet</LabelMinorCount>
-    <LabelOpenValueDataColumn>Začiatok</LabelOpenValueDataColumn>
+    <LabelOpenValueDataColumn>Stĺpec hodnoty začiatku</LabelOpenValueDataColumn>
     <Labels>Štítky</Labels>
     <LabelsAbove>Hore</LabelsAbove>
     <LabelsBelow>Dole</LabelsBelow>
@@ -426,7 +426,7 @@
     <StackedColumn>Súčtový stĺpec</StackedColumn>
     <StackedLine>Súčtová čiara</StackedLine>
     <StackedSpline>Súčtová krivka</StackedSpline>
-    <StackedSplineArea>Priestorová povrchová oblasť</StackedSplineArea>
+    <StackedSplineArea>Súčtová oblasť krivky</StackedSplineArea>
     <SteppedArea>Stupňovitá oblasť</SteppedArea>
     <SteppedLine>Stupňovitá čiara</SteppedLine>
     <SteppedRange>Rozsah po krokoch</SteppedRange>
@@ -534,7 +534,7 @@
     <ButtonRenew>Obnoviť</ButtonRenew>
     <ButtonResendEmail>Znovu poslať e-mail</ButtonResendEmail>
     <ButtonResendInvitation>Znova odoslať pozvánku</ButtonResendInvitation>
-    <ButtonResetPassword>Zmeniť heslo</ButtonResetPassword>
+    <ButtonResetPassword>Obnoviť heslo</ButtonResetPassword>
     <ButtonRun>Spustiť</ButtonRun>
     <ButtonScheduler>Plánovač</ButtonScheduler>
     <ButtonShare>Zdieľať</ButtonShare>
@@ -601,7 +601,7 @@
     <LabelFromReportCode>Zo zostavy (definované v kóde)</LabelFromReportCode>
     <LabelInviteUser>Pozvať nového užívateľa do svojho tímu. Poslať pozvánky na ich emaily.</LabelInviteUser>
     <LabelLastLogin>Posledné prihlásenie:</LabelLastLogin>
-    <LabelLastTime>Čas:</LabelLastTime>
+    <LabelLastTime>Naposledy:</LabelLastTime>
     <LabelModified>Modifikoval:</LabelModified>
     <LabelNewPassword>Nové heslo</LabelNewPassword>
     <LabelNextTime>Ďalší:</LabelNextTime>
@@ -1193,7 +1193,7 @@
     <UseRegularExpressions>Použiť &amp;regulárne výrazy</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>Komponent nie je uvoľnený "{0}".</ComponentIsNotRelease>
+    <ComponentIsNotRelease>Komponent neimplementuje "{0}".</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>Kontajner {0} nie je platný pre komponent {1}.</ContainerIsNotValidForComponent>
     <DataNotFound>Dáta nenájdené.</DataNotFound>
     <DataNotLoaded>Nie sú načítané žiadne údaje.</DataNotLoaded>
@@ -1914,7 +1914,7 @@
     <OracleODPNew>Nové Oracle ODP.NET pripojenie</OracleODPNew>
     <PathData>Cesta k XML dátam</PathData>
     <PathGisData>Cesta ku GIS dátam</PathGisData>
-    <PathJsonData>Nové JSON dáta</PathJsonData>
+    <PathJsonData>Cesta k JSON dátam</PathJsonData>
     <PathSchema>Cesta k XSD schéme</PathSchema>
     <PathToData>Cesta k JSON dátam</PathToData>
     <Pin>Pripni</Pin>
@@ -1928,7 +1928,7 @@
     <RefreshAccessTokenError>Prístupový token sa nepodarilo obnoviť.</RefreshAccessTokenError>
     <RefreshToken>Obnoviť token</RefreshToken>
     <RelationDirection>Smer relácie</RelationDirection>
-    <ReportConnections>Posledné pripojenia</ReportConnections>
+    <ReportConnections>Pripojenia zostavy</ReportConnections>
     <Restricted>Obmedzené</Restricted>
     <RetrievingListOfDatabases>Načítavanie zoznamu databáz...</RetrievingListOfDatabases>
     <SaveMyPassword>Uložiť moje heslo</SaveMyPassword>
@@ -1962,9 +1962,9 @@
   </FormDatabaseEdit>
   <FormDesigner>
     <Code>Kód</Code>
-    <ColumnsOne>Prvý</ColumnsOne>
-    <ColumnsThree>Tretí</ColumnsThree>
-    <ColumnsTwo>Druhý</ColumnsTwo>
+    <ColumnsOne>Jeden</ColumnsOne>
+    <ColumnsThree>Tri</ColumnsThree>
+    <ColumnsTwo>Dva</ColumnsTwo>
     <CompilingReport>Spracovanie zostavy</CompilingReport>
     <CopyPropertyName>Kopírovať názov vlastnosti</CopyPropertyName>
     <DockingPanels>Panely</DockingPanels>
@@ -3025,7 +3025,7 @@
     <colorpickerdialog_redlabel>&amp;Červená</colorpickerdialog_redlabel>
     <colorpickerdialog_rgblabel>RGB</colorpickerdialog_rgblabel>
     <colorpickerdialog_standardcolorslabel>Farby</colorpickerdialog_standardcolorslabel>
-    <colorpickerdialog_tabcustom>Aktuálna</colorpickerdialog_tabcustom>
+    <colorpickerdialog_tabcustom>Vlastná</colorpickerdialog_tabcustom>
     <colorpickerdialog_tabstandard>Štandardná</colorpickerdialog_tabstandard>
     <cust_btn_close>Zatvoriť</cust_btn_close>
     <cust_btn_delete>Zrušiť</cust_btn_delete>
@@ -3541,7 +3541,7 @@
     <menuEditColumnNew>Nový stĺpec...</menuEditColumnNew>
     <menuEditConnectionNew>Nové pripojenie...</menuEditConnectionNew>
     <menuEditCopy>&amp;Kopírovať</menuEditCopy>
-    <menuEditCut>&amp;Vybrať</menuEditCut>
+    <menuEditCut>&amp;Vystrihnúť</menuEditCut>
     <menuEditDataParameterNew>Nový parameter...</menuEditDataParameterNew>
     <menuEditDataSourceNew>Nový dátový zdroj...</menuEditDataSourceNew>
     <menuEditDataSourcesNew>Nové dátové zdroje...</menuEditDataSourcesNew>
@@ -4014,7 +4014,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <TextReportDesigner>Návrhár zostáv</TextReportDesigner>
     <TextSystem>Systém</TextSystem>
     <TextUsers>Užívatelia</TextUsers>
-    <UserHimself>Užívateľ</UserHimself>
+    <UserHimself>Sám</UserHimself>
     <UserRoles>Role</UserRoles>
     <Users>Užívatelia</Users>
     <UserWorkspace>Pracovný priestor</UserWorkspace>
@@ -4326,7 +4326,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <DockStyleTop>Hore</DockStyleTop>
     <DuplexDefault>Predvolene</DuplexDefault>
     <DuplexHorizontal>Vodorovne</DuplexHorizontal>
-    <DuplexSimplex>Jednosmerne</DuplexSimplex>
+    <DuplexSimplex>Jednostranne</DuplexSimplex>
     <DuplexVertical>Zvisle</DuplexVertical>
     <FormStartPositionCenterParent>Doprostred hlavného okna</FormStartPositionCenterParent>
     <FormStartPositionCenterScreen>Doprostred obrazovky</FormStartPositionCenterScreen>
@@ -4417,7 +4417,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <StiCapStyleOpen>Otvorený</StiCapStyleOpen>
     <StiCapStyleOval>Elipsa</StiCapStyleOval>
     <StiCapStyleSquare>Štvorec</StiCapStyleSquare>
-    <StiCapStyleStealth>Skrytý</StiCapStyleStealth>
+    <StiCapStyleStealth>Ostrá šípka</StiCapStyleStealth>
     <StiChartLabelsStyleCategory>Kategória</StiChartLabelsStyleCategory>
     <StiChartLabelsStyleCategoryPercentOfTotal>Kategória - percento z celkovej hodnoty</StiChartLabelsStyleCategoryPercentOfTotal>
     <StiChartLabelsStyleCategoryValue>Kategória - hodnota</StiChartLabelsStyleCategoryValue>
@@ -4590,7 +4590,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <StiGaugeRangeModeValue>Hodnota</StiGaugeRangeModeValue>
     <StiGaugeRangeTypeColor>Farba</StiGaugeRangeTypeColor>
     <StiGaugeRangeTypeNone>Žiadna</StiGaugeRangeTypeNone>
-    <StiGaugeTypeBullet>Obrys</StiGaugeTypeBullet>
+    <StiGaugeTypeBullet>Bullet</StiGaugeTypeBullet>
     <StiGaugeTypeFullCircular>Plnokruhový</StiGaugeTypeFullCircular>
     <StiGaugeTypeHalfCircular>Polokruhový</StiGaugeTypeHalfCircular>
     <StiGaugeTypeHorizontalLinear>Horizontálny lineárny</StiGaugeTypeHorizontalLinear>
@@ -4913,7 +4913,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <StiSignatureTypeDigitalSignature>Digitálny podpis</StiSignatureTypeDigitalSignature>
     <StiSignatureTypeDraw>Kresliť</StiSignatureTypeDraw>
     <StiSignatureTypeSelectStyle>Vyberať štýl</StiSignatureTypeSelectStyle>
-    <StiSignatureTypeType>Typ</StiSignatureTypeType>
+    <StiSignatureTypeType>Písať</StiSignatureTypeType>
     <StiSizeModeAutoSize>Automatická veľkosť</StiSizeModeAutoSize>
     <StiSizeModeFit>Prispôsobiť</StiSizeModeFit>
     <StiSortDirectionAsc>Vzostupne</StiSortDirectionAsc>
@@ -4922,7 +4922,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <StiSortTypeByDisplayValue>podľa zobrazenej hodnoty</StiSortTypeByDisplayValue>
     <StiSortTypeByValue>podľa hodnoty</StiSortTypeByValue>
     <StiSqlSourceTypeStoredProcedure>Uložená procedúra</StiSqlSourceTypeStoredProcedure>
-    <StiSqlSourceTypeTable>Tabuľka</StiSqlSourceTypeTable>
+    <StiSqlSourceTypeTable>Dopyt</StiSqlSourceTypeTable>
     <StiStyleComponentTypeChart>Graf</StiStyleComponentTypeChart>
     <StiStyleComponentTypeCheckBox>Zaškrtávacie políčko</StiStyleComponentTypeCheckBox>
     <StiStyleComponentTypeCrossTab>Krížová tabuľka</StiStyleComponentTypeCrossTab>
@@ -5077,7 +5077,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <PrintedEvent>Vytlačený</PrintedEvent>
     <PrintingEvent>Tlačený</PrintingEvent>
     <ProcessCellEvent>Spracovanie buniek</ProcessCellEvent>
-    <ProcessChartEvent>Postupový diagram</ProcessChartEvent>
+    <ProcessChartEvent>Spracovanie grafu</ProcessChartEvent>
     <RefreshingEvent>Obnovuje sa</RefreshingEvent>
     <RenderingEvent>Spracovanie</RenderingEvent>
     <ReportCacheProcessingEvent>Spracovávanie vyrovnávacej pamäte zostavy</ReportCacheProcessingEvent>
@@ -5315,7 +5315,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <City>Mesto</City>
     <ClearFormat>Zmazať formát</ClearFormat>
     <CloneContainer>Klonovať kontajner</CloneContainer>
-    <CloseValues>Blízke hodnoty</CloseValues>
+    <CloseValues>Hodnoty konca</CloseValues>
     <Code>Kód</Code>
     <CodeBackground>Pozadie kódu</CodeBackground>
     <CodePage>Kód stránky</CodePage>
@@ -5403,7 +5403,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <DecimalSeparator>Oddeľovač desatinných miest</DecimalSeparator>
     <Default>Východiskový</Default>
     <DefaultColor>Predvolená farba</DefaultColor>
-    <DefaultHeightCell>Prednastavená šírka buniek</DefaultHeightCell>
+    <DefaultHeightCell>Predvolená výška bunky</DefaultHeightCell>
     <DefaultNamespace>Východiskový menný priestor</DefaultNamespace>
     <DefaultSettings>Predvolené nastavenia</DefaultSettings>
     <DependentColumn>Závislý stĺpec</DependentColumn>
@@ -5465,7 +5465,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <EnumeratorType>Enumerator typ</EnumeratorType>
     <ErrorCorrectionLevel>Úroveň opravy chyby</ErrorCorrectionLevel>
     <ErrorsCorrectionLevel>Úroveň opravy chýb</ErrorsCorrectionLevel>
-    <EvenStyle>Štýl udalosti</EvenStyle>
+    <EvenStyle>Štýl párnych riadkov</EvenStyle>
     <ExceedMargins>Prekročiť okraje</ExceedMargins>
     <ExcelSheet>Excel list</ExcelSheet>
     <ExcelValue>Excel hodnota</ExcelValue>
@@ -5511,7 +5511,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <FontItalic>Kurzíva</FontItalic>
     <FontName>Meno písma</FontName>
     <FontSize>Veľkosť písma</FontSize>
-    <FontSizeMode>Mód - šírka fontu</FontSizeMode>
+    <FontSizeMode>Režim veľkosti písma</FontSizeMode>
     <FontStrikeout>Preškrtnuté písmo</FontStrikeout>
     <FontSubscript>Dolný index</FontSubscript>
     <FontSuperscript>Horný index</FontSuperscript>
@@ -5576,7 +5576,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <HeaderColor>Farba hlavičky</HeaderColor>
     <HeaderFont>Písmo hlavičky</HeaderFont>
     <HeaderForeColor>Farba písma hlavičky</HeaderForeColor>
-    <HeaderForeground>Farba pozadia hlavičky</HeaderForeground>
+    <HeaderForeground>Farba textu hlavičky</HeaderForeground>
     <HeaderPrintAtBottom>Tlačiť záhlavie na spodok</HeaderPrintAtBottom>
     <HeaderPrintIfEmpty>Tlačiť záhlavie ak je prázdne</HeaderPrintIfEmpty>
     <HeaderPrintOn>Zapnúť tlačenie záhlavia</HeaderPrintOn>
@@ -5599,17 +5599,17 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <HoleSize>Veľkosť otvoru</HoleSize>
     <HorAlignment>Vodorovné zarovnanie</HorAlignment>
     <HorSpacing>Vodorovný rozstup</HorSpacing>
-    <HotBackColor>Aktuálna farba pozadia</HotBackColor>
-    <HotColumnHeaderBackColor>Aktuálna farba pozadia hlavičky stĺpca</HotColumnHeaderBackColor>
-    <HotForeColor>Aktuálna farba popredia</HotForeColor>
-    <HotGlyphColor>Aktuálna farba piktogramu</HotGlyphColor>
-    <HotHeaderBackColor>Aktuálna farba pozadia</HotHeaderBackColor>
-    <HotHeaderColor>Aktuálna farba hlavičky</HotHeaderColor>
+    <HotBackColor>Farba pozadia pri prejdení myšou</HotBackColor>
+    <HotColumnHeaderBackColor>Farba pozadia hlavičky stĺpca pri prejdení myšou</HotColumnHeaderBackColor>
+    <HotForeColor>Farba popredia pri prejdení myšou</HotForeColor>
+    <HotGlyphColor>Farba piktogramu pri prejdení myšou</HotGlyphColor>
+    <HotHeaderBackColor>Farba pozadia hlavičky pri prejdení myšou</HotHeaderBackColor>
+    <HotHeaderColor>Farba hlavičky pri prejdení myšou</HotHeaderColor>
     <HotkeyPrefix>Klávesová skratka</HotkeyPrefix>
-    <HotRowHeaderBackColor>Aktuálna farba pozadia hlavičky riadku</HotRowHeaderBackColor>
-    <HotSelectedBackColor>Aktuálne vybraná farba pozadia</HotSelectedBackColor>
-    <HotSelectedForeColor>Aktuálne vybraná farba popredia</HotSelectedForeColor>
-    <HotSelectedGlyphColor>Aktuálne vybraná farba piktogramu</HotSelectedGlyphColor>
+    <HotRowHeaderBackColor>Farba pozadia hlavičky riadku pri prejdení myšou</HotRowHeaderBackColor>
+    <HotSelectedBackColor>Farba pozadia výberu pri prejdení myšou</HotSelectedBackColor>
+    <HotSelectedForeColor>Farba popredia výberu pri prejdení myšou</HotSelectedForeColor>
+    <HotSelectedGlyphColor>Farba piktogramu výberu pri prejdení myšou</HotSelectedGlyphColor>
     <HtmlPreviewMode>HTML náhľad</HtmlPreviewMode>
     <HtmlTags>HTML tagy</HtmlTags>
     <Hyperlink>Hypertextový odkaz</Hyperlink>
@@ -5729,7 +5729,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <LineColor>Farba čiary</LineColor>
     <LineColorNegative>Farba čiary negatívna</LineColorNegative>
     <LineLength>Dĺžka čiary</LineLength>
-    <LineLimit>Ohraničenie strany</LineLimit>
+    <LineLimit>Limit riadkov</LineLimit>
     <LineMarker>Riadková značka</LineMarker>
     <LinesOfUnderline>Čiary podčiarknutia</LinesOfUnderline>
     <LineSpacing>Riadkovanie</LineSpacing>
@@ -5861,7 +5861,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <NumberOfCopies>Počet kópií</NumberOfCopies>
     <NumberOfPass>Počet prechodov</NumberOfPass>
     <NumberOfValues>Počet hodnôt</NumberOfValues>
-    <OddStyle>Zvláštny štýl</OddStyle>
+    <OddStyle>Štýl nepárnych riadkov</OddStyle>
     <Offset>Odsadenie</Offset>
     <OffsetAngle>Uhol odsadenia</OffsetAngle>
     <OnClick>Pri kliknutí</OnClick>
@@ -6011,7 +6011,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <ReturnValue>Návratová hodnota</ReturnValue>
     <ReverseHor>Prevrátiť vodorovne</ReverseHor>
     <ReverseVert>Prevrátiť zvisle</ReverseVert>
-    <Right>Vľavo</Right>
+    <Right>Vpravo</Right>
     <RightSide>Pravá strana</RightSide>
     <RightToLeft>Sprava doľava</RightToLeft>
     <Rotation>Rotácia</Rotation>
@@ -6026,7 +6026,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <RowHeaderWidth>Šírka hlavičky riadka</RowHeaderWidth>
     <Rows>Riadky</Rows>
     <RowsPerPage>Počet riadkov na stránku</RowsPerPage>
-    <Rule>Pravidlo</Rule>
+    <Rule>Vodorovná čiara</Rule>
     <Scale>Pomer</Scale>
     <ScaleHor>Vodorovná stupnica</ScaleHor>
     <ScriptLanguage>Skriptovací jazyk</ScriptLanguage>
@@ -6041,7 +6041,7 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <SegmentPerWidth>Časťou na šírku</SegmentPerWidth>
     <SelectedBackColor>Vybraná farba pozadia</SelectedBackColor>
     <SelectedCellBackColor>Vybraná farba pozadia bunky</SelectedCellBackColor>
-    <SelectedCellForeColor>Vybraná farba pozadia bunky</SelectedCellForeColor>
+    <SelectedCellForeColor>Farba textu vybranej bunky</SelectedCellForeColor>
     <SelectedDataColor>Vybraná farba dát</SelectedDataColor>
     <SelectedDataForeground>Vybraná farba popredia dát</SelectedDataForeground>
     <SelectedForeColor>Vybraná farba popredia</SelectedForeColor>
@@ -6350,15 +6350,15 @@ Obsahuje odkaz pre potvrdenie registrácie. Na dokončenie registrácie kliknite
     <Watermark>Vodotlač</Watermark>
     <WatermarkStyle>Štýl vodoznaku</WatermarkStyle>
     <Weave>Vzorka</Weave>
-    <WeaveAngle>Uhol</WeaveAngle>
-    <WeaveDistance>Vzdialenosť</WeaveDistance>
+    <WeaveAngle>Uhol väzby</WeaveAngle>
+    <WeaveDistance>Vzdialenosť väzby</WeaveDistance>
     <WeaveEnabled>Povolená</WeaveEnabled>
-    <WeaveMajorColor>Farba</WeaveMajorColor>
-    <WeaveMajorIcon>Ikona</WeaveMajorIcon>
-    <WeaveMajorSize>Veľkosť</WeaveMajorSize>
-    <WeaveMinorColor>Farba</WeaveMinorColor>
-    <WeaveMinorIcon>Ikona</WeaveMinorIcon>
-    <WeaveMinorSize>Veľkosť</WeaveMinorSize>
+    <WeaveMajorColor>Hlavná farba väzby</WeaveMajorColor>
+    <WeaveMajorIcon>Hlavná ikona väzby</WeaveMajorIcon>
+    <WeaveMajorSize>Hlavná veľkosť väzby</WeaveMajorSize>
+    <WeaveMinorColor>Vedľajšia farba väzby</WeaveMinorColor>
+    <WeaveMinorIcon>Vedľajšia ikona väzby</WeaveMinorIcon>
+    <WeaveMinorSize>Vedľajšia veľkosť väzby</WeaveMinorSize>
     <Weight>Váha</Weight>
     <WeightDataColumn>Dátový stĺpec - váha</WeightDataColumn>
     <Weights>Váha</Weights>

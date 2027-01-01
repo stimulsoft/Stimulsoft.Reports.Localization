@@ -265,7 +265,7 @@
     <Bar>Trake</Bar>
     <BoxAndWhisker>Kutija i brkovi</BoxAndWhisker>
     <Bubble>Mehurići</Bubble>
-    <Candlestick>Svećnjak</Candlestick>
+    <Candlestick>Japanske sveće</Candlestick>
     <ChangeColors>Promeni boje</ChangeColors>
     <ChartConditionsCollectionForm>Uslovi</ChartConditionsCollectionForm>
     <ChartDataRange>Opseg podataka grafikona</ChartDataRange>
@@ -298,8 +298,8 @@
     <FullStackedBar>Složeni - traka</FullStackedBar>
     <FullStackedColumn>Složeni - kolona</FullStackedColumn>
     <FullStackedLine>Složeni - linija</FullStackedLine>
-    <FullStackedSpline>Složeni - klin</FullStackedSpline>
-    <FullStackedSplineArea>Složeni - klinasta oblast</FullStackedSplineArea>
+    <FullStackedSpline>100% složeni spline</FullStackedSpline>
+    <FullStackedSplineArea>100% složena spline oblast</FullStackedSplineArea>
     <Funnel>Levak</Funnel>
     <FunnelWeightedSlices>Levkasti isječci</FunnelWeightedSlices>
     <Gantt>Gantt</Gantt>
@@ -322,13 +322,13 @@
     <LabelAngle>Ugao</LabelAngle>
     <LabelArgumentDataColumn>Argument kolone sa podatkom</LabelArgumentDataColumn>
     <LabelAutoRotation>Auto rotacija</LabelAutoRotation>
-    <LabelCloseValueDataColumn>Kolona sa podatkom - približna vrednost</LabelCloseValueDataColumn>
+    <LabelCloseValueDataColumn>Kolona podataka vrednosti zatvaranja</LabelCloseValueDataColumn>
     <LabelEndValueDataColumn>Kolona sa podatkom - završna vrednost</LabelEndValueDataColumn>
     <LabelHighValueDataColumn>Kolona sa podatkom - najviša vrednost</LabelHighValueDataColumn>
     <LabelHorizontal>Horizontalno</LabelHorizontal>
     <LabelLowValueDataColumn>Kolona sa podatkom - najniža vrednost</LabelLowValueDataColumn>
     <LabelMinorCount>Manji broj</LabelMinorCount>
-    <LabelOpenValueDataColumn>Kolona sa podatkom - početna vrednost</LabelOpenValueDataColumn>
+    <LabelOpenValueDataColumn>Kolona podataka vrednosti otvaranja</LabelOpenValueDataColumn>
     <Labels>Labele</Labels>
     <LabelsAbove>Iznad</LabelsAbove>
     <LabelsBelow>Ispod</LabelsBelow>
@@ -401,7 +401,7 @@
     <Sankey>Sankey</Sankey>
     <Scatter>Raspršeno</Scatter>
     <ScatterLine>Raspršeno linija</ScatterLine>
-    <ScatterSpline>Raspršeno klinasti</ScatterSpline>
+    <ScatterSpline>Raspršeni spline</ScatterSpline>
     <SelectDataSource>Odaberi izvor podataka</SelectDataSource>
     <Series>Serije</Series>
     <SeriesBubbleSize>Veličina mehurića serije</SeriesBubbleSize>
@@ -418,15 +418,15 @@
     <SparklinesColumn>Kolona</SparklinesColumn>
     <SparklinesLine>Linija</SparklinesLine>
     <SparklinesWinLoss>Dobitak / gubitak</SparklinesWinLoss>
-    <Spline>Klin</Spline>
-    <SplineArea>Klin oblast</SplineArea>
-    <SplineRange>Klin raspon</SplineRange>
+    <Spline>Spline</Spline>
+    <SplineArea>Spline oblast</SplineArea>
+    <SplineRange>Spline raspon</SplineRange>
     <StackedArea>Složeni oblast</StackedArea>
     <StackedBar>Složeni bar</StackedBar>
     <StackedColumn>Složeni kolona</StackedColumn>
     <StackedLine>Složeni linija</StackedLine>
-    <StackedSpline>Složeni klin</StackedSpline>
-    <StackedSplineArea>Složeni klinasta oblast</StackedSplineArea>
+    <StackedSpline>Složeni spline</StackedSpline>
+    <StackedSplineArea>Složena spline oblast</StackedSplineArea>
     <SteppedArea>Stepenasti oblast</SteppedArea>
     <SteppedLine>Stepenasti linija</SteppedLine>
     <SteppedRange>Stepenasti raspon</SteppedRange>
@@ -1193,7 +1193,7 @@
     <UseRegularExpressions>Koristi &amp;regularne izraze</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>Komponenta nije objavljena "{0}".</ComponentIsNotRelease>
+    <ComponentIsNotRelease>Komponenta ne implementira "{0}".</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>Kontejner {0} nije validan za komponentu {1}.</ContainerIsNotValidForComponent>
     <DataNotFound>Podaci nisu pronađeni.</DataNotFound>
     <DataNotLoaded>Nema učitanih podataka.</DataNotLoaded>
@@ -2325,7 +2325,7 @@
     <Time>Vreme</Time>
     <TimeDescription>Formati vremena prikazuju serijske brojeve datuma i vremena kao vrednosti vremena. Formati vremena koji počinju zvezdicom (*) reaguju na promene regionalnih postavki datuma i vremena navedenih za operativni sistem.</TimeDescription>
     <TimeFormat>Format za vreme</TimeFormat>
-    <title>Naslov</title>
+    <title>Format</title>
     <UseAbbreviation>Koristi skraćenice</UseAbbreviation>
     <UseGroupSeparator>Koristi separator grupe</UseGroupSeparator>
     <UseLocalSetting>Koristi lokalno podešavanje</UseLocalSetting>
@@ -2991,7 +2991,7 @@
     <ReplaceElements>Zameniti elemente {0} elementima izabranog tipa?</ReplaceElements>
     <StateIndicator>Indikator stanja</StateIndicator>
     <StateIndicatorFilter>Filter indikatora stanja</StateIndicatorFilter>
-    <TickCustomValue>Označite prilagođenu vrednost</TickCustomValue>
+    <TickCustomValue>Prilagođena vrednost oznake</TickCustomValue>
   </Gauge>
   <Gui>
     <AccentColor>Boja akcenta</AccentColor>
@@ -3799,7 +3799,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <ItemDoesNotSupport>Stavka ne podržava "{0}".</ItemDoesNotSupport>
     <KeyAndToKeyAreEqual>A key i ToKey su jednaki.</KeyAndToKeyAreEqual>
     <LengthRange>Dužina izraza mora biti između {0} i {1}.</LengthRange>
-    <MaximumComputers>Max broj računara</MaximumComputers>
+    <MaximumComputers>Dostignuto je ograničenje pretplate.</MaximumComputers>
     <MaximumLength>Najveća dozvoljena dužina je {0}.</MaximumLength>
     <MaximumValue>Najveća dozvoljena vrijednost je {0}.</MaximumValue>
     <MessageMaximumFileSizeExceeded>Veličina datoteke koju pokušavate dodati je veća od dozvoljene. Želite li ipak dodati ovu datoteku (obrada izveštaja bi mogla biti značajno usporena)?</MessageMaximumFileSizeExceeded>
@@ -4117,12 +4117,12 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <TreeViewCategory>Stablo</TreeViewCategory>
     <TrendLineCategory>Trend linija</TrendLineCategory>
     <ValueCategory>Vrednost</ValueCategory>
-    <ValueCloseCategory>Približna vrednost</ValueCloseCategory>
+    <ValueCloseCategory>Vrednost zatvaranja</ValueCloseCategory>
     <ValueEndCategory>Vrednost kraj</ValueEndCategory>
     <ValueEventsCategory>Događaji vrednosti</ValueEventsCategory>
     <ValueHighCategory>Visoka vrednost</ValueHighCategory>
     <ValueLowCategory>Niska vrednost</ValueLowCategory>
-    <ValueOpenCategory>Otvorena vrednost</ValueOpenCategory>
+    <ValueOpenCategory>Vrednost otvaranja</ValueOpenCategory>
     <ViewCategory>Pregled</ViewCategory>
     <WeightCategory>Težina</WeightCategory>
     <WinControlCategory>Win kontrola</WinControlCategory>
@@ -4259,7 +4259,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <Snow>Sneg</Snow>
     <SpringGreen>Proletno zelena</SpringGreen>
     <SteelBlue>Čelično plava</SteelBlue>
-    <Tan>Osunčano</Tan>
+    <Tan>Žutosmeđa</Tan>
     <Teal>Plavozelena</Teal>
     <Thistle>Čičak</Thistle>
     <Tomato>Paradajz</Tomato>
@@ -4404,7 +4404,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiCapStyleOpen>Otvori</StiCapStyleOpen>
     <StiCapStyleOval>Ovalno</StiCapStyleOval>
     <StiCapStyleSquare>Kvadratno</StiCapStyleSquare>
-    <StiCapStyleStealth>Nevidljivo</StiCapStyleStealth>
+    <StiCapStyleStealth>Šiljata strelica</StiCapStyleStealth>
     <StiChartLabelsStyleCategory>Kategorija</StiChartLabelsStyleCategory>
     <StiChartLabelsStyleCategoryPercentOfTotal>Kategorija - procenat od ukupnog broja</StiChartLabelsStyleCategoryPercentOfTotal>
     <StiChartLabelsStyleCategoryValue>Kategorija - vrednost</StiChartLabelsStyleCategoryValue>
@@ -4421,7 +4421,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiCheckStateChecked>Potvrđeno</StiCheckStateChecked>
     <StiCheckStateIndeterminate>Neodređeno</StiCheckStateIndeterminate>
     <StiCheckStateUnchecked>Nije potvrđeno</StiCheckStateUnchecked>
-    <StiCheckStyleCheck>Karirano</StiCheckStyleCheck>
+    <StiCheckStyleCheck>Kvačica</StiCheckStyleCheck>
     <StiCheckStyleCheckRectangle>Karirani pravougaonik</StiCheckStyleCheckRectangle>
     <StiCheckStyleCross>Krst</StiCheckStyleCross>
     <StiCheckStyleCrossCircle>Krstasti krug</StiCheckStyleCrossCircle>
@@ -4462,7 +4462,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiDashboardContentAlignmentStretchXY>Razvuci XY</StiDashboardContentAlignmentStretchXY>
     <StiDataBarShapeArrow>Strelica</StiDataBarShapeArrow>
     <StiDataBarShapeBanner>Baner</StiDataBarShapeBanner>
-    <StiDataBarShapeRectangle>Okvir</StiDataBarShapeRectangle>
+    <StiDataBarShapeRectangle>Pravougaonik</StiDataBarShapeRectangle>
     <StiDataJoinTypeCross>Unakrsno</StiDataJoinTypeCross>
     <StiDataJoinTypeFull>Potpuno</StiDataJoinTypeFull>
     <StiDataJoinTypeInner>Unutrašnje</StiDataJoinTypeInner>
@@ -4548,11 +4548,11 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiFilterItemSource>Izvor</StiFilterItemSource>
     <StiFilterItemTarget>Cilj</StiFilterItemTarget>
     <StiFilterItemValue>Vrednost</StiFilterItemValue>
-    <StiFilterItemValueClose>Vrednost zatvori</StiFilterItemValueClose>
+    <StiFilterItemValueClose>Vrednost zatvaranja</StiFilterItemValueClose>
     <StiFilterItemValueEnd>Vrednost krajnja</StiFilterItemValueEnd>
     <StiFilterItemValueHigh>Vrednost visoka</StiFilterItemValueHigh>
     <StiFilterItemValueLow>Vrednost niska</StiFilterItemValueLow>
-    <StiFilterItemValueOpen>Vrednost otvori</StiFilterItemValueOpen>
+    <StiFilterItemValueOpen>Vrednost otvaranja</StiFilterItemValueOpen>
     <StiFilterModeAnd>I</StiFilterModeAnd>
     <StiFilterModeOr>Ili</StiFilterModeOr>
     <StiFontIconGroupAccessibilityIcons>Pristupačnost</StiFontIconGroupAccessibilityIcons>
@@ -4577,7 +4577,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiGaugeRangeModeValue>Vrednost</StiGaugeRangeModeValue>
     <StiGaugeRangeTypeColor>Boja</StiGaugeRangeTypeColor>
     <StiGaugeRangeTypeNone>Ništa</StiGaugeRangeTypeNone>
-    <StiGaugeTypeBullet>Oznaka</StiGaugeTypeBullet>
+    <StiGaugeTypeBullet>Bullet</StiGaugeTypeBullet>
     <StiGaugeTypeFullCircular>Puni krug</StiGaugeTypeFullCircular>
     <StiGaugeTypeHalfCircular>Pola kruga</StiGaugeTypeHalfCircular>
     <StiGaugeTypeHorizontalLinear>Vodoravna linearna</StiGaugeTypeHorizontalLinear>
@@ -4633,7 +4633,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiIndicatorValueTypeValueTarget>Vrednost / ciljano</StiIndicatorValueTypeValueTarget>
     <StiInteractionOnClick>Ništa</StiInteractionOnClick>
     <StiInteractionOnClickApplyFilter>Primeni filter</StiInteractionOnClickApplyFilter>
-    <StiInteractionOnClickDrillDown>Smanjivanje</StiInteractionOnClickDrillDown>
+    <StiInteractionOnClickDrillDown>Detaljni prikaz</StiInteractionOnClickDrillDown>
     <StiInteractionOnClickOpenHyperlink>Otvori hipervezu</StiInteractionOnClickOpenHyperlink>
     <StiInteractionOnClickShowDashboard>Prikaži kontrolnu tablu</StiInteractionOnClickShowDashboard>
     <StiInteractionOnHoverNone>Ništa</StiInteractionOnHoverNone>
@@ -4834,7 +4834,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiRadarStyleXFPolygon>Poligon</StiRadarStyleXFPolygon>
     <StiRangeSelectorSnapModeNone>Ništa</StiRangeSelectorSnapModeNone>
     <StiRangeSelectorSnapModeStep>Korak</StiRangeSelectorSnapModeStep>
-    <StiRangeSelectorSnapModeTick>Značka</StiRangeSelectorSnapModeTick>
+    <StiRangeSelectorSnapModeTick>Oznaka</StiRangeSelectorSnapModeTick>
     <StiReportCacheModeAuto>Automatski</StiReportCacheModeAuto>
     <StiReportCacheModeOff>Isključeno</StiReportCacheModeOff>
     <StiReportCacheModeOn>Uključeno</StiReportCacheModeOn>
@@ -4899,7 +4899,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiSignatureModeType>Otkucajte</StiSignatureModeType>
     <StiSignatureTypeDigitalSignature>Digitalni potpis</StiSignatureTypeDigitalSignature>
     <StiSignatureTypeDraw>Crtaj</StiSignatureTypeDraw>
-    <StiSignatureTypeType>Tip</StiSignatureTypeType>
+    <StiSignatureTypeType>Otkucajte</StiSignatureTypeType>
     <StiSizeModeAutoSize>Automatska veličina</StiSizeModeAutoSize>
     <StiSizeModeFit>Uklopi</StiSizeModeFit>
     <StiSortDirectionAsc>Uzlazno</StiSortDirectionAsc>
@@ -4908,7 +4908,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiSortTypeByDisplayValue>prema prikazanoj vrednosti</StiSortTypeByDisplayValue>
     <StiSortTypeByValue>prema vrednosti</StiSortTypeByValue>
     <StiSqlSourceTypeStoredProcedure>Sačuvana procedura</StiSqlSourceTypeStoredProcedure>
-    <StiSqlSourceTypeTable>Tabela</StiSqlSourceTypeTable>
+    <StiSqlSourceTypeTable>Upit</StiSqlSourceTypeTable>
     <StiStyleComponentTypeChart>Grafikon</StiStyleComponentTypeChart>
     <StiStyleComponentTypeCheckBox>Okvir za potvrdu</StiStyleComponentTypeCheckBox>
     <StiStyleComponentTypeCrossTab>Unakrsna tabela</StiStyleComponentTypeCrossTab>
@@ -4945,7 +4945,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StiTextPositionCenterBottom>Centrirano dole</StiTextPositionCenterBottom>
     <StiTextPositionCenterTop>Centrirano gore</StiTextPositionCenterTop>
     <StiTextPositionLeftBottom>Levo dole</StiTextPositionLeftBottom>
-    <StiTextPositionLeftTop>Levo dole</StiTextPositionLeftTop>
+    <StiTextPositionLeftTop>Levo gore</StiTextPositionLeftTop>
     <StiTextPositionRightBottom>Desno dole</StiTextPositionRightBottom>
     <StiTextPositionRightTop>Desno gore</StiTextPositionRightTop>
     <StiTextQualityStandard>Standardno</StiTextQualityStandard>
@@ -5301,14 +5301,14 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <City>Grad</City>
     <ClearFormat>Ukloni format</ClearFormat>
     <CloneContainer>Kloniraj rezervoar</CloneContainer>
-    <CloseValues>Završne vrednosti</CloseValues>
+    <CloseValues>Vrednosti zatvaranja</CloseValues>
     <Code>Kod</Code>
     <CodeBackground>Pozadina koda</CodeBackground>
     <CodePage>Kodna stranica</CodePage>
     <Collapsed>Skupljeno</Collapsed>
     <CollapseGroupFooter>Skupi podnožja grupa</CollapseGroupFooter>
     <CollapsingEnabled>Skupljanje omogućeno</CollapsingEnabled>
-    <Collate>Spareno</Collate>
+    <Collate>Razvrstano</Collate>
     <CollectionName>Naziv kolekcije</CollectionName>
     <Color>Boja</Color>
     <ColorDataColumn>Boja kolone sa podatkom</ColorDataColumn>
@@ -5498,7 +5498,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <FontName>Naziv fonta</FontName>
     <FontSize>Veličina fonta</FontSize>
     <FontSizeMode>Način veličine slova</FontSizeMode>
-    <FontStrikeout>Istaknuti font</FontStrikeout>
+    <FontStrikeout>Precrtani font</FontStrikeout>
     <FontSubscript>Indeks</FontSubscript>
     <FontSuperscript>Eksponent</FontSuperscript>
     <FontUnderline>Font podvučeno</FontUnderline>
@@ -5585,17 +5585,17 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <HoleSize>Veličina otvora</HoleSize>
     <HorAlignment>Horizontalno poravnanje</HorAlignment>
     <HorSpacing>Horizontalni razmak</HorSpacing>
-    <HotBackColor>Vruća boja pozadine</HotBackColor>
-    <HotColumnHeaderBackColor>Boja pozadine zaglavlja vrućeg stupca</HotColumnHeaderBackColor>
+    <HotBackColor>Boja pozadine pri prelasku</HotBackColor>
+    <HotColumnHeaderBackColor>Boja pozadine zaglavlja kolone pri prelasku</HotColumnHeaderBackColor>
     <HotForeColor>Boja fonta pri prelasku</HotForeColor>
-    <HotGlyphColor>Vruća boja glifa</HotGlyphColor>
-    <HotHeaderBackColor>Boja pozadine za fokusirano zaglavlje</HotHeaderBackColor>
-    <HotHeaderColor>Vruća boja zaglavlja</HotHeaderColor>
+    <HotGlyphColor>Boja glifa pri prelasku</HotGlyphColor>
+    <HotHeaderBackColor>Boja pozadine zaglavlja pri prelasku</HotHeaderBackColor>
+    <HotHeaderColor>Boja zaglavlja pri prelasku</HotHeaderColor>
     <HotkeyPrefix>Prefiks hotkey-a</HotkeyPrefix>
-    <HotRowHeaderBackColor>Boja pozadine zaglavlja vrućeg reda</HotRowHeaderBackColor>
-    <HotSelectedBackColor>Vruće odabrana boja pozadine</HotSelectedBackColor>
-    <HotSelectedForeColor>Vruće odabrana prednja boja</HotSelectedForeColor>
-    <HotSelectedGlyphColor>Vruće odabrana boja glifa</HotSelectedGlyphColor>
+    <HotRowHeaderBackColor>Boja pozadine zaglavlja reda pri prelasku</HotRowHeaderBackColor>
+    <HotSelectedBackColor>Boja pozadine odabranog pri prelasku</HotSelectedBackColor>
+    <HotSelectedForeColor>Boja fonta odabranog pri prelasku</HotSelectedForeColor>
+    <HotSelectedGlyphColor>Boja glifa odabranog pri prelasku</HotSelectedGlyphColor>
     <HtmlPreviewMode>HTML način pregleda</HtmlPreviewMode>
     <HtmlTags>HTML tagovi</HtmlTags>
     <Hyperlink>Hiperveza</Hyperlink>
@@ -5728,11 +5728,11 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <ListOfTargets>Lista ciljeva</ListOfTargets>
     <ListOfToolTips>Lista tooltip-ova</ListOfToolTips>
     <ListOfValues>Lista vrednosti</ListOfValues>
-    <ListOfValuesClose>Lista približnih vrednosti</ListOfValuesClose>
+    <ListOfValuesClose>Lista vrednosti zatvaranja</ListOfValuesClose>
     <ListOfValuesEnd>Lista vrednosti kraj</ListOfValuesEnd>
     <ListOfValuesHigh>Lista visokih vrednosti</ListOfValuesHigh>
     <ListOfValuesLow>Lista niskih vrednosti</ListOfValuesLow>
-    <ListOfValuesOpen>Lista otvorenih vrednosti</ListOfValuesOpen>
+    <ListOfValuesOpen>Lista vrednosti otvaranja</ListOfValuesOpen>
     <ListOfWeights>Lista težina</ListOfWeights>
     <ListOfXValues>Lista X vrijednosti</ListOfXValues>
     <ListOfYValues>Lista Y vrijednosti</ListOfYValues>
@@ -5823,7 +5823,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <NeedleBorderWidth>Širina obruba igle</NeedleBorderWidth>
     <NeedleBrush>Četka za igle</NeedleBrush>
     <NeedleCapBorderBrush>Četka za ivicu poklopca igle</NeedleCapBorderBrush>
-    <NeedleCapBrush>Četka za igle</NeedleCapBrush>
+    <NeedleCapBrush>Četka poklopca igle</NeedleCapBrush>
     <Negative>Negativno</Negative>
     <NegativeColor>Negativna boja</NegativeColor>
     <NegativeSeriesColors>Boje negativnih serija</NegativeSeriesColors>
@@ -5857,7 +5857,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <OnlyText>Samo tekst</OnlyText>
     <OnSelect>Pri izboru</OnSelect>
     <Opacity>Prozirnost</Opacity>
-    <OpenValues>Početne vrednosti</OpenValues>
+    <OpenValues>Vrednosti otvaranja</OpenValues>
     <Operation>Operacija</Operation>
     <Options>Opcije</Options>
     <Options3D>3D opcije</Options3D>
@@ -6015,7 +6015,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <ScriptLanguage>Skriptni jezik</ScriptLanguage>
     <ScriptTimeout>Timeout za izvršavanje skripta</ScriptTimeout>
     <ScrollTime>Vrijeme pomicanja</ScrollTime>
-    <Second>Sekunda</Second>
+    <Second>Drugi</Second>
     <SecondaryAxis>Sekundarna osa</SecondaryAxis>
     <Seconds>Sekunde</Seconds>
     <SegmentCount>Broj segmenata</SegmentCount>
@@ -6155,7 +6155,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <StartValue>Početna vrednost</StartValue>
     <StartWidth>Početna širina</StartWidth>
     <State>Stanje</State>
-    <Step>Preskok</Step>
+    <Step>Korak</Step>
     <Stop>Stani</Stop>
     <StopBeforePage>Stani pre stranice</StopBeforePage>
     <StopBeforePrint>Stani pre ispisa</StopBeforePrint>
@@ -6166,7 +6166,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <Strikeout>Precrtano</Strikeout>
     <StripBrush>Četka trake</StripBrush>
     <Strips>Trake</Strips>
-    <Stroke>Jačina precrtavanja</Stroke>
+    <Stroke>Kontura</Stroke>
     <StructuredAppendPosition>Strukturisano dodaj poziciju</StructuredAppendPosition>
     <StructuredAppendTotal>Strukturisano dodaj zbir</StructuredAppendTotal>
     <Style>Stil</Style>
@@ -6223,17 +6223,17 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <ThousandthsOfInch>Hiljaditi inča</ThousandthsOfInch>
     <ThumbBorderColor>Boja ivice za sličicu</ThumbBorderColor>
     <ThumbColor>Boja sličice</ThumbColor>
-    <TickLabelMajorFont>Označite glavni font s oznakom</TickLabelMajorFont>
-    <TickLabelMajorTextBrush>Označi glavnu četkicu s tekstom</TickLabelMajorTextBrush>
-    <TickLabelMinorFont>Označite manji font fonta</TickLabelMinorFont>
-    <TickLabelMinorTextBrush>Označite četkicu manjeg teksta naljepnice</TickLabelMinorTextBrush>
-    <TickMarkMajorBorder>Označi glavnu granicu</TickMarkMajorBorder>
-    <TickMarkMajorBorderWidth>Označi glavnu širinu obruba</TickMarkMajorBorderWidth>
-    <TickMarkMajorBrush>Označi glavnu četku</TickMarkMajorBrush>
-    <TickMarkMinorBorder>Označi manju granicu</TickMarkMinorBorder>
-    <TickMarkMinorBorderWidth>Označi manju širinu obruba</TickMarkMinorBorderWidth>
-    <TickMarkMinorBrush>Označi manju četkicu</TickMarkMinorBrush>
-    <Ticks>Otkucaji</Ticks>
+    <TickLabelMajorFont>Font natpisa glavne oznake</TickLabelMajorFont>
+    <TickLabelMajorTextBrush>Četka teksta natpisa glavne oznake</TickLabelMajorTextBrush>
+    <TickLabelMinorFont>Font natpisa sekundarne oznake</TickLabelMinorFont>
+    <TickLabelMinorTextBrush>Četka teksta natpisa sekundarne oznake</TickLabelMinorTextBrush>
+    <TickMarkMajorBorder>Okvir glavne oznake</TickMarkMajorBorder>
+    <TickMarkMajorBorderWidth>Širina okvira glavne oznake</TickMarkMajorBorderWidth>
+    <TickMarkMajorBrush>Četka glavne oznake</TickMarkMajorBrush>
+    <TickMarkMinorBorder>Okvir sekundarne oznake</TickMarkMinorBorder>
+    <TickMarkMinorBorderWidth>Širina okvira sekundarne oznake</TickMarkMinorBorderWidth>
+    <TickMarkMinorBrush>Četka sekundarne oznake</TickMarkMinorBrush>
+    <Ticks>Oznake</Ticks>
     <Title>Naslov</Title>
     <TitleBackColor>Boja pozadine naslova</TitleBackColor>
     <TitleBeforeHeader>Naslov pre zaglavlja</TitleBeforeHeader>
@@ -6304,19 +6304,19 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <Validation>Provjera ispravnosti</Validation>
     <Value>Vrednost</Value>
     <ValueAxis>Osa vrednosti</ValueAxis>
-    <ValueClose>Približna vrednost</ValueClose>
+    <ValueClose>Vrednost zatvaranja</ValueClose>
     <ValueDataColumn>Vrednosna kolona podatka</ValueDataColumn>
-    <ValueDataColumnClose>Kolona podataka približna vrednost</ValueDataColumnClose>
+    <ValueDataColumnClose>Kolona podataka vrednosti zatvaranja</ValueDataColumnClose>
     <ValueDataColumnEnd>Vrednost kolone podataka kraj</ValueDataColumnEnd>
     <ValueDataColumnHigh>Kolona podataka visoka vrednost</ValueDataColumnHigh>
     <ValueDataColumnLow>Kolona podataka niska vrednost</ValueDataColumnLow>
-    <ValueDataColumnOpen>Kolona podataka otvorena vrednost</ValueDataColumnOpen>
+    <ValueDataColumnOpen>Kolona podataka vrednosti otvaranja</ValueDataColumnOpen>
     <ValueEnd>Vrednost kraj</ValueEnd>
     <ValueFormat>Format vrednosti</ValueFormat>
     <ValueHigh>Visoka vrednost</ValueHigh>
     <ValueLow>Niska vrednost</ValueLow>
     <ValueMeter>Vrednost</ValueMeter>
-    <ValueOpen>Otvorena vrednost</ValueOpen>
+    <ValueOpen>Vrednost otvaranja</ValueOpen>
     <Values>Vrednosti</Values>
     <ValueType>Vrsta vrednosti</ValueType>
     <ValueTypeSeparator>Razdjelnik tipa vrednost</ValueTypeSeparator>
@@ -6350,7 +6350,7 @@ Sadrži link za potvrdu vaše registracije. Kako biste dovršili registraciju mo
     <WinLossNegative>Dobitak / gubitak negativno</WinLossNegative>
     <WinLossPositive>Dobitak / gubitak pozitivno</WinLossPositive>
     <WordWrap>Zamotaj reč</WordWrap>
-    <Wrap>Zamotaj</Wrap>
+    <Wrap>Prelom</Wrap>
     <WrapGap>Zamotaj razmak</WrapGap>
     <WrapLine>Prelom linije</WrapLine>
     <XAxis>X os</XAxis>

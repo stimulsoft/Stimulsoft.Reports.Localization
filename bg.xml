@@ -225,14 +225,14 @@
     <RemoveAll>Премахни всичко</RemoveAll>
     <Rename>Преименувай</Rename>
     <RestoreDefaults>Възстанови по подразбиране</RestoreDefaults>
-    <Reverse>Размести</Reverse>
+    <Reverse>Обърни</Reverse>
     <Save>Съхрани</Save>
     <SaveCopy>Съхрани копието</SaveCopy>
     <SetAll>Задай всички</SetAll>
     <ShowLess>Покажи по-малко</ShowLess>
     <ShowMore>Покажи повече</ShowMore>
     <ShowSpecific>Покажи '{0}'</ShowSpecific>
-    <Sign>Вход</Sign>
+    <Sign>Подпиши</Sign>
     <Submit>Изпрати</Submit>
     <SwitchTo>Премини към {0}</SwitchTo>
     <Test>Проверка</Test>
@@ -265,7 +265,7 @@
     <Bar>Ивица</Bar>
     <BoxAndWhisker>Кутия с мустаци</BoxAndWhisker>
     <Bubble>Мехурчета</Bubble>
-    <Candlestick>Свещник</Candlestick>
+    <Candlestick>Японски свещи</Candlestick>
     <ChangeColors>Промяна на цветовете</ChangeColors>
     <ChartConditionsCollectionForm>Условия</ChartConditionsCollectionForm>
     <ChartDataRange>Диапазон от данни на диаграмата</ChartDataRange>
@@ -298,8 +298,8 @@
     <FullStackedBar>Нормирана ивица</FullStackedBar>
     <FullStackedColumn>Нормирана хистограма</FullStackedColumn>
     <FullStackedLine>Нормирана линия</FullStackedLine>
-    <FullStackedSpline>Нормирана шпонка</FullStackedSpline>
-    <FullStackedSplineArea>Нормирана област на шпонка</FullStackedSplineArea>
+    <FullStackedSpline>Нормиран сплайн</FullStackedSpline>
+    <FullStackedSplineArea>Нормирана област със сплайн</FullStackedSplineArea>
     <Funnel>Фуния</Funnel>
     <FunnelWeightedSlices>Претеглени фунии</FunnelWeightedSlices>
     <Gantt>Гант</Gantt>
@@ -328,7 +328,7 @@
     <LabelHorizontal>Хоризонтално</LabelHorizontal>
     <LabelLowValueDataColumn>Ниска стойност за колона данни</LabelLowValueDataColumn>
     <LabelMinorCount>Брой помощни линии</LabelMinorCount>
-    <LabelOpenValueDataColumn>Текуща стойност за колона данни</LabelOpenValueDataColumn>
+    <LabelOpenValueDataColumn>Начална стойност за колона данни</LabelOpenValueDataColumn>
     <Labels>Етикети</Labels>
     <LabelsAbove>Отгоре</LabelsAbove>
     <LabelsBelow>Отдолу</LabelsBelow>
@@ -401,7 +401,7 @@
     <Sankey>Sankey</Sankey>
     <Scatter>Точкова</Scatter>
     <ScatterLine>Точкова с линии</ScatterLine>
-    <ScatterSpline>Точкова с шпонка</ScatterSpline>
+    <ScatterSpline>Точкова със сплайн</ScatterSpline>
     <SelectDataSource>Изберете източник на данни</SelectDataSource>
     <Series>Серии</Series>
     <SeriesBubbleSize>Размер на мехурчетата на серията</SeriesBubbleSize>
@@ -418,15 +418,15 @@
     <SparklinesColumn>Колона</SparklinesColumn>
     <SparklinesLine>Линия</SparklinesLine>
     <SparklinesWinLoss>Печалба / загуба</SparklinesWinLoss>
-    <Spline>Шпонка</Spline>
-    <SplineArea>Област на шпонка</SplineArea>
-    <SplineRange>Диапазон шпонка</SplineRange>
+    <Spline>Сплайн</Spline>
+    <SplineArea>Област със сплайн</SplineArea>
+    <SplineRange>Диапазон със сплайн</SplineRange>
     <StackedArea>Област с наслагване</StackedArea>
     <StackedBar>Лента с наслагване</StackedBar>
     <StackedColumn>Хистограма с наслагване</StackedColumn>
     <StackedLine>Линия с наслагване</StackedLine>
-    <StackedSpline>Шпонка с наслагване</StackedSpline>
-    <StackedSplineArea>Област на шпонка с наслагване</StackedSplineArea>
+    <StackedSpline>Сплайн с наслагване</StackedSpline>
+    <StackedSplineArea>Област със сплайн с наслагване</StackedSplineArea>
     <SteppedArea>Стъпкова област</SteppedArea>
     <SteppedLine>Стъпкова линия</SteppedLine>
     <SteppedRange>Стъпков обхват</SteppedRange>
@@ -1120,7 +1120,7 @@
     <StiListBoxControl>Списък</StiListBoxControl>
     <StiListControl>Списък</StiListControl>
     <StiListViewControl>Списък изгледи</StiListViewControl>
-    <StiLookUpBoxControl>Диалог</StiLookUpBoxControl>
+    <StiLookUpBoxControl>Поле за търсене</StiLookUpBoxControl>
     <StiMultiListControl>Многосписъчен списък</StiMultiListControl>
     <StiMultiSelectControl>Многократен избор</StiMultiSelectControl>
     <StiNumberInputControl>Въвеждане на число</StiNumberInputControl>
@@ -3805,7 +3805,7 @@
     <ItemDoesNotSupport>Елемента не поддържа "{0}".</ItemDoesNotSupport>
     <KeyAndToKeyAreEqual> Key и ToKey са равни.</KeyAndToKeyAreEqual>
     <LengthRange>Дължината трябва да е между {0} и {1}.</LengthRange>
-    <MaximumComputers>Максимум на компютри</MaximumComputers>
+    <MaximumComputers>Достигнат е лимитът на абонамента.</MaximumComputers>
     <MaximumLength>Максималната дължина е {0}.</MaximumLength>
     <MaximumValue>Максимумът е {0}.</MaximumValue>
     <MessageMaximumFileSizeExceeded>Размерът на файла, който се опитвате да добавите, надвишава максимално допустимия размер. Искате ли да добавите този файл така или иначе (обработката на отчета може да се забави значително)?</MessageMaximumFileSizeExceeded>
@@ -4128,7 +4128,7 @@
     <ValueEventsCategory>Стойности</ValueEventsCategory>
     <ValueHighCategory>Висока стойност</ValueHighCategory>
     <ValueLowCategory>Ниска стойност</ValueLowCategory>
-    <ValueOpenCategory>Текуща стойност</ValueOpenCategory>
+    <ValueOpenCategory>Начална стойност</ValueOpenCategory>
     <ViewCategory>Преглед</ViewCategory>
     <WeightCategory>Тежина</WeightCategory>
     <WinControlCategory>Win контрол</WinControlCategory>
@@ -4427,7 +4427,7 @@
     <StiCheckStateChecked>С отметка</StiCheckStateChecked>
     <StiCheckStateIndeterminate>Неопределено</StiCheckStateIndeterminate>
     <StiCheckStateUnchecked>Без отметка</StiCheckStateUnchecked>
-    <StiCheckStyleCheck>Квадратче</StiCheckStyleCheck>
+    <StiCheckStyleCheck>Отметка</StiCheckStyleCheck>
     <StiCheckStyleCheckRectangle>Правоъгълник с квадратче</StiCheckStyleCheckRectangle>
     <StiCheckStyleCross>Кръст</StiCheckStyleCross>
     <StiCheckStyleCrossCircle>Пресечен кръг</StiCheckStyleCrossCircle>
@@ -4583,7 +4583,7 @@
     <StiGaugeRangeModeValue>Стойност</StiGaugeRangeModeValue>
     <StiGaugeRangeTypeColor>Цвят</StiGaugeRangeTypeColor>
     <StiGaugeRangeTypeNone>Нито един</StiGaugeRangeTypeNone>
-    <StiGaugeTypeBullet>Куршум</StiGaugeTypeBullet>
+    <StiGaugeTypeBullet>Bullet</StiGaugeTypeBullet>
     <StiGaugeTypeFullCircular>Пълен кръгов</StiGaugeTypeFullCircular>
     <StiGaugeTypeHalfCircular>Полу-кръгов</StiGaugeTypeHalfCircular>
     <StiGaugeTypeHorizontalLinear>Хоризонтална линейна</StiGaugeTypeHorizontalLinear>
@@ -4902,15 +4902,15 @@
     <StiShowYAxisCenter>Центриране</StiShowYAxisCenter>
     <StiShowYAxisLeft>Ляво</StiShowYAxisLeft>
     <StiSignatureModeDraw>Рисуване</StiSignatureModeDraw>
-    <StiSignatureModeType>Тип</StiSignatureModeType>
+    <StiSignatureModeType>Въвеждане</StiSignatureModeType>
     <StiSignatureTypeDigitalSignature>Цифров подпис</StiSignatureTypeDigitalSignature>
     <StiSignatureTypeDraw>Изчертай</StiSignatureTypeDraw>
     <StiSignatureTypeSelectStyle>Избери стил</StiSignatureTypeSelectStyle>
-    <StiSignatureTypeType>Тип</StiSignatureTypeType>
+    <StiSignatureTypeType>Въвеждане</StiSignatureTypeType>
     <StiSizeModeAutoSize>Автоматичен размер</StiSizeModeAutoSize>
     <StiSizeModeFit>Вмести</StiSizeModeFit>
-    <StiSortDirectionAsc>Намаляващ</StiSortDirectionAsc>
-    <StiSortDirectionDesc>Увеличаващ</StiSortDirectionDesc>
+    <StiSortDirectionAsc>Възходящ</StiSortDirectionAsc>
+    <StiSortDirectionDesc>Низходящ</StiSortDirectionDesc>
     <StiSortDirectionNone>Няма</StiSortDirectionNone>
     <StiSortTypeByDisplayValue>по показана стойност</StiSortTypeByDisplayValue>
     <StiSortTypeByValue>по стойност</StiSortTypeByValue>
@@ -5182,14 +5182,14 @@
     <AllowUseVertAlignment>Разреши използване вертик. подравняване</AllowUseVertAlignment>
     <AllowUsingAsSqlParameter>Разреши използване като SQL параметър</AllowUsingAsSqlParameter>
     <AlternatingBackColor>Алтернативен цвят на фона</AlternatingBackColor>
-    <AlternatingCellBackColor>Черен цвят на гърба</AlternatingCellBackColor>
-    <AlternatingCellForeColor>Черен цвят на предните редове</AlternatingCellForeColor>
+    <AlternatingCellBackColor>Цвят на фона на редуващите се клетки</AlternatingCellBackColor>
+    <AlternatingCellForeColor>Цвят на текста на редуващите се клетки</AlternatingCellForeColor>
     <AlternatingDataColor>Редуващи се цветове на данните</AlternatingDataColor>
     <AlternatingDataForeground>Редуващи се данни на преден план</AlternatingDataForeground>
     <Always>Винаги</Always>
     <Anchor>Котва</Anchor>
     <Angle>Ъгъл</Angle>
-    <Antialiasing>Прозрачност</Antialiasing>
+    <Antialiasing>Изглаждане</Antialiasing>
     <Appearance>Външен вид</Appearance>
     <Apply>Приложи</Apply>
     <Area>Област</Area>
@@ -5308,14 +5308,14 @@
     <City>Град</City>
     <ClearFormat>Изчисти формат</ClearFormat>
     <CloneContainer>Клонирай контейнер</CloneContainer>
-    <CloseValues>Затворете стойностите</CloseValues>
+    <CloseValues>Последни стойности</CloseValues>
     <Code>Код</Code>
     <CodeBackground>Предистория на кода</CodeBackground>
     <CodePage>Страница с код</CodePage>
     <Collapsed>Свит</Collapsed>
     <CollapseGroupFooter>Свиване край на група</CollapseGroupFooter>
     <CollapsingEnabled>Свиване разрешено</CollapsingEnabled>
-    <Collate>Сравняване</Collate>
+    <Collate>Подреждане на копия</Collate>
     <CollectionName>Име на колекция</CollectionName>
     <Color>Цвят</Color>
     <ColorDataColumn>Цветова колона данни</ColorDataColumn>
@@ -5329,7 +5329,7 @@
     <ColumnCount>Брой колони</ColumnCount>
     <ColumnDirection>Направление колона</ColumnDirection>
     <ColumnGaps>Разстояние м/у колоните</ColumnGaps>
-    <ColumnHeaderBackColor>Цвят на гърба на колоната</ColumnHeaderBackColor>
+    <ColumnHeaderBackColor>Цвят на фона на заглавката на колоната</ColumnHeaderBackColor>
     <ColumnHeaderForeColor>Цвят на заглавката на колоната</ColumnHeaderForeColor>
     <ColumnHeadersVisible>Видими заглавия колона</ColumnHeadersVisible>
     <Columns>Колони</Columns>
@@ -5510,19 +5510,19 @@
     <FontSuperscript>Горен текст</FontSuperscript>
     <FontUnderline>Подчертан</FontUnderline>
     <FontUnit>Мерна единица</FontUnit>
-    <FooterCanBreak>Може да прекъсва</FooterCanBreak>
-    <FooterCanGrow>Може да расте</FooterCanGrow>
-    <FooterCanShrink>Може да се свива</FooterCanShrink>
+    <FooterCanBreak>Долният колонтитул може да прекъсва</FooterCanBreak>
+    <FooterCanGrow>Долният колонтитул може да расте</FooterCanGrow>
+    <FooterCanShrink>Долният колонтитул може да се свива</FooterCanShrink>
     <FooterColor>Цвят на долния колонтитул</FooterColor>
-    <FooterFont>Шрифт</FooterFont>
-    <FooterForeColor>Цвят на предния колонтитул</FooterForeColor>
+    <FooterFont>Шрифт на долния колонтитул</FooterFont>
+    <FooterForeColor>Цвят на текста на долния колонтитул</FooterForeColor>
     <FooterForeground>Преден план на долния колонтитул</FooterForeground>
-    <FooterPrintAtBottom>Отпечатване в края</FooterPrintAtBottom>
-    <FooterPrintIfEmpty>Отпечатване ако празен</FooterPrintIfEmpty>
-    <FooterPrintOn>Отпечатване при</FooterPrintOn>
-    <FooterPrintOnAllPages>Отпечатване във всички страници</FooterPrintOnAllPages>
-    <FooterPrintOnEvenOddPages>Отпечатване на четни нечетни страници</FooterPrintOnEvenOddPages>
-    <FooterRowsCount>Брояч на редове</FooterRowsCount>
+    <FooterPrintAtBottom>Печат на долния колонтитул отдолу</FooterPrintAtBottom>
+    <FooterPrintIfEmpty>Печат на долния колонтитул, ако е празен</FooterPrintIfEmpty>
+    <FooterPrintOn>Печат на долния колонтитул при</FooterPrintOn>
+    <FooterPrintOnAllPages>Печат на долния колонтитул на всички страници</FooterPrintOnAllPages>
+    <FooterPrintOnEvenOddPages>Печат на долния колонтитул на четни/нечетни страници</FooterPrintOnEvenOddPages>
+    <FooterRowsCount>Брой редове на долния колонтитул</FooterRowsCount>
     <Footers>Долни колонтитули</Footers>
     <ForeColor>Цвят текст</ForeColor>
     <Foreground>Преден план</Foreground>
@@ -5562,20 +5562,20 @@
     <HandleFillColor>Задаване на пълен цвят</HandleFillColor>
     <Header>Заглавка</Header>
     <HeaderAlignment>Подравняване на заглавката</HeaderAlignment>
-    <HeaderBackColor>Цвят на заглавието</HeaderBackColor>
-    <HeaderCanBreak>Може да прекъсва</HeaderCanBreak>
-    <HeaderCanGrow>Може да расте</HeaderCanGrow>
-    <HeaderCanShrink>Може да се свива</HeaderCanShrink>
+    <HeaderBackColor>Цвят на фона на заглавката</HeaderBackColor>
+    <HeaderCanBreak>Заглавката може да прекъсва</HeaderCanBreak>
+    <HeaderCanGrow>Заглавката може да расте</HeaderCanGrow>
+    <HeaderCanShrink>Заглавката може да се свива</HeaderCanShrink>
     <HeaderColor>Цвят на заглавката</HeaderColor>
-    <HeaderFont>Шрифт</HeaderFont>
-    <HeaderForeColor>Цвят текст</HeaderForeColor>
+    <HeaderFont>Шрифт на заглавката</HeaderFont>
+    <HeaderForeColor>Цвят на текста на заглавката</HeaderForeColor>
     <HeaderForeground>Преден план на заглавката</HeaderForeground>
-    <HeaderPrintAtBottom>Печат отдолу</HeaderPrintAtBottom>
-    <HeaderPrintIfEmpty>Печат ако празен</HeaderPrintIfEmpty>
-    <HeaderPrintOn>Печат при</HeaderPrintOn>
-    <HeaderPrintOnAllPages>Печат във всички страници</HeaderPrintOnAllPages>
-    <HeaderPrintOnEvenOddPages>Печат при четни нечетни страници</HeaderPrintOnEvenOddPages>
-    <HeaderRowsCount>Брояч редове</HeaderRowsCount>
+    <HeaderPrintAtBottom>Печат на заглавката отдолу</HeaderPrintAtBottom>
+    <HeaderPrintIfEmpty>Печат на заглавката, ако е празна</HeaderPrintIfEmpty>
+    <HeaderPrintOn>Печат на заглавката при</HeaderPrintOn>
+    <HeaderPrintOnAllPages>Печат на заглавката на всички страници</HeaderPrintOnAllPages>
+    <HeaderPrintOnEvenOddPages>Печат на заглавката на четни/нечетни страници</HeaderPrintOnEvenOddPages>
+    <HeaderRowsCount>Брой редове на заглавката</HeaderRowsCount>
     <Headers>Заглавия</Headers>
     <HeaderText>Текст заглавие</HeaderText>
     <Heading>Заглавие</Heading>
@@ -5592,17 +5592,17 @@
     <HoleSize>Размер на отвора</HoleSize>
     <HorAlignment>Хоризонтално подравняване</HorAlignment>
     <HorSpacing>Разстояние между хоризонтали</HorSpacing>
-    <HotBackColor>Цвят на горещия гръб hot back color</HotBackColor>
-    <HotColumnHeaderBackColor>Горещ цвят на гърба на колоната</HotColumnHeaderBackColor>
-    <HotForeColor>Hot преден цвят</HotForeColor>
-    <HotGlyphColor>Hot цвят на глифа</HotGlyphColor>
-    <HotHeaderBackColor>Горещ цвят на гърба на заглавката</HotHeaderBackColor>
-    <HotHeaderColor>Hot цвят на заглавката</HotHeaderColor>
+    <HotBackColor>Цвят на фона при посочване</HotBackColor>
+    <HotColumnHeaderBackColor>Цвят на фона на заглавката на колоната при посочване</HotColumnHeaderBackColor>
+    <HotForeColor>Цвят на текста при посочване</HotForeColor>
+    <HotGlyphColor>Цвят на глифа при посочване</HotGlyphColor>
+    <HotHeaderBackColor>Цвят на фона на заглавката при посочване</HotHeaderBackColor>
+    <HotHeaderColor>Цвят на заглавката при посочване</HotHeaderColor>
     <HotkeyPrefix>Префикс горещ клавиш</HotkeyPrefix>
-    <HotRowHeaderBackColor>Hot цвят на гърба на ред</HotRowHeaderBackColor>
-    <HotSelectedBackColor>Hot избран цвят на гърба</HotSelectedBackColor>
-    <HotSelectedForeColor>Hot избран преден цвят</HotSelectedForeColor>
-    <HotSelectedGlyphColor>Hot избран цвят на глифа</HotSelectedGlyphColor>
+    <HotRowHeaderBackColor>Цвят на фона на заглавния ред при посочване</HotRowHeaderBackColor>
+    <HotSelectedBackColor>Цвят на фона на избраното при посочване</HotSelectedBackColor>
+    <HotSelectedForeColor>Цвят на текста на избраното при посочване</HotSelectedForeColor>
+    <HotSelectedGlyphColor>Цвят на глифа на избраното при посочване</HotSelectedGlyphColor>
     <HtmlPreviewMode>Режим HTML преглед</HtmlPreviewMode>
     <HtmlTags>HTML тагове</HtmlTags>
     <Hyperlink>Хиперлинк</Hyperlink>
@@ -5630,7 +5630,7 @@
     <ImageTransparency>Прозрачност картинка</ImageTransparency>
     <ImageURL>URL картинка</ImageURL>
     <ImageVertAlignment>Вертикално подравнение картинка</ImageVertAlignment>
-    <ImportRelations>Релации картинка</ImportRelations>
+    <ImportRelations>Импортиране на релации</ImportRelations>
     <InclusionMode>Режим на включване</InclusionMode>
     <Increment>Нарастване</Increment>
     <Indent>Отстъп</Indent>
@@ -5675,7 +5675,7 @@
     <KeepMergedCellsTogether>Съхранявайте обединени клетки заедно</KeepMergedCellsTogether>
     <KeepReportSummaryTogether>Задържане обобщение отчет заедно</KeepReportSummaryTogether>
     <KeepSubReportTogether>Задържане под-отчет заедно</KeepSubReportTogether>
-    <Key>Индекс</Key>
+    <Key>Ключ</Key>
     <KeyDataColumn>Ключ колонна данни</KeyDataColumn>
     <KeyMeter>Ключ</KeyMeter>
     <KeyMeters>Ключове</KeyMeters>
@@ -5740,7 +5740,7 @@
     <ListOfValuesEnd>Списък от крайни стойности</ListOfValuesEnd>
     <ListOfValuesHigh>Списък на високи стойности</ListOfValuesHigh>
     <ListOfValuesLow>Списък на ниски стойности</ListOfValuesLow>
-    <ListOfValuesOpen>Списък на текущи стойности</ListOfValuesOpen>
+    <ListOfValuesOpen>Списък на начални стойности</ListOfValuesOpen>
     <ListOfWeights>Списък от тегла</ListOfWeights>
     <ListOfXValues>Списък от стойности X</ListOfXValues>
     <ListOfYValues>Списък от стойности Y</ListOfYValues>
@@ -5827,7 +5827,7 @@
     <NameMeter>Име</NameMeter>
     <NameParent>Име на родител</NameParent>
     <Namespaces>Пространство от имена</Namespaces>
-    <NeedleBorderBrush>Четка за игла</NeedleBorderBrush>
+    <NeedleBorderBrush>Четка за границата на иглата</NeedleBorderBrush>
     <NeedleBorderWidth>Ширина на иглената граница</NeedleBorderWidth>
     <NeedleBrush>Четка за игла</NeedleBrush>
     <NeedleCapBorderBrush>Четка с капачка за игла</NeedleCapBorderBrush>
@@ -5865,7 +5865,7 @@
     <OnlyText>Само текст</OnlyText>
     <OnSelect>При избор</OnSelect>
     <Opacity>Непрозрачност</Opacity>
-    <OpenValues>Отворени стойности</OpenValues>
+    <OpenValues>Начални стойности</OpenValues>
     <Operation>Операция</Operation>
     <Options>Опции</Options>
     <Options3D>Опции 3D</Options3D>
@@ -6011,13 +6011,13 @@
     <Round>Закръгленост</Round>
     <RoundValues>Закръглени стойности</RoundValues>
     <RowCount>Брой редове</RowCount>
-    <RowHeaderBackColor>Цвят на гърба на заглавния ред</RowHeaderBackColor>
+    <RowHeaderBackColor>Цвят на фона на заглавния ред</RowHeaderBackColor>
     <RowHeaderForeColor>Цвят на заглавката на ред</RowHeaderForeColor>
     <RowHeadersVisible>Видимост на заглавия редове</RowHeadersVisible>
     <RowHeaderWidth>Ширина на заглавия редове</RowHeaderWidth>
     <Rows>Редове</Rows>
     <RowsPerPage>Редове на страница</RowsPerPage>
-    <Rule>Правило</Rule>
+    <Rule>Хоризонтална линия</Rule>
     <Scale>Мащаб</Scale>
     <ScaleHor>Мащабиране по хоризонтала</ScaleHor>
     <ScriptLanguage>Скриптов език</ScriptLanguage>
@@ -6030,7 +6030,7 @@
     <SegmentIndex>Индекс сегмент</SegmentIndex>
     <SegmentPerHeight>Сегменти по височина</SegmentPerHeight>
     <SegmentPerWidth>Сегменти по ширина</SegmentPerWidth>
-    <SelectedBackColor>Избран цвят на гърба</SelectedBackColor>
+    <SelectedBackColor>Цвят на фона на избраното</SelectedBackColor>
     <SelectedCellBackColor>Избран цвят на задната част на клетката</SelectedCellBackColor>
     <SelectedCellForeColor>Избран цветен преден цвят</SelectedCellForeColor>
     <SelectedDataColor>Цвят на избраните данни</SelectedDataColor>
@@ -6039,7 +6039,7 @@
     <SelectedGlyphColor>Избрани цветове на глифа</SelectedGlyphColor>
     <SelectedIndex>Избран индекс</SelectedIndex>
     <SelectedItem>Избран елемент</SelectedItem>
-    <SelectedKey>Избран индекс</SelectedKey>
+    <SelectedKey>Избран ключ</SelectedKey>
     <SelectedValue>Избрана стойност</SelectedValue>
     <Selection>Избор</Selection>
     <SelectionBackColor>Избор цвят</SelectionBackColor>
@@ -6318,13 +6318,13 @@
     <ValueDataColumnEnd>Колона данни крайни стойности</ValueDataColumnEnd>
     <ValueDataColumnHigh>Висока стойност колона данни</ValueDataColumnHigh>
     <ValueDataColumnLow>Ниска стойност колона данни</ValueDataColumnLow>
-    <ValueDataColumnOpen>Текуща стойност колона данни</ValueDataColumnOpen>
+    <ValueDataColumnOpen>Начална стойност колона данни</ValueDataColumnOpen>
     <ValueEnd>Крайна стойност</ValueEnd>
     <ValueFormat>Формат на стойност</ValueFormat>
     <ValueHigh>Висока стойност</ValueHigh>
     <ValueLow>Ниска стойност</ValueLow>
     <ValueMeter>Стойност</ValueMeter>
-    <ValueOpen>Текуща стойност</ValueOpen>
+    <ValueOpen>Начална стойност</ValueOpen>
     <Values>Стойности</Values>
     <ValueType>Тип на стойност</ValueType>
     <ValueTypeSeparator>Тип разделител на стойност</ValueTypeSeparator>
@@ -6634,7 +6634,7 @@
     <LabelValue>Стойност</LabelValue>
     <LoadData>Зареди данни</LoadData>
     <LoadingReport>Зареждане на отчет</LoadingReport>
-    <nameAssembly>Колекция</nameAssembly>
+    <nameAssembly>Асембли</nameAssembly>
     <NewFeatures>Нови функции</NewFeatures>
     <No>Не</No>
     <NoFixes>Няма поправки или промени за тази версия.</NoFixes>
@@ -6983,7 +6983,7 @@
     <FontName>Име на шрифт</FontName>
     <FontShrink>Намаляване размера на шрифта</FontShrink>
     <FontSize>Размер на шрифт</FontSize>
-    <FontStyleBold>Подчертан стил на шрифт</FontStyleBold>
+    <FontStyleBold>Удебелен стил на шрифт</FontStyleBold>
     <FontStyleItalic>Курсивен стил на шрифт</FontStyleItalic>
     <FontStyleStrikeout>Зачертан текст</FontStyleStrikeout>
     <FontStyleUnderline>Подчертан стил на шрифт</FontStyleUnderline>

@@ -278,7 +278,7 @@
     <ChartTitle>Diagramtittel</ChartTitle>
     <ChartType>Diagramtype</ChartType>
     <CheckBoxAutoRotation>Automatisk rotasjon</CheckBoxAutoRotation>
-    <ClusteredBar>Samlet linje</ClusteredBar>
+    <ClusteredBar>Samlet stolpe</ClusteredBar>
     <ClusteredColumn>Samlet kolonne</ClusteredColumn>
     <Colorful>Fargerike</Colorful>
     <Column>Kolonne</Column>
@@ -295,7 +295,7 @@
     <Financial>Finans</Financial>
     <Flow>Flyt</Flow>
     <FullStackedArea>Fullstablet område</FullStackedArea>
-    <FullStackedBar>Fullstablet linje</FullStackedBar>
+    <FullStackedBar>Fullstablet stolpe</FullStackedBar>
     <FullStackedColumn>Fullstablet kolonne</FullStackedColumn>
     <FullStackedLine>Fullstablet linje</FullStackedLine>
     <FullStackedSpline>Fullstablet spline</FullStackedSpline>
@@ -422,7 +422,7 @@
     <SplineArea>Splineområde</SplineArea>
     <SplineRange>Splineområde</SplineRange>
     <StackedArea>Stablet område</StackedArea>
-    <StackedBar>Stablet linje</StackedBar>
+    <StackedBar>Stablet stolpe</StackedBar>
     <StackedColumn>Stablet kolonne</StackedColumn>
     <StackedLine>Stablet linje</StackedLine>
     <StackedSpline>Stablet spline</StackedSpline>
@@ -1191,7 +1191,7 @@
     <UseRegularExpressions>Bruk &amp;regulære uttrykk</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>Komponenten er ikke frigitt "{0}".</ComponentIsNotRelease>
+    <ComponentIsNotRelease>Komponenten implementerer ikke "{0}".</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>Beholder {0} er ikke gyldig for komponent {1}.</ContainerIsNotValidForComponent>
     <DataNotFound>Data ikke funnet.</DataNotFound>
     <DataNotLoaded>Ingen data lastet.</DataNotLoaded>
@@ -1459,7 +1459,7 @@
     <StylesFiles>Stimulsoft-stiler (*.sts)|*.sts</StylesFiles>
     <SvgFiles>SVG-bilde (*.svg)|*.svg</SvgFiles>
     <SvgzFiles>Komprimert SVG-bilde (*.svgz)|*.svgz</SvgzFiles>
-    <SylkFiles>SYLK-bilder (*.slk)|*.slk</SylkFiles>
+    <SylkFiles>SYLK-filer (*.slk)|*.slk</SylkFiles>
     <TiffFiles>TIFF-bilde (*.tiff)|*.tiff</TiffFiles>
     <TxtFiles>Tekst (*.txt)|*.txt</TxtFiles>
     <WebpFiles>WebP-bilder (*.webp)|*.webp</WebpFiles>
@@ -4399,7 +4399,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <StiCapStyleOpen>Åpne</StiCapStyleOpen>
     <StiCapStyleOval>Oval</StiCapStyleOval>
     <StiCapStyleSquare>Firkant</StiCapStyleSquare>
-    <StiCapStyleStealth>Skjult</StiCapStyleStealth>
+    <StiCapStyleStealth>Spiss pil</StiCapStyleStealth>
     <StiChartLabelsStyleCategory>Kategori</StiChartLabelsStyleCategory>
     <StiChartLabelsStyleCategoryPercentOfTotal>Kategori - prosent av total</StiChartLabelsStyleCategoryPercentOfTotal>
     <StiChartLabelsStyleCategoryValue>Kategori - verdi</StiChartLabelsStyleCategoryValue>
@@ -4416,7 +4416,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <StiCheckStateChecked>Avkrysset</StiCheckStateChecked>
     <StiCheckStateIndeterminate>Ubestemt</StiCheckStateIndeterminate>
     <StiCheckStateUnchecked>Ikke avkrysset</StiCheckStateUnchecked>
-    <StiCheckStyleCheck>Sjekk</StiCheckStyleCheck>
+    <StiCheckStyleCheck>Hake</StiCheckStyleCheck>
     <StiCheckStyleCheckRectangle>Sjekk rektangel</StiCheckStyleCheckRectangle>
     <StiCheckStyleCross>Kryss</StiCheckStyleCross>
     <StiCheckStyleCrossCircle>Kryss-sirkel</StiCheckStyleCrossCircle>
@@ -4627,7 +4627,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <StiIndicatorValueTypeValue>Verdi</StiIndicatorValueTypeValue>
     <StiIndicatorValueTypeValueTarget>Verdi / mål</StiIndicatorValueTypeValueTarget>
     <StiInteractionOnClick>Ingen</StiInteractionOnClick>
-    <StiInteractionOnClickApplyFilter>Legg til filter</StiInteractionOnClickApplyFilter>
+    <StiInteractionOnClickApplyFilter>Bruk filter</StiInteractionOnClickApplyFilter>
     <StiInteractionOnClickDrillDown>Drill ned</StiInteractionOnClickDrillDown>
     <StiInteractionOnClickOpenHyperlink>Åpne hyperlenke</StiInteractionOnClickOpenHyperlink>
     <StiInteractionOnClickShowDashboard>Vis dashbord</StiInteractionOnClickShowDashboard>
@@ -4888,7 +4888,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <StiSortTypeByDisplayValue>etter vist verdi</StiSortTypeByDisplayValue>
     <StiSortTypeByValue>etter verdi</StiSortTypeByValue>
     <StiSqlSourceTypeStoredProcedure>Lagret prosedyre</StiSqlSourceTypeStoredProcedure>
-    <StiSqlSourceTypeTable>Tabell</StiSqlSourceTypeTable>
+    <StiSqlSourceTypeTable>Spørring</StiSqlSourceTypeTable>
     <StiStyleComponentTypeChart>Diagram</StiStyleComponentTypeChart>
     <StiStyleComponentTypeCheckBox>Avkryssingsboks</StiStyleComponentTypeCheckBox>
     <StiStyleComponentTypeCrossTab>Krysstabell</StiStyleComponentTypeCrossTab>
@@ -5111,7 +5111,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
   </PropertyHatchStyle>
   <PropertyMain>
     <AcceptsReturn>Aksepterer returnering</AcceptsReturn>
-    <AcceptsTab>Aksepterer tabell</AcceptsTab>
+    <AcceptsTab>Aksepterer tabulator</AcceptsTab>
     <Action>Handling</Action>
     <Actual>Reell</Actual>
     <AddClearZone>Legg til gjennomsiktig område</AddClearZone>
@@ -5280,7 +5280,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <City>By</City>
     <ClearFormat>Tøm format</ClearFormat>
     <CloneContainer>Klon beholder</CloneContainer>
-    <CloseValues>Lukk verdier</CloseValues>
+    <CloseValues>Lukkeverdier</CloseValues>
     <Code>Kode</Code>
     <CodeBackground>Kodebakgrunn</CodeBackground>
     <CodePage>Kodeside</CodePage>
@@ -5430,7 +5430,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <EnumeratorType>Enumeratortype</EnumeratorType>
     <ErrorCorrectionLevel>Feilkorrigeringsnivå</ErrorCorrectionLevel>
     <ErrorsCorrectionLevel>Feilkorrigeringsnivå</ErrorsCorrectionLevel>
-    <EvenStyle>Jevn stil</EvenStyle>
+    <EvenStyle>Stil for partall</EvenStyle>
     <ExceedMargins>Overskrid marger</ExceedMargins>
     <ExcelSheet>Excel-ark</ExcelSheet>
     <ExcelValue>Excel-verdi</ExcelValue>
@@ -5564,17 +5564,17 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <HoleSize>Hullstørrelse</HoleSize>
     <HorAlignment>Horisontal justering</HorAlignment>
     <HorSpacing>Horisontal avstand</HorSpacing>
-    <HotBackColor>Het bakgrunnsfarge</HotBackColor>
-    <HotColumnHeaderBackColor>Het kolonneoverskrift bakgrunnsfarge</HotColumnHeaderBackColor>
-    <HotForeColor>Het forgrunnsfarge</HotForeColor>
-    <HotGlyphColor>Het symbolfarge</HotGlyphColor>
-    <HotHeaderBackColor>Aktiv overskrift bakgrunnsfarge</HotHeaderBackColor>
-    <HotHeaderColor>Het overskriftfarge</HotHeaderColor>
+    <HotBackColor>Bakgrunnsfarge ved peking</HotBackColor>
+    <HotColumnHeaderBackColor>Bakgrunnsfarge for kolonneoverskrift ved peking</HotColumnHeaderBackColor>
+    <HotForeColor>Forgrunnsfarge ved peking</HotForeColor>
+    <HotGlyphColor>Symbolfarge ved peking</HotGlyphColor>
+    <HotHeaderBackColor>Bakgrunnsfarge for overskrift ved peking</HotHeaderBackColor>
+    <HotHeaderColor>Overskriftfarge ved peking</HotHeaderColor>
     <HotkeyPrefix>Hurtigtastprefiks</HotkeyPrefix>
-    <HotRowHeaderBackColor>Het radoverskrift bakgrunnsfarge</HotRowHeaderBackColor>
-    <HotSelectedBackColor>Het valgt bakgrunnsfarge</HotSelectedBackColor>
-    <HotSelectedForeColor>Het valgt forgrunnsfarge</HotSelectedForeColor>
-    <HotSelectedGlyphColor>Het valgt symbolfarge</HotSelectedGlyphColor>
+    <HotRowHeaderBackColor>Bakgrunnsfarge for radoverskrift ved peking</HotRowHeaderBackColor>
+    <HotSelectedBackColor>Bakgrunnsfarge for valgt ved peking</HotSelectedBackColor>
+    <HotSelectedForeColor>Forgrunnsfarge for valgt ved peking</HotSelectedForeColor>
+    <HotSelectedGlyphColor>Symbolfarge for valgt ved peking</HotSelectedGlyphColor>
     <HtmlPreviewMode>HTML-forhåndsvisning</HtmlPreviewMode>
     <HtmlTags>HTML-tags</HtmlTags>
     <Hyperlink>Hyperkobling</Hyperlink>
@@ -5676,7 +5676,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <LeftSide>Venstre side</LeftSide>
     <Legend>Forklaring</Legend>
     <LegendBorderColor>Kantfarge</LegendBorderColor>
-    <LegendBrush>Bildetekst pensel</LegendBrush>
+    <LegendBrush>Forklaringspensel</LegendBrush>
     <LegendLabelsColor>Etikettfarge</LegendLabelsColor>
     <LegendTitleColor>Tittelfarge</LegendTitleColor>
     <LegendValueType>Forklaring verditype</LegendValueType>
@@ -5825,7 +5825,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <NumberOfCopies>Antall kopier</NumberOfCopies>
     <NumberOfPass>Antall passeringer</NumberOfPass>
     <NumberOfValues>Antall verdier</NumberOfValues>
-    <OddStyle>Ujevn stil</OddStyle>
+    <OddStyle>Stil for oddetall</OddStyle>
     <Offset>Forskyvning</Offset>
     <OffsetAngle>Forskyvningsvinkel</OffsetAngle>
     <OnClick>Ved klikk</OnClick>
@@ -5994,7 +5994,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ScriptLanguage>Skriptspråk</ScriptLanguage>
     <ScriptTimeout>Skript tidsavbrudd</ScriptTimeout>
     <ScrollTime>Rulletid</ScrollTime>
-    <Second>Sekund</Second>
+    <Second>Andre</Second>
     <SecondaryAxis>Sekundærakse</SecondaryAxis>
     <Seconds>Sekunder</Seconds>
     <SegmentCount>Segmentantall</SegmentCount>
@@ -6062,7 +6062,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <ShowLabel>Vis etikett</ShowLabel>
     <ShowLabels>Vis etiketter</ShowLabels>
     <ShowLabelText>Vis tekst på etikett</ShowLabelText>
-    <ShowLegend>Vis bildetekst</ShowLegend>
+    <ShowLegend>Vis forklaring</ShowLegend>
     <ShowMarker>Vis markør</ShowMarker>
     <ShowMeanMarkers>Vis gjennomsnittsmarkører</ShowMeanMarkers>
     <ShowNulls>Vis null</ShowNulls>
@@ -6132,7 +6132,7 @@ E-posten ble sendt til "{0}". Den inneholder en lenke for å bekrefte registreri
     <StartPosition>Startposisjon</StartPosition>
     <StartValue>Start-verdi</StartValue>
     <StartWidth>Start-bredde</StartWidth>
-    <State>Stat</State>
+    <State>Tilstand</State>
     <Step>Trinn</Step>
     <Stop>Stopp</Stop>
     <StopBeforePage>Stopp før side</StopBeforePage>

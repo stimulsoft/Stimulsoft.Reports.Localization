@@ -199,7 +199,7 @@
     <Delete>Șterge</Delete>
     <Design>Proiectează</Design>
     <Down>Jos</Down>
-    <Duplicate>Duplicate</Duplicate>
+    <Duplicate>Duplicare</Duplicate>
     <EditAsData>Editare ca date</EditAsData>
     <EditAsText>Editare ca text</EditAsText>
     <Export>Exportă</Export>
@@ -267,7 +267,7 @@
     <Bar>Bare</Bar>
     <BoxAndWhisker>Cutie și fir</BoxAndWhisker>
     <Bubble>Balon</Bubble>
-    <Candlestick>Sfeșnic</Candlestick>
+    <Candlestick>Lumânări japoneze</Candlestick>
     <ChangeColors>Modificare culori</ChangeColors>
     <ChartConditionsCollectionForm>Condiții</ChartConditionsCollectionForm>
     <ChartDataRange>Zona de date a graficului</ChartDataRange>
@@ -296,12 +296,12 @@
     <EditSeries>Editare serie</EditSeries>
     <Financial>Financiar</Financial>
     <Flow>Flux</Flow>
-    <FullStackedArea>Arii suprapuse</FullStackedArea>
-    <FullStackedBar>Bare suprapuse</FullStackedBar>
-    <FullStackedColumn>Coloane suprapuse</FullStackedColumn>
-    <FullStackedLine>Linii suprapuse</FullStackedLine>
-    <FullStackedSpline>Rigle suprapuse</FullStackedSpline>
-    <FullStackedSplineArea>Zonele riglei suprapuse</FullStackedSplineArea>
+    <FullStackedArea>Arii suprapuse 100%</FullStackedArea>
+    <FullStackedBar>Bare suprapuse 100%</FullStackedBar>
+    <FullStackedColumn>Coloane suprapuse 100%</FullStackedColumn>
+    <FullStackedLine>Linii suprapuse 100%</FullStackedLine>
+    <FullStackedSpline>Curbe suprapuse 100%</FullStackedSpline>
+    <FullStackedSplineArea>Arii cu curbe suprapuse 100%</FullStackedSplineArea>
     <Funnel>Pâlnie</Funnel>
     <FunnelWeightedSlices>Pondere parți pâlnie</FunnelWeightedSlices>
     <Gantt>Punte</Gantt>
@@ -420,19 +420,19 @@
     <SparklinesColumn>Coloană</SparklinesColumn>
     <SparklinesLine>Linie</SparklinesLine>
     <SparklinesWinLoss>Câștig / pierdere</SparklinesWinLoss>
-    <Spline>Rigla</Spline>
-    <SplineArea>Zona riglei</SplineArea>
-    <SplineRange>Domeniu canelură</SplineRange>
+    <Spline>Curbă</Spline>
+    <SplineArea>Arie cu curbă</SplineArea>
+    <SplineRange>Domeniu cu curbă</SplineRange>
     <StackedArea>Arii suprapuse</StackedArea>
     <StackedBar>Bare suprapuse</StackedBar>
     <StackedColumn>Coloane suprapuse</StackedColumn>
-    <StackedLine>Rânduri suprapuse</StackedLine>
-    <StackedSpline>Rigle suprapuse</StackedSpline>
-    <StackedSplineArea>Zone ale riglei suprapuse</StackedSplineArea>
+    <StackedLine>Linii suprapuse</StackedLine>
+    <StackedSpline>Curbe suprapuse</StackedSpline>
+    <StackedSplineArea>Arii cu curbe suprapuse</StackedSplineArea>
     <SteppedArea>Arie în trepte</SteppedArea>
     <SteppedLine>Linie în trepte</SteppedLine>
     <SteppedRange>Interval de trepte</SteppedRange>
-    <Stock>Stoc</Stock>
+    <Stock>Bursier</Stock>
     <Strip>Fâșie</Strip>
     <StripsEditorForm>Editor de fâșii</StripsEditorForm>
     <Style>Stil</Style>
@@ -469,7 +469,7 @@
     <AxesYAxis>Axa Y</AxesYAxis>
     <AxesYRightAxis>Axa Y dreapta</AxesYRightAxis>
     <CenterLabels>Centru</CenterLabels>
-    <ChangeType>Tip modificare</ChangeType>
+    <ChangeType>Modifică tipul</ChangeType>
     <GridLines>Linii</GridLines>
     <GridLinesHorizontal>Linii orizontale</GridLinesHorizontal>
     <GridLinesVertical>Linii verticale</GridLinesVertical>
@@ -502,7 +502,7 @@
     <ribbonBarChartType>Tip grafic</ribbonBarChartType>
     <ribbonBarLabels>Etichete</ribbonBarLabels>
     <ribbonBarLegend>Legendă</ribbonBarLegend>
-    <Style>Tip modificare</Style>
+    <Style>Modifică stilul</Style>
     <TwoColumnsPieLabels>Două coloane</TwoColumnsPieLabels>
     <VertAlBottom>&lt;b&gt;Legenda în partea de jos&lt;/b&gt;&lt;br&gt;Afișează legenda în partea de jos a graficului&lt;/br&gt;&lt;br&gt;fără redimensionare&lt;/br&gt;</VertAlBottom>
     <VertAlBottomOutside>&lt;b&gt;Afișează legenda în partea de jos&lt;/b&gt;&lt;br&gt;Afișează legenda și o aliniază în partea de jos a graficului&lt;/br&gt;</VertAlBottomOutside>
@@ -610,7 +610,7 @@
     <labelPassword>Parolă</labelPassword>
     <LabelPermission>Permisiune</LabelPermission>
     <LabelPicture>Imagine</LabelPicture>
-    <LabelRenderedReport>Afișare raport</LabelRenderedReport>
+    <LabelRenderedReport>Raport generat</LabelRenderedReport>
     <LabelResponseAsFile>Răspuns ca fișier</LabelResponseAsFile>
     <LabelResultType>Formatul fișierului</LabelResultType>
     <LabelSeparateReport>Separare fișier raport (și script-uri)</LabelSeparateReport>
@@ -1208,7 +1208,7 @@
     <UseRegularExpressions>Expresii regulate</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>Componenta "{0}" nu este implementată.</ComponentIsNotRelease>
+    <ComponentIsNotRelease>Componenta nu implementează "{0}".</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>Containerul {0} nu este valabil pentru componenta {1}.</ContainerIsNotValidForComponent>
     <DataNotFound>Datele nu au fost găsite.</DataNotFound>
     <DataNotLoaded>Nu s-au încărcat date.</DataNotLoaded>
@@ -1951,7 +1951,7 @@
     <SelectOrEnterDatabaseName>Selectați sau introduceți numele bazei de date</SelectOrEnterDatabaseName>
     <Server>Server</Server>
     <ServiceAccountKeyFile>Fișier cheie serviciu cont</ServiceAccountKeyFile>
-    <SpreadsheetId>Foaie de calcul</SpreadsheetId>
+    <SpreadsheetId>ID foaie de calcul</SpreadsheetId>
     <SqlCeEdit>Editează conexiunea SQLServerCE</SqlCeEdit>
     <SqlCeNew>Conexiune SQLServerCE nouă</SqlCeNew>
     <SqlEdit>Modifică conexiunea SQL</SqlEdit>
@@ -3827,7 +3827,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ItemDoesNotSupport>Articolul nu suportă "{0}".</ItemDoesNotSupport>
     <KeyAndToKeyAreEqual>Key și ToKey sunt egale.</KeyAndToKeyAreEqual>
     <LengthRange>Lungimea trebuie să fie între {0} și {1}.</LengthRange>
-    <MaximumComputers>Maxim de calculatoare</MaximumComputers>
+    <MaximumComputers>Limita abonamentului a fost atinsă.</MaximumComputers>
     <MaximumLength>Lungimea maximă este {0}.</MaximumLength>
     <MaximumValue>Maximul este {0}.</MaximumValue>
     <MessageMaximumFileSizeExceeded>Dimensiunea fișierului pe care încercați să-l adăugați depășește dimensiunea maximă permisă. Doriți să adăugați oricum acest fișier (procesarea rapoartelor se poate încetini semnificativ)?</MessageMaximumFileSizeExceeded>
@@ -4085,7 +4085,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <DisplayCategory>Afișare</DisplayCategory>
     <DuplexDefault>Implicit</DuplexDefault>
     <DuplexSimplex>Simplex</DuplexSimplex>
-    <EngineCategory>Dispozitiv</EngineCategory>
+    <EngineCategory>Motor</EngineCategory>
     <ExportCategory>Export</ExportCategory>
     <ExportEventsCategory>Exportă evenimente</ExportEventsCategory>
     <FooterTableCategory>Tabelă subsol</FooterTableCategory>
@@ -4160,7 +4160,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <TitleCategory>Titlu</TitleCategory>
     <TreeViewBoxCategory>Control vedere arborescentă</TreeViewBoxCategory>
     <TreeViewCategory>Vedere arborescentă</TreeViewCategory>
-    <TrendLineCategory>Direcție linie</TrendLineCategory>
+    <TrendLineCategory>Linie de tendință</TrendLineCategory>
     <ValueCategory>Valoare</ValueCategory>
     <ValueCloseCategory>Valoare închidere</ValueCloseCategory>
     <ValueEndCategory>Sfârșit valoare</ValueEndCategory>
@@ -4169,7 +4169,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ValueLowCategory>Valoare mică</ValueLowCategory>
     <ValueOpenCategory>Valoare deschidere</ValueOpenCategory>
     <ViewCategory>Vedere</ViewCategory>
-    <WeightCategory>Lățime</WeightCategory>
+    <WeightCategory>Greutate</WeightCategory>
     <WinControlCategory>Control win</WinControlCategory>
     <ZipCodeCategory>Cod ZIP</ZipCodeCategory>
   </PropertyCategory>
@@ -4331,7 +4331,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <ChartGridLinesMajor>Cele majore</ChartGridLinesMajor>
     <ChartGridLinesNone>Niciuna</ChartGridLinesNone>
     <ComboBoxStyleDropDown>Derulantă</ComboBoxStyleDropDown>
-    <ComboBoxStyleDropDownList>Derulantă editabilă</ComboBoxStyleDropDownList>
+    <ComboBoxStyleDropDownList>Listă derulantă</ComboBoxStyleDropDownList>
     <ComboBoxStyleSimple>Simplă</ComboBoxStyleSimple>
     <ContentAlignmentBottomCenter>Centru jos</ContentAlignmentBottomCenter>
     <ContentAlignmentBottomLeft>Stânga jos</ContentAlignmentBottomLeft>
@@ -4455,7 +4455,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <StiCapStyleOpen>Deschis</StiCapStyleOpen>
     <StiCapStyleOval>Oval</StiCapStyleOval>
     <StiCapStyleSquare>Pătrat</StiCapStyleSquare>
-    <StiCapStyleStealth>Avion</StiCapStyleStealth>
+    <StiCapStyleStealth>Săgeată ascuțită</StiCapStyleStealth>
     <StiChartLabelsStyleCategory>Categorie</StiChartLabelsStyleCategory>
     <StiChartLabelsStyleCategoryPercentOfTotal>Categorie - procent din total</StiChartLabelsStyleCategoryPercentOfTotal>
     <StiChartLabelsStyleCategoryValue>Categorie - valoare</StiChartLabelsStyleCategoryValue>
@@ -4472,7 +4472,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <StiCheckStateChecked>Bifat</StiCheckStateChecked>
     <StiCheckStateIndeterminate>Nedeterminat</StiCheckStateIndeterminate>
     <StiCheckStateUnchecked>Debifat</StiCheckStateUnchecked>
-    <StiCheckStyleCheck>În carouri</StiCheckStyleCheck>
+    <StiCheckStyleCheck>Bifă</StiCheckStyleCheck>
     <StiCheckStyleCheckRectangle>Dreptunghi bifat</StiCheckStyleCheckRectangle>
     <StiCheckStyleCross>Încrucișat</StiCheckStyleCross>
     <StiCheckStyleCrossCircle>Cerc tăiat</StiCheckStyleCrossCircle>
@@ -4858,7 +4858,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <StiProcessingDuplicatesTypeRemoveText>Elimină textul</StiProcessingDuplicatesTypeRemoveText>
     <StiProgressElementModeCircle>Cerc</StiProgressElementModeCircle>
     <StiProgressElementModeDataBars>Bare de date</StiProgressElementModeDataBars>
-    <StiProgressElementModePie>Amestec</StiProgressElementModePie>
+    <StiProgressElementModePie>Plăcintă</StiProgressElementModePie>
     <StiProgressValueTypeNone>Nici unul</StiProgressValueTypeNone>
     <StiProgressValueTypePercentage>Procent</StiProgressValueTypePercentage>
     <StiProgressValueTypeValue>Valoare</StiProgressValueTypeValue>
@@ -4947,11 +4947,11 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <StiShowYAxisCenter>Centru</StiShowYAxisCenter>
     <StiShowYAxisLeft>Stânga</StiShowYAxisLeft>
     <StiSignatureModeDraw>Desen</StiSignatureModeDraw>
-    <StiSignatureModeType>Tip</StiSignatureModeType>
+    <StiSignatureModeType>Tastare</StiSignatureModeType>
     <StiSignatureTypeDigitalSignature>Semnătura digitală</StiSignatureTypeDigitalSignature>
     <StiSignatureTypeDraw>Desen</StiSignatureTypeDraw>
     <StiSignatureTypeSelectStyle>Selectare stil</StiSignatureTypeSelectStyle>
-    <StiSignatureTypeType>Tip</StiSignatureTypeType>
+    <StiSignatureTypeType>Tastare</StiSignatureTypeType>
     <StiSizeModeAutoSize>Dimensiune automată</StiSizeModeAutoSize>
     <StiSizeModeFit>Potrivire</StiSizeModeFit>
     <StiSortDirectionAsc>Crescător</StiSortDirectionAsc>
@@ -4960,7 +4960,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <StiSortTypeByDisplayValue>După valoarea afișată</StiSortTypeByDisplayValue>
     <StiSortTypeByValue>După valoare</StiSortTypeByValue>
     <StiSqlSourceTypeStoredProcedure>Procedură stocată</StiSqlSourceTypeStoredProcedure>
-    <StiSqlSourceTypeTable>Tabel</StiSqlSourceTypeTable>
+    <StiSqlSourceTypeTable>Interogare</StiSqlSourceTypeTable>
     <StiStyleComponentTypeChart>Diagramă</StiStyleComponentTypeChart>
     <StiStyleComponentTypeCheckBox>Căsuță</StiStyleComponentTypeCheckBox>
     <StiStyleComponentTypeCrossTab>Tabel încrucișat</StiStyleComponentTypeCrossTab>
@@ -5104,7 +5104,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <GetToolTipEvent>Accesează sugestie unelte</GetToolTipEvent>
     <GetValueEndEvent>Obține valoare finală</GetValueEndEvent>
     <GetValueEvent>Accesează valoare</GetValueEvent>
-    <GetWeightEvent>Obține lățime</GetWeightEvent>
+    <GetWeightEvent>Obține greutate</GetWeightEvent>
     <LeaveEvent>Părăsește</LeaveEvent>
     <LoadFormEvent>Încarcă formular</LoadFormEvent>
     <MouseDownEvent>Mouse apăsat</MouseDownEvent>
@@ -5303,7 +5303,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <BubbleScale>Scală bule</BubbleScale>
     <BusinessObject>Element business object</BusinessObject>
     <CacheAllData>Ține toate datele în cache</CacheAllData>
-    <CacheTotals>Arhivă totaluri</CacheTotals>
+    <CacheTotals>Ține totalurile în cache</CacheTotals>
     <CalcInvisible>Calculează invizibilele</CalcInvisible>
     <CalculatedDataColumn>Calculată</CalculatedDataColumn>
     <CalculationMode>Mod calcul</CalculationMode>
@@ -5355,7 +5355,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <City>Oraș</City>
     <ClearFormat>Anulează format</ClearFormat>
     <CloneContainer>Duplicare container</CloneContainer>
-    <CloseValues>Valori apropiate</CloseValues>
+    <CloseValues>Valori închidere</CloseValues>
     <Code>Cod</Code>
     <CodeBackground>Fundal cod</CodeBackground>
     <CodePage>Pagină de cod</CodePage>
@@ -5639,17 +5639,17 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <HoleSize>Dimensiune gol central</HoleSize>
     <HorAlignment>Aliniere orizontală</HorAlignment>
     <HorSpacing>Distanțiere orizontală</HorSpacing>
-    <HotBackColor>Culoare fundal</HotBackColor>
+    <HotBackColor>Culoare fundal evidențiat</HotBackColor>
     <HotColumnHeaderBackColor>Fundal antet coloană evidențiată</HotColumnHeaderBackColor>
-    <HotForeColor>Culoare fața evidențiată </HotForeColor>
+    <HotForeColor>Culoare față evidențiată</HotForeColor>
     <HotGlyphColor>Culoare glyph evidențiat</HotGlyphColor>
-    <HotHeaderBackColor>Culoare fundal antet aprins</HotHeaderBackColor>
+    <HotHeaderBackColor>Culoare fundal antet evidențiat</HotHeaderBackColor>
     <HotHeaderColor>Culoare antet evidențiat</HotHeaderColor>
     <HotkeyPrefix>Prefix hotkey</HotkeyPrefix>
     <HotRowHeaderBackColor>Fundal antet rând evidențiat</HotRowHeaderBackColor>
-    <HotSelectedBackColor>Fundal evidențiat</HotSelectedBackColor>
-    <HotSelectedForeColor>Culoare fața evidențiată</HotSelectedForeColor>
-    <HotSelectedGlyphColor>Culoare glyph evidențiat</HotSelectedGlyphColor>
+    <HotSelectedBackColor>Culoare fundal selecție evidențiată</HotSelectedBackColor>
+    <HotSelectedForeColor>Culoare față selecție evidențiată</HotSelectedForeColor>
+    <HotSelectedGlyphColor>Culoare glyph selecție evidențiată</HotSelectedGlyphColor>
     <HtmlPreviewMode>Mod previzualizare HTML</HtmlPreviewMode>
     <HtmlTags>Tag-uri HTML</HtmlTags>
     <Hyperlink>Hyperlink</Hyperlink>
@@ -5912,7 +5912,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <OnlyText>Doar text</OnlyText>
     <OnSelect>La selecție</OnSelect>
     <Opacity>Opacitate</Opacity>
-    <OpenValues>Valori deschise</OpenValues>
+    <OpenValues>Valori deschidere</OpenValues>
     <Operation>Operație</Operation>
     <Options>Opțiuni</Options>
     <Options3D>Opțiuni 3D</Options3D>
@@ -6066,7 +6066,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <RowHeaderWidth>Lățime antet de rând</RowHeaderWidth>
     <Rows>Rânduri</Rows>
     <RowsPerPage>Rânduri pe pagină</RowsPerPage>
-    <Rule>Regulă</Rule>
+    <Rule>Linie orizontală</Rule>
     <Scale>Scară</Scale>
     <ScaleHor>Scară orizontală</ScaleHor>
     <ScriptLanguage>Limbajul scriptului</ScriptLanguage>
@@ -6224,7 +6224,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Strikeout>Tăiat</Strikeout>
     <StripBrush>Pensulă fâșie</StripBrush>
     <Strips>Fâșii</Strips>
-    <Stroke>Diviziune </Stroke>
+    <Stroke>Contur</Stroke>
     <StructuredAppendPosition>Poziție anexată structurată</StructuredAppendPosition>
     <StructuredAppendTotal>Anexă totală structurată</StructuredAppendTotal>
     <Style>Stil</Style>
@@ -6325,11 +6325,11 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <Totals>Totaluri</Totals>
     <TrackColor>Culoare urmă</TrackColor>
     <TransparentColor>Culoarea de transparență</TransparentColor>
-    <TrendLine>Orientare linie</TrendLine>
-    <TrendLineColor>Culoare</TrendLineColor>
+    <TrendLine>Linie de tendință</TrendLine>
+    <TrendLineColor>Culoare linie de tendință</TrendLineColor>
     <TrendLineName>Nume linie de tendință</TrendLineName>
     <TrendLines>Linii tendință</TrendLines>
-    <TrendLineShowShadow>Arată umbră</TrendLineShowShadow>
+    <TrendLineShowShadow>Arată umbra liniei de tendință</TrendLineShowShadow>
     <TrendLineStyle>Stil linie de tendință</TrendLineStyle>
     <TrendLineWidth>Lățime linie de tendință</TrendLineWidth>
     <TrimExcessData>Ajustare date excesive</TrimExcessData>
@@ -6399,8 +6399,8 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <WeaveMinorColor>Culoare minoră oscilație</WeaveMinorColor>
     <WeaveMinorIcon>Icon minor oscilație</WeaveMinorIcon>
     <WeaveMinorSize>Dimensiune minoră oscilație</WeaveMinorSize>
-    <Weight>Lățime</Weight>
-    <WeightDataColumn>Lățime coloană</WeightDataColumn>
+    <Weight>Greutate</Weight>
+    <WeightDataColumn>Coloană de date greutate</WeightDataColumn>
     <Weights>Pondere</Weights>
     <Width>Lățime</Width>
     <WindowState>Stare fereastră</WindowState>
@@ -6408,7 +6408,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <WinLossNegative>Câștig pierdere negativă</WinLossNegative>
     <WinLossPositive>Câștig pierdere pozitivă</WinLossPositive>
     <WordWrap>Aplică ruperea rândurilor</WordWrap>
-    <Wrap>Finisare</Wrap>
+    <Wrap>Încadrare</Wrap>
     <WrapGap>Distanță între rânduri</WrapGap>
     <WrapLine>Linie înfășurare</WrapLine>
     <XAxis>Axa X</XAxis>
@@ -6437,7 +6437,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <GrayText>Text gri</GrayText>
     <Highlight>Evidențiază</Highlight>
     <HighlightText>Evidențiază text</HighlightText>
-    <HotTrack>Cale</HotTrack>
+    <HotTrack>Evidențiere la trecerea cursorului</HotTrack>
     <InactiveBorder>Margini inactive</InactiveBorder>
     <InactiveCaption>Captură inactivă</InactiveCaption>
     <InactiveCaptionText>Captură text inactivă</InactiveCaptionText>
@@ -6867,7 +6867,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <BasicShapes>Forme de bază</BasicShapes>
     <BentArrow>Săgeată îndoită</BentArrow>
     <BlockArrows>Bloc săgeți</BlockArrows>
-    <Chevron>Umplutură</Chevron>
+    <Chevron>Chevron</Chevron>
     <ComplexArrow>Săgeată complexă</ComplexArrow>
     <DiagonalDownLine>Linie diagonală în jos</DiagonalDownLine>
     <DiagonalUpLine>Linie diagonală în sus</DiagonalUpLine>
@@ -6879,7 +6879,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <FlowchartCollate>Flowchart: ordonare</FlowchartCollate>
     <FlowchartDecision>Flowchart: decizie</FlowchartDecision>
     <FlowchartManualInput>Flowchart: introducere manuală</FlowchartManualInput>
-    <FlowchartOffPageConnector>Flowchart: conector pagină închis</FlowchartOffPageConnector>
+    <FlowchartOffPageConnector>Flowchart: conector în afara paginii</FlowchartOffPageConnector>
     <FlowchartPreparation>Flowchart: pregătire</FlowchartPreparation>
     <FlowchartSort>Flowchart: sortare</FlowchartSort>
     <Frame>Cadru</Frame>
@@ -6989,7 +6989,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <TotalPageCountThrough>Numărul de pagini dintr-un raport. Când se calculează TotalPageCountThrough, toate proprietățile ResetPageNumber sunt ignorate și numărătoarea pornește de la începutul unui raport.</TotalPageCountThrough>
   </SystemVariables>
   <TableRibbon>
-    <BuiltIn>Construiește</BuiltIn>
+    <BuiltIn>Predefinite</BuiltIn>
     <Delete>Șterge</Delete>
     <DeleteColumns>Ștergere coloane</DeleteColumns>
     <DeleteRows>Ștergere rânduri</DeleteRows>
@@ -7064,7 +7064,7 @@ Acesta conține un link pentru a confirma înregistrarea. Pentru a finaliza înr
     <TabLayout>Aspect</TabLayout>
     <TabPage>Pagină</TabPage>
     <TabView>Vedere</TabView>
-    <TextBrush>Culoarea de fundal</TextBrush>
+    <TextBrush>Pensulă text</TextBrush>
     <ToolbarAlignment>Aliniere</ToolbarAlignment>
     <ToolbarArrange>Aranjează</ToolbarArrange>
     <ToolbarBorders>Margini</ToolbarBorders>

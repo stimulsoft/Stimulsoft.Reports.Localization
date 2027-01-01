@@ -430,7 +430,7 @@
     <SteppedArea>Àrea escalonada</SteppedArea>
     <SteppedLine>Línies escalonades</SteppedLine>
     <SteppedRange>Rang escalonat</SteppedRange>
-    <Stock>Estoc</Stock>
+    <Stock>Borsa</Stock>
     <Strip>Franja</Strip>
     <StripsEditorForm>Editor de franges</StripsEditorForm>
     <Style>Estil</Style>
@@ -1191,7 +1191,7 @@
     <UseRegularExpressions>Utilitza expressions &amp;regulars</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>El component “{0}” no ha estat alliberat.</ComponentIsNotRelease>
+    <ComponentIsNotRelease>El component no implementa “{0}”.</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>El contenidor {0} no és vàlid per a component {1}.</ContainerIsNotValidForComponent>
     <DataNotFound>No s’han trobat les dades</DataNotFound>
     <DataNotLoaded>No s'han carregat dades.</DataNotLoaded>
@@ -1253,7 +1253,7 @@
     <AllowModifyContents>Canvis al document</AllowModifyContents>
     <AllowPrintDocument>Impressió</AllowPrintDocument>
     <Auto>Automàtic</Auto>
-    <BandsFilter>Filtre de capçaleres</BandsFilter>
+    <BandsFilter>Filtre de bandes</BandsFilter>
     <CancelExport>Cancel·lar l'exportació</CancelExport>
     <Color>Color</Color>
     <ColorMode>Mode de color</ColorMode>
@@ -1388,7 +1388,7 @@
     <TextDocuments>Documents de text</TextDocuments>
     <TiffCompressionScheme>Esquema de compressió TIFF</TiffCompressionScheme>
     <title>Configuració d’exportació</title>
-    <TxtBorderType>Tipus de marge</TxtBorderType>
+    <TxtBorderType>Tipus de vora</TxtBorderType>
     <TxtBorderTypeDouble>Unicode-doble</TxtBorderTypeDouble>
     <TxtBorderTypeSimple>Simple</TxtBorderTypeSimple>
     <TxtBorderTypeSingle>Unicode-simple</TxtBorderTypeSingle>
@@ -1541,11 +1541,11 @@
     <Different>Diferents</Different>
     <EmptyHint>Feu clic en un costat o trieu «{0}» per afegir una vora.</EmptyHint>
     <Mixed>Mixt</Mixed>
-    <NoBorder>Sense marge</NoBorder>
+    <NoBorder>Sense vora</NoBorder>
     <PreviewHint>Feu clic en un costat per activar-lo o desactivar-lo. Es mostra al {0}%.</PreviewHint>
     <SideOnly>Només {0}</SideOnly>
     <SidesAnd>{0} i {1}</SidesAnd>
-    <TopmostHint>Dibuixa el marge per sobre dels components veïns.</TopmostHint>
+    <TopmostHint>Dibuixa la vora per sobre dels components veïns.</TopmostHint>
   </FormBorderEditor>
   <FormCells>
     <AutoFitColumnWidth>Ajusta automàticament l'amplada de columna</AutoFitColumnWidth>
@@ -2009,7 +2009,7 @@
     <CsvSeparatorSemicolon>Punt i coma</CsvSeparatorSemicolon>
     <CsvSeparatorSpace>Espai</CsvSeparatorSpace>
     <CsvSeparatorSystem>Sistema</CsvSeparatorSystem>
-    <CsvSeparatorTab>Pestanya</CsvSeparatorTab>
+    <CsvSeparatorTab>Tabulació</CsvSeparatorTab>
     <DatabaseEdit>Edita la base de dades</DatabaseEdit>
     <DatabaseNew>Base de dades nova</DatabaseNew>
     <DataMonitor>Monitor de dades</DataMonitor>
@@ -4416,7 +4416,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <StiCheckStateChecked>Marcat</StiCheckStateChecked>
     <StiCheckStateIndeterminate>Indeterminat</StiCheckStateIndeterminate>
     <StiCheckStateUnchecked>Desmarcat</StiCheckStateUnchecked>
-    <StiCheckStyleCheck>Seleccionat</StiCheckStyleCheck>
+    <StiCheckStyleCheck>Marca de verificació</StiCheckStyleCheck>
     <StiCheckStyleCheckRectangle>Rectangle revisat</StiCheckStyleCheckRectangle>
     <StiCheckStyleCross>Creu</StiCheckStyleCross>
     <StiCheckStyleCrossCircle>Cercle creuat</StiCheckStyleCrossCircle>
@@ -4876,10 +4876,10 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <StiShowYAxisCenter>Centrat</StiShowYAxisCenter>
     <StiShowYAxisLeft>Esquerra</StiShowYAxisLeft>
     <StiSignatureModeDraw>Dibuixar</StiSignatureModeDraw>
-    <StiSignatureModeType>Tipus</StiSignatureModeType>
+    <StiSignatureModeType>Escriure</StiSignatureModeType>
     <StiSignatureTypeDigitalSignature>Signatura digital</StiSignatureTypeDigitalSignature>
     <StiSignatureTypeDraw>Dibuixar</StiSignatureTypeDraw>
-    <StiSignatureTypeType>Tipus</StiSignatureTypeType>
+    <StiSignatureTypeType>Escriure</StiSignatureTypeType>
     <StiSizeModeAutoSize>Mida automàtica</StiSizeModeAutoSize>
     <StiSizeModeFit>Ajustar</StiSizeModeFit>
     <StiSortDirectionAsc>Ascendent</StiSortDirectionAsc>
@@ -4888,7 +4888,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <StiSortTypeByDisplayValue>per valor visual</StiSortTypeByDisplayValue>
     <StiSortTypeByValue>per valor</StiSortTypeByValue>
     <StiSqlSourceTypeStoredProcedure>Procediment emmagatzemat</StiSqlSourceTypeStoredProcedure>
-    <StiSqlSourceTypeTable>Taula</StiSqlSourceTypeTable>
+    <StiSqlSourceTypeTable>Consulta</StiSqlSourceTypeTable>
     <StiStyleComponentTypeChart>Gràfica</StiStyleComponentTypeChart>
     <StiStyleComponentTypeCheckBox>Marca de verificació</StiStyleComponentTypeCheckBox>
     <StiStyleComponentTypeCrossTab>Tab-creuat</StiStyleComponentTypeCrossTab>
@@ -4996,7 +4996,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <DoubleClickEvent>Doble-clic</DoubleClickEvent>
     <EndRenderEvent>Fi</EndRenderEvent>
     <EndValueChangedEvent>Valor final canviat</EndValueChangedEvent>
-    <EnterEvent>Retorn</EnterEvent>
+    <EnterEvent>Entrada</EnterEvent>
     <ExportedEvent>Exporta</ExportedEvent>
     <ExportingEvent>S’està exportant</ExportingEvent>
     <FillParametersEvent>Paràmetres d'emplenament</FillParametersEvent>
@@ -5031,7 +5031,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <GetValueEndEvent>Recupera valor final</GetValueEndEvent>
     <GetValueEvent>Recupera valor</GetValueEvent>
     <GetWeightEvent>Recupera pes</GetWeightEvent>
-    <LeaveEvent>Llicència</LeaveEvent>
+    <LeaveEvent>Sortida</LeaveEvent>
     <LoadFormEvent>Càrrega el formulari</LoadFormEvent>
     <MouseDownEvent>Ratolí a baix</MouseDownEvent>
     <MouseEnterEvent>Ratolí entrada</MouseEnterEvent>
@@ -5137,10 +5137,10 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <AllowSeriesElements>Permet elements de sèries</AllowSeriesElements>
     <AllowSorting>Permet ordenar</AllowSorting>
     <AllowUseBackColor>Permet utilitzar color de fons</AllowUseBackColor>
-    <AllowUseBorder>Permet utilitzar marge</AllowUseBorder>
+    <AllowUseBorder>Permet utilitzar vora</AllowUseBorder>
     <AllowUseBorderFormatting>Permet utilitzar formats de vores</AllowUseBorderFormatting>
     <AllowUseBorderSides>Permet utilitzar costats de vores</AllowUseBorderSides>
-    <AllowUseBorderSidesFromLocation>Permet utilitzar marges des d’aquesta ubicació</AllowUseBorderSidesFromLocation>
+    <AllowUseBorderSidesFromLocation>Permet utilitzar vores des d’aquesta ubicació</AllowUseBorderSidesFromLocation>
     <AllowUseBrush>Permet utilitzar brotxa</AllowUseBrush>
     <AllowUseFont>Permet utilitzar font</AllowUseFont>
     <AllowUseForeColor>Permet utilitzar color de primer pla</AllowUseForeColor>
@@ -5205,13 +5205,13 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <BodyShape>Forma del cos</BodyShape>
     <Bold>Negreta</Bold>
     <Bookmark>Marcador de pàgines</Bookmark>
-    <Border>Marge</Border>
+    <Border>Vora</Border>
     <BorderBrush>Pinzell de la vora</BorderBrush>
-    <BorderColor>Color del marge</BorderColor>
+    <BorderColor>Color de la vora</BorderColor>
     <BorderColorNegative>Color de la vora negatiu</BorderColorNegative>
-    <Borders>Marges</Borders>
+    <Borders>Vores</Borders>
     <BorderSize>Mida de la vora</BorderSize>
-    <BorderStyle>Estil de marge</BorderStyle>
+    <BorderStyle>Estil de vora</BorderStyle>
     <BorderThickness>Gruix de la vora</BorderThickness>
     <BorderVisible>Vora visible</BorderVisible>
     <BorderWidth>Amplada de la vora</BorderWidth>
@@ -5563,7 +5563,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <HighValues>Valors alts</HighValues>
     <HoleSize>Mida del forat</HoleSize>
     <HorAlignment>Alineament horitzontal</HorAlignment>
-    <HorSpacing>Alineament horitzontal</HorSpacing>
+    <HorSpacing>Espaiat horitzontal</HorSpacing>
     <HotBackColor>Color de fons actiu</HotBackColor>
     <HotColumnHeaderBackColor>Color de fons actiu de la capçalera de columna</HotColumnHeaderBackColor>
     <HotForeColor>Color de primer pla actiu</HotForeColor>
@@ -5743,7 +5743,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Marker>Marcador</Marker>
     <MarkerAlignment>Alineament marcador</MarkerAlignment>
     <MarkerAngle>Angle del marcador</MarkerAngle>
-    <MarkerBorder>Marcador de vora</MarkerBorder>
+    <MarkerBorder>Vora del marcador</MarkerBorder>
     <MarkerBorderColor>Color de la vora del marcador</MarkerBorderColor>
     <MarkerBrush>Pinzell del marcador</MarkerBrush>
     <MarkerColor>Color del marcador</MarkerColor>
@@ -6041,7 +6041,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ShadowColor>Color de l’ombra</ShadowColor>
     <ShadowSize>Mida de l’ombra</ShadowSize>
     <ShapeType>Tipus de forma</ShapeType>
-    <Shift>Canvi</Shift>
+    <Shift>Desplaçament</Shift>
     <ShiftMode>Mode de desplaçament</ShiftMode>
     <ShortName>Nom curt</ShortName>
     <ShortValue>Valor curt</ShortValue>
@@ -6053,7 +6053,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <ShowBubble>Mostrar bombolla</ShowBubble>
     <ShowCategory>Mostra la categoria</ShowCategory>
     <ShowDialog>Mostra diàleg</ShowDialog>
-    <ShowEdgeValues>Mostra diàleg</ShowEdgeValues>
+    <ShowEdgeValues>Mostra els valors extrems</ShowEdgeValues>
     <ShowHyperlink>Mostrar hipervincle</ShowHyperlink>
     <ShowImageBehind>Mostra imatge al darrere</ShowImageBehind>
     <ShowInLegend>Mostra en llegenda</ShowInLegend>
@@ -6343,7 +6343,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Zoom>Ampliació</Zoom>
   </PropertyMain>
   <PropertySystemColors>
-    <ActiveBorder>Marge actiu</ActiveBorder>
+    <ActiveBorder>Vora activa</ActiveBorder>
     <ActiveCaption>Llegenda activa</ActiveCaption>
     <ActiveCaptionText>Text de la llegenda actiu</ActiveCaptionText>
     <AppWorkspace>Àrea de treball</AppWorkspace>
@@ -6358,7 +6358,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <Highlight>Destaca</Highlight>
     <HighlightText>Text destacat</HighlightText>
     <HotTrack>Enfocament</HotTrack>
-    <InactiveBorder>Marge inactiu</InactiveBorder>
+    <InactiveBorder>Vora inactiva</InactiveBorder>
     <InactiveCaption>Llegenda inactiva</InactiveCaption>
     <InactiveCaptionText>Text de llegenda inactiu</InactiveCaptionText>
     <Info>Informació</Info>
@@ -6982,7 +6982,7 @@ S'ha enviat un correu electrònic a "{0}". Conté un enllaç per confirmar el vo
     <TextBrush>Brotxa de text</TextBrush>
     <ToolbarAlignment>Alineament</ToolbarAlignment>
     <ToolbarArrange>Organitza</ToolbarArrange>
-    <ToolbarBorders>Marges</ToolbarBorders>
+    <ToolbarBorders>Vores</ToolbarBorders>
     <ToolbarClipboard>Porta-retalls</ToolbarClipboard>
     <ToolbarDockStyle>Estil ancoratge</ToolbarDockStyle>
     <ToolbarFont>Font</ToolbarFont>

@@ -284,7 +284,7 @@
     <Column>Histogramme</Column>
     <Common>Commun</Common>
     <ConnectDataPoints>Relier les points de données par une ligne</ConnectDataPoints>
-    <ConstantLine>Ligne</ConstantLine>
+    <ConstantLine>Ligne constante</ConstantLine>
     <ConstantLinesEditorForm>Éditeur de ligne</ConstantLinesEditorForm>
     <DataColumns>Colonnes de données</DataColumns>
     <DataLabels>Étiquettes de données</DataLabels>
@@ -1191,7 +1191,7 @@
     <UseRegularExpressions>Expressions régulières</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>Composant "{0}" non disponible</ComponentIsNotRelease>
+    <ComponentIsNotRelease>Le composant n'implémente pas "{0}"</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>Le conteneur {0} ne convient pas pour le composant {1}</ContainerIsNotValidForComponent>
     <DataNotFound>Données non trouvées.</DataNotFound>
     <DataNotLoaded>Aucune donnée chargée.</DataNotLoaded>
@@ -1717,7 +1717,7 @@
     <ClearRulesThisTable>Effacer les règles de ce tableau</ClearRulesThisTable>
     <ColorScaleOf>Échelle de couleurs {0}</ColorScaleOf>
     <ColorScales>Nuances de couleurs</ColorScales>
-    <ComponentIsEnabled>Visible</ComponentIsEnabled>
+    <ComponentIsEnabled>Composant activé</ComponentIsEnabled>
     <CurrentSelection>Sélection actuelle</CurrentSelection>
     <DataBar>Barre de données</DataBar>
     <DataBarOf>Barre de données {0}</DataBarOf>
@@ -3795,7 +3795,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ItemDoesNotSupport>L'élément ne supporte pas "{0}".</ItemDoesNotSupport>
     <KeyAndToKeyAreEqual>Clé et AClé sont égaux.</KeyAndToKeyAreEqual>
     <LengthRange>La longueur doit être entre {0} et {1}.</LengthRange>
-    <MaximumComputers>Nombre maximum d'ordinateurs</MaximumComputers>
+    <MaximumComputers>Limite d'abonnement atteinte.</MaximumComputers>
     <MaximumLength>La longueur maximale est {0}.</MaximumLength>
     <MaximumValue>Le maximum est {0}.</MaximumValue>
     <MessageMaximumFileSizeExceeded>La taille du fichier que vous essayez d'ajouter excède la taille maximale autorisé. Voulez-vous quand même ajouter ce fichier (le temps de rendu du rapport peut en être significativement impacté) ?</MessageMaximumFileSizeExceeded>
@@ -4400,7 +4400,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <StiCapStyleOpen>Ouvert</StiCapStyleOpen>
     <StiCapStyleOval>Ovale</StiCapStyleOval>
     <StiCapStyleSquare>Carré</StiCapStyleSquare>
-    <StiCapStyleStealth>Transparent</StiCapStyleStealth>
+    <StiCapStyleStealth>Flèche en pointe</StiCapStyleStealth>
     <StiChartLabelsStyleCategory>Catégorie</StiChartLabelsStyleCategory>
     <StiChartLabelsStyleCategoryPercentOfTotal>Catégorie - pourcentage du total</StiChartLabelsStyleCategoryPercentOfTotal>
     <StiChartLabelsStyleCategoryValue>Catégorie - valeur</StiChartLabelsStyleCategoryValue>
@@ -4573,7 +4573,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <StiGaugeRangeModeValue>Valeur</StiGaugeRangeModeValue>
     <StiGaugeRangeTypeColor>Couleur</StiGaugeRangeTypeColor>
     <StiGaugeRangeTypeNone>Aucun</StiGaugeRangeTypeNone>
-    <StiGaugeTypeBullet>Puces</StiGaugeTypeBullet>
+    <StiGaugeTypeBullet>Bullet</StiGaugeTypeBullet>
     <StiGaugeTypeFullCircular>Circulaire plein</StiGaugeTypeFullCircular>
     <StiGaugeTypeHalfCircular>Semi-circulaire</StiGaugeTypeHalfCircular>
     <StiGaugeTypeHorizontalLinear>Horizontal linéaire</StiGaugeTypeHorizontalLinear>
@@ -5050,8 +5050,8 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <ReportCacheProcessingEvent>Traitement du cache du rapport</ReportCacheProcessingEvent>
     <SelectedIndexChangedEvent>Changement de l’index sélectionné</SelectedIndexChangedEvent>
     <StartValueChangedEvent>Début de valeur modifiée</StartValueChangedEvent>
-    <StateRestoreEvent>Restauration du rapport</StateRestoreEvent>
-    <StateSaveEvent>Enregistrement du rapport</StateSaveEvent>
+    <StateRestoreEvent>Restauration de l'état</StateRestoreEvent>
+    <StateSaveEvent>Enregistrement de l'état</StateSaveEvent>
     <ValueChangedEvent>Changement de valeur</ValueChangedEvent>
   </PropertyEvents>
   <PropertyHatchStyle>
@@ -5281,7 +5281,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <City>Ville</City>
     <ClearFormat>Effacer le format</ClearFormat>
     <CloneContainer>Conteneur de clone</CloneContainer>
-    <CloseValues>Fermer les valeurs</CloseValues>
+    <CloseValues>Valeurs de clôture</CloseValues>
     <Code>Code</Code>
     <CodeBackground>Fond du code</CodeBackground>
     <CodePage>Page de code</CodePage>
@@ -5316,7 +5316,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Conditions>Conditions</Conditions>
     <ConnectionString>Chaîne de connexion</ConnectionString>
     <ConnectOnStart>Se connecter au démarrage</ConnectOnStart>
-    <ConstantLines>Lignes</ConstantLines>
+    <ConstantLines>Lignes constantes</ConstantLines>
     <Container>Conteneur</Container>
     <ContentAlignment>Alignement du contenu</ContentAlignment>
     <ContinuousText>Texte contigu</ContinuousText>
@@ -5431,7 +5431,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <EnumeratorType>Type</EnumeratorType>
     <ErrorCorrectionLevel>Niveau de correction d'erreur</ErrorCorrectionLevel>
     <ErrorsCorrectionLevel>Niveau de correction d'erreurs</ErrorsCorrectionLevel>
-    <EvenStyle>Style conditionnel</EvenStyle>
+    <EvenStyle>Style pair</EvenStyle>
     <ExceedMargins>Dépasser les marges</ExceedMargins>
     <ExcelSheet>Feuille Excel</ExcelSheet>
     <ExcelValue>Valeur Excel</ExcelValue>
@@ -5564,18 +5564,18 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <HighValues>Valeurs hautes</HighValues>
     <HoleSize>Taille du trou</HoleSize>
     <HorAlignment>Alignement horizontal</HorAlignment>
-    <HorSpacing>Espacement hor</HorSpacing>
-    <HotBackColor>Couleur de fond des données chaudes</HotBackColor>
-    <HotColumnHeaderBackColor>Couleur de fond des colonnes de données chaudes</HotColumnHeaderBackColor>
-    <HotForeColor>Couleur de texte chaud</HotForeColor>
-    <HotGlyphColor>Couleur de glyphe chaud</HotGlyphColor>
-    <HotHeaderBackColor>Couleur de fond de l'en-tête actif</HotHeaderBackColor>
-    <HotHeaderColor>Couleur d'en-tête chaud</HotHeaderColor>
+    <HorSpacing>Espacement horizontal</HorSpacing>
+    <HotBackColor>Couleur de fond au survol</HotBackColor>
+    <HotColumnHeaderBackColor>Couleur de fond de l'en-tête de colonne au survol</HotColumnHeaderBackColor>
+    <HotForeColor>Couleur du texte au survol</HotForeColor>
+    <HotGlyphColor>Couleur du glyphe au survol</HotGlyphColor>
+    <HotHeaderBackColor>Couleur de fond de l'en-tête au survol</HotHeaderBackColor>
+    <HotHeaderColor>Couleur de l'en-tête au survol</HotHeaderColor>
     <HotkeyPrefix>Préfixe de la touche d'accès rapide</HotkeyPrefix>
-    <HotRowHeaderBackColor>Couleur de fond chaud de la ligne d'en-tête</HotRowHeaderBackColor>
-    <HotSelectedBackColor>Couleur de fond de sélection chaud</HotSelectedBackColor>
-    <HotSelectedForeColor>Couleur de texte chaud sélectionné</HotSelectedForeColor>
-    <HotSelectedGlyphColor>Couleur de glyphe chaud sélectionné</HotSelectedGlyphColor>
+    <HotRowHeaderBackColor>Couleur de fond de l'en-tête de ligne au survol</HotRowHeaderBackColor>
+    <HotSelectedBackColor>Couleur de fond de la sélection au survol</HotSelectedBackColor>
+    <HotSelectedForeColor>Couleur du texte de la sélection au survol</HotSelectedForeColor>
+    <HotSelectedGlyphColor>Couleur du glyphe de la sélection au survol</HotSelectedGlyphColor>
     <HtmlPreviewMode>Mode aperçu HTML</HtmlPreviewMode>
     <HtmlTags>Balises HTML</HtmlTags>
     <Hyperlink>Lien hypertexte</Hyperlink>
@@ -5837,7 +5837,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <OnlyText>Texte uniquement</OnlyText>
     <OnSelect>À la sélection</OnSelect>
     <Opacity>Opacité</Opacity>
-    <OpenValues>Ouvrir les valeurs</OpenValues>
+    <OpenValues>Valeurs d'ouverture</OpenValues>
     <Operation>Opération</Operation>
     <Options>Options</Options>
     <Options3D>Options 3D</Options3D>
@@ -6206,10 +6206,10 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <TickLabelMajorTextBrush>Brosse principale du label de coche</TickLabelMajorTextBrush>
     <TickLabelMinorFont>Police mineure du label de coche</TickLabelMinorFont>
     <TickLabelMinorTextBrush>Brosse mineure du label de coche</TickLabelMinorTextBrush>
-    <TickMarkMajorBorder>Brosse mineure du label de coche</TickMarkMajorBorder>
+    <TickMarkMajorBorder>Bordure de graduation principale</TickMarkMajorBorder>
     <TickMarkMajorBorderWidth>Largeur de bordure de coche principale</TickMarkMajorBorderWidth>
     <TickMarkMajorBrush>Brosse principale de coche</TickMarkMajorBrush>
-    <TickMarkMinorBorder>Brosse mineure de coche</TickMarkMinorBorder>
+    <TickMarkMinorBorder>Bordure de graduation secondaire</TickMarkMinorBorder>
     <TickMarkMinorBorderWidth>Largeur de bordure de coche mineure</TickMarkMinorBorderWidth>
     <TickMarkMinorBrush>Brosse mineure de coche</TickMarkMinorBrush>
     <Ticks>Intervalles</Ticks>
@@ -6304,7 +6304,7 @@ Il contient un lien pour confirmer votre enregistrement. Pour terminer votre enr
     <Variation>Variation</Variation>
     <Version>Version</Version>
     <VertAlignment>Alignement vertical</VertAlignment>
-    <VertSpacing>Espacement vert</VertSpacing>
+    <VertSpacing>Espacement vertical</VertSpacing>
     <ViewMode>Mode d'affichage</ViewMode>
     <Visibility>Visibilité</Visibility>
     <Visible>Visible</Visible>

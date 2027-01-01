@@ -300,7 +300,7 @@
     <FullStackedLine>전체 스택 라인</FullStackedLine>
     <FullStackedSpline>전체 스택 스플라인</FullStackedSpline>
     <FullStackedSplineArea>전체 스택 스플라인 영역</FullStackedSplineArea>
-    <Funnel>필터</Funnel>
+    <Funnel>깔때기형</Funnel>
     <FunnelWeightedSlices>판넬 가중 슬라이스</FunnelWeightedSlices>
     <Gantt>간트</Gantt>
     <Gaps>여백</Gaps>
@@ -322,13 +322,13 @@
     <LabelAngle>회전</LabelAngle>
     <LabelArgumentDataColumn>인수 데이터 열</LabelArgumentDataColumn>
     <LabelAutoRotation>자동 회전</LabelAutoRotation>
-    <LabelCloseValueDataColumn>클로즈 값의 데이터 열</LabelCloseValueDataColumn>
-    <LabelEndValueDataColumn>종가 데이터 열</LabelEndValueDataColumn>
+    <LabelCloseValueDataColumn>종가 데이터 열</LabelCloseValueDataColumn>
+    <LabelEndValueDataColumn>종료 값 데이터 열</LabelEndValueDataColumn>
     <LabelHighValueDataColumn>기록 데이터 열</LabelHighValueDataColumn>
     <LabelHorizontal>가로</LabelHorizontal>
     <LabelLowValueDataColumn>낮은 값의 데이터 열</LabelLowValueDataColumn>
     <LabelMinorCount>마이너 카운트</LabelMinorCount>
-    <LabelOpenValueDataColumn>오픈 밸류 데이터 열</LabelOpenValueDataColumn>
+    <LabelOpenValueDataColumn>시가 데이터 열</LabelOpenValueDataColumn>
     <Labels>라벨</Labels>
     <LabelsAbove>위쪽</LabelsAbove>
     <LabelsBelow>아래쪽</LabelsBelow>
@@ -431,7 +431,7 @@
     <SteppedLine>단계 라인</SteppedLine>
     <SteppedRange>계단 범위</SteppedRange>
     <Stock>주가</Stock>
-    <Strip>지구</Strip>
+    <Strip>스트립</Strip>
     <StripsEditorForm>스트립 편집기 양식</StripsEditorForm>
     <Style>스타일</Style>
     <Sunburst>선버스트</Sunburst>
@@ -471,10 +471,10 @@
     <GridLines>눈금 선</GridLines>
     <GridLinesHorizontal>눈금 선 가로</GridLinesHorizontal>
     <GridLinesVertical>격자 선 수직</GridLinesVertical>
-    <HorAlCenter>&lt;b&gt; 센터 오버레이 레전드 &lt;/b&gt;</HorAlCenter>
-    <HorAlLeft>&lt;b&gt; 왼쪽 오버레이 레전드 &lt;/b&gt;</HorAlLeft>
+    <HorAlCenter>&lt;b&gt; 센터 오버레이 범례 &lt;/b&gt;</HorAlCenter>
+    <HorAlLeft>&lt;b&gt; 왼쪽 오버레이 범례 &lt;/b&gt;</HorAlLeft>
     <HorAlLeftOutside>&lt;b&gt; 왼쪽에 범례를 표시 &lt;/b&gt;</HorAlLeftOutside>
-    <HorAlRight>&lt;b&gt; 오른쪽 오버레이 레전드 &lt;/b&gt;</HorAlRight>
+    <HorAlRight>&lt;b&gt; 오른쪽 오버레이 범례 &lt;/b&gt;</HorAlRight>
     <HorAlRightOutside>&lt;b&gt; 범례를 오른쪽에 표시 &lt;/b&gt;</HorAlRightOutside>
     <HorizontalMajor>&lt;b&gt; 주 &lt;/b&gt;</HorizontalMajor>
     <HorizontalMajorMinor>&lt;b&gt; 메이저 &amp;&amp; 마이너 그리드 라인 &lt;/b&gt;</HorizontalMajorMinor>
@@ -483,7 +483,7 @@
     <InsideBaseLabels>기반의 내부</InsideBaseLabels>
     <InsideEndLabels>안쪽 가장자리</InsideEndLabels>
     <Labels>시리즈 라벨</Labels>
-    <Legend>전설</Legend>
+    <Legend>범례</Legend>
     <LegendHorizontalAlignment>수평 정렬</LegendHorizontalAlignment>
     <LegendMarker>마커</LegendMarker>
     <LegendMarkerAlignmentLeft>왼쪽</LegendMarkerAlignmentLeft>
@@ -499,7 +499,7 @@
     <ribbonBarChartStyles>차트 스타일</ribbonBarChartStyles>
     <ribbonBarChartType>차트 종류</ribbonBarChartType>
     <ribbonBarLabels>라벨</ribbonBarLabels>
-    <ribbonBarLegend>전설</ribbonBarLegend>
+    <ribbonBarLegend>범례</ribbonBarLegend>
     <Style>스타일을 변경</Style>
     <TwoColumnsPieLabels>두 개의 열</TwoColumnsPieLabels>
     <VertAlBottom>&lt;b&gt;하단에 범례를 거듭 &lt;/b&gt;&lt;br&gt;그래프의 하단에 범례를 표시하려면&lt;/br&gt;&lt;br&gt; 크기 변경없이 &lt;/br&gt;</VertAlBottom>
@@ -535,7 +535,7 @@
     <ButtonResendEmail>이메일을 재전송</ButtonResendEmail>
     <ButtonResendInvitation>초대장 재발송</ButtonResendInvitation>
     <ButtonResetPassword>암호를 다시 설정</ButtonResetPassword>
-    <ButtonRun>달리는</ButtonRun>
+    <ButtonRun>실행</ButtonRun>
     <ButtonScheduler>스케줄러</ButtonScheduler>
     <ButtonShare>공유</ButtonShare>
     <ButtonSignUp>가입</ButtonSignUp>
@@ -711,7 +711,7 @@
     <TextReports>보고서</TextReports>
     <TextRestoringItems>항목 복원 중...</TextRestoringItems>
     <TextRole>역할</TextRole>
-    <TextRun>달리는</TextRun>
+    <TextRun>실행</TextRun>
     <TextUser>사용자</TextUser>
     <TextUserName>사용자 이름 (이메일)</TextUserName>
     <TimeHoursAgoFive>5 시간 전 {0:t}</TimeHoursAgoFive>
@@ -810,8 +810,8 @@
     <StiCrossHeaderBand>크로스 헤더</StiCrossHeaderBand>
     <StiCrossRow>크로스로</StiCrossRow>
     <StiCrossRowTotal>크로스의 합계</StiCrossRowTotal>
-    <StiCrossSummary>크로스 탭</StiCrossSummary>
-    <StiCrossSummaryHeader>크로스 탭 헤더</StiCrossSummaryHeader>
+    <StiCrossSummary>크로스 요약</StiCrossSummary>
+    <StiCrossSummaryHeader>크로스 요약 헤더</StiCrossSummaryHeader>
     <StiCrossTab>크로스 탭</StiCrossTab>
     <StiCrossTitle>크로스 제목</StiCrossTitle>
     <StiDashboard>대시보드</StiDashboard>
@@ -907,14 +907,14 @@
     <ColumnInteractions>컬럼 상호작용</ColumnInteractions>
     <CountDistinct>개수(고유)</CountDistinct>
     <CreateDataBinding>데이터 바인딩 생성</CreateDataBinding>
-    <CustomFilter>사용자 &amp; 필터...</CustomFilter>
+    <CustomFilter>사용자 지정 &amp;필터...</CustomFilter>
     <DashboardsNotSupportedIntheWPFDesigner>WPF designer에서는 대시 보드가 지원되지 않습니다.</DashboardsNotSupportedIntheWPFDesigner>
     <DataBars>데이터 바</DataBars>
     <DataFilterGrouping>이 작업은 다른 열을 그룹화하는 데만 사용됩니다.</DataFilterGrouping>
     <DataNotDefined>데이터가 정의되어 있지 않습니다</DataNotDefined>
     <DateFilters>날짜 필터</DateFilters>
-    <Dimension>크기</Dimension>
-    <Dimensions>크기</Dimensions>
+    <Dimension>차원</Dimension>
+    <Dimensions>차원</Dimensions>
     <DragDropBlocks>패널에서 블록 드래그 앤 드롭 </DragDropBlocks>
     <DragDropData>드래그 앤 드롭 데이터</DragDropData>
     <DragDropDataFromDictionary>사전에서 데이터를 드래그 앤 드롭</DragDropDataFromDictionary>
@@ -930,10 +930,10 @@
     <EmptyDashboardHeader>대시보드가 비어 있습니다</EmptyDashboardHeader>
     <FieldInteractions>필드 상호작용</FieldInteractions>
     <FieldTypeRestrictionHint>'{0}'형식 필드 만 사용할 수 있습니다.</FieldTypeRestrictionHint>
-    <FirstLastPoints>시작</FirstLastPoints>
+    <FirstLastPoints>첫/마지막 포인트</FirstLastPoints>
     <FirstRowIndex>첫 번째 행의 인덱스</FirstRowIndex>
-    <FullRowSelect>전체 열 선택</FullRowSelect>
-    <HighLowPoints>높음</HighLowPoints>
+    <FullRowSelect>전체 행 선택</FullRowSelect>
+    <HighLowPoints>최고/최저 포인트</HighLowPoints>
     <ImageNotSpecified>이미지가 지정되지 않음</ImageNotSpecified>
     <Indicator>표시</Indicator>
     <InitialValue>기본값</InitialValue>
@@ -982,12 +982,12 @@
     <ShowAsPercentages>백분율로 표시</ShowAsPercentages>
     <ShowBlanks>빈값 표시</ShowBlanks>
     <SkipFirstRows>첫 행 건너 뛰기</SkipFirstRows>
-    <SortAZ>Z를 Z로 정렬</SortAZ>
+    <SortAZ>A에서 Z로 정렬</SortAZ>
     <SortLargestToSmallest>최소에서 최소로 정렬</SortLargestToSmallest>
     <SortNewestToOldest>새로운것부터 오래된것까지 정렬</SortNewestToOldest>
     <SortOldestToNewest>오래된것부터 새로운것까지 정렬</SortOldestToNewest>
     <SortSmallestToLargest>최소에서 최대까지 정렬</SortSmallestToLargest>
-    <SortZA>Z를 A로 정렬</SortZA>
+    <SortZA>Z에서 A로 정렬</SortZA>
     <Sparklines>스파크 라인</Sparklines>
     <StringFilters>문자열 필터</StringFilters>
     <Subtotal>소계</Subtotal>
@@ -1192,7 +1192,7 @@
     <UseRegularExpressions>정규 표현식을 사용</UseRegularExpressions>
   </Editor>
   <Errors>
-    <ComponentIsNotRelease>구성 요소가 출시 "{0}"은 없습니다.</ComponentIsNotRelease>
+    <ComponentIsNotRelease>구성 요소가 "{0}"을(를) 구현하지 않습니다.</ComponentIsNotRelease>
     <ContainerIsNotValidForComponent>컨테이너 {0} 구성 요소 {1}에 대해 올바르지 않습니다.</ContainerIsNotValidForComponent>
     <DataNotFound>데이터가 없습니다.</DataNotFound>
     <DataNotLoaded>데이터가 로드되지 않았습니다.</DataNotLoaded>
@@ -1659,7 +1659,7 @@
   </FormCellStyles>
   <FormColorBoxPopup>
     <Color>색상</Color>
-    <Custom>사용자</Custom>
+    <Custom>사용자 지정</Custom>
     <NoColor>색상 없음</NoColor>
     <Others>기타...</Others>
     <System>시스템</System>
@@ -1849,7 +1849,7 @@
     <Rows>행</Rows>
     <SampleRows>{1}의 처음 {0}개 행으로 만든 샘플입니다.</SampleRows>
     <SelectCell>셀을 클릭하면 선택됩니다. 스타일과 서식은 리본에 있습니다.</SelectCell>
-    <Summary>설명</Summary>
+    <Summary>요약</Summary>
     <SummaryBy>{1}별 {0}.</SummaryBy>
     <SummaryForEach>{1}마다 {0}.</SummaryForEach>
     <SummaryForEachBy>{2}별, {1}마다 {0}.</SummaryForEachBy>
@@ -2084,7 +2084,7 @@
     <RetrieveColumnsAndParameters>열 및 매개 변수의 취득</RetrieveColumnsAndParameters>
     <RetrieveParameters>매개 변수의 취득</RetrieveParameters>
     <RetrievingDatabaseInformation>데이터베이스 정보 가져 오는 중...</RetrievingDatabaseInformation>
-    <Run>달리는</Run>
+    <Run>실행</Run>
     <SelectTypeOfBusinessObject>비즈니스 오브젝트 유형 선택</SelectTypeOfBusinessObject>
     <ShowMoreDataSources>더 많은 데이터 소스 보기</ShowMoreDataSources>
     <SkipSchemaWizard>스키마 마법사 생략</SkipSchemaWizard>
@@ -2247,7 +2247,7 @@
     <Currency>통화</Currency>
     <CurrencyDescription>통화 형식은 일반 금액 값에 사용됩니다. 열에서 소수점을 맞추려면 회계 형식을 사용하십시오.</CurrencyDescription>
     <CurrencySymbol>통화 기호</CurrencySymbol>
-    <Custom>사용자</Custom>
+    <Custom>사용자 지정</Custom>
     <CustomDescription>기존 형식 중 하나를 시작점으로 사용하여 숫자 서식 코드를 입력하십시오.</CustomDescription>
     <CustomMaskHint>마스크를 입력하거나 목록에서 선택하세요.</CustomMaskHint>
     <Date>날짜</Date>
@@ -2786,7 +2786,7 @@
     <LabelDataBand>데이터 밴드</LabelDataBand>
     <LabelDataColumn>데이터 열</LabelDataColumn>
     <LabelShowInsteadNullValues>대신 null 값을 표시</LabelShowInsteadNullValues>
-    <LabelSummaryFunction>요약 기능</LabelSummaryFunction>
+    <LabelSummaryFunction>요약 함수</LabelSummaryFunction>
     <pageExpression>표현식</pageExpression>
     <pageSummary>요약</pageSummary>
     <pageSystemVariable>시스템 변수</pageSystemVariable>
@@ -2989,7 +2989,7 @@
     <ReplaceElements>{0}의 요소를 선택한 유형의 요소로 바꾸시겠습니까?</ReplaceElements>
     <StateIndicator>상태 표시</StateIndicator>
     <StateIndicatorFilter>상태 표시 필터</StateIndicatorFilter>
-    <TickCustomValue>틱 사용자 값</TickCustomValue>
+    <TickCustomValue>틱 사용자 지정 값</TickCustomValue>
   </Gauge>
   <Gui>
     <AccentColor>강조 색상</AccentColor>
@@ -3001,7 +3001,7 @@
     <barrename_caption>도구 모음의 이름을 변경</barrename_caption>
     <barsys_autohide_tooltip>자동 숨기기</barsys_autohide_tooltip>
     <barsys_close_tooltip>닫기</barsys_close_tooltip>
-    <barsys_customize_tooltip>사용자</barsys_customize_tooltip>
+    <barsys_customize_tooltip>사용자 지정</barsys_customize_tooltip>
     <ClickAndDragPickColor>클릭하고 드래그하여 색상 선택</ClickAndDragPickColor>
     <colorpicker_morecolors>기타 색상(&amp;M)...</colorpicker_morecolors>
     <colorpicker_nofill>없음(&amp;N)</colorpicker_nofill>
@@ -3021,7 +3021,7 @@
     <colorpickerdialog_redlabel>빨강(&amp;R)</colorpickerdialog_redlabel>
     <colorpickerdialog_rgblabel>RGB</colorpickerdialog_rgblabel>
     <colorpickerdialog_standardcolorslabel>색상</colorpickerdialog_standardcolorslabel>
-    <colorpickerdialog_tabcustom>사용자</colorpickerdialog_tabcustom>
+    <colorpickerdialog_tabcustom>사용자 지정</colorpickerdialog_tabcustom>
     <colorpickerdialog_tabstandard>표준</colorpickerdialog_tabstandard>
     <cust_btn_close>닫기</cust_btn_close>
     <cust_btn_delete>삭제</cust_btn_delete>
@@ -3030,7 +3030,7 @@
     <cust_btn_rename>이름 바꾸기(&amp;R)...</cust_btn_rename>
     <cust_btn_reset>재설정(&amp;R)...</cust_btn_reset>
     <cust_btn_resetusage>사용 데이터를 초기화(&amp;R)</cust_btn_resetusage>
-    <cust_caption>사용자</cust_caption>
+    <cust_caption>사용자 지정</cust_caption>
     <cust_cbo_fade>페이드</cust_cbo_fade>
     <cust_cbo_none>(없음)</cust_cbo_none>
     <cust_cbo_random>랜덤</cust_cbo_random>
@@ -3039,7 +3039,7 @@
     <cust_cbo_unfold>배포</cust_cbo_unfold>
     <cust_chk_delay>조금 늦게 전체 메뉴보기</cust_chk_delay>
     <cust_chk_fullmenus>항상 전체 메뉴보기</cust_chk_fullmenus>
-    <cust_chk_showsk>스크린 팁 쇼 &amp; 단축키</cust_chk_showsk>
+    <cust_chk_showsk>스크린 팁에 &amp;단축키 표시</cust_chk_showsk>
     <cust_chk_showst>도구 모음 화면과 도움말을 보기</cust_chk_showst>
     <cust_lbl_cats>카테고리 (&amp;g)</cust_lbl_cats>
     <cust_lbl_cmds>명령어 (&amp;d)</cust_lbl_cmds>
@@ -3078,7 +3078,7 @@
     <monthcalendar_todaybutton>오늘</monthcalendar_todaybutton>
     <navbar_navpaneoptions>탐색 창 옵션...</navbar_navpaneoptions>
     <navbar_showfewerbuttons>표시 버튼과 표시하지 않는 버튼</navbar_showfewerbuttons>
-    <navbar_showmorebuttons>쇼 &amp; 기타 버튼</navbar_showmorebuttons>
+    <navbar_showmorebuttons>더 많은 &amp;단추 표시</navbar_showmorebuttons>
     <navPaneCollapseTooltip>탐색 창을 축소</navPaneCollapseTooltip>
     <navPaneExpandTooltip>탐색 창을 전개하는</navPaneExpandTooltip>
     <sys_custombar>사용자 지정 바</sys_custombar>
@@ -3798,7 +3798,7 @@
     <ItemDoesNotSupport>항목은 "{0}"을 지원하지 않습니다.</ItemDoesNotSupport>
     <KeyAndToKeyAreEqual>키와 ToKey은 동일.</KeyAndToKeyAreEqual>
     <LengthRange>길이는 {0}에서 {1} 사이여야 합니다.</LengthRange>
-    <MaximumComputers>최대 컴퓨터 수</MaximumComputers>
+    <MaximumComputers>구독 한도에 도달했습니다.</MaximumComputers>
     <MaximumLength>최대 길이는 {0}입니다.</MaximumLength>
     <MaximumValue>최대값은 {0}입니다.</MaximumValue>
     <MessageMaximumFileSizeExceeded>추가하려고하는 파일의 크기가 최대 허용 크기를 초과합니다. 어쨌든이 파일을 추가 하시겠습니까 (보고서 처리가 상당히 느려질 수 있습니다).</MessageMaximumFileSizeExceeded>
@@ -4050,7 +4050,7 @@
     <DashboardCategory>대시보드</DashboardCategory>
     <DataCategory>데이터</DataCategory>
     <DataCells>데이터 셀</DataCells>
-    <DatePickerCategory>날자 선택기</DatePickerCategory>
+    <DatePickerCategory>날짜 선택기</DatePickerCategory>
     <DescriptionCategory>설명</DescriptionCategory>
     <DesignCategory>디자인</DesignCategory>
     <DisplayCategory>보기</DisplayCategory>
@@ -4065,7 +4065,7 @@
     <HierarchicalCategory>계층 적</HierarchicalCategory>
     <ImageAdditionalCategory>이미지 추가</ImageAdditionalCategory>
     <ImageCategory>사진</ImageCategory>
-    <IndicatorCategory>표시</IndicatorCategory>
+    <IndicatorCategory>표시기</IndicatorCategory>
     <InterlacingCategory>인터레이스</InterlacingCategory>
     <LabelsCategory>라벨</LabelsCategory>
     <LegendCategory>범례</LegendCategory>
@@ -4116,12 +4116,12 @@
     <TreeViewCategory>트리 뷰</TreeViewCategory>
     <TrendLineCategory>추세선</TrendLineCategory>
     <ValueCategory>값</ValueCategory>
-    <ValueCloseCategory>값 닫기</ValueCloseCategory>
-    <ValueEndCategory>가치 엔드</ValueEndCategory>
+    <ValueCloseCategory>종가</ValueCloseCategory>
+    <ValueEndCategory>종료 값</ValueEndCategory>
     <ValueEventsCategory>밸류 이벤트</ValueEventsCategory>
     <ValueHighCategory>높은 값</ValueHighCategory>
     <ValueLowCategory>값이 낮음</ValueLowCategory>
-    <ValueOpenCategory>가치 오픈</ValueOpenCategory>
+    <ValueOpenCategory>시가</ValueOpenCategory>
     <ViewCategory>뷰</ViewCategory>
     <WeightCategory>무게</WeightCategory>
     <WinControlCategory>승리의 컨트롤</WinControlCategory>
@@ -4287,18 +4287,18 @@
     <ComboBoxStyleDropDown>가을</ComboBoxStyleDropDown>
     <ComboBoxStyleDropDownList>드롭 다운 목록</ComboBoxStyleDropDownList>
     <ComboBoxStyleSimple>간단</ComboBoxStyleSimple>
-    <ContentAlignmentBottomCenter>바닥 센터</ContentAlignmentBottomCenter>
-    <ContentAlignmentBottomLeft>왼쪽</ContentAlignmentBottomLeft>
-    <ContentAlignmentBottomRight>오른쪽</ContentAlignmentBottomRight>
+    <ContentAlignmentBottomCenter>아래쪽 가운데</ContentAlignmentBottomCenter>
+    <ContentAlignmentBottomLeft>왼쪽 아래</ContentAlignmentBottomLeft>
+    <ContentAlignmentBottomRight>오른쪽 아래</ContentAlignmentBottomRight>
     <ContentAlignmentMiddleCenter>미들 센터</ContentAlignmentMiddleCenter>
     <ContentAlignmentMiddleLeft>중 왼쪽</ContentAlignmentMiddleLeft>
     <ContentAlignmentMiddleRight>중 오른쪽</ContentAlignmentMiddleRight>
-    <ContentAlignmentTopCenter>스톱 센터</ContentAlignmentTopCenter>
-    <ContentAlignmentTopLeft>왼쪽</ContentAlignmentTopLeft>
-    <ContentAlignmentTopRight>오른쪽</ContentAlignmentTopRight>
+    <ContentAlignmentTopCenter>위쪽 가운데</ContentAlignmentTopCenter>
+    <ContentAlignmentTopLeft>왼쪽 위</ContentAlignmentTopLeft>
+    <ContentAlignmentTopRight>오른쪽 위</ContentAlignmentTopRight>
     <DataGridLineStyleNone>없음</DataGridLineStyleNone>
     <DataGridLineStyleSolid>솔리드</DataGridLineStyleSolid>
-    <DateTimePickerFormatCustom>사용자</DateTimePickerFormatCustom>
+    <DateTimePickerFormatCustom>사용자 지정</DateTimePickerFormatCustom>
     <DateTimePickerFormatLong>긴</DateTimePickerFormatLong>
     <DateTimePickerFormatShort>짧은</DateTimePickerFormatShort>
     <DateTimePickerFormatTime>시간</DateTimePickerFormatTime>
@@ -4312,11 +4312,11 @@
     <DialogResultYes>예</DialogResultYes>
     <DuplexDefault>기본</DuplexDefault>
     <DuplexHorizontal>수평</DuplexHorizontal>
-    <DuplexSimplex>단순</DuplexSimplex>
+    <DuplexSimplex>단면</DuplexSimplex>
     <DuplexVertical>수직</DuplexVertical>
     <FormStartPositionCenterParent>부모의 가운데</FormStartPositionCenterParent>
     <FormStartPositionCenterScreen>화면의 가운데</FormStartPositionCenterScreen>
-    <FormStartPositionManual>사용</FormStartPositionManual>
+    <FormStartPositionManual>수동</FormStartPositionManual>
     <FormStartPositionWindowsDefaultBounds>Windows 기본 경계</FormStartPositionWindowsDefaultBounds>
     <FormStartPositionWindowsDefaultLocation>Windows 기본 위치</FormStartPositionWindowsDefaultLocation>
     <FormWindowStateMaximized>극대화</FormWindowStateMaximized>
@@ -4327,13 +4327,13 @@
     <HorizontalAlignmentRight>오른쪽</HorizontalAlignmentRight>
     <HotkeyPrefixHide>숨기기</HotkeyPrefixHide>
     <HotkeyPrefixNone>없음</HotkeyPrefixNone>
-    <HotkeyPrefixShow>쇼</HotkeyPrefixShow>
+    <HotkeyPrefixShow>표시</HotkeyPrefixShow>
     <LeftRightAlignmentLeft>왼쪽</LeftRightAlignmentLeft>
     <LeftRightAlignmentRight>오른쪽</LeftRightAlignmentRight>
     <PictureBoxSizeModeAutoSize>자동 크기</PictureBoxSizeModeAutoSize>
     <PictureBoxSizeModeCenterImage>센터 이미지</PictureBoxSizeModeCenterImage>
     <PictureBoxSizeModeNormal>일반</PictureBoxSizeModeNormal>
-    <PictureBoxSizeModeStretchImage>스트레칭 사진</PictureBoxSizeModeStretchImage>
+    <PictureBoxSizeModeStretchImage>이미지 늘이기</PictureBoxSizeModeStretchImage>
     <RelationDirectionChildToParent>부모에서 자식으로</RelationDirectionChildToParent>
     <RelationDirectionParentToChild>부모와 자식</RelationDirectionParentToChild>
     <RightToLeftInherit>상속</RightToLeftInherit>
@@ -4395,7 +4395,7 @@
     <StiButtonUITypeOutline>외곽선</StiButtonUITypeOutline>
     <StiButtonUITypePrimary>기본</StiButtonUITypePrimary>
     <StiButtonUITypeSecondary>보조</StiButtonUITypeSecondary>
-    <StiCalculationModeCompilation>편집</StiCalculationModeCompilation>
+    <StiCalculationModeCompilation>컴파일</StiCalculationModeCompilation>
     <StiCalculationModeInterpretation>해석</StiCalculationModeInterpretation>
     <StiCapStyleArrow>화살표</StiCapStyleArrow>
     <StiCapStyleDiamond>다이아몬드</StiCapStyleDiamond>
@@ -4420,7 +4420,7 @@
     <StiCheckStateChecked>체크</StiCheckStateChecked>
     <StiCheckStateIndeterminate>알수없음</StiCheckStateIndeterminate>
     <StiCheckStateUnchecked>언체크</StiCheckStateUnchecked>
-    <StiCheckStyleCheck>확인</StiCheckStyleCheck>
+    <StiCheckStyleCheck>체크 표시</StiCheckStyleCheck>
     <StiCheckStyleCheckRectangle>체크 사각형</StiCheckStyleCheckRectangle>
     <StiCheckStyleCross>크로스</StiCheckStyleCross>
     <StiCheckStyleCrossCircle>크로스 서클</StiCheckStyleCrossCircle>
@@ -4457,8 +4457,8 @@
     <StiDashboardContentAlignmentCenter>가운데</StiDashboardContentAlignmentCenter>
     <StiDashboardContentAlignmentLeft>왼쪽</StiDashboardContentAlignmentLeft>
     <StiDashboardContentAlignmentRight>오른쪽</StiDashboardContentAlignmentRight>
-    <StiDashboardContentAlignmentStretchX>스트레치 X</StiDashboardContentAlignmentStretchX>
-    <StiDashboardContentAlignmentStretchXY>스트레치 XY</StiDashboardContentAlignmentStretchXY>
+    <StiDashboardContentAlignmentStretchX>X 늘이기</StiDashboardContentAlignmentStretchX>
+    <StiDashboardContentAlignmentStretchXY>XY 늘이기</StiDashboardContentAlignmentStretchXY>
     <StiDataBarShapeArrow>화살표</StiDataBarShapeArrow>
     <StiDataBarShapeBanner>배너</StiDataBarShapeBanner>
     <StiDataBarShapeRectangle>사각형</StiDataBarShapeRectangle>
@@ -4522,14 +4522,14 @@
     <StiFilterConditionEndingWith>~로 끝나는</StiFilterConditionEndingWith>
     <StiFilterConditionEqualTo>과 같다</StiFilterConditionEqualTo>
     <StiFilterConditionEqualToVariableOrVariableIsNull>변수와 같거나 변수가 null인 경우</StiFilterConditionEqualToVariableOrVariableIsNull>
-    <StiFilterConditionGreaterThan>보다</StiFilterConditionGreaterThan>
+    <StiFilterConditionGreaterThan>초과</StiFilterConditionGreaterThan>
     <StiFilterConditionGreaterThanOrEqualTo>이상</StiFilterConditionGreaterThanOrEqualTo>
     <StiFilterConditionIsBlank>빈</StiFilterConditionIsBlank>
     <StiFilterConditionIsNotBlank>비어 없습니다</StiFilterConditionIsNotBlank>
     <StiFilterConditionIsNotNull>null이 아닙니다</StiFilterConditionIsNotNull>
-    <StiFilterConditionIsNull>무효</StiFilterConditionIsNull>
-    <StiFilterConditionLessThan>보다</StiFilterConditionLessThan>
-    <StiFilterConditionLessThanOrEqualTo>다음</StiFilterConditionLessThanOrEqualTo>
+    <StiFilterConditionIsNull>null임</StiFilterConditionIsNull>
+    <StiFilterConditionLessThan>미만</StiFilterConditionLessThan>
+    <StiFilterConditionLessThanOrEqualTo>이하</StiFilterConditionLessThanOrEqualTo>
     <StiFilterConditionNotBetween>사이에없는</StiFilterConditionNotBetween>
     <StiFilterConditionNotContaining>함유하지 않는</StiFilterConditionNotContaining>
     <StiFilterConditionNotEqualTo>동일하지 않다</StiFilterConditionNotEqualTo>
@@ -4547,11 +4547,11 @@
     <StiFilterItemSource>원본</StiFilterItemSource>
     <StiFilterItemTarget>대상</StiFilterItemTarget>
     <StiFilterItemValue>값</StiFilterItemValue>
-    <StiFilterItemValueClose>값 닫기</StiFilterItemValueClose>
-    <StiFilterItemValueEnd>최종 값</StiFilterItemValueEnd>
+    <StiFilterItemValueClose>종가</StiFilterItemValueClose>
+    <StiFilterItemValueEnd>종료 값</StiFilterItemValueEnd>
     <StiFilterItemValueHigh>높은 값</StiFilterItemValueHigh>
     <StiFilterItemValueLow>값이 낮음</StiFilterItemValueLow>
-    <StiFilterItemValueOpen>시작 값</StiFilterItemValueOpen>
+    <StiFilterItemValueOpen>시가</StiFilterItemValueOpen>
     <StiFilterModeAnd>그리고</StiFilterModeAnd>
     <StiFilterModeOr>또는</StiFilterModeOr>
     <StiFontIconGroupAccessibilityIcons>접근성</StiFontIconGroupAccessibilityIcons>
@@ -4571,7 +4571,7 @@
     <StiFormStartModeOnPreview>미리보기 시점</StiFormStartModeOnPreview>
     <StiFormStartModeOnStart>시작 시점</StiFormStartModeOnStart>
     <StiGaugeCalculationModeAuto>자동</StiGaugeCalculationModeAuto>
-    <StiGaugeCalculationModeCustom>사용자</StiGaugeCalculationModeCustom>
+    <StiGaugeCalculationModeCustom>사용자 지정</StiGaugeCalculationModeCustom>
     <StiGaugeRangeModePercentage>퍼센트</StiGaugeRangeModePercentage>
     <StiGaugeRangeModeValue>값</StiGaugeRangeModeValue>
     <StiGaugeRangeTypeColor>색상</StiGaugeRangeTypeColor>
@@ -4662,7 +4662,7 @@
     <StiLegendDirectionTopToBottom>위에서 아래로</StiLegendDirectionTopToBottom>
     <StiLegendHorAlignmentCenter>센터</StiLegendHorAlignmentCenter>
     <StiLegendHorAlignmentLeft>왼쪽</StiLegendHorAlignmentLeft>
-    <StiLegendHorAlignmentLeftOutside>左外側</StiLegendHorAlignmentLeftOutside>
+    <StiLegendHorAlignmentLeftOutside>왼쪽 바깥</StiLegendHorAlignmentLeftOutside>
     <StiLegendHorAlignmentRight>오른쪽</StiLegendHorAlignmentRight>
     <StiLegendHorAlignmentRightOutside>오른쪽 바깥</StiLegendHorAlignmentRightOutside>
     <StiLegendVertAlignmentBottom>하단</StiLegendVertAlignmentBottom>
@@ -4880,11 +4880,11 @@
     <StiShowYAxisCenter>센터</StiShowYAxisCenter>
     <StiShowYAxisLeft>왼쪽</StiShowYAxisLeft>
     <StiSignatureModeDraw>그리기</StiSignatureModeDraw>
-    <StiSignatureModeType>타입</StiSignatureModeType>
+    <StiSignatureModeType>입력</StiSignatureModeType>
     <StiSignatureTypeDigitalSignature>디지털 서명</StiSignatureTypeDigitalSignature>
     <StiSignatureTypeDraw>그리기</StiSignatureTypeDraw>
     <StiSignatureTypeSelectStyle>스타일 선택</StiSignatureTypeSelectStyle>
-    <StiSignatureTypeType>타입</StiSignatureTypeType>
+    <StiSignatureTypeType>입력</StiSignatureTypeType>
     <StiSizeModeAutoSize>자동 크기</StiSizeModeAutoSize>
     <StiSizeModeFit>맞춤</StiSizeModeFit>
     <StiSortDirectionAsc>오름차순</StiSortDirectionAsc>
@@ -4928,15 +4928,15 @@
     <StiTextHorAlignmentRight>오른쪽</StiTextHorAlignmentRight>
     <StiTextHorAlignmentWidth>폭</StiTextHorAlignmentWidth>
     <StiTextPositionCenterBottom>센터 하단</StiTextPositionCenterBottom>
-    <StiTextPositionCenterTop>센터 홈</StiTextPositionCenterTop>
-    <StiTextPositionLeftBottom>왼쪽</StiTextPositionLeftBottom>
-    <StiTextPositionLeftTop>왼쪽</StiTextPositionLeftTop>
-    <StiTextPositionRightBottom>오른쪽</StiTextPositionRightBottom>
-    <StiTextPositionRightTop>오른쪽</StiTextPositionRightTop>
+    <StiTextPositionCenterTop>위쪽 가운데</StiTextPositionCenterTop>
+    <StiTextPositionLeftBottom>왼쪽 아래</StiTextPositionLeftBottom>
+    <StiTextPositionLeftTop>왼쪽 위</StiTextPositionLeftTop>
+    <StiTextPositionRightBottom>오른쪽 아래</StiTextPositionRightBottom>
+    <StiTextPositionRightTop>오른쪽 위</StiTextPositionRightTop>
     <StiTextQualityStandard>표준</StiTextQualityStandard>
     <StiTextQualityTypographic>활자</StiTextQualityTypographic>
     <StiTextQualityWysiwyg>Wysiwyg</StiTextQualityWysiwyg>
-    <StiTextSizeModeFit>채우기</StiTextSizeModeFit>
+    <StiTextSizeModeFit>맞춤</StiTextSizeModeFit>
     <StiTextSizeModeFitAndWordWrap>맞춤 및 자동 줄바꿈</StiTextSizeModeFitAndWordWrap>
     <StiTextSizeModeTrimming>자르기</StiTextSizeModeTrimming>
     <StiTextSizeModeWordWrap>줄바꿈</StiTextSizeModeWordWrap>
@@ -5048,7 +5048,7 @@
     <PrintedEvent>인쇄 후</PrintedEvent>
     <PrintingEvent>인쇄 중</PrintingEvent>
     <ProcessCellEvent>프로세스 셀</ProcessCellEvent>
-    <ProcessChartEvent>프로세스 차트</ProcessChartEvent>
+    <ProcessChartEvent>차트 처리</ProcessChartEvent>
     <RefreshingEvent>새로고침</RefreshingEvent>
     <RenderingEvent>렌더링</RenderingEvent>
     <ReportCacheProcessingEvent>보고서 캐시 처리</ReportCacheProcessingEvent>
@@ -5099,8 +5099,8 @@
     <Percent75>75 %</Percent75>
     <Percent80>80 %</Percent80>
     <Percent90>90 %</Percent90>
-    <Plaid>확인</Plaid>
-    <Shingle>싱글</Shingle>
+    <Plaid>체크무늬</Plaid>
+    <Shingle>지붕널</Shingle>
     <SmallCheckerBoard>작은 바둑판</SmallCheckerBoard>
     <SmallConfetti>작은 색종이</SmallConfetti>
     <SmallGrid>작은 격자</SmallGrid>
@@ -5109,7 +5109,7 @@
     <Trellis>격자</Trellis>
     <Vertical>수직</Vertical>
     <Wave>파도</Wave>
-    <Weave>짜는</Weave>
+    <Weave>직물</Weave>
     <WideDownwardDiagonal>넓은 하향 대각선</WideDownwardDiagonal>
     <WideUpwardDiagonal>넓은 위쪽 대각선</WideUpwardDiagonal>
     <ZigZag>지그재그</ZigZag>
@@ -5273,7 +5273,7 @@
     <CheckedIcon>아이콘 체크</CheckedIcon>
     <CheckOnClick>클릭하여 확인</CheckOnClick>
     <CheckStyle>체크 스타일</CheckStyle>
-    <CheckStyleForFalse>Flase 스타일설정</CheckStyleForFalse>
+    <CheckStyleForFalse>False 스타일설정</CheckStyleForFalse>
     <CheckStyleForTrue>True 스타일설정</CheckStyleForTrue>
     <Checksum>체크섬</Checksum>
     <CheckSum>체크섬</CheckSum>
@@ -5285,14 +5285,14 @@
     <City>도시</City>
     <ClearFormat>클리어 형식</ClearFormat>
     <CloneContainer>컨테이너의 복제</CloneContainer>
-    <CloseValues>값을 닫기</CloseValues>
+    <CloseValues>종가</CloseValues>
     <Code>코드</Code>
     <CodeBackground>코드 배경</CodeBackground>
     <CodePage>코드 페이지</CodePage>
     <Collapsed>접힌</Collapsed>
     <CollapseGroupFooter>접이식 그룹 바닥 글</CollapseGroupFooter>
     <CollapsingEnabled>축소를 활성화</CollapsingEnabled>
-    <Collate>일치</Collate>
+    <Collate>한 부씩 인쇄</Collate>
     <CollectionName>그룹 이름</CollectionName>
     <Color>색상</Color>
     <ColorDataColumn>색상 데이터 열</ColorDataColumn>
@@ -5385,7 +5385,7 @@
     <DialogResult>대화 결과</DialogResult>
     <Diameter>지름</Diameter>
     <Direction>방향</Direction>
-    <Disabled>무효</Disabled>
+    <Disabled>사용 안 함</Disabled>
     <DisplayNameType>표시 이름 유형</DisplayNameType>
     <DisplayUnit>표시 단위</DisplayUnit>
     <DisplayValue>표시 값</DisplayValue>
@@ -5413,7 +5413,7 @@
     <DropDownStyle>드롭 다운 스타일</DropDownStyle>
     <DropDownWidth>드롭 다운 폭</DropDownWidth>
     <DropShadow>그림자</DropShadow>
-    <Duplex>이중</Duplex>
+    <Duplex>양면</Duplex>
     <Editable>편집 가능</Editable>
     <Effects>효과</Effects>
     <EmptyBorderBrush>엠프 티 테두리 브러쉬</EmptyBorderBrush>
@@ -5427,7 +5427,7 @@
     <EncodingType>인코딩 타입</EncodingType>
     <EndCap>엔드 캡</EndCap>
     <EndColor>종료 색상</EndColor>
-    <EndValue>종가</EndValue>
+    <EndValue>종료 값</EndValue>
     <EndValues>종료 값</EndValues>
     <EndWidth>끝의 폭</EndWidth>
     <EngineVersion>엔진 버전</EngineVersion>
@@ -5482,7 +5482,7 @@
     <FontName>글꼴 이름</FontName>
     <FontSize>글꼴 크기</FontSize>
     <FontSizeMode>글꼴 크기 모드</FontSizeMode>
-    <FontStrikeout>글꼴 파업 아웃</FontStrikeout>
+    <FontStrikeout>글꼴 취소선</FontStrikeout>
     <FontSubscript>첨자</FontSubscript>
     <FontSuperscript>윗 첨자</FontSuperscript>
     <FontUnderline>글꼴 밑줄</FontUnderline>
@@ -5498,7 +5498,7 @@
     <FooterPrintIfEmpty>꼬리말 인쇄가 빈 경우</FooterPrintIfEmpty>
     <FooterPrintOn>바닥 글 인쇄 설정</FooterPrintOn>
     <FooterPrintOnAllPages>모든 페이지에서 바닥 글 인쇄</FooterPrintOnAllPages>
-    <FooterPrintOnEvenOddPages>짝수 페이지의 바닥 글 인쇄</FooterPrintOnEvenOddPages>
+    <FooterPrintOnEvenOddPages>짝수/홀수 페이지의 바닥글 인쇄</FooterPrintOnEvenOddPages>
     <FooterRowsCount>바닥 글 행</FooterRowsCount>
     <Footers>글</Footers>
     <ForeColor>전경색</ForeColor>
@@ -5512,7 +5512,7 @@
     <FullConvertExpression>전체 변환 식</FullConvertExpression>
     <FullName>전체 이름</FullName>
     <Function>함수</Function>
-    <Functions>기능</Functions>
+    <Functions>함수</Functions>
     <GapAfterLastColumn>마지막 열 이후의 간격</GapAfterLastColumn>
     <GapWidth>간격 너비</GapWidth>
     <GisSettings>GIS 설정</GisSettings>
@@ -5551,7 +5551,7 @@
     <HeaderPrintIfEmpty>헤더 인쇄가 비어 있음</HeaderPrintIfEmpty>
     <HeaderPrintOn>헤더 인쇄 설정</HeaderPrintOn>
     <HeaderPrintOnAllPages>모든 페이지에 머리글 인쇄</HeaderPrintOnAllPages>
-    <HeaderPrintOnEvenOddPages>페이지의 머리글 인쇄</HeaderPrintOnEvenOddPages>
+    <HeaderPrintOnEvenOddPages>짝수/홀수 페이지의 머리글 인쇄</HeaderPrintOnEvenOddPages>
     <HeaderRowsCount>헤더 행수</HeaderRowsCount>
     <Headers>헤더</Headers>
     <HeaderText>헤더 텍스트</HeaderText>
@@ -5602,7 +5602,7 @@
     <ImageMultipleFactor>사진 여러 인자</ImageMultipleFactor>
     <ImageRotation>이미지 회전</ImageRotation>
     <ImageShowBehind>이미지 뒤에 표시</ImageShowBehind>
-    <ImageStretch>이미지 스트레칭</ImageStretch>
+    <ImageStretch>이미지 늘이기</ImageStretch>
     <ImageTiling>이미지 타일링</ImageTiling>
     <ImageTransparency>이미지의 투명성</ImageTransparency>
     <ImageURL>이미지 URL</ImageURL>
@@ -5611,11 +5611,11 @@
     <InclusionMode>포함 모드</InclusionMode>
     <Increment>증가</Increment>
     <Indent>들여 쓰기</Indent>
-    <Indicator>인디게이터</Indicator>
+    <Indicator>표시기</Indicator>
     <IndicatorNegative>음수 지표</IndicatorNegative>
     <IndicatorNeutral>중립 지표</IndicatorNeutral>
     <IndicatorPositive>양수 지표</IndicatorPositive>
-    <IndicatorValue>인디게이터 값</IndicatorValue>
+    <IndicatorValue>표시기 값</IndicatorValue>
     <IndividualColor>개별 색상</IndividualColor>
     <InitBy>초기</InitBy>
     <Initials>머리글자</Initials>
@@ -5639,7 +5639,7 @@
     <ItemHeight>아이템의 높이</ItemHeight>
     <Items>항목</Items>
     <JoinType>조인 유형</JoinType>
-    <KeepChildTogether>아이를 함께 유지</KeepChildTogether>
+    <KeepChildTogether>하위 항목을 함께 유지</KeepChildTogether>
     <KeepCrossTabTogether>크로스 탭을 함께 유지</KeepCrossTabTogether>
     <KeepDetails>세부 사항을 유지</KeepDetails>
     <KeepDetailsTogether>내용을 정리해</KeepDetailsTogether>
@@ -5679,16 +5679,16 @@
     <Layout>레이아웃</Layout>
     <Left>왼쪽</Left>
     <LeftSide>왼쪽 사이드</LeftSide>
-    <Legend>전설</Legend>
-    <LegendBorderColor>레전드 보더 색상</LegendBorderColor>
-    <LegendBrush>레전드 브러쉬</LegendBrush>
-    <LegendLabelsColor>레전드 라벨 색상</LegendLabelsColor>
-    <LegendTitleColor>레전드 제목 색상</LegendTitleColor>
+    <Legend>범례</Legend>
+    <LegendBorderColor>범례 테두리 색상</LegendBorderColor>
+    <LegendBrush>범례 브러시</LegendBrush>
+    <LegendLabelsColor>범례 라벨 색상</LegendLabelsColor>
+    <LegendTitleColor>범례 제목 색상</LegendTitleColor>
     <LegendValueType>범례 값의 유형</LegendValueType>
     <Length>길이</Length>
     <LengthUnderLabels>라벨 아래 길이</LengthUnderLabels>
     <Lighting>점등</Lighting>
-    <LimitRows>열 제한</LimitRows>
+    <LimitRows>행 제한</LimitRows>
     <Linear>선형</Linear>
     <LinearBarBorderBrush>선형바 테두리 브러시</LinearBarBorderBrush>
     <LinearBarBrush>선형바 브러시</LinearBarBrush>
@@ -5712,11 +5712,11 @@
     <ListOfTargets>대상 목록</ListOfTargets>
     <ListOfToolTips>툴팁 목록</ListOfToolTips>
     <ListOfValues>값 목록</ListOfValues>
-    <ListOfValuesClose>값 목록 닫기</ListOfValuesClose>
-    <ListOfValuesEnd>값 목록 종료</ListOfValuesEnd>
+    <ListOfValuesClose>종가 목록</ListOfValuesClose>
+    <ListOfValuesEnd>종료 값 목록</ListOfValuesEnd>
     <ListOfValuesHigh>값이 높은 목록</ListOfValuesHigh>
     <ListOfValuesLow>낮은 값의 목록</ListOfValuesLow>
-    <ListOfValuesOpen>값 목록을 열</ListOfValuesOpen>
+    <ListOfValuesOpen>시가 목록</ListOfValuesOpen>
     <ListOfWeights>가중치 목록</ListOfWeights>
     <ListOfXValues>X 값 목록</ListOfXValues>
     <ListOfYValues>Y 값 목록</ListOfYValues>
@@ -5805,7 +5805,7 @@
     <Namespaces>네임 스페이스</Namespaces>
     <NeedleBorderBrush>바늘 테두리 브러시</NeedleBorderBrush>
     <NeedleBorderWidth>바늘 테두리 폭</NeedleBorderWidth>
-    <NeedleBrush>바늘 테두리</NeedleBrush>
+    <NeedleBrush>바늘 브러시</NeedleBrush>
     <NeedleCapBorderBrush>바늘 캡 테두리 브러시</NeedleCapBorderBrush>
     <NeedleCapBrush>바늘 캡 브러시</NeedleCapBrush>
     <Negative>음수</Negative>
@@ -5828,7 +5828,7 @@
     <NullText>널 텍스트</NullText>
     <NumberOfColumns>열 수</NumberOfColumns>
     <NumberOfCopies>매수</NumberOfCopies>
-    <NumberOfPass>엔진실행</NumberOfPass>
+    <NumberOfPass>패스 수</NumberOfPass>
     <NumberOfValues>값의 수</NumberOfValues>
     <OddStyle>홀수행 스타일</OddStyle>
     <Offset>오프셋</Offset>
@@ -5841,7 +5841,7 @@
     <OnlyText>텍스트</OnlyText>
     <OnSelect>선택 시</OnSelect>
     <Opacity>투명도</Opacity>
-    <OpenValues>오픈 가치</OpenValues>
+    <OpenValues>시가</OpenValues>
     <Operation>작업</Operation>
     <Options>옵션</Options>
     <Options3D>3D 옵션</Options3D>
@@ -5861,7 +5861,7 @@
     <Paper>용지</Paper>
     <PaperSize>용지 크기</PaperSize>
     <PaperSourceOfFirstPage>첫 페이지의 용지 소스</PaperSourceOfFirstPage>
-    <PaperSourceOfOtherPages>다른 페이지의 급지 앞으로</PaperSourceOfOtherPages>
+    <PaperSourceOfOtherPages>다른 페이지의 용지 소스</PaperSourceOfOtherPages>
     <Parameter>매개 변수</Parameter>
     <ParameterAlignment>파라미터 정렬</ParameterAlignment>
     <Parameters>매개 변수</Parameters>
@@ -5910,7 +5910,7 @@
     <PrintIfParentDisabled>부모를 사용할 수없는 경우에 표시</PrintIfParentDisabled>
     <PrintOn>인쇄 범위</PrintOn>
     <PrintOnAllPages>모든 페이지에 인쇄</PrintOnAllPages>
-    <PrintOnEvenOddPages>홀수 페이지 인쇄</PrintOnEvenOddPages>
+    <PrintOnEvenOddPages>짝수/홀수 페이지 인쇄</PrintOnEvenOddPages>
     <PrintOnPreviousPage>이전에 인쇄</PrintOnPreviousPage>
     <PrintTitleOnAllPages>모든 페이지에 제목을 인쇄</PrintTitleOnAllPages>
     <PrintVerticalBars>세로줄 인쇄</PrintVerticalBars>
@@ -5993,9 +5993,9 @@
     <RowHeaderWidth>행 머리글의 너비</RowHeaderWidth>
     <Rows>라인</Rows>
     <RowsPerPage>페이지당 행 수</RowsPerPage>
-    <Rule>규칙</Rule>
-    <Scale>규모</Scale>
-    <ScaleHor>스케일 홀</ScaleHor>
+    <Rule>가로줄</Rule>
+    <Scale>배율</Scale>
+    <ScaleHor>수평 배율</ScaleHor>
     <ScriptLanguage>스크립트 언어</ScriptLanguage>
     <ScriptTimeout>스크립트 시간 초과</ScriptTimeout>
     <ScrollTime>스크롤 시간</ScrollTime>
@@ -6038,8 +6038,8 @@
     <SeriesLabelsColor>시리즈 라벨 색상</SeriesLabelsColor>
     <SeriesLabelsLineColor>라벨 선 색상</SeriesLabelsLineColor>
     <SeriesLighting>시리즈 조명</SeriesLighting>
-    <SeriesShowBorder>시리즈 쇼 보더</SeriesShowBorder>
-    <SeriesShowShadow>시리즈 쇼 그림자</SeriesShowShadow>
+    <SeriesShowBorder>시리즈 테두리 표시</SeriesShowBorder>
+    <SeriesShowShadow>시리즈 그림자 표시</SeriesShowShadow>
     <SeriesTitle>시리즈 제목</SeriesTitle>
     <Shadow>그림자</Shadow>
     <ShadowBrush>섀도우 브러쉬</ShadowBrush>
@@ -6053,7 +6053,7 @@
     <Show3D>3D 보기</Show3D>
     <ShowAllValue>모든 값 표시</ShowAllValue>
     <ShowAsIndex>인덱스로 표시</ShowAsIndex>
-    <ShowBehind>쇼 뒤에</ShowBehind>
+    <ShowBehind>뒤에 표시</ShowBehind>
     <ShowBlanks>빈칸 표시</ShowBlanks>
     <ShowBubble>버블 표시</ShowBubble>
     <ShowCategory>카테고리 표시</ShowCategory>
@@ -6061,14 +6061,14 @@
     <ShowEdgeValues>에지 값을 표시한다</ShowEdgeValues>
     <ShowHyperlink>하이퍼링크 표시</ShowHyperlink>
     <ShowImageBehind>뒤에 이미지를 표시</ShowImageBehind>
-    <ShowInLegend>범례</ShowInLegend>
+    <ShowInLegend>범례에 표시</ShowInLegend>
     <ShowInnerPoints>내부 포인터 표시</ShowInnerPoints>
     <ShowInPercent>%로 표시</ShowInPercent>
     <ShowLabel>라벨 보이기</ShowLabel>
     <ShowLabels>라벨 표시</ShowLabels>
     <ShowLabelText>라벨 텍스트를 보기</ShowLabelText>
-    <ShowLegend>전설보기</ShowLegend>
-    <ShowMarker>쇼 마커</ShowMarker>
+    <ShowLegend>범례 표시</ShowLegend>
+    <ShowMarker>마커 표시</ShowMarker>
     <ShowMeanMarkers>평균 마커 표시</ShowMeanMarkers>
     <ShowNulls>널값 보기</ShowNulls>
     <ShowOthers>밖에도 표시</ShowOthers>
@@ -6082,9 +6082,9 @@
     <ShowSeriesLabels>시리즈 라벨을 표시</ShowSeriesLabels>
     <ShowSeriesName>시리즈 이름 표시</ShowSeriesName>
     <ShowShadow>섀도우보기</ShowShadow>
-    <ShowTotal>전체보기</ShowTotal>
+    <ShowTotal>합계 표시</ShowTotal>
     <ShowTotalSummary>총요약 보이기</ShowTotalSummary>
-    <ShowUpDown>보기</ShowUpDown>
+    <ShowUpDown>위/아래 단추 표시</ShowUpDown>
     <ShowValue>값을 표시</ShowValue>
     <ShowXAxis>X 축보기</ShowXAxis>
     <ShowYAxis>Y 축보기</ShowYAxis>
@@ -6101,7 +6101,7 @@
     <SizeMode>크기 모드</SizeMode>
     <Skin>피부</Skin>
     <SkipCells>셀 건너뛰기</SkipCells>
-    <SkipFirst>스킵 퍼스트</SkipFirst>
+    <SkipFirst>첫 번째 건너뛰기</SkipFirst>
     <SkipIndices>인덱스 건너 뛰기</SkipIndices>
     <SkipIndicesObj>인덱스 건너 뛰기</SkipIndicesObj>
     <SkipMajorValues>주요 값 건너 뛰기</SkipMajorValues>
@@ -6144,12 +6144,12 @@
     <StopBeforePrint>인쇄 전에 중지</StopBeforePrint>
     <StoreImagesInResources>이미지를 리소스에 저장</StoreImagesInResources>
     <StreetAddress>도로명</StreetAddress>
-    <Stretch>스트레칭</Stretch>
-    <StretchToPrintArea>스트레치에서 인쇄 영역</StretchToPrintArea>
+    <Stretch>늘이기</Stretch>
+    <StretchToPrintArea>인쇄 영역에 맞게 늘이기</StretchToPrintArea>
     <Strikeout>삼진</Strikeout>
     <StripBrush>스트립 브러쉬</StripBrush>
     <Strips>지구</Strips>
-    <Stroke>입력</Stroke>
+    <Stroke>윤곽선</Stroke>
     <StructuredAppendPosition>구조화 된 추가 위치</StructuredAppendPosition>
     <StructuredAppendTotal>구조화 가산 합계</StructuredAppendTotal>
     <Style>스타일</Style>
@@ -6210,11 +6210,11 @@
     <TickLabelMajorTextBrush>Tick 라벨 주 글자브러시</TickLabelMajorTextBrush>
     <TickLabelMinorFont>Tick 라벨 부 글꼴</TickLabelMinorFont>
     <TickLabelMinorTextBrush>Tick 부 라벨 글자브러시</TickLabelMinorTextBrush>
-    <TickMarkMajorBorder>Tick 마크 주 브러시</TickMarkMajorBorder>
+    <TickMarkMajorBorder>Tick 마크 주 테두리</TickMarkMajorBorder>
     <TickMarkMajorBorderWidth>Tick 마크 주 테두리 폭</TickMarkMajorBorderWidth>
     <TickMarkMajorBrush>Tick 마크 주 브러시</TickMarkMajorBrush>
-    <TickMarkMinorBorder>Tick 마크 부 브러시</TickMarkMinorBorder>
-    <TickMarkMinorBorderWidth>Tick 마크 부 브러시 폭</TickMarkMinorBorderWidth>
+    <TickMarkMinorBorder>Tick 마크 부 테두리</TickMarkMinorBorder>
+    <TickMarkMinorBorderWidth>Tick 마크 부 테두리 폭</TickMarkMinorBorderWidth>
     <TickMarkMinorBrush>Tick 마크 부(마이너) 브러시</TickMarkMinorBrush>
     <Ticks>틱</Ticks>
     <Title>제목</Title>
@@ -6287,19 +6287,19 @@
     <Validation>유효성 검사</Validation>
     <Value>값</Value>
     <ValueAxis>값 축</ValueAxis>
-    <ValueClose>닫기 값</ValueClose>
+    <ValueClose>종가</ValueClose>
     <ValueDataColumn>값의 데이터 열</ValueDataColumn>
-    <ValueDataColumnClose>값의 데이터 닫기 열</ValueDataColumnClose>
+    <ValueDataColumnClose>종가 데이터 열</ValueDataColumnClose>
     <ValueDataColumnEnd>값의 데이터 라인의 마지막</ValueDataColumnEnd>
     <ValueDataColumnHigh>값의 데이터 높은 열 </ValueDataColumnHigh>
     <ValueDataColumnLow>값의 데이터 낮은 열 </ValueDataColumnLow>
-    <ValueDataColumnOpen>값의 데이터 오픈 열</ValueDataColumnOpen>
-    <ValueEnd>엔드 값</ValueEnd>
+    <ValueDataColumnOpen>시가 데이터 열</ValueDataColumnOpen>
+    <ValueEnd>종료 값</ValueEnd>
     <ValueFormat>값 형식</ValueFormat>
     <ValueHigh>높은 값</ValueHigh>
     <ValueLow>값이 낮은</ValueLow>
     <ValueMeter>값</ValueMeter>
-    <ValueOpen>오픈 값</ValueOpen>
+    <ValueOpen>시가</ValueOpen>
     <Values>값 리스트</Values>
     <ValueType>값의 종류</ValueType>
     <ValueTypeSeparator>값의 형태 구분</ValueTypeSeparator>
@@ -6542,7 +6542,7 @@
     <DataNotAffectedHint>보고서 자체에는 영향을 주지 않습니다.</DataNotAffectedHint>
     <DataNotLoaded>{0} 데이터가 로드되지 않았습니다</DataNotLoaded>
     <DataNotLoadedHint>여기에서 {0} 값을 차례로 보려면 로드하세요.</DataNotLoadedHint>
-    <Dialogs>대화</Dialogs>
+    <Dialogs>대화 상자</Dialogs>
     <EditStyles>스타일 편집</EditStyles>
     <Email>이메일</Email>
     <EmbedIntoReport>보고서에 포함</EmbedIntoReport>
@@ -6557,14 +6557,14 @@
     <FilterAnd>그리고</FilterAnd>
     <FilterOr>또는</FilterOr>
     <FinishingReport>마무리 보고서</FinishingReport>
-    <FirstPass>패스트 패스</FirstPass>
+    <FirstPass>첫 번째 패스</FirstPass>
     <FixedBugs>고정 버그</FixedBugs>
     <FromCurrentState>현재 상태</FromCurrentState>
     <FromDefaultState>기본 상태</FromDefaultState>
     <Gallery>갤러리</Gallery>
     <GenerateNewCode>새로운 코드를 생성하는</GenerateNewCode>
     <HideUnlistedExportsInTheViewer>뷰어에서 나열되지 않은 내보내기 숨기기</HideUnlistedExportsInTheViewer>
-    <History>역사</History>
+    <History>기록</History>
     <IfEmpty>{0}이(가) 비어 있으면</IfEmpty>
     <ImageSource>이미지 소스</ImageSource>
     <ImportDropFilesHint>여기에 {0} 파일을 놓거나 선택하세요</ImportDropFilesHint>
@@ -6642,7 +6642,7 @@
     <SavingReport>보고서 저장</SavingReport>
     <ScriptEvalAccess>Script eval 접근</ScriptEvalAccess>
     <ScriptSecurity>스크립트 보안</ScriptSecurity>
-    <SecondPass>두 번째 경로</SecondPass>
+    <SecondPass>두 번째 패스</SecondPass>
     <Selected>선택됨</Selected>
     <Shapes>모양</Shapes>
     <ShowIncompatibleTypes>호환되지 않는 형식 표시</ShowIncompatibleTypes>
@@ -7085,7 +7085,7 @@
     <ContactName>담당자 이름</ContactName>
     <CountOf>{0} / {1}</CountOf>
     <CreateDataManually>데이터 수동 생성</CreateDataManually>
-    <Custom>사용자</Custom>
+    <Custom>사용자 지정</Custom>
     <DataRelation>관계</DataRelation>
     <DataSource>정보 표</DataSource>
     <DataSources>데이터 소스</DataSources>
@@ -7161,7 +7161,7 @@
     <LabelLabelType>라벨 종류</LabelLabelType>
     <LabelLeftMargin>왼쪽 여백</LabelLeftMargin>
     <LabelNumberOfColumns>열 수</LabelNumberOfColumns>
-    <LabelNumberOfRows>행 번호</LabelNumberOfRows>
+    <LabelNumberOfRows>행 수</LabelNumberOfRows>
     <LabelPageHeight>페이지의 높이</LabelPageHeight>
     <LabelPageWidth>페이지 폭</LabelPageWidth>
     <LabelPreviewCaption>라벨 {0} 실제 비율</LabelPreviewCaption>
@@ -7240,6 +7240,6 @@
     <PageHeight>페이지의 높이</PageHeight>
     <PageWidth>페이지 폭</PageWidth>
     <TwoPages>2 페이지</TwoPages>
-    <ZoomTo100>2 페이지</ZoomTo100>
+    <ZoomTo100>100%로 확대/축소</ZoomTo100>
   </Zoom>
 </Localization>
