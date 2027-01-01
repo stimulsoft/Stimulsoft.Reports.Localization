@@ -1869,7 +1869,7 @@
     <BlobName>Nama gumpalan</BlobName>
     <ClientId>ID klien</ClientId>
     <ClientSecret>Rahasia klien</ClientSecret>
-    <ConnectionString>Syarat koneksi</ConnectionString>
+    <ConnectionString>String koneksi</ConnectionString>
     <ContainerName>Nama kontainer</ContainerName>
     <CreateAppsDatabaseWithAI>Buat database Apps dengan AI</CreateAppsDatabaseWithAI>
     <DashboardConnections>Koneksi dasbor</DashboardConnections>
@@ -2053,7 +2053,7 @@
     <QueryText>Tulisan queri</QueryText>
     <QueryTimeout>Batas waktu query</QueryTimeout>
     <RelationDifferentCounts>Jumlah kolom parent tidak sama dengan jumlah kolom child.</RelationDifferentCounts>
-    <RelationDifferentDataSets>Sumber data parent '{0}' dan sumber data child '{1}' tidak berada dalam DataSet yang sama, sehingga tidak dapat digunakan dalam hubungan ini. Aktifkan properti laporan "Menyembunyikan semua data" untuk menempatkannya dalam satu DataSet.</RelationDifferentDataSets>
+    <RelationDifferentDataSets>Sumber data parent '{0}' dan sumber data child '{1}' tidak berada dalam DataSet yang sama, sehingga tidak dapat digunakan dalam hubungan ini. Aktifkan properti laporan "Cache semua data" untuk menempatkannya dalam satu DataSet.</RelationDifferentDataSets>
     <RelationDifferentTypes>Tipe '{0}' dari kolom '{1}' tidak cocok dengan tipe '{2}' dari kolom '{3}'.</RelationDifferentTypes>
     <RelationEdit>Ubah hubungan</RelationEdit>
     <RelationNew>Hubungan baru</RelationNew>
@@ -2071,10 +2071,10 @@
     <ResourceNew>Sumber daya baru</ResourceNew>
     <ResourceUseData>Ini adalah pratinjau. Untuk mengubah data, ganti filenya.</ResourceUseData>
     <ResourceUseDocument>Jika "Tersedia di penampil" diaktifkan, pembaca dapat membuka dan menyimpan dokumen.</ResourceUseDocument>
-    <ResourceUseEditableData>Ini adalah pratinjau. Klik "Perbaiki" untuk mengubah data.</ResourceUseEditableData>
+    <ResourceUseEditableData>Ini adalah pratinjau. Klik "Edit" untuk mengubah data.</ResourceUseEditableData>
     <ResourceUseFont>Menambahkan {0} ke daftar font komponen teks.</ResourceUseFont>
     <ResourceUseGis>Data disimpan dalam laporan dan dibaca saat laporan dirender.</ResourceUseGis>
-    <ResourceUseImage>Gunakan di komponen "Gambar" atau sebagai cap basah halaman.</ResourceUseImage>
+    <ResourceUseImage>Gunakan di komponen "Gambar" atau sebagai tanda air halaman.</ResourceUseImage>
     <ResourceUseMap>Gunakan di komponen "Peta".</ResourceUseMap>
     <ResourceUseReport>Gunakan di komponen "Sub-laporan". Parameter hanya berfungsi untuk .mrt dan .mrz.</ResourceUseReport>
     <ResourceUseRichText>Gunakan di komponen "Teks kaya". Teksnya masih dapat diedit di sana.</ResourceUseRichText>
@@ -2248,7 +2248,7 @@
     <CurrencySymbol>Simbol mata uang</CurrencySymbol>
     <Custom>Pilih sendiri</Custom>
     <CustomDescription>Ketik kode format angka, menggunakan salah satu kode yang ada sebagai titik awal.</CustomDescription>
-    <CustomMaskHint>Ketik format topeng atau pilih dari daftar.</CustomMaskHint>
+    <CustomMaskHint>Ketik masker format atau pilih dari daftar.</CustomMaskHint>
     <Date>Tanggal</Date>
     <DateDescription>Format tanggal menampilkan nomor seri tanggal dan waktu sebagai nilai tanggal. Format tanggal yang diawali dengan tanda bintang (*) mengikuti perubahan pengaturan tanggal dan waktu regional yang ditentukan untuk sistem operasi.</DateDescription>
     <DateTimeFormat>Format tanggal waktu</DateTimeFormat>
@@ -2257,7 +2257,7 @@
     <Degrees>Derajat</Degrees>
     <DirectionContext>Konteks</DirectionContext>
     <FormatCells>Format sel</FormatCells>
-    <FormatMask>Format topeng:</FormatMask>
+    <FormatMask>Masker format:</FormatMask>
     <Formats>Format</Formats>
     <Fraction>Pecahan</Fraction>
     <FractionEighths>Sebagai perdelapan (4/8)</FractionEighths>
@@ -2573,12 +2573,12 @@
     <FillAngle>Sudut isi</FillAngle>
     <Gap>Jarak</Gap>
     <groupColumns>Kolom halaman</groupColumns>
-    <groupImage>Gambar cap air</groupImage>
+    <groupImage>Gambar tanda air</groupImage>
     <groupMargins>Garis tepi halaman</groupMargins>
     <groupOrientation>Orientasi halaman</groupOrientation>
     <groupPaper>Ukuran kertas</groupPaper>
     <groupPaperSource>Sumber kertas</groupPaperSource>
-    <groupText>Tulisan cap air</groupText>
+    <groupText>Tulisan tanda air</groupText>
     <Height>Tinggi</Height>
     <ImageOptions>Pilihan gambar</ImageOptions>
     <labelAngle>Sudut</labelAngle>
@@ -2589,7 +2589,7 @@
     <labelInfoColumns>Pengaturan kolom halaman</labelInfoColumns>
     <labelInfoPaper>Pengaturan ukuran dan orientasi halaman ini</labelInfoPaper>
     <labelInfoUnit>Garis tepi halaman ditentukan dengan unit ini</labelInfoUnit>
-    <labelInfoWatermark>Pengaturan parameter untuk menunjukkan cat air</labelInfoWatermark>
+    <labelInfoWatermark>Pengaturan parameter untuk menunjukkan tanda air</labelInfoWatermark>
     <labelMultipleFactor>Banyak faktor</labelMultipleFactor>
     <labelPaperSourceOfFirstPage>Sumber kertas dari halaman pertama</labelPaperSourceOfFirstPage>
     <labelPaperSourceOfOtherPages>Sumber kertas untuk halaman lain</labelPaperSourceOfOtherPages>
@@ -2695,7 +2695,7 @@
     <labelInfoDescription>Mengindikasikan informasi dari laporan</labelInfoDescription>
     <labelInfoMain>Perubahan parameter laporan dasar</labelInfoMain>
     <labelNumberOfPass>Jumlah lewat</labelNumberOfPass>
-    <labelReportCacheMode>Mode sembunyikan laporan</labelReportCacheMode>
+    <labelReportCacheMode>Mode cache laporan</labelReportCacheMode>
     <ReportChanged>Laporan telah berubah:</ReportChanged>
     <ReportCreated>Laporan telah dibuat:</ReportCreated>
     <title>Pengaturan laporan</title>
@@ -3201,7 +3201,7 @@
     <AlignTop>Ratakan isi ke atas.</AlignTop>
     <AlignWidth>Ratakan isi kanan-kiri.</AlignWidth>
     <Angle>Putar teks.</Angle>
-    <AngleWatermark>Sudut putaran tulisan cat air.</AngleWatermark>
+    <AngleWatermark>Sudut putaran tulisan tanda air.</AngleWatermark>
     <Background>Ubah latar belakang.</Background>
     <biConditions>Edit kondisi.</biConditions>
     <BorderColor>Ubah warna pinggiran.</BorderColor>
@@ -3247,17 +3247,17 @@
     <EventsAccess2>Jika Anda tidak yakin dengan sumber dokumen tetapi tetap ingin melihatnya, Anda dapat mengklik tombol "Open in safe mode". Dalam hal ini, peristiwa akan diabaikan dan tidak dijalankan.</EventsAccess2>
     <FontGrow>Perbesar teks.</FontGrow>
     <FontName>Ubah font teks.</FontName>
-    <FontNameWatermark>Huruf tulisan cat air.</FontNameWatermark>
+    <FontNameWatermark>Huruf tulisan tanda air.</FontNameWatermark>
     <FontShrink>Perkecil teks.</FontShrink>
     <FontSize>Ubah ukuran teks.</FontSize>
     <FontSizeWatermark>Rubah ukuran huruf.</FontSizeWatermark>
     <FontStyleBold>Tebalkan teks.</FontStyleBold>
-    <FontStyleBoldWatermark>Buat tulisan cat air tebal.</FontStyleBoldWatermark>
+    <FontStyleBoldWatermark>Buat tulisan tanda air tebal.</FontStyleBoldWatermark>
     <FontStyleItalic>Miringkan teks.</FontStyleItalic>
-    <FontStyleItalicWatermark>Buat tulisan cat air miring.</FontStyleItalicWatermark>
+    <FontStyleItalicWatermark>Buat tulisan tanda air miring.</FontStyleItalicWatermark>
     <FontStyleStrikeout>Coret teks.</FontStyleStrikeout>
     <FontStyleUnderline>Garis bawahi teks.</FontStyleUnderline>
-    <FontStyleUnderlineWatermark>Buat tulisan cat air digarus bawahi.</FontStyleUnderlineWatermark>
+    <FontStyleUnderlineWatermark>Buat tulisan tanda air digarus bawahi.</FontStyleUnderlineWatermark>
     <FormatBoolean>Format nilai bertipe boolean.</FormatBoolean>
     <FormatCurrency>Tampilkan nilai sebagai mata uang.</FormatCurrency>
     <FormatCustom>Tampilkan nilai dengan masker format kustom.</FormatCustom>
@@ -3268,12 +3268,12 @@
     <FormatTime>Tampilkan nilai sebagai waktu.</FormatTime>
     <FormNew>Buat form dialog baru.</FormNew>
     <GridMode>Tampilkan grid sebagai garis atau titik.</GridMode>
-    <ImageAlignment>Letakkan gambar cat air pada halaman.</ImageAlignment>
-    <ImageTransparency>Rubah transparansi dari gambar cat air.</ImageTransparency>
+    <ImageAlignment>Letakkan gambar tanda air pada halaman.</ImageAlignment>
+    <ImageTransparency>Rubah transparansi dari gambar tanda air.</ImageTransparency>
     <Interaction>Atur interaksi.</Interaction>
     <LineSpacing>Ubah jarak antarbaris.</LineSpacing>
     <Link>Tautkan ke kontainer.</Link>
-    <LoadImage>Muat gambar cat air dari file.</LoadImage>
+    <LoadImage>Muat gambar tanda air dari file.</LoadImage>
     <Lock>Kunci posisi dan ukuran.</Lock>
     <MainMenu>Buat, buka, atau simpan laporan.</MainMenu>
     <MakeHorizontalSpacingEqual>Samakan jarak horizontal.</MakeHorizontalSpacingEqual>
@@ -3339,15 +3339,15 @@
     <SendToBack>Kirim ke belakang.</SendToBack>
     <ServicesConfigurator>Buka services configurator.</ServicesConfigurator>
     <Shadow>Tampilkan atau sembunyikan bayangan.</Shadow>
-    <ShowBehind>Perlihatkan tulisan cap air di belakang komponen.</ShowBehind>
-    <ShowImageBehind>Letakkan gambar cap air di belakang semua komponen pada halaman.</ShowImageBehind>
+    <ShowBehind>Perlihatkan tulisan tanda air di belakang komponen.</ShowBehind>
+    <ShowImageBehind>Letakkan gambar tanda air di belakang semua komponen pada halaman.</ShowImageBehind>
     <ShowToolbox>Perlihatkan toolbox.</ShowToolbox>
     <StimulsoftHelp>Bantuan Stimulsoft</StimulsoftHelp>
     <StyleDesigner>Buka desainer gaya.</StyleDesigner>
     <TellMeMore>Ceritakan lebih</TellMeMore>
-    <Text>Tulisan cap air.</Text>
+    <Text>Tulisan tanda air.</Text>
     <TextBrush>Rubah warna tulisan.</TextBrush>
-    <TextBrushWatermark>Rubah warna tulisan pada cap air.</TextBrushWatermark>
+    <TextBrushWatermark>Rubah warna tulisan pada tanda air.</TextBrushWatermark>
     <TextColor>Ubah warna teks.</TextColor>
     <TextFormat>Pilih format nilai.</TextFormat>
     <ToolbarStyle>Terapkan gaya ke komponen yang dipilih.</ToolbarStyle>
@@ -3525,7 +3525,7 @@
     <menuConvertToText>Konversikan ke teks</menuConvertToText>
     <menuDeleteColumn>Hapus kolom</menuDeleteColumn>
     <menuDeleteRow>Hapus baris</menuDeleteRow>
-    <menuEdit>&amp;Perbaiki</menuEdit>
+    <menuEdit>&amp;Edit</menuEdit>
     <menuEditBusinessObjectFromDataSetNew>Objek bisnis baru dari DataSet...</menuEditBusinessObjectFromDataSetNew>
     <menuEditBusinessObjectNew>Objek bisnis baru...</menuEditBusinessObjectNew>
     <menuEditCalcColumnNew>Kolom perhitungan baru...</menuEditCalcColumnNew>
@@ -3542,7 +3542,7 @@
     <menuEditDataSourcesNew>Sumber data baru...</menuEditDataSourcesNew>
     <menuEditDataTransformationNew>Transformasi data baru…</menuEditDataTransformationNew>
     <menuEditDelete>&amp;Hapus</menuEditDelete>
-    <menuEditEdit>Perbaiki</menuEditEdit>
+    <menuEditEdit>Edit</menuEditEdit>
     <menuEditEditInDesigner>Edit di desainer</menuEditEditInDesigner>
     <menuEditFunctionNew>Fungsi baru...</menuEditFunctionNew>
     <menuEditImportRelations>Impor hubungan...</menuEditImportRelations>
@@ -5229,7 +5229,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <BubbleBorderColor>Warna pinggiran gelembung</BubbleBorderColor>
     <BubbleScale>Skala gelembung</BubbleScale>
     <BusinessObject>Objek bisnins</BusinessObject>
-    <CacheAllData>Menyembunyikan semua data</CacheAllData>
+    <CacheAllData>Cache semua data</CacheAllData>
     <CacheTotals>Total cache</CacheTotals>
     <CalcInvisible>Perhitungan tidak terlihat</CalcInvisible>
     <CalculatedDataColumn>Perhitungan kolom data</CalculatedDataColumn>
@@ -5315,7 +5315,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Condition>Kondisi</Condition>
     <ConditionOptions>Pilihan kondisi</ConditionOptions>
     <Conditions>Kondisi</Conditions>
-    <ConnectionString>Syarat koneksi</ConnectionString>
+    <ConnectionString>String koneksi</ConnectionString>
     <ConnectOnStart>Koneksikan ketika mulai</ConnectOnStart>
     <ConstantLines>Garis lurus</ConstantLines>
     <Container>Kontainer</Container>
@@ -5955,7 +5955,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <RenderTo>Dibuat ke</RenderTo>
     <ReportAlias>Nama lain laporan</ReportAlias>
     <ReportAuthor>Pembuat laporan</ReportAuthor>
-    <ReportCacheMode>Mode menyembunyikan laporan</ReportCacheMode>
+    <ReportCacheMode>Mode cache laporan</ReportCacheMode>
     <ReportDescription>Penjelasan laporan</ReportDescription>
     <ReportIcon>Ikon laporan</ReportIcon>
     <ReportImage>Laporkan gambar</ReportImage>
@@ -6310,7 +6310,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <Visibility>Visibilitas</Visibility>
     <Visible>Terlihat</Visible>
     <VisualStates>Status visual</VisualStates>
-    <Watermark>Cap basah</Watermark>
+    <Watermark>Tanda air</Watermark>
     <WatermarkStyle>Gaya tanda air</WatermarkStyle>
     <WeaveAngle>Sudut anyaman</WeaveAngle>
     <WeaveDistance>Jarak anyaman</WeaveDistance>
@@ -6543,7 +6543,7 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <EditStyles>Ubah gaya</EditStyles>
     <Email>Email</Email>
     <EmbedIntoReport>Sematkan ke laporan</EmbedIntoReport>
-    <EnableCacheAllDataMode>Aktifkan mode 'Cache all data'</EnableCacheAllDataMode>
+    <EnableCacheAllDataMode>Aktifkan mode 'Cache semua data'</EnableCacheAllDataMode>
     <Enhancements>Peningkatan</Enhancements>
     <EnterDataManually>Masukkan data secara manual</EnterDataManually>
     <Errors>Kesalahan</Errors>
@@ -6996,8 +6996,8 @@ Email telah dikirim ke "{0}". Ini berisi tautan untuk mengonfirmasi pendaftaran 
     <ToolbarTextFormat>Format tulisan</ToolbarTextFormat>
     <ToolbarTools>Alat</ToolbarTools>
     <ToolbarViewOptions>Lihat pilihan</ToolbarViewOptions>
-    <ToolbarWatermarkImage>Gambar watermark</ToolbarWatermarkImage>
-    <ToolbarWatermarkText>Tulisan watermark</ToolbarWatermarkText>
+    <ToolbarWatermarkImage>Gambar tanda air</ToolbarWatermarkImage>
+    <ToolbarWatermarkText>Tulisan tanda air</ToolbarWatermarkText>
     <UnmergeCells>Batalkan penggabungan sel</UnmergeCells>
     <VerticalText>Teks vertikal</VerticalText>
   </Toolbars>

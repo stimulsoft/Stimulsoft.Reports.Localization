@@ -187,7 +187,7 @@
   </Blockly>
   <Buttons>
     <Add>添加</Add>
-    <AddAllColumns>添加所有列</AddAllColumns>
+    <AddAllColumns>添加所有欄</AddAllColumns>
     <Attach>附加</Attach>
     <Build>生成...</Build>
     <Buttons>按鈕</Buttons>
@@ -287,7 +287,7 @@
     <ConnectDataPoints>以線條連接資料點</ConnectDataPoints>
     <ConstantLine>固定線</ConstantLine>
     <ConstantLinesEditorForm>固定線編輯器</ConstantLinesEditorForm>
-    <DataColumns>數據列</DataColumns>
+    <DataColumns>資料欄</DataColumns>
     <DataLabels>資料標籤</DataLabels>
     <DataRangeTooComplex>資料範圍過於複雜，無法顯示。如果選取新的範圍，它將取代「序列」面板中的所有序列。</DataRangeTooComplex>
     <Decrease>減少</Decrease>
@@ -321,7 +321,7 @@
     <LabelAlignmentHorizontal>水準</LabelAlignmentHorizontal>
     <LabelAlignmentVertical>垂直</LabelAlignmentVertical>
     <LabelAngle>角</LabelAngle>
-    <LabelArgumentDataColumn>資料列變數</LabelArgumentDataColumn>
+    <LabelArgumentDataColumn>參數資料欄</LabelArgumentDataColumn>
     <LabelAutoRotation>自動旋轉</LabelAutoRotation>
     <LabelCloseValueDataColumn>收盤值資料欄</LabelCloseValueDataColumn>
     <LabelEndValueDataColumn>結束值資料欄</LabelEndValueDataColumn>
@@ -352,7 +352,7 @@
     <LabelTextAfter>文本之後</LabelTextAfter>
     <LabelTextBefore>文本之前</LabelTextBefore>
     <LabelTitleAlignment>對齊方式</LabelTitleAlignment>
-    <LabelValueDataColumn>數據列值</LabelValueDataColumn>
+    <LabelValueDataColumn>值資料欄</LabelValueDataColumn>
     <LabelValueType>值類型</LabelValueType>
     <LabelVertical>垂直</LabelVertical>
     <LabelVisible>可見</LabelVisible>
@@ -802,15 +802,15 @@
     <StiComponent>組件</StiComponent>
     <StiContainer>容器</StiContainer>
     <StiContourText>互動式輪廓文本</StiContourText>
-    <StiCrossColumn>交叉-列</StiCrossColumn>
-    <StiCrossColumnTotal>交叉-列合計</StiCrossColumnTotal>
+    <StiCrossColumn>交叉-欄</StiCrossColumn>
+    <StiCrossColumnTotal>交叉-欄合計</StiCrossColumnTotal>
     <StiCrossDataBand>交叉-資料區</StiCrossDataBand>
     <StiCrossFooterBand>交叉-頁腳</StiCrossFooterBand>
     <StiCrossGroupFooterBand>交叉-分組頁腳</StiCrossGroupFooterBand>
     <StiCrossGroupHeaderBand>交叉-分組頁眉</StiCrossGroupHeaderBand>
     <StiCrossHeaderBand>交叉-頁眉</StiCrossHeaderBand>
-    <StiCrossRow>交叉-行</StiCrossRow>
-    <StiCrossRowTotal>交叉-行合計</StiCrossRowTotal>
+    <StiCrossRow>交叉-列</StiCrossRow>
+    <StiCrossRowTotal>交叉-列合計</StiCrossRowTotal>
     <StiCrossSummary>交叉-合計</StiCrossSummary>
     <StiCrossSummaryHeader>交叉匯總頭</StiCrossSummaryHeader>
     <StiCrossTab>交叉-tab</StiCrossTab>
@@ -1147,7 +1147,7 @@
     <CantFind>找不到您所要查找的數據.</CantFind>
     <CodeBlock>程式碼區塊</CodeBlock>
     <CollapseToDefinitions>折疊到定義(&amp;O)</CollapseToDefinitions>
-    <Column>列: {0}</Column>
+    <Column>欄: {0}</Column>
     <EntireScope>整個範圍(&amp;E)</EntireScope>
     <Find>查找(&amp;F)</Find>
     <FindNext>查找下一個(&amp;F)</FindNext>
@@ -1380,7 +1380,7 @@
     <Sheets>工作表</Sheets>
     <ShowOnlyCheckedFormats>在檢視器中僅顯示已核取的格式</ShowOnlyCheckedFormats>
     <SimpleMonochrome>單色（簡單）</SimpleMonochrome>
-    <SkipColumnHeaders>略過列頭</SkipColumnHeaders>
+    <SkipColumnHeaders>略過欄標題</SkipColumnHeaders>
     <Spreadsheets>試算表</Spreadsheets>
     <StandardPDFFonts>標準PDF字體</StandardPDFFonts>
     <Standards>標準</Standards>
@@ -1841,19 +1841,19 @@
   <FormCrossTabDesigner>
     <CellProperties>{0}。其屬性位於屬性面板中。</CellProperties>
     <CellsProperties>已選取 {0} 個儲存格。其屬性位於屬性面板中。</CellsProperties>
-    <Columns>列</Columns>
+    <Columns>欄</Columns>
     <DataSource>數據源</DataSource>
     <MoveEarlier>前移</MoveEarlier>
     <MoveLater>後移</MoveLater>
     <Properties>屬性</Properties>
-    <Rows>行</Rows>
+    <Rows>列</Rows>
     <SampleRows>範例取自 {1} 的前 {0} 筆資料。</SampleRows>
     <SelectCell>按一下儲存格即可選取。樣式與格式位於功能區。</SelectCell>
     <Summary>統計</Summary>
     <SummaryBy>依 {1} 統計的 {0}。</SummaryBy>
     <SummaryForEach>每個 {1} 的 {0}。</SummaryForEach>
     <SummaryForEachBy>依 {2} 統計的每個 {1} 的 {0}。</SummaryForEachBy>
-    <Swap>交換行列</Swap>
+    <Swap>交換列與欄</Swap>
     <title>交叉報表設計</title>
   </FormCrossTabDesigner>
   <FormDatabaseEdit>
@@ -1993,16 +1993,16 @@
     <Actions>動作</Actions>
     <AutoSort>自動排序</AutoSort>
     <BusinessObjectEdit>編輯商業物件</BusinessObjectEdit>
-    <CalcColumnEdit>編輯計算列</CalcColumnEdit>
-    <CalcColumnNew>新建計算列</CalcColumnNew>
+    <CalcColumnEdit>編輯計算欄</CalcColumnEdit>
+    <CalcColumnNew>新建計算欄</CalcColumnNew>
     <CategoryEdit>編輯分類</CategoryEdit>
     <CategoryNew>新建分類</CategoryNew>
     <Child>子級</Child>
     <ChildOfBusinessObject>商業物件的子項</ChildOfBusinessObject>
     <ChildSource>子數據源</ChildSource>
     <ClickHere>按一下這裡</ClickHere>
-    <ColumnEdit>編輯列</ColumnEdit>
-    <ColumnNew>新建列</ColumnNew>
+    <ColumnEdit>編輯欄</ColumnEdit>
+    <ColumnNew>新建欄</ColumnNew>
     <CreateNewDataSource>以建立新的資料來源</CreateNewDataSource>
     <CreateNewReport>以建立新的報表</CreateNewReport>
     <CsvSeparatorComma>逗號</CsvSeparatorComma>
@@ -2037,7 +2037,7 @@
     <ExpressionNew>新增運算式</ExpressionNew>
     <FunctionEdit>編輯函式</FunctionEdit>
     <FunctionNew>新增函數</FunctionNew>
-    <GetColumnsFromAssembly>從集合獲取列</GetColumnsFromAssembly>
+    <GetColumnsFromAssembly>從程式集獲取欄</GetColumnsFromAssembly>
     <HideUnsupportedDatabases>隱藏不支援的資料來源</HideUnsupportedDatabases>
     <ImportRelations>導入關係</ImportRelations>
     <InsertColumnLeft>在左側插入欄</InsertColumnLeft>
@@ -2046,7 +2046,7 @@
     <MarkUsedItems>標注已使用專案</MarkUsedItems>
     <NewBusinessObject>新增商業物件</NewBusinessObject>
     <NewItem>新項目</NewItem>
-    <OpenAssembly>打開集合</OpenAssembly>
+    <OpenAssembly>打開程式集</OpenAssembly>
     <Parent>父層</Parent>
     <ParentSource>父資料庫</ParentSource>
     <Queries>查詢</Queries>
@@ -2079,7 +2079,7 @@
     <ResourceUseMap>可用於「地圖」元件。</ResourceUseMap>
     <ResourceUseReport>可用於「子報表」元件。參數僅適用於 .mrt 和 .mrz。</ResourceUseReport>
     <ResourceUseRichText>可用於「富文本」元件。文字在元件中仍可編輯。</ResourceUseRichText>
-    <RetrieveColumns>獲取所有列</RetrieveColumns>
+    <RetrieveColumns>獲取所有欄</RetrieveColumns>
     <RetrieveColumnsAllowRun>允許執行預存程序</RetrieveColumnsAllowRun>
     <RetrieveColumnsAndParameters>擷取欄與參數</RetrieveColumnsAndParameters>
     <RetrieveParameters>擷取參數</RetrieveParameters>
@@ -2334,10 +2334,10 @@
     <CreateNewCulture>以建立新的文化特性</CreateNewCulture>
     <GetCulture>從報表取得文化特性設定</GetCulture>
     <ImportComplete>資訊已成功匯入。</ImportComplete>
-    <ImportIncorrectColumns>列數不正確。</ImportIncorrectColumns>
+    <ImportIncorrectColumns>欄數不正確。</ImportIncorrectColumns>
     <ImportIncorrectFormat>檔案中沒有所需的資訊，或全球化資料的格式不正確。</ImportIncorrectFormat>
-    <ImportIncorrectRows>行數不正確。</ImportIncorrectRows>
-    <ImportPropertyColumnNotFound>在檔案中找不到 'Property' 列。</ImportPropertyColumnNotFound>
+    <ImportIncorrectRows>列數不正確。</ImportIncorrectRows>
+    <ImportPropertyColumnNotFound>在檔案中找不到 'Property' 欄。</ImportPropertyColumnNotFound>
     <qnGetCulture>確定要從報表取得文化特性設定並覆寫目前的文化特性設定嗎？</qnGetCulture>
     <qnSetCulture>確定要將文化特性設定套用至報表元件嗎？</qnSetCulture>
     <RemoveCulture>移除 culture(&amp;R)</RemoveCulture>
@@ -2350,7 +2350,7 @@
     <DataNotImage>此列的值不是圖片</DataNotImage>
     <DataTypeNotImage>{0} 類型的欄位無法顯示為圖片。</DataTypeNotImage>
     <ExampleByCondition>依條件</ExampleByCondition>
-    <ExampleFromColumn>來自數據列</ExampleFromColumn>
+    <ExampleFromColumn>來自資料欄</ExampleFromColumn>
     <ExampleFromFilePath>來自檔案路徑</ExampleFromFilePath>
     <ExampleRecent>最近使用</ExampleRecent>
     <ExpressionCall>輸入會傳回圖片的運算式</ExpressionCall>
@@ -2583,8 +2583,8 @@
     <Height>高</Height>
     <ImageOptions>影像選項</ImageOptions>
     <labelAngle>角度</labelAngle>
-    <labelColumnGaps>列距</labelColumnGaps>
-    <labelColumnWidth>列寬</labelColumnWidth>
+    <labelColumnGaps>欄距</labelColumnGaps>
+    <labelColumnWidth>欄寬</labelColumnWidth>
     <labelImageAlignment>圖像對齊</labelImageAlignment>
     <labelImageTransparency>圖像透明度</labelImageTransparency>
     <labelInfoColumns>設置頁面欄數</labelInfoColumns>
@@ -2717,7 +2717,7 @@
     <LinkCall>輸入或貼上富文本檔案的鏈結</LinkCall>
     <LinkRenderHint>產生報表時會透過鏈結載入文字</LinkRenderHint>
     <LinkWebPage>此鏈結指向網頁，而不是富文本</LinkWebPage>
-    <PreviewHintData>選取數據列</PreviewHintData>
+    <PreviewHintData>選取資料欄</PreviewHintData>
     <PreviewHintFile>選取文件</PreviewHintFile>
     <PreviewHintURL>輸入 URL 或運算式</PreviewHintURL>
     <TabHint>按 Ctrl+Tab 離開文字。</TabHint>
@@ -2784,7 +2784,7 @@
   <FormSystemTextEditor>
     <Condition>條件</Condition>
     <LabelDataBand>數據綁定</LabelDataBand>
-    <LabelDataColumn>數據列</LabelDataColumn>
+    <LabelDataColumn>資料欄</LabelDataColumn>
     <LabelShowInsteadNullValues>顯示替代null值</LabelShowInsteadNullValues>
     <LabelSummaryFunction>聚合函數</LabelSummaryFunction>
     <pageExpression>運算式</pageExpression>
@@ -2793,7 +2793,7 @@
     <RunningAverage>移動平均</RunningAverage>
     <RunningTotal>運行總計</RunningTotal>
     <SummaryRunning>運行時聚合</SummaryRunning>
-    <SummaryRunningByColumn>列</SummaryRunningByColumn>
+    <SummaryRunningByColumn>欄</SummaryRunningByColumn>
     <SummaryRunningByPage>頁</SummaryRunningByPage>
     <SummaryRunningByReport>報表</SummaryRunningByReport>
   </FormSystemTextEditor>
@@ -3529,12 +3529,12 @@
     <menuEdit>編輯(&amp;E)</menuEdit>
     <menuEditBusinessObjectFromDataSetNew>從 DataSet 新增商業物件...</menuEditBusinessObjectFromDataSetNew>
     <menuEditBusinessObjectNew>新增商業物件...</menuEditBusinessObjectNew>
-    <menuEditCalcColumnNew>新建計算列...</menuEditCalcColumnNew>
+    <menuEditCalcColumnNew>新建計算欄...</menuEditCalcColumnNew>
     <menuEditCantRedo>無法重做</menuEditCantRedo>
     <menuEditCantUndo>無法撤銷</menuEditCantUndo>
     <menuEditCategoryNew>新建分類...</menuEditCategoryNew>
     <menuEditClearContents>清除內容</menuEditClearContents>
-    <menuEditColumnNew>新建列...</menuEditColumnNew>
+    <menuEditColumnNew>新建欄...</menuEditColumnNew>
     <menuEditConnectionNew>新建連接...</menuEditConnectionNew>
     <menuEditCopy>複製(&amp;C)</menuEditCopy>
     <menuEditCut>剪下(&amp;T)</menuEditCut>
@@ -4504,8 +4504,8 @@
     <StiEmptyCellsAsZero>零</StiEmptyCellsAsZero>
     <StiEmptySizeModeAlignFooterToBottom>頁腳底端對齊</StiEmptySizeModeAlignFooterToBottom>
     <StiEmptySizeModeAlignFooterToTop>頁腳頂端對齊</StiEmptySizeModeAlignFooterToTop>
-    <StiEmptySizeModeDecreaseLastRow>減少末行</StiEmptySizeModeDecreaseLastRow>
-    <StiEmptySizeModeIncreaseLastRow>增加末行</StiEmptySizeModeIncreaseLastRow>
+    <StiEmptySizeModeDecreaseLastRow>減少末列</StiEmptySizeModeDecreaseLastRow>
+    <StiEmptySizeModeIncreaseLastRow>增加末列</StiEmptySizeModeIncreaseLastRow>
     <StiEnumeratorTypeABC>英文字母</StiEnumeratorTypeABC>
     <StiEnumeratorTypeArabic>阿拉伯文</StiEnumeratorTypeArabic>
     <StiEnumeratorTypeNone>無</StiEnumeratorTypeNone>
@@ -4988,8 +4988,8 @@
     <ClickEvent>點擊</ClickEvent>
     <ClosedFormEvent>表單關閉後</ClosedFormEvent>
     <ClosingFormEvent>表單關閉時</ClosingFormEvent>
-    <ColumnBeginRenderEvent>列開始渲染</ColumnBeginRenderEvent>
-    <ColumnEndRenderEvent>列結束渲染</ColumnEndRenderEvent>
+    <ColumnBeginRenderEvent>欄開始渲染</ColumnBeginRenderEvent>
+    <ColumnEndRenderEvent>欄結束渲染</ColumnEndRenderEvent>
     <ConnectedEvent>已連線</ConnectedEvent>
     <ConnectingEvent>連線中</ConnectingEvent>
     <DisconnectedEvent>已中斷連線</DisconnectedEvent>
@@ -5168,7 +5168,7 @@
     <Apply>套用</Apply>
     <Area>區域</Area>
     <Argument>參數</Argument>
-    <ArgumentDataColumn>參數列</ArgumentDataColumn>
+    <ArgumentDataColumn>參數資料欄</ArgumentDataColumn>
     <ArgumentFormat>引數格式</ArgumentFormat>
     <Arguments>引數</Arguments>
     <ArrowHeight>箭頭高度</ArrowHeight>
@@ -5184,9 +5184,9 @@
     <AutoRefresh>自動更新</AutoRefresh>
     <AutoRotate>自動旋轉</AutoRotate>
     <AutoScale>自動縮放</AutoScale>
-    <AutoSeriesColorDataColumn>自動序列資料列顏色</AutoSeriesColorDataColumn>
-    <AutoSeriesKeyDataColumn>自動序列資料列關鍵字</AutoSeriesKeyDataColumn>
-    <AutoSeriesTitleDataColumn>自動序列資料列標題</AutoSeriesTitleDataColumn>
+    <AutoSeriesColorDataColumn>自動序列顏色資料欄</AutoSeriesColorDataColumn>
+    <AutoSeriesKeyDataColumn>自動序列鍵資料欄</AutoSeriesKeyDataColumn>
+    <AutoSeriesTitleDataColumn>自動序列標題資料欄</AutoSeriesTitleDataColumn>
     <AutoWidth>自動寬度</AutoWidth>
     <AutoWidthType>自動寬度類型</AutoWidthType>
     <AvailableInTheViewer>可在檢視器中使用</AvailableInTheViewer>
@@ -5230,8 +5230,8 @@
     <BusinessObject>商業物件</BusinessObject>
     <CacheAllData>緩存全部資料</CacheAllData>
     <CacheTotals>快取總計</CacheTotals>
-    <CalcInvisible>計算列不可見</CalcInvisible>
-    <CalculatedDataColumn>計算列</CalculatedDataColumn>
+    <CalcInvisible>計算不可見項</CalcInvisible>
+    <CalculatedDataColumn>計算資料欄</CalculatedDataColumn>
     <CalculationMode>計算模式</CalculationMode>
     <CalloutCaution>注意標注</CalloutCaution>
     <CalloutImportant>重要標注</CalloutImportant>
@@ -5348,7 +5348,7 @@
     <DataBindings>數據綁定</DataBindings>
     <DataCells>資料儲存格</DataCells>
     <DataColor>資料顏色</DataColor>
-    <DataColumn>數據列</DataColumn>
+    <DataColumn>資料欄</DataColumn>
     <DataColumns>資料欄</DataColumns>
     <DataField>數據欄位</DataField>
     <DataForeground>資料前景</DataForeground>
@@ -5648,7 +5648,7 @@
     <KeepReportSummaryTogether>保持報表合計在一起</KeepReportSummaryTogether>
     <KeepSubReportTogether>保持子報表連接</KeepSubReportTogether>
     <Key>鍵</Key>
-    <KeyDataColumn>數據列key</KeyDataColumn>
+    <KeyDataColumn>鍵資料欄</KeyDataColumn>
     <KeyMeter>鍵計量器</KeyMeter>
     <KeyMeters>鍵計量器</KeyMeters>
     <Keys>鍵</Keys>
@@ -5752,7 +5752,7 @@
     <MarkerType>標注類型</MarkerType>
     <MarkerVisible>標注可見</MarkerVisible>
     <MasterComponent>父級組件</MasterComponent>
-    <MasterKeyDataColumn>數據列主鍵</MasterKeyDataColumn>
+    <MasterKeyDataColumn>主鍵資料欄</MasterKeyDataColumn>
     <MatrixSize>矩陣大小</MatrixSize>
     <MaxDate>最大日期</MaxDate>
     <MaxDropDownItems>最大下拉項目</MaxDropDownItems>
@@ -5766,7 +5766,7 @@
     <MaxValue>最大值</MaxValue>
     <MaxWidth>最大寬度</MaxWidth>
     <MergeDuplicates>合併重複</MergeDuplicates>
-    <MergeHeaders>合併列頭</MergeHeaders>
+    <MergeHeaders>合併標題</MergeHeaders>
     <Mid>中</Mid>
     <MinDate>最小日期</MinDate>
     <MinHeight>最小高度</MinHeight>
@@ -5781,7 +5781,7 @@
     <MinorTicks>次要刻度</MinorTicks>
     <MinorUnit>次要單位</MinorUnit>
     <MinorVisible>Minor 可見</MinorVisible>
-    <MinRowsInColumn>欄內最少行數</MinRowsInColumn>
+    <MinRowsInColumn>欄內最少列數</MinRowsInColumn>
     <MinSize>最小尺寸</MinSize>
     <MinValue>最小值</MinValue>
     <MinWidth>最小寬度</MinWidth>
@@ -5813,8 +5813,8 @@
     <NetworkIterations>網路迭代次數</NetworkIterations>
     <NetworkLayout>網路佈局</NetworkLayout>
     <NetworkRepulsion>網路排斥力</NetworkRepulsion>
-    <NewColumnAfter>在後插入新列</NewColumnAfter>
-    <NewColumnBefore>在前插入新列</NewColumnBefore>
+    <NewColumnAfter>在後插入新欄</NewColumnAfter>
+    <NewColumnBefore>在前插入新欄</NewColumnBefore>
     <NewPageAfter>在後插入新頁</NewPageAfter>
     <NewPageBefore>在前插入新面</NewPageBefore>
     <NextPage>後頁</NextPage>
@@ -5889,8 +5889,8 @@
     <Position>位置</Position>
     <Positive>正值</Positive>
     <PositiveColor>正值顏色</PositiveColor>
-    <PreferredColumnWidth>首選列寬</PreferredColumnWidth>
-    <PreferredRowHeight>首選行高</PreferredRowHeight>
+    <PreferredColumnWidth>首選欄寬</PreferredColumnWidth>
+    <PreferredRowHeight>首選列高</PreferredRowHeight>
     <PreventIntersection>防止重疊</PreventIntersection>
     <PreviewMode>預覽模式</PreviewMode>
     <PreviewSettings>預覽設置</PreviewSettings>
@@ -5938,7 +5938,7 @@
     <ReadOnly>唯讀</ReadOnly>
     <Reason>原因</Reason>
     <RecentFonts>最近使用的字型</RecentFonts>
-    <ReconnectOnEachRow>每行重新連接</ReconnectOnEachRow>
+    <ReconnectOnEachRow>每列重新連接</ReconnectOnEachRow>
     <ReferencedAssemblies>引用程式集</ReferencedAssemblies>
     <Refresh>刷新</Refresh>
     <RefreshTime>重新整理時間</RefreshTime>
@@ -5985,8 +5985,8 @@
     <RowCount>列數</RowCount>
     <RowHeaderBackColor>列標頭背景顏色</RowHeaderBackColor>
     <RowHeaderForeColor>列標頭前景顏色</RowHeaderForeColor>
-    <RowHeadersVisible>行標題可見</RowHeadersVisible>
-    <RowHeaderWidth>行標題寬度</RowHeaderWidth>
+    <RowHeadersVisible>列標題可見</RowHeadersVisible>
+    <RowHeaderWidth>列標題寬度</RowHeaderWidth>
     <Rows>列</Rows>
     <RowsPerPage>每頁列數</RowsPerPage>
     <Rule>分隔線</Rule>
@@ -6110,7 +6110,7 @@
     <SortBy>排序為</SortBy>
     <SortDirection>排序方向</SortDirection>
     <Sorted>已排序</Sorted>
-    <SortingColumn>列排序</SortingColumn>
+    <SortingColumn>排序欄</SortingColumn>
     <SortingEnabled>可排序</SortingEnabled>
     <SortLetters>A-Z</SortLetters>
     <SortType>排序類型</SortType>
@@ -6275,8 +6275,8 @@
     <UserBingKey>使用者 Bing 金鑰</UserBingKey>
     <UseRectangularSymbols>使用矩形符號</UseRectangularSymbols>
     <UseSeriesColor>使用序列顏色</UseSeriesColor>
-    <UseStyleOfSummaryInColumnTotal>顯示列匯總</UseStyleOfSummaryInColumnTotal>
-    <UseStyleOfSummaryInRowTotal>顯示行匯總</UseStyleOfSummaryInRowTotal>
+    <UseStyleOfSummaryInColumnTotal>在欄合計中使用匯總樣式</UseStyleOfSummaryInColumnTotal>
+    <UseStyleOfSummaryInRowTotal>在列合計中使用匯總樣式</UseStyleOfSummaryInRowTotal>
     <UseSystemSeparators>使用系統分隔符號</UseSystemSeparators>
     <UseUserPicture>使用使用者圖片</UseUserPicture>
     <UseValuesFromTheSpecifiedRange>使用指定範圍中的值</UseValuesFromTheSpecifiedRange>
@@ -6284,7 +6284,7 @@
     <Value>值</Value>
     <ValueAxis>數值座標軸</ValueAxis>
     <ValueClose>收盤值</ValueClose>
-    <ValueDataColumn>值數據列</ValueDataColumn>
+    <ValueDataColumn>值資料欄</ValueDataColumn>
     <ValueDataColumnClose>收盤值資料欄</ValueDataColumnClose>
     <ValueDataColumnEnd>結束值資料欄</ValueDataColumnEnd>
     <ValueDataColumnHigh>最高值資料欄</ValueDataColumnHigh>
@@ -6405,10 +6405,10 @@
     <LabelAlias>別名</LabelAlias>
     <LabelFilterObjectsBySchemaName>用 schema 名過濾對象</LabelFilterObjectsBySchemaName>
     <LabelJoinExpression>Join 運算式n</LabelJoinExpression>
-    <LabelLeftColumn>左邊列</LabelLeftColumn>
+    <LabelLeftColumn>左欄</LabelLeftColumn>
     <LabelLeftObject>左邊對象</LabelLeftObject>
     <LabelObject>對象</LabelObject>
-    <LabelRightColumn>右邊列</LabelRightColumn>
+    <LabelRightColumn>右欄</LabelRightColumn>
     <LabelRightObject>右邊對象</LabelRightObject>
     <LinkProperties>鏈結屬性</LinkProperties>
     <MetadataProviderCantExecSQL>所使用的元資料提供者不能執行SQL查詢.</MetadataProviderCantExecSQL>
@@ -6578,7 +6578,7 @@
     <LabelColor>顏色</LabelColor>
     <LabelCountData>行數</LabelCountData>
     <LabelDataBand>數據綁定</LabelDataBand>
-    <LabelDataColumn>數據列:</LabelDataColumn>
+    <LabelDataColumn>資料欄:</LabelDataColumn>
     <LabelDefaultValue>預設值</LabelDefaultValue>
     <LabelExpression>運算式</LabelExpression>
     <LabelFactorLevel>巢狀係數</LabelFactorLevel>
@@ -7074,7 +7074,7 @@
     <ButtonCancel>取消</ButtonCancel>
     <ButtonFinish>完成(&amp;F)</ButtonFinish>
     <ButtonNext>下一步(&amp;N) &gt;</ButtonNext>
-    <ColumnsOrder>列的順序</ColumnsOrder>
+    <ColumnsOrder>欄的順序</ColumnsOrder>
     <Company>公司</Company>
     <ContactName>聯絡人姓名</ContactName>
     <CountOf>{0} / {1}</CountOf>
@@ -7097,19 +7097,19 @@
     <Groups>分組</Groups>
     <groupTemplates>範本</groupTemplates>
     <groupWizards>嚮導</groupWizards>
-    <infoColumnsOrder>按需要順序調整列。</infoColumnsOrder>
+    <infoColumnsOrder>按需要順序調整欄。</infoColumnsOrder>
     <infoCompanyInfo>輸入您的公司資訊。</infoCompanyInfo>
     <infoDataSource>選擇一個資料源。</infoDataSource>
     <infoDataSources>選擇現有的資料源.</infoDataSources>
     <infoFilters>為您的報表過濾資料</infoFilters>
-    <infoGroups>按需要選擇列進行分組。</infoGroups>
+    <infoGroups>按需要選擇欄進行分組。</infoGroups>
     <infoLabelSettings>進行標籤設置。</infoLabelSettings>
     <infoLanguages>選取報表文化特性。</infoLanguages>
     <infoLayout>指定報表佈局.</infoLayout>
     <infoRelation>選擇一個現有的資料關係.</infoRelation>
-    <infoSelectColumns>按所要顯示的資訊選擇列。</infoSelectColumns>
+    <infoSelectColumns>選擇要顯示其資料的欄。</infoSelectColumns>
     <infoSelectTemplate>選擇符合您需求的範本。</infoSelectTemplate>
-    <infoSort>設置數據排序。您可以選擇多列進行排序。</infoSort>
+    <infoSort>設置數據排序。您可以選擇多欄進行排序。</infoSort>
     <infoThemes>為您的報表選取佈景主題。</infoThemes>
     <infoTotals>為您的報表添加摘要資訊。</infoTotals>
     <InReport>報表中</InReport>
@@ -7155,7 +7155,7 @@
     <LabelLabelType>標籤類型</LabelLabelType>
     <LabelLeftMargin>左邊距</LabelLeftMargin>
     <LabelNumberOfColumns>欄數</LabelNumberOfColumns>
-    <LabelNumberOfRows>行數</LabelNumberOfRows>
+    <LabelNumberOfRows>列數</LabelNumberOfRows>
     <LabelPageHeight>頁高</LabelPageHeight>
     <LabelPageWidth>頁寬</LabelPageWidth>
     <LabelPreviewCaption>標籤 {0} (實際比例)</LabelPreviewCaption>
@@ -7198,7 +7198,7 @@
     <SampleData>範例資料</SampleData>
     <SearchAllTypes>搜尋所有類型</SearchAllTypes>
     <SearchTryOtherWords>請嘗試其他字詞或檢查拼字。</SearchTryOtherWords>
-    <SelectColumns>選擇列</SelectColumns>
+    <SelectColumns>選擇欄</SelectColumns>
     <SelectTemplate>範本</SelectTemplate>
     <SelectTypeOfLayout>請選擇版面配置類型</SelectTypeOfLayout>
     <Sort>排序</Sort>
