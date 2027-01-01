@@ -35,7 +35,7 @@
     <StiDeleteLostPointsActionLong>Ta bort alla förlorade punkter på en sida</StiDeleteLostPointsActionLong>
     <StiDeletePageActionLong>Ta bort sidan från rapporten.</StiDeletePageActionLong>
     <StiFilterVariableAsExpressionActionLong>Ställ in filtrets datatyp på Expression, så att det jämför med variabelns värde.</StiFilterVariableAsExpressionActionLong>
-    <StiFixCrossLinePrimitiveActionLong>Skapa nya punkter i stället för de förlorade. Denna operation garanterar inte en 100% korrekt fix!</StiFixCrossLinePrimitiveActionLong>
+    <StiFixCrossLinePrimitiveActionLong>Skapa nya punkter i stället för de förlorade. Denna operation garanterar inte en 100% korrekt fix.</StiFixCrossLinePrimitiveActionLong>
     <StiGenerateNewNameComponentActionLong>Skapa ett nytt namn för komponenten.</StiGenerateNewNameComponentActionLong>
     <StiGenerateNewNameDataSourceActionLong>Skapa ett nytt namn för datakällan.</StiGenerateNewNameDataSourceActionLong>
     <StiGenerateNewNamePageActionLong>Skapa ett nytt namn på sidan.</StiGenerateNewNamePageActionLong>
@@ -50,7 +50,7 @@
     <StiMoveComponentToPageAreaActionShort>Flytta till sidan</StiMoveComponentToPageAreaActionShort>
     <StiMoveComponentToPrintablePageAreaActionLong>Flytta komponenten till sidans utskriftsområde. Sidmarginaler kommer att beaktas.</StiMoveComponentToPrintablePageAreaActionLong>
     <StiMoveComponentToPrintablePageAreaActionShort>Till utskriftsområdet</StiMoveComponentToPrintablePageAreaActionShort>
-    <StiNegativeSizesOfComponentsActionLong>Korrigera storleken på komponenten för att eliminera problem vid rendering av en rapport. Denna operation garanterar inte en 100% korrekt fix!</StiNegativeSizesOfComponentsActionLong>
+    <StiNegativeSizesOfComponentsActionLong>Korrigera storleken på komponenten för att eliminera problem vid rendering av en rapport. Denna operation garanterar inte en 100% korrekt fix.</StiNegativeSizesOfComponentsActionLong>
     <StiOrientationPageToLandscapeActionLong>Växla sidan till liggande. Sidans storlek ändras inte.</StiOrientationPageToLandscapeActionLong>
     <StiOrientationPageToLandscapeActionShort>Liggande layout</StiOrientationPageToLandscapeActionShort>
     <StiOrientationPageToPortraitActionLong>Ändra sidlayouten till stående. Sidans storlek ändras inte.</StiOrientationPageToPortraitActionLong>
@@ -65,7 +65,7 @@
     <StiStyleNegativeBorderSizeActionLong>Ställ in stilens negativa kantstorlekar på 0.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Växla värdet för rapportegenskapen 'Parameters Orientation' till 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
     <StiSwitchWidthAndHeightOfPageActionLong>Ordna höjden och bredden på sidan.</StiSwitchWidthAndHeightOfPageActionLong>
-    <StiVerySmallSizesOfComponentsLong>Storleken på en komponent kommer att ökas till rapportens GridSize-värde. Denna operation garanterar inte en 100% korrekt fix!</StiVerySmallSizesOfComponentsLong>
+    <StiVerySmallSizesOfComponentsLong>Storleken på en komponent kommer att ökas till rapportens GridSize-värde. Denna operation garanterar inte en 100% korrekt fix.</StiVerySmallSizesOfComponentsLong>
     <StiVerySmallSizesOfComponentsShort>Öka storlek</StiVerySmallSizesOfComponentsShort>
     <StiWordWrapCanGrowTextDoesNotFitActionLong>Ställ in värdet för egenskapen CanGrow av komponenten till true.</StiWordWrapCanGrowTextDoesNotFitActionLong>
     <Zero>Noll</Zero>
@@ -118,7 +118,7 @@
     <StiExpressionElementCheckShort>Ett uttryck fungerar felaktigt</StiExpressionElementCheckShort>
     <StiFilterAfterLoadingCheckLong>Databandet '{0}' filtrerar raderna i datakällan '{1}' efter variabeln '{2}' efter att alla rader har lästs in från databasen. För en stor tabell bör du filtrera i frågan i stället: lägg till ett villkor med parametern '@{2}' i frågan och tillåt att variabeln används som SQL-parameter.</StiFilterAfterLoadingCheckLong>
     <StiFilterAfterLoadingCheckShort>Raderna filtreras efter inläsningen</StiFilterAfterLoadingCheckShort>
-    <StiFilterCircularDependencyElementCheckLong>Filtrets cirkulära beroende hittades vid elementet '{0}'. Kontrollera egenskapen 'Parent Key' för elementet '{0}'!</StiFilterCircularDependencyElementCheckLong>
+    <StiFilterCircularDependencyElementCheckLong>Filtrets cirkulära beroende hittades vid elementet '{0}'. Kontrollera egenskapen 'Parent Key' för elementet '{0}'.</StiFilterCircularDependencyElementCheckLong>
     <StiFilterCircularDependencyElementCheckShort>Cirkulärt filterberoende</StiFilterCircularDependencyElementCheckShort>
     <StiFilterColumnNotFoundCheckLong>Ett filter för komponenten '{0}' använder kolumnen '{1}', som datakällan '{2}' inte har. Filtret kan inte bearbetas.</StiFilterColumnNotFoundCheckLong>
     <StiFilterColumnNotFoundCheckShort>Filterkolumnen hittades inte</StiFilterColumnNotFoundCheckShort>
@@ -166,7 +166,7 @@
     <StiPageFooterOnlyLastPageCheckLong>Bandet '{0}' med egenskapen PrintOn=OnlyLastPage skapar oönskade mellanrum längst ned på sidan. Vi rekommenderar att du ersätter det med ReportSummary.</StiPageFooterOnlyLastPageCheckLong>
     <StiPageFooterOnlyLastPageCheckShort>Sannolikhet för att luckor uppstår</StiPageFooterOnlyLastPageCheckShort>
     <StiPageLineAndDoublePassCheckLong>Systemvariabeln PageLine kräver Double-Pass av rapportmotorn.</StiPageLineAndDoublePassCheckLong>
-    <StiPageLineAndDoublePassCheckShort>PageLine kräver Double-Pass</StiPageLineAndDoublePassCheckShort>
+    <StiPageLineAndDoublePassCheckShort>PageLine kräver double-pass</StiPageLineAndDoublePassCheckShort>
     <StiPanelInEngineV1CheckLong>Panelen "{0}" finns i rapporten där EngineV1 används. Denna komponent är inte tillgänglig i EngineV1. Därför försöker rapporteringsverktyget rendera den som en Container-komponent. Men Panel-komponenten har fler möjligheter jämfört med Container och detta kan leda till felaktig rapportrendering.</StiPanelInEngineV1CheckLong>
     <StiPanelInEngineV1CheckShort>Panelen i EngineV1</StiPanelInEngineV1CheckShort>
     <StiPrintHeadersAndFootersFromPreviousPageLong>Egenskapen PrintHeadersAndFootersFromPreviousPage för sidan '{0}' är inställd på true. Men för den första och enda sidan är det meningslöst.</StiPrintHeadersAndFootersFromPreviousPageLong>
@@ -198,7 +198,7 @@
     <StiTextTextFormatFieldCheckLong>Kolumnen som används i komponenten '{0}' är inte av datumtyp. Det rekommenderas att ändra formateringen till General för att undvika att rapporten blir långsam och för att säkerställa korrekt formatering.</StiTextTextFormatFieldCheckLong>
     <StiTextTextFormatFieldCheckShort>Det valda formatet är inte kompatibelt med datakolumnens typ</StiTextTextFormatFieldCheckShort>
     <StiTotalPageCountDoublePassCheckLong>Systemvariablerna TotalPageCount och TotalPageCountThrough i skript och villkor ger felaktiga resultat vid ett pass. Det krävs att egenskapen NumberOfPass ställs in på DoublePass.</StiTotalPageCountDoublePassCheckLong>
-    <StiUndefinedComponentCheckLong>En odefinierad komponent "{0}" finns i rapporten. Rapporteringsverktyget kan inte identifiera denna komponent. Kanske är detta en anpassad komponent. Rapporten kan inte renderas!</StiUndefinedComponentCheckLong>
+    <StiUndefinedComponentCheckLong>En odefinierad komponent "{0}" finns i rapporten. Rapporteringsverktyget kan inte identifiera denna komponent. Kanske är detta en anpassad komponent. Rapporten kan inte renderas.</StiUndefinedComponentCheckLong>
     <StiUndefinedComponentCheckShort>Odefinierad komponent</StiUndefinedComponentCheckShort>
     <StiVerySmallSizesOfComponentsCheckLong>Värdena för bredden och höjden för komponenten '{0}' är mindre än värdet för rapportens GridSize. Kanske ställde du in storleken felaktigt. Detta kan orsaka problem vid export till andra format.</StiVerySmallSizesOfComponentsCheckLong>
     <StiVerySmallSizesOfComponentsCheckShort>Mycket liten storlek på komponenten</StiVerySmallSizesOfComponentsCheckShort>
@@ -212,33 +212,33 @@
     <StiWordWrapCanGrowTextDoesNotFitShort>Texten kanske inte passar</StiWordWrapCanGrowTextDoesNotFitShort>
   </CheckComponent>
   <CheckConnection>
-    <StiUndefinedConnectionCheckLong>En odefinierad anslutning "{0}" hittades. Rapporteringsverktyget kan inte korrekt behandla en sådan typ av databasanslutning! Kanske används anpassade anslutningstyper i rapporten. Rapporten kan inte renderas!</StiUndefinedConnectionCheckLong>
+    <StiUndefinedConnectionCheckLong>En odefinierad anslutning "{0}" hittades. Rapporteringsverktyget kan inte korrekt behandla en sådan typ av databasanslutning. Kanske används anpassade anslutningstyper i rapporten. Rapporten kan inte renderas.</StiUndefinedConnectionCheckLong>
     <StiUndefinedConnectionCheckShort>Odefinierad anslutningstyp</StiUndefinedConnectionCheckShort>
     <StiUnsupportedConnectionCheckLong>Rapporten innehåller anslutningen '{0}' som inte stöds på den valda plattformen. Ändra alternativen för denna anslutning.</StiUnsupportedConnectionCheckLong>
     <StiUnsupportedConnectionCheckShort>Anslutningstyp som inte stöds</StiUnsupportedConnectionCheckShort>
   </CheckConnection>
   <CheckDataRelation>
-    <StiDifferentAmountOfKeysInDataRelationCheckLong>Antalet föräldernycklar för relationen '{0}' motsvarar inte antalet barnnycklar. Följande relation kan inte skapas vid rendering av en rapport!</StiDifferentAmountOfKeysInDataRelationCheckLong>
+    <StiDifferentAmountOfKeysInDataRelationCheckLong>Antalet föräldernycklar för relationen '{0}' motsvarar inte antalet barnnycklar. Följande relation kan inte skapas vid rendering av en rapport.</StiDifferentAmountOfKeysInDataRelationCheckLong>
     <StiDifferentAmountOfKeysInDataRelationCheckShort>Felaktigt antal nycklar</StiDifferentAmountOfKeysInDataRelationCheckShort>
-    <StiKeysInAbsentDataRelationCheckLong>Nycklar för relationen '{0}' är inte angivna. En sådan relation kommer inte att skapas vid rendering av rapporten!</StiKeysInAbsentDataRelationCheckLong>
+    <StiKeysInAbsentDataRelationCheckLong>Nycklar för relationen '{0}' är inte angivna. En sådan relation kommer inte att skapas vid rendering av rapporten.</StiKeysInAbsentDataRelationCheckLong>
     <StiKeysInAbsentDataRelationCheckShort>Inga nycklar</StiKeysInAbsentDataRelationCheckShort>
-    <StiKeysNotFoundRelationCheckLong>Följande kolumner: "{1}" som angavs som nycklar för "{0}" hittades inte i förälder- eller barndatakällorna för relationen. Denna relation kan inte skapas vid rendering av rapporten!</StiKeysNotFoundRelationCheckLong>
+    <StiKeysNotFoundRelationCheckLong>Följande kolumner: "{1}" som angavs som nycklar för "{0}" hittades inte i förälder- eller barndatakällorna för relationen. Denna relation kan inte skapas vid rendering av rapporten.</StiKeysNotFoundRelationCheckLong>
     <StiKeysNotFoundRelationCheckShort>Nyckeln för relationen hittades inte</StiKeysNotFoundRelationCheckShort>
-    <StiKeysTypesMismatchDataRelationCheckLong>Kolumntyperna '{1}' som angavs som nycklar för relationen '{0}' motsvarar inte varandra! En sådan relation kan inte skapas vid rendering av rapporten!</StiKeysTypesMismatchDataRelationCheckLong>
+    <StiKeysTypesMismatchDataRelationCheckLong>Kolumntyperna '{1}' som angavs som nycklar för relationen '{0}' motsvarar inte varandra. En sådan relation kan inte skapas vid rendering av rapporten.</StiKeysTypesMismatchDataRelationCheckLong>
     <StiKeysTypesMismatchDataRelationCheckShort>Nyckeltyperna för relationen motsvarar inte varandra</StiKeysTypesMismatchDataRelationCheckShort>
-    <StiNoNameDataRelationCheckLong>Namnet på relationen (som skapas mellan datakällorna '{0}') har inte angetts. Detta namn används för att skapa klassen i rapportkoden för denna relation. Utan namnet kommer rapporteringsverktyget inte att kunna skapa rapportkoden och rapporten kommer inte att kompileras!</StiNoNameDataRelationCheckLong>
+    <StiNoNameDataRelationCheckLong>Namnet på relationen (som skapas mellan datakällorna '{0}') har inte angetts. Detta namn används för att skapa klassen i rapportkoden för denna relation. Utan namnet kommer rapporteringsverktyget inte att kunna skapa rapportkoden och rapporten kommer inte att kompileras.</StiNoNameDataRelationCheckLong>
     <StiNoNameDataRelationCheckShort>Det finns inget namn för relationen</StiNoNameDataRelationCheckShort>
-    <StiNoNameInSourceDataRelationCheckLong>Fältet NameInSource är inte ifyllt för relationen "{0}". Utan detta fält kommer rapporteringsverktyget inte att kunna hitta relationen i databasen och rapporten kommer inte att renderas!</StiNoNameInSourceDataRelationCheckLong>
+    <StiNoNameInSourceDataRelationCheckLong>Fältet NameInSource är inte ifyllt för relationen "{0}". Utan detta fält kommer rapporteringsverktyget inte att kunna hitta relationen i databasen och rapporten kommer inte att renderas.</StiNoNameInSourceDataRelationCheckLong>
     <StiNoNameInSourceDataRelationCheckShort>Fältet NameInSource är inte ifyllt för relationen</StiNoNameInSourceDataRelationCheckShort>
-    <StiSourcesInAbsentDataRelationCheckLong>Förälderdatakällan och/eller barndatakällan är inte angiven för relationen "{0}". Det är nödvändigt att ange båda datakällorna!</StiSourcesInAbsentDataRelationCheckLong>
+    <StiSourcesInAbsentDataRelationCheckLong>Förälderdatakällan och/eller barndatakällan är inte angiven för relationen "{0}". Det är nödvändigt att ange båda datakällorna.</StiSourcesInAbsentDataRelationCheckLong>
     <StiSourcesInAbsentDataRelationCheckShort>Det finns inga datakällor</StiSourcesInAbsentDataRelationCheckShort>
   </CheckDataRelation>
   <CheckDataSource>
     <StiCalculatedColumnRecursionCheckLong>Den beräknade kolumnen '{0}' i datakällan '{1}' har ett uttryck med rekursion. Det är omöjligt att referera till den beräknade kolumnen i dess eget uttryck.</StiCalculatedColumnRecursionCheckLong>
     <StiCalculatedColumnRecursionCheckShort>Rekursivt uttryck</StiCalculatedColumnRecursionCheckShort>
-    <StiNoNameDataSourceCheckLong>Datakällans namn har inte angetts. Detta namn används för att skapa en klass i datakällans rapportkod. Utan att ange namnet kan rapporteringsverktyget inte skapa rapportkoden och rapporten kommer inte att kompileras!</StiNoNameDataSourceCheckLong>
+    <StiNoNameDataSourceCheckLong>Datakällans namn har inte angetts. Detta namn används för att skapa en klass i datakällans rapportkod. Utan att ange namnet kan rapporteringsverktyget inte skapa rapportkoden och rapporten kommer inte att kompileras.</StiNoNameDataSourceCheckLong>
     <StiNoNameDataSourceCheckShort>Det finns inget namn på datakälla</StiNoNameDataSourceCheckShort>
-    <StiNoNameInSourceDataSourceCheckLong>NameInSource-fältet är inte ifyllt för datakällan '{0}'. Utan att fylla i detta fält kommer rapporteringsverktyget inte att kunna hitta data för datakällan i databasen och rapporten kommer inte att genereras!</StiNoNameInSourceDataSourceCheckLong>
+    <StiNoNameInSourceDataSourceCheckLong>NameInSource-fältet är inte ifyllt för datakällan '{0}'. Utan att fylla i detta fält kommer rapporteringsverktyget inte att kunna hitta data för datakällan i databasen och rapporten kommer inte att genereras.</StiNoNameInSourceDataSourceCheckLong>
     <StiNoNameInSourceDataSourceCheckShort>NameInSource-fältet för datakällan är inte ifyllt</StiNoNameInSourceDataSourceCheckShort>
     <StiSqlParameterDuplicateCheckLong>Datakällan '{0}' har flera parametrar med namnet '{1}'. Frågan kan inte köras.</StiSqlParameterDuplicateCheckLong>
     <StiSqlParameterDuplicateCheckShort>Dubblerad SQL-parameter</StiSqlParameterDuplicateCheckShort>
@@ -248,16 +248,16 @@
     <StiSqlParameterVariableNotFoundCheckShort>En parameter refererar till en saknad variabel</StiSqlParameterVariableNotFoundCheckShort>
     <StiSqlVariableNotAllowedCheckLong>Frågan i datakällan '{0}' använder parametern '@{1}'. Rapporten har variabeln '{1}', men den får inte användas som SQL-parameter, så dess värde skickas inte till frågan och frågan misslyckas.</StiSqlVariableNotAllowedCheckLong>
     <StiSqlVariableNotAllowedCheckShort>Variabeln får inte användas som SQL-parameter</StiSqlVariableNotAllowedCheckShort>
-    <StiUndefinedDataSourceCheckLong>Den odefinierade datakällan '{0}' hittades i rapporten. Rapporteringsverktyget kan inte korrekt bearbeta denna typ av datakälla! Kanske används anpassade datakällor i rapporten. Rapporten kan inte genereras!</StiUndefinedDataSourceCheckLong>
+    <StiUndefinedDataSourceCheckLong>Den odefinierade datakällan '{0}' hittades i rapporten. Rapporteringsverktyget kan inte korrekt bearbeta denna typ av datakälla. Kanske används anpassade datakällor i rapporten. Rapporten kan inte genereras.</StiUndefinedDataSourceCheckLong>
     <StiUndefinedDataSourceCheckShort>Odefinierad datakälla</StiUndefinedDataSourceCheckShort>
     <StiUnusedSqlDataSourceCheckLong>Datakällan '{0}' används inte i rapporten, men dess fråga körs varje gång rapporten skapas. Stäng av egenskapen ConnectOnStart, ta bort datakällan eller ställ in rapportens egenskap RetrieveOnlyUsedData.</StiUnusedSqlDataSourceCheckLong>
     <StiUnusedSqlDataSourceCheckShort>En oanvänd datakälla läses in</StiUnusedSqlDataSourceCheckShort>
   </CheckDataSource>
   <CheckGlobal>
-    <Error>Fel!</Error>
+    <Error>Fel.</Error>
     <Information>Information.</Information>
     <RenderingMessage>Rapportens renderingsmeddelande.</RenderingMessage>
-    <Warning>Varning!</Warning>
+    <Warning>Varning.</Warning>
   </CheckGlobal>
   <CheckLicense>
     <StiLicenseTrialCheckLong>Testversion endast för produktutvärdering. En licens krävs för att utveckla eller distribuera med Stimulsoft.</StiLicenseTrialCheckLong>
@@ -291,7 +291,7 @@
     <StiDuplicatedNameCheckLong>Det finns flera komponenter med namnet '{0}'.</StiDuplicatedNameCheckLong>
     <StiDuplicatedNameCheckShort>Komponenter med dubbletter av namn har hittats</StiDuplicatedNameCheckShort>
     <StiDuplicatedNameInSourceCheckShort>Dubbletter i datakällan</StiDuplicatedNameInSourceCheckShort>
-    <StiDuplicatedNameInSourceInDataRelationReportCheckLong>Relationerna '{0}' hittades i rapporten. De har lika ('{1}') värden i NameInSource. Alla värden i NameInSource bör vara unika inom området för en relation till en databas! Det är nödvändigt att korrigera dessa fält i relationerna.</StiDuplicatedNameInSourceInDataRelationReportCheckLong>
+    <StiDuplicatedNameInSourceInDataRelationReportCheckLong>Relationerna '{0}' hittades i rapporten. De har lika ('{1}') värden i NameInSource. Alla värden i NameInSource bör vara unika inom området för en relation till en databas. Det är nödvändigt att korrigera dessa fält i relationerna.</StiDuplicatedNameInSourceInDataRelationReportCheckLong>
     <StiDuplicatedNameInSourceInDataRelationReportCheckShort>Dubbletter i relationer</StiDuplicatedNameInSourceInDataRelationReportCheckShort>
     <StiDuplicatedReportName2CheckLong>Rapportnamnet '{0}' är samma som datakällans namn.</StiDuplicatedReportName2CheckLong>
     <StiDuplicatedReportNameCheckLong>Rapportnamnet '{0}' är samma som komponentnamnet.</StiDuplicatedReportNameCheckLong>
@@ -326,7 +326,7 @@
     <Bold>Ett värde som anger om detta teckensnitt är fett.</Bold>
     <Italic>Ett värde som anger om detta teckensnitt är kursivt.</Italic>
     <Name>Namn för Font.</Name>
-    <Size>Storlek på Teckensnitt.</Size>
+    <Size>Storlek på teckensnitt.</Size>
     <Strikeout>Ett värde som anger om den här Font anger en horisontell linje genom teckensnitt.</Strikeout>
     <Underline>Ett värde som anger om detta teckensnitt är understruket.</Underline>
   </Font>
@@ -370,17 +370,17 @@
     <Copy>Kopiera</Copy>
     <CopyingLibraries>Kopierar projektfiler...</CopyingLibraries>
     <DataAdapterPlatform>Dataadapterplattform</DataAdapterPlatform>
-    <DeployFormPlatform>Distribuera formulär till plattform:</DeployFormPlatform>
-    <DeployReportPlatform>Distribuera rapport till plattform:</DeployReportPlatform>
+    <DeployFormPlatform>Distribuera formulär till plattform</DeployFormPlatform>
+    <DeployReportPlatform>Distribuera rapport till plattform</DeployReportPlatform>
     <DownloadingLibraries>Laddar ner bibliotek...</DownloadingLibraries>
     <EmbedAllDataToResources>Rapporten innehåller dataanslutningar som inte stöds på den valda plattformen. Vill du bädda in tillgängliga data i rapporten som resurser? I så fall ersätts alla anslutningar med XML-resurser.</EmbedAllDataToResources>
     <EmbedAllDataToResourcesToolTip>All data laddas och läggs till i rapportmallen som resurser. Detta gör att du kan visa rapporten utan att behöva fråga databasen.</EmbedAllDataToResourcesToolTip>
-    <ExportFormat>Exportera rapport till:</ExportFormat>
+    <ExportFormat>Exportera rapport till</ExportFormat>
     <ExportFormatData>Data</ExportFormatData>
-    <ExportFormatDataType>Datatyp:</ExportFormatDataType>
+    <ExportFormatDataType>Datatyp</ExportFormatDataType>
     <ExportFormatImage>Bild</ExportFormatImage>
-    <ExportFormatImageType>Bildtyp:</ExportFormatImageType>
-    <FormAction>Vad ska göras med formuläret:</FormAction>
+    <ExportFormatImageType>Bildtyp</ExportFormatImageType>
+    <FormAction>Vad ska göras med formuläret</FormAction>
     <FrameworkType>Ramverkstyp</FrameworkType>
     <FrameworkVersion>Ramverksversion</FrameworkVersion>
     <FullScreenViewer>Visa visaren i helt webbläsarfönster</FullScreenViewer>
@@ -405,11 +405,11 @@
     <IncludeReportPackedStringToCodeToolTip>Rapporten sparas som en Base64-sträng direkt i projektkoden. Detta gör att du kan bli av med ytterligare filer.</IncludeReportPackedStringToCodeToolTip>
     <IncludeUITheme>Inkludera UI-tema</IncludeUITheme>
     <IncludeUIThemeToolTip>Det valda temat för användargränssnittet anges i komponentens inställningar.</IncludeUIThemeToolTip>
-    <JavaScriptFramework>Ramverkstyp:</JavaScriptFramework>
+    <JavaScriptFramework>Ramverkstyp</JavaScriptFramework>
     <LicenseKeyTypeFile>Fil</LicenseKeyTypeFile>
     <LicenseKeyTypeString>Sträng</LicenseKeyTypeString>
-    <LoadForm>Läs in Form från:</LoadForm>
-    <LoadReport>Läs in rapport från:</LoadReport>
+    <LoadForm>Läs in form från</LoadForm>
+    <LoadReport>Läs in rapport från</LoadReport>
     <LoadReportAssembly>Assembly</LoadReportAssembly>
     <LoadReportByteArray>Byte-array</LoadReportByteArray>
     <LoadReportClass>Klass</LoadReportClass>
@@ -422,15 +422,15 @@
     <LoadReportString>Sträng</LoadReportString>
     <ParametersFromReport>Använd värde från rapport</ParametersFromReport>
     <ParametersFromReportToolTip>Värdena för de parametrar som anges i rapportmallen kommer att användas.</ParametersFromReportToolTip>
-    <ParametersReplace>Ersätt värde från {0}Code</ParametersReplace>
+    <ParametersReplace>Ersätt värde från {0}code</ParametersReplace>
     <ParametersReplacePhpInfo>Parametern tas bort från rapportordlistan och kan endast användas i SQL-frågan.</ParametersReplacePhpInfo>
     <ParametersReplaceToolTip>Du kommer att erbjudas att ändra värdena för rapportparametrarna från koden.</ParametersReplaceToolTip>
     <ParametersRequestFromUser>Begär från användare</ParametersRequestFromUser>
     <ParametersRequestFromUserToolTip>Rapportparametern begärs från användaren när rapporten visas i visningsfönstret.</ParametersRequestFromUserToolTip>
-    <ProjectType>Projekttyp:</ProjectType>
+    <ProjectType>Projekttyp</ProjectType>
     <Publish>Publicera</Publish>
-    <PublishType>Publiceringstyp för rapport:</PublishType>
-    <PublishTypeForm>Publiceringstyp för formulär:</PublishTypeForm>
+    <PublishType>Publiceringstyp för rapport</PublishType>
+    <PublishTypeForm>Publiceringstyp för formulär</PublishTypeForm>
     <PublishTypeProject>Projekt</PublishTypeProject>
     <PublishTypeProjectToolTip>Ett ZIP-arkiv skapas med det färdiga projektet och alla nödvändiga filer för vidare kompilering och start.</PublishTypeProjectToolTip>
     <PublishTypeStandalone>Fristående</PublishTypeStandalone>
@@ -442,8 +442,8 @@
     <RegDataSynchronizeToolTip>När data har anslutits till rapporten synkroniseras dataordlistan - datakällor, kolumner och deras typer, datalänkar.</RegDataSynchronizeToolTip>
     <ReplaceConnectionString>Ersätt anslutningssträng</ReplaceConnectionString>
     <ReplacePathToData>Ersätt sökväg till data</ReplacePathToData>
-    <ReportAction>Vad ska göras med rapporten:</ReportAction>
-    <ReportErrors>Tyvärr kan den här rapporten inte publiceras på grund av fel!</ReportErrors>
+    <ReportAction>Vad ska göras med rapporten</ReportAction>
+    <ReportErrors>Tyvärr kan den här rapporten inte publiceras på grund av fel.</ReportErrors>
     <SaveExportedPagesToArchive>Spara alla sidor i ett ZIP-arkiv</SaveExportedPagesToArchive>
     <SaveExportedPagesToArchiveToolTip>Varje rapportsida exporteras till det valda bildformatet, alla sidor läggs till i ett ZIP-arkiv.</SaveExportedPagesToArchiveToolTip>
     <SaveExportedReportToFile>Spara den exporterade rapporten till en fil</SaveExportedReportToFile>
@@ -456,8 +456,8 @@
     <ServerSideReportProcessingToolTip>Inläsning, byggande och export av rapporten görs på serversidan med Node.js-plattformen.</ServerSideReportProcessingToolTip>
     <ShowMore>Visa mer</ShowMore>
     <ShowOptions>Visa alternativ</ShowOptions>
-    <ThemeBackground>Bakgrund:</ThemeBackground>
-    <ThemeStyle>Temastil:</ThemeStyle>
+    <ThemeBackground>Bakgrund</ThemeBackground>
+    <ThemeStyle>Temastil</ThemeStyle>
     <TrialVersion>Testversion</TrialVersion>
     <TrialVersionHasExpired>Testversion. Din prenumeration har löpt ut och behöver förnyas.</TrialVersionHasExpired>
     <TrialVersionNotIncluded>Testversion. Den här produkten ingår inte i din prenumeration.</TrialVersionNotIncluded>
@@ -472,13 +472,13 @@
     <UseLatestVersionToolTip>När bibliotek och skript ansluts används den senaste tillgängliga officiella versionen av produkten i stället för den för närvarande installerade versionen.</UseLatestVersionToolTip>
     <UseRenderedReport>Använd genererad rapport</UseRenderedReport>
     <UseRenderedReportToolTip>Rapporten byggs och sparas i dokumentformat. Du behöver inte längre någon dataanslutning för att visa rapporten, men ingen interaktivitet och inga rapportparametrar kommer att vara tillgängliga.</UseRenderedReportToolTip>
-    <UseWpfDesignerV2>Använd Designer V2</UseWpfDesignerV2>
+    <UseWpfDesignerV2>Använd designer V2</UseWpfDesignerV2>
     <UseWpfDesignerV2ToolTip>Den uppdaterade WPF-rapportdesignern kommer att användas. Den har ett nytt användargränssnitt, ökad hastighet och andra optimeringar.</UseWpfDesignerV2ToolTip>
   </Publish>
   <ReportComparer>
     <Change>Ändra</Change>
     <Copy>Kopiera</Copy>
-    <CopyAll>Kopiera Alla</CopyAll>
+    <CopyAll>Kopiera alla</CopyAll>
     <Delete>Radera</Delete>
     <SaveChangesInReports>Vill du spara ändringarna i rapporten?</SaveChangesInReports>
     <StiBusinessObjectDifferentColumnCompareComment>Visar vilka kolumner i identiska Business Objects som endast finns i en rapport.</StiBusinessObjectDifferentColumnCompareComment>
@@ -493,10 +493,10 @@
     <StiComponentPropertiesCompareShort>Olika värden för komponentegenskaper.</StiComponentPropertiesCompareShort>
     <StiCopyAllActionDescription>Kopiera allt till rapporten "{0}"</StiCopyAllActionDescription>
     <StiCopyBusinessDataColumnActionsDescription>Kopiera kolumnen till Business Object</StiCopyBusinessDataColumnActionsDescription>
-    <StiCopyBusinessObjectActionDescription>Kopiera Affärslogik</StiCopyBusinessObjectActionDescription>
+    <StiCopyBusinessObjectActionDescription>Kopiera affärslogik</StiCopyBusinessObjectActionDescription>
     <StiCopyComponentActionDescription>Kopiera komponenten</StiCopyComponentActionDescription>
     <StiCopyDataColumnActionDescription>Kopiera kolumnen till datakällan</StiCopyDataColumnActionDescription>
-    <StiCopyDataRelationActionDescription>Kopiera Datakällors Relation</StiCopyDataRelationActionDescription>
+    <StiCopyDataRelationActionDescription>Kopiera datakällors relation</StiCopyDataRelationActionDescription>
     <StiCopyDataSourceActionDescription>Kopiera datakälla</StiCopyDataSourceActionDescription>
     <StiCopyStyleActionDescription>Kopiera stil</StiCopyStyleActionDescription>
     <StiCopyVariableActionDescription>Kopiera variabel</StiCopyVariableActionDescription>
@@ -510,7 +510,7 @@
     <StiDataSourcePropertiesCompareLong>Egenskapen '{2}' i datakällan '{1}' i rapporten '{0}' skiljer sig från värdet för egenskapen '{5}' i datakällan '{4}' i rapporten '{3}'.</StiDataSourcePropertiesCompareLong>
     <StiDataSourcePropertiesCompareShort>Olika värden för datakällors egenskaper.</StiDataSourcePropertiesCompareShort>
     <StiDeleteBusinessDataColumnActionsDescription>Ta bort kolumnen från Affärslogik</StiDeleteBusinessDataColumnActionsDescription>
-    <StiDeleteBusinessObjectActionDescription>Radera Affärslogik</StiDeleteBusinessObjectActionDescription>
+    <StiDeleteBusinessObjectActionDescription>Radera affärslogik</StiDeleteBusinessObjectActionDescription>
     <StiDeleteComponentActionDescription>Ta bort komponenten från rapporten</StiDeleteComponentActionDescription>
     <StiDeleteDataColumnActionDescription>Ta bort kolumnen från datakällan</StiDeleteDataColumnActionDescription>
     <StiDeleteDataRelationActionDescription>Ta bort relationen mellan datakällor</StiDeleteDataRelationActionDescription>
@@ -554,12 +554,12 @@
     <Cancel>Avbryt</Cancel>
     <Compare>Jämför</Compare>
     <CompareList>Jämförelselista</CompareList>
-    <CompareReports>Jämför Rapporter</CompareReports>
+    <CompareReports>Jämför rapporter</CompareReports>
     <Compares>Jämförelser</Compares>
     <Components>Komponenter</Components>
-    <DataRelations>Data Relationer</DataRelations>
+    <DataRelations>Data relationer</DataRelations>
     <DataSources>Datakällor</DataSources>
-    <DataSourcesDataColumns>Datakällor Data Kolumner</DataSourcesDataColumns>
+    <DataSourcesDataColumns>Datakällor data kolumner</DataSourcesDataColumns>
     <EnterPassword>Ange lösenordet för att öppna filen.</EnterPassword>
     <FirstReport>Första rapporten</FirstReport>
     <LongMessage>Långt meddelande</LongMessage>
@@ -571,16 +571,16 @@
     <ReportToCompare>Rapport för jämförelse</ReportToCompare>
     <SaveReports>Spara rapporter</SaveReports>
     <SecondReport>Andra rapporten</SecondReport>
-    <SelectReports>Välj Rapporter</SelectReports>
+    <SelectReports>Välj rapporter</SelectReports>
     <StatusHigh>Hög</StatusHigh>
     <StatusLow>Låg</StatusLow>
     <StatusMiddle>Mitten</StatusMiddle>
     <Styles>Stilar</Styles>
     <Variables>Variabler</Variables>
-    <WarningFile1EqualFile2>Varning! Filen 'Första rapporten' är samma som 'Andra rapporten'.</WarningFile1EqualFile2>
-    <WarningFirstAndSecondReportNotFound>Varning! Filerna 'Första rapporten' och 'Andra rapporten' hittades inte.</WarningFirstAndSecondReportNotFound>
-    <WarningFirstReportNotFound>Varning! Filen 'Första rapporten' hittades inte.</WarningFirstReportNotFound>
-    <WarningSecondReportNotFound>Varning! Filen 'Andra rapporten' hittades inte.</WarningSecondReportNotFound>
+    <WarningFile1EqualFile2>Filen 'Första rapporten' är samma som 'Andra rapporten'.</WarningFile1EqualFile2>
+    <WarningFirstAndSecondReportNotFound>Filerna 'Första rapporten' och 'Andra rapporten' hittades inte.</WarningFirstAndSecondReportNotFound>
+    <WarningFirstReportNotFound>Filen 'Första rapporten' hittades inte.</WarningFirstReportNotFound>
+    <WarningSecondReportNotFound>Filen 'Andra rapporten' hittades inte.</WarningSecondReportNotFound>
   </ReportComparerViewer>
   <StiAdvancedBorder>
     <BottomSide>En ram på undre sidan.</BottomSide>
@@ -1505,9 +1505,9 @@
     <LinearBarEmptyBrush>Hämtar eller anger en tom pensel för LinearBar.</LinearBarEmptyBrush>
     <LinearScaleBrush>Hämtar eller anger en pensel för LinearScale.</LinearScaleBrush>
     <MarkerBrush>Hämtar eller anger en penselmarkör.</MarkerBrush>
-    <NeedleBorderBrush>Hämtar eller anger en kant för Needle.</NeedleBorderBrush>
+    <NeedleBorderBrush>Hämtar eller anger en kant för needle.</NeedleBorderBrush>
     <NeedleBorderWidth>En kantstorlek.</NeedleBorderWidth>
-    <NeedleBrush>Hämtar eller anger en pensel för Needle.</NeedleBrush>
+    <NeedleBrush>Hämtar eller anger en pensel för needle.</NeedleBrush>
     <NeedleCapBorderBrush>Hämtar eller anger en kant för locket.</NeedleCapBorderBrush>
     <NeedleCapBrush>Hämtar eller anger en pensel för att fylla locket.</NeedleCapBrush>
     <RadialBarBorderBrush>Hämtar eller anger en kant för RadialBar.</RadialBarBorderBrush>
@@ -2210,7 +2210,7 @@
     <ExtensionDigit>Hämtar eller anger tilläggssiffran.</ExtensionDigit>
     <Height>Hämtar eller anger streckkodens höjdfaktor.</Height>
     <Module>Hämtar eller anger bredden på streckkodens finaste element.</Module>
-    <SerialNumber>Hämtar eller anger Serial Reference Numbers (6-9 siffror).</SerialNumber>
+    <SerialNumber>Hämtar eller anger serial reference numbers (6-9 siffror).</SerialNumber>
   </StiSSCC18BarCodeType>
   <StiStandard2of5BarCodeType>
     <Height>Hämtar eller anger streckkodens höjdfaktor.</Height>
@@ -2400,7 +2400,7 @@
     <Stretch>Ett värde som anger att denna komponent kommer att sträcka ut bilden tills bildstorleken är lika med dess storlek på en sida.</Stretch>
   </StiView>
   <StiWatermark>
-    <Angle>En vinkel för Vattenstämpel.</Angle>
+    <Angle>En vinkel för vattenstämpel.</Angle>
     <AspectRatio>Ett värde som anger att den här vattenstämpelns bild kommer att spara sitt bildförhållande.</AspectRatio>
     <Enabled>Ett värde som anger om vattenstämpeln ska ritas eller inte.</Enabled>
     <Font>Typsnittet för en vattenstämpel.</Font>

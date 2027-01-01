@@ -35,7 +35,7 @@
     <StiDeleteLostPointsActionLong>Elimine todos los puntos perdidos de la página</StiDeleteLostPointsActionLong>
     <StiDeletePageActionLong>Elimine la página del informe.</StiDeletePageActionLong>
     <StiFilterVariableAsExpressionActionLong>Establecer el tipo de datos del filtro en Expression, para que compare con el valor de la variable.</StiFilterVariableAsExpressionActionLong>
-    <StiFixCrossLinePrimitiveActionLong>Cree nuevos puntos en lugar de los perdidos. ¡Esta operación no garantiza una corrección al 100%!</StiFixCrossLinePrimitiveActionLong>
+    <StiFixCrossLinePrimitiveActionLong>Cree nuevos puntos en lugar de los perdidos. Esta operación no garantiza una corrección al 100%.</StiFixCrossLinePrimitiveActionLong>
     <StiGenerateNewNameComponentActionLong>Genere un nuevo nombre para el componente.</StiGenerateNewNameComponentActionLong>
     <StiGenerateNewNameDataSourceActionLong>Genere un nuevo nombre para la fuente de datos.</StiGenerateNewNameDataSourceActionLong>
     <StiGenerateNewNamePageActionLong>Genere un nuevo nombre para la página.</StiGenerateNewNamePageActionLong>
@@ -50,7 +50,7 @@
     <StiMoveComponentToPageAreaActionShort>Mover a la página</StiMoveComponentToPageAreaActionShort>
     <StiMoveComponentToPrintablePageAreaActionLong>Mueva el componente al área de impresión de la página. Se tendrán en cuenta los márgenes de la página.</StiMoveComponentToPrintablePageAreaActionLong>
     <StiMoveComponentToPrintablePageAreaActionShort>Al área de impresión</StiMoveComponentToPrintablePageAreaActionShort>
-    <StiNegativeSizesOfComponentsActionLong>Corrija el tamaño del componente para eliminar problemas al construir el informe. ¡Esta operación no garantiza una corrección al 100%!</StiNegativeSizesOfComponentsActionLong>
+    <StiNegativeSizesOfComponentsActionLong>Corrija el tamaño del componente para eliminar problemas al construir el informe. Esta operación no garantiza una corrección al 100%.</StiNegativeSizesOfComponentsActionLong>
     <StiOrientationPageToLandscapeActionLong>Cambie la página a orientación horizontal. El tamaño de la página no se modificará.</StiOrientationPageToLandscapeActionLong>
     <StiOrientationPageToLandscapeActionShort>Diseño horizontal</StiOrientationPageToLandscapeActionShort>
     <StiOrientationPageToPortraitActionLong>Cambie el diseño de la página a orientación vertical. El tamaño de la página no se modificará.</StiOrientationPageToPortraitActionLong>
@@ -65,7 +65,7 @@
     <StiStyleNegativeBorderSizeActionLong>Establecer en 0 los tamaños de borde negativos del estilo.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Cambie el valor de la propiedad 'Parámetros de orientación' (Parameters Orientation) del informe a 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
     <StiSwitchWidthAndHeightOfPageActionLong>Intercambie la altura y la anchura de la página.</StiSwitchWidthAndHeightOfPageActionLong>
-    <StiVerySmallSizesOfComponentsLong>El tamaño del componente se aumentará hasta el valor de Tamaño de rejilla (GridSize) del informe. ¡Esta operación no garantiza una corrección al 100%!</StiVerySmallSizesOfComponentsLong>
+    <StiVerySmallSizesOfComponentsLong>El tamaño del componente se aumentará hasta el valor de Tamaño de rejilla (GridSize) del informe. Esta operación no garantiza una corrección al 100%.</StiVerySmallSizesOfComponentsLong>
     <StiVerySmallSizesOfComponentsShort>Aumentar tamaño</StiVerySmallSizesOfComponentsShort>
     <StiWordWrapCanGrowTextDoesNotFitActionLong>Establezca el valor de la propiedad Puede crecer (CanGrow) del componente en verdadero.</StiWordWrapCanGrowTextDoesNotFitActionLong>
     <Zero>Cero</Zero>
@@ -118,7 +118,7 @@
     <StiExpressionElementCheckShort>Una expresión funciona incorrectamente</StiExpressionElementCheckShort>
     <StiFilterAfterLoadingCheckLong>La banda de datos '{0}' filtra las filas de la fuente de datos '{1}' por la variable '{2}' después de cargar todas las filas de la base de datos. Para una tabla grande, filtre en la consulta: agregue a la consulta una condición con el parámetro '@{2}' y permita usar la variable como parámetro SQL.</StiFilterAfterLoadingCheckLong>
     <StiFilterAfterLoadingCheckShort>Las filas se filtran después de cargarlas</StiFilterAfterLoadingCheckShort>
-    <StiFilterCircularDependencyElementCheckLong>Se encontró una dependencia circular del filtro en el elemento '{0}'. ¡Compruebe la propiedad 'Parent Key' del elemento '{0}'!</StiFilterCircularDependencyElementCheckLong>
+    <StiFilterCircularDependencyElementCheckLong>Se encontró una dependencia circular del filtro en el elemento '{0}'. Compruebe la propiedad 'Parent Key' del elemento '{0}'.</StiFilterCircularDependencyElementCheckLong>
     <StiFilterCircularDependencyElementCheckShort>Dependencia circular del filtro</StiFilterCircularDependencyElementCheckShort>
     <StiFilterColumnNotFoundCheckLong>Un filtro del componente '{0}' usa la columna '{1}', que la fuente de datos '{2}' no tiene. El filtro no se puede procesar.</StiFilterColumnNotFoundCheckLong>
     <StiFilterColumnNotFoundCheckShort>No se encuentra la columna del filtro</StiFilterColumnNotFoundCheckShort>
@@ -198,7 +198,7 @@
     <StiTextTextFormatFieldCheckLong>La columna utilizada en el componente '{0}' no es de tipo fecha. Se recomienda cambiar el formato a General para evitar ralentizar el informe y garantizar un formato correcto.</StiTextTextFormatFieldCheckLong>
     <StiTextTextFormatFieldCheckShort>El formato seleccionado no es compatible con el tipo de la columna de datos</StiTextTextFormatFieldCheckShort>
     <StiTotalPageCountDoublePassCheckLong>Las variables del sistema TotalPageCount y TotalPageCountThrough en scripts y condiciones dan resultados incorrectos con un solo pase. Es necesario establecer la propiedad Número de pases (NumberOfPass) en DoublePass.</StiTotalPageCountDoublePassCheckLong>
-    <StiUndefinedComponentCheckLong>Se encontró el componente indefinido '{0}' en el informe. La herramienta de informes no puede identificar este componente. Quizás sea un componente personalizado. ¡El informe no se puede construir!</StiUndefinedComponentCheckLong>
+    <StiUndefinedComponentCheckLong>Se encontró el componente indefinido '{0}' en el informe. La herramienta de informes no puede identificar este componente. Quizás sea un componente personalizado. El informe no se puede construir.</StiUndefinedComponentCheckLong>
     <StiUndefinedComponentCheckShort>Componente indefinido</StiUndefinedComponentCheckShort>
     <StiVerySmallSizesOfComponentsCheckLong>Los valores de Anchura (Width) y Altura (Height) del componente '{0}' son menores que el valor de Tamaño de rejilla (GridSize) del informe. Quizás estableció su tamaño incorrectamente. Esto puede causar problemas al exportar a otros formatos.</StiVerySmallSizesOfComponentsCheckLong>
     <StiVerySmallSizesOfComponentsCheckShort>Tamaño muy pequeño del componente</StiVerySmallSizesOfComponentsCheckShort>
@@ -212,33 +212,33 @@
     <StiWordWrapCanGrowTextDoesNotFitShort>El texto puede no caber</StiWordWrapCanGrowTextDoesNotFitShort>
   </CheckComponent>
   <CheckConnection>
-    <StiUndefinedConnectionCheckLong>Se encontró la conexión indefinida '{0}'. ¡La herramienta de informes no puede procesar correctamente este tipo de conexión con la base de datos! Quizás en el informe se utilizan tipos de conexión personalizados. ¡Este informe no se puede construir!</StiUndefinedConnectionCheckLong>
+    <StiUndefinedConnectionCheckLong>Se encontró la conexión indefinida '{0}'. La herramienta de informes no puede procesar correctamente este tipo de conexión con la base de datos. Quizás en el informe se utilizan tipos de conexión personalizados. Este informe no se puede construir.</StiUndefinedConnectionCheckLong>
     <StiUndefinedConnectionCheckShort>Tipo de conexión indefinido</StiUndefinedConnectionCheckShort>
     <StiUnsupportedConnectionCheckLong>El informe contiene la conexión '{0}' que no es compatible con la plataforma seleccionada. Cambie las opciones de esta conexión.</StiUnsupportedConnectionCheckLong>
     <StiUnsupportedConnectionCheckShort>Tipo de conexión no compatible</StiUnsupportedConnectionCheckShort>
   </CheckConnection>
   <CheckDataRelation>
-    <StiDifferentAmountOfKeysInDataRelationCheckLong>El número de claves padre de la relación '{0}' no se corresponde con el número de claves hijo. ¡Esta relación no se puede crear al construir el informe!</StiDifferentAmountOfKeysInDataRelationCheckLong>
+    <StiDifferentAmountOfKeysInDataRelationCheckLong>El número de claves padre de la relación '{0}' no se corresponde con el número de claves hijo. Esta relación no se puede crear al construir el informe.</StiDifferentAmountOfKeysInDataRelationCheckLong>
     <StiDifferentAmountOfKeysInDataRelationCheckShort>Número incorrecto de claves</StiDifferentAmountOfKeysInDataRelationCheckShort>
-    <StiKeysInAbsentDataRelationCheckLong>No se han especificado las claves de la relación '{0}'. ¡Esta relación no se creará al construir el informe!</StiKeysInAbsentDataRelationCheckLong>
+    <StiKeysInAbsentDataRelationCheckLong>No se han especificado las claves de la relación '{0}'. Esta relación no se creará al construir el informe.</StiKeysInAbsentDataRelationCheckLong>
     <StiKeysInAbsentDataRelationCheckShort>Sin claves</StiKeysInAbsentDataRelationCheckShort>
-    <StiKeysNotFoundRelationCheckLong>Las siguientes columnas: '{1}', que se especificaron como claves de '{0}', no se encontraron en las fuentes de datos padre o hijo de la relación. ¡Esta relación no se puede crear al construir el informe!</StiKeysNotFoundRelationCheckLong>
+    <StiKeysNotFoundRelationCheckLong>Las siguientes columnas: '{1}', que se especificaron como claves de '{0}', no se encontraron en las fuentes de datos padre o hijo de la relación. Esta relación no se puede crear al construir el informe.</StiKeysNotFoundRelationCheckLong>
     <StiKeysNotFoundRelationCheckShort>No se encontró la clave de la relación</StiKeysNotFoundRelationCheckShort>
-    <StiKeysTypesMismatchDataRelationCheckLong>¡Los tipos de las columnas '{1}' que se especificaron como claves de la relación '{0}' no se corresponden! ¡Esta relación no se puede crear durante la construcción del informe!</StiKeysTypesMismatchDataRelationCheckLong>
+    <StiKeysTypesMismatchDataRelationCheckLong>Los tipos de las columnas '{1}' que se especificaron como claves de la relación '{0}' no se corresponden. Esta relación no se puede crear durante la construcción del informe.</StiKeysTypesMismatchDataRelationCheckLong>
     <StiKeysTypesMismatchDataRelationCheckShort>Los tipos de claves de la relación no se corresponden</StiKeysTypesMismatchDataRelationCheckShort>
-    <StiNoNameDataRelationCheckLong>No se ha especificado el nombre de la relación (creada entre las fuentes de datos '{0}'). Este nombre se utiliza para crear la clase de esta relación en el código del informe. ¡Sin el nombre, la herramienta de informes no podrá crear el código del informe y el informe no se compilará!</StiNoNameDataRelationCheckLong>
+    <StiNoNameDataRelationCheckLong>No se ha especificado el nombre de la relación (creada entre las fuentes de datos '{0}'). Este nombre se utiliza para crear la clase de esta relación en el código del informe. Sin el nombre, la herramienta de informes no podrá crear el código del informe y el informe no se compilará.</StiNoNameDataRelationCheckLong>
     <StiNoNameDataRelationCheckShort>No hay nombre para la relación</StiNoNameDataRelationCheckShort>
-    <StiNoNameInSourceDataRelationCheckLong>El campo Nombre en fuente (NameInSource) no está rellenado para la relación '{0}'. ¡Sin este campo, la herramienta de informes no podrá encontrar la relación en la base de datos y el informe no se construirá!</StiNoNameInSourceDataRelationCheckLong>
+    <StiNoNameInSourceDataRelationCheckLong>El campo Nombre en fuente (NameInSource) no está rellenado para la relación '{0}'. Sin este campo, la herramienta de informes no podrá encontrar la relación en la base de datos y el informe no se construirá.</StiNoNameInSourceDataRelationCheckLong>
     <StiNoNameInSourceDataRelationCheckShort>El campo Nombre en fuente (NameInSource) no está rellenado para la relación</StiNoNameInSourceDataRelationCheckShort>
-    <StiSourcesInAbsentDataRelationCheckLong>La fuente de datos padre y/o la fuente de datos hijo no está especificada para la relación '{0}'. ¡Es necesario especificar ambas fuentes de datos!</StiSourcesInAbsentDataRelationCheckLong>
+    <StiSourcesInAbsentDataRelationCheckLong>La fuente de datos padre y/o la fuente de datos hijo no está especificada para la relación '{0}'. Es necesario especificar ambas fuentes de datos.</StiSourcesInAbsentDataRelationCheckLong>
     <StiSourcesInAbsentDataRelationCheckShort>No hay fuentes de datos</StiSourcesInAbsentDataRelationCheckShort>
   </CheckDataRelation>
   <CheckDataSource>
     <StiCalculatedColumnRecursionCheckLong>La columna calculada '{0}' de la fuente de datos '{1}' tiene una expresión con recursión. Es imposible hacer referencia a la columna calculada en su propia expresión.</StiCalculatedColumnRecursionCheckLong>
     <StiCalculatedColumnRecursionCheckShort>Expresión recursiva</StiCalculatedColumnRecursionCheckShort>
-    <StiNoNameDataSourceCheckLong>No se ha especificado el nombre de la fuente de datos. Este nombre se utiliza para crear la clase de la fuente de datos en el código del informe. ¡Sin indicar el nombre, la herramienta de informes no puede crear el código del informe y el informe no se compilará!</StiNoNameDataSourceCheckLong>
+    <StiNoNameDataSourceCheckLong>No se ha especificado el nombre de la fuente de datos. Este nombre se utiliza para crear la clase de la fuente de datos en el código del informe. Sin indicar el nombre, la herramienta de informes no puede crear el código del informe y el informe no se compilará.</StiNoNameDataSourceCheckLong>
     <StiNoNameDataSourceCheckShort>No hay nombre para la fuente de datos</StiNoNameDataSourceCheckShort>
-    <StiNoNameInSourceDataSourceCheckLong>El campo Nombre en fuente (NameInSource) no está rellenado para la fuente de datos '{0}'. ¡Sin rellenar este campo, la herramienta de informes no podrá encontrar los datos para la fuente de datos en la base de datos y el informe no se construirá!</StiNoNameInSourceDataSourceCheckLong>
+    <StiNoNameInSourceDataSourceCheckLong>El campo Nombre en fuente (NameInSource) no está rellenado para la fuente de datos '{0}'. Sin rellenar este campo, la herramienta de informes no podrá encontrar los datos para la fuente de datos en la base de datos y el informe no se construirá.</StiNoNameInSourceDataSourceCheckLong>
     <StiNoNameInSourceDataSourceCheckShort>El campo Nombre en fuente (NameInSource) de la fuente de datos no está rellenado</StiNoNameInSourceDataSourceCheckShort>
     <StiSqlParameterDuplicateCheckLong>La fuente de datos '{0}' tiene varios parámetros con el nombre '{1}'. La consulta no se puede ejecutar.</StiSqlParameterDuplicateCheckLong>
     <StiSqlParameterDuplicateCheckShort>Parámetro SQL duplicado</StiSqlParameterDuplicateCheckShort>
@@ -248,16 +248,16 @@
     <StiSqlParameterVariableNotFoundCheckShort>Un parámetro hace referencia a una variable inexistente</StiSqlParameterVariableNotFoundCheckShort>
     <StiSqlVariableNotAllowedCheckLong>La consulta de la fuente de datos '{0}' usa el parámetro '@{1}'. El informe tiene la variable '{1}', pero no se permite usarla como parámetro SQL, por lo que su valor no se pasa a la consulta y la consulta falla.</StiSqlVariableNotAllowedCheckLong>
     <StiSqlVariableNotAllowedCheckShort>No se permite usar la variable como parámetro SQL</StiSqlVariableNotAllowedCheckShort>
-    <StiUndefinedDataSourceCheckLong>Se encontró la fuente de datos indefinida '{0}' en el informe. ¡La herramienta de informes no puede procesar correctamente este tipo de fuente de datos! Quizás en el informe se utilizan fuentes de datos personalizadas. ¡Este informe no se puede construir!</StiUndefinedDataSourceCheckLong>
+    <StiUndefinedDataSourceCheckLong>Se encontró la fuente de datos indefinida '{0}' en el informe. La herramienta de informes no puede procesar correctamente este tipo de fuente de datos. Quizás en el informe se utilizan fuentes de datos personalizadas. Este informe no se puede construir.</StiUndefinedDataSourceCheckLong>
     <StiUndefinedDataSourceCheckShort>Fuente de datos indefinida</StiUndefinedDataSourceCheckShort>
     <StiUnusedSqlDataSourceCheckLong>La fuente de datos '{0}' no se usa en el informe, pero su consulta se ejecuta cada vez que se genera el informe. Desactive su propiedad ConnectOnStart, elimine la fuente de datos o establezca la propiedad RetrieveOnlyUsedData del informe.</StiUnusedSqlDataSourceCheckLong>
     <StiUnusedSqlDataSourceCheckShort>Se carga una fuente de datos no utilizada</StiUnusedSqlDataSourceCheckShort>
   </CheckDataSource>
   <CheckGlobal>
-    <Error>¡Error! </Error>
+    <Error>Error. </Error>
     <Information>Información. </Information>
     <RenderingMessage>Mensaje de construcción del informe. </RenderingMessage>
-    <Warning>¡Advertencia! </Warning>
+    <Warning>Advertencia. </Warning>
   </CheckGlobal>
   <CheckLicense>
     <StiLicenseTrialCheckLong>Versión de prueba solo para la evaluación del producto. Se requiere una licencia para desarrollar o implementar con Stimulsoft.</StiLicenseTrialCheckLong>
@@ -291,7 +291,7 @@
     <StiDuplicatedNameCheckLong>Hay varios componentes con el nombre '{0}'.</StiDuplicatedNameCheckLong>
     <StiDuplicatedNameCheckShort>Se encontraron componentes con nombres duplicados</StiDuplicatedNameCheckShort>
     <StiDuplicatedNameInSourceCheckShort>Duplicados en la fuente de datos</StiDuplicatedNameInSourceCheckShort>
-    <StiDuplicatedNameInSourceInDataRelationReportCheckLong>Se encontraron las relaciones '{0}' en el informe. Tienen valores iguales ('{1}') en el campo Nombre en fuente (NameInSource). ¡Todos los valores de nombre en fuente deben ser únicos dentro del ámbito de una relación con una base de datos! Es necesario corregir estos campos de las relaciones.</StiDuplicatedNameInSourceInDataRelationReportCheckLong>
+    <StiDuplicatedNameInSourceInDataRelationReportCheckLong>Se encontraron las relaciones '{0}' en el informe. Tienen valores iguales ('{1}') en el campo Nombre en fuente (NameInSource). Todos los valores de nombre en fuente deben ser únicos dentro del ámbito de una relación con una base de datos. Es necesario corregir estos campos de las relaciones.</StiDuplicatedNameInSourceInDataRelationReportCheckLong>
     <StiDuplicatedNameInSourceInDataRelationReportCheckShort>Duplicados en las relaciones</StiDuplicatedNameInSourceInDataRelationReportCheckShort>
     <StiDuplicatedReportName2CheckLong>El nombre del informe '{0}' coincide con el nombre de la fuente de datos.</StiDuplicatedReportName2CheckLong>
     <StiDuplicatedReportNameCheckLong>El nombre del informe '{0}' coincide con el nombre del componente.</StiDuplicatedReportNameCheckLong>
@@ -370,17 +370,17 @@
     <Copy>Copiar</Copy>
     <CopyingLibraries>Copiando archivos del proyecto...</CopyingLibraries>
     <DataAdapterPlatform>Plataforma del adaptador de datos</DataAdapterPlatform>
-    <DeployFormPlatform>Implementar el formulario en la plataforma:</DeployFormPlatform>
-    <DeployReportPlatform>Implementar el informe en la plataforma:</DeployReportPlatform>
+    <DeployFormPlatform>Implementar el formulario en la plataforma</DeployFormPlatform>
+    <DeployReportPlatform>Implementar el informe en la plataforma</DeployReportPlatform>
     <DownloadingLibraries>Descargando bibliotecas...</DownloadingLibraries>
     <EmbedAllDataToResources>El informe contiene conexiones de datos que no son compatibles con la plataforma seleccionada. ¿Desea incrustar los datos disponibles en el informe como recursos? En este caso, todas las conexiones se reemplazarán por recursos XML.</EmbedAllDataToResources>
     <EmbedAllDataToResourcesToolTip>Todos los datos se cargarán y se agregarán a la plantilla del informe como recursos. Esto permite ver el informe sin necesidad de consultar la base de datos.</EmbedAllDataToResourcesToolTip>
-    <ExportFormat>Exportar el informe a:</ExportFormat>
+    <ExportFormat>Exportar el informe a</ExportFormat>
     <ExportFormatData>Datos</ExportFormatData>
-    <ExportFormatDataType>Tipo de datos:</ExportFormatDataType>
+    <ExportFormatDataType>Tipo de datos</ExportFormatDataType>
     <ExportFormatImage>Imagen</ExportFormatImage>
-    <ExportFormatImageType>Tipo de imagen:</ExportFormatImageType>
-    <FormAction>Qué hacer con el formulario:</FormAction>
+    <ExportFormatImageType>Tipo de imagen</ExportFormatImageType>
+    <FormAction>Qué hacer con el formulario</FormAction>
     <FrameworkType>Tipo de framework</FrameworkType>
     <FrameworkVersion>Versión del framework</FrameworkVersion>
     <FullScreenViewer>Mostrar el visor en la ventana completa del navegador</FullScreenViewer>
@@ -405,11 +405,11 @@
     <IncludeReportPackedStringToCodeToolTip>El informe se guardará como una cadena Base64 directamente en el código del proyecto. Esto permite prescindir de archivos adicionales.</IncludeReportPackedStringToCodeToolTip>
     <IncludeUITheme>Incluir el tema de la interfaz</IncludeUITheme>
     <IncludeUIThemeToolTip>El tema de interfaz de usuario seleccionado se establecerá en la configuración del componente.</IncludeUIThemeToolTip>
-    <JavaScriptFramework>Tipo de framework:</JavaScriptFramework>
+    <JavaScriptFramework>Tipo de framework</JavaScriptFramework>
     <LicenseKeyTypeFile>Archivo</LicenseKeyTypeFile>
     <LicenseKeyTypeString>Cadena</LicenseKeyTypeString>
-    <LoadForm>Cargar el formulario desde:</LoadForm>
-    <LoadReport>Cargar el informe desde:</LoadReport>
+    <LoadForm>Cargar el formulario desde</LoadForm>
+    <LoadReport>Cargar el informe desde</LoadReport>
     <LoadReportAssembly>Ensamblado</LoadReportAssembly>
     <LoadReportByteArray>Matriz de bytes</LoadReportByteArray>
     <LoadReportClass>Clase</LoadReportClass>
@@ -427,10 +427,10 @@
     <ParametersReplaceToolTip>Se le ofrecerá cambiar los valores de los parámetros del informe desde el código.</ParametersReplaceToolTip>
     <ParametersRequestFromUser>Solicitar al usuario</ParametersRequestFromUser>
     <ParametersRequestFromUserToolTip>El parámetro del informe se solicitará al usuario al ver el informe en la ventana del visor.</ParametersRequestFromUserToolTip>
-    <ProjectType>Tipo de proyecto:</ProjectType>
+    <ProjectType>Tipo de proyecto</ProjectType>
     <Publish>Publicar</Publish>
-    <PublishType>Tipo de publicación del informe:</PublishType>
-    <PublishTypeForm>Tipo de publicación del formulario:</PublishTypeForm>
+    <PublishType>Tipo de publicación del informe</PublishType>
+    <PublishTypeForm>Tipo de publicación del formulario</PublishTypeForm>
     <PublishTypeProject>Proyecto</PublishTypeProject>
     <PublishTypeProjectToolTip>Se creará un archivo ZIP con el proyecto terminado y todos los archivos necesarios para su posterior compilación y ejecución.</PublishTypeProjectToolTip>
     <PublishTypeStandalone>Independiente</PublishTypeStandalone>
@@ -442,8 +442,8 @@
     <RegDataSynchronizeToolTip>Después de conectar los datos al informe, el diccionario de datos se sincronizará: fuentes de datos, columnas y sus tipos, relaciones de datos.</RegDataSynchronizeToolTip>
     <ReplaceConnectionString>Reemplazar la cadena de conexión</ReplaceConnectionString>
     <ReplacePathToData>Reemplazar la ruta a los datos</ReplacePathToData>
-    <ReportAction>Qué hacer con el informe:</ReportAction>
-    <ReportErrors>¡Desafortunadamente, debido a errores, este informe no se puede publicar!</ReportErrors>
+    <ReportAction>Qué hacer con el informe</ReportAction>
+    <ReportErrors>Desafortunadamente, debido a errores, este informe no se puede publicar.</ReportErrors>
     <SaveExportedPagesToArchive>Guardar todas las páginas en un archivo ZIP</SaveExportedPagesToArchive>
     <SaveExportedPagesToArchiveToolTip>Cada página del informe se exportará al formato de imagen seleccionado; todas las páginas se agregarán a un único archivo ZIP.</SaveExportedPagesToArchiveToolTip>
     <SaveExportedReportToFile>Guardar el informe exportado en un archivo</SaveExportedReportToFile>
@@ -456,8 +456,8 @@
     <ServerSideReportProcessingToolTip>La carga, la construcción y la exportación del informe se realizarán en el lado del servidor utilizando la plataforma Node.js.</ServerSideReportProcessingToolTip>
     <ShowMore>Mostrar más</ShowMore>
     <ShowOptions>Mostrar opciones</ShowOptions>
-    <ThemeBackground>Fondo:</ThemeBackground>
-    <ThemeStyle>Estilo del tema:</ThemeStyle>
+    <ThemeBackground>Fondo</ThemeBackground>
+    <ThemeStyle>Estilo del tema</ThemeStyle>
     <TrialVersion>Versión de prueba</TrialVersion>
     <TrialVersionHasExpired>Versión de prueba. Su suscripción ha caducado y requiere renovación.</TrialVersionHasExpired>
     <TrialVersionNotIncluded>Versión de prueba. Este producto no está incluido en su suscripción.</TrialVersionNotIncluded>
@@ -577,10 +577,10 @@
     <StatusMiddle>Medio</StatusMiddle>
     <Styles>Estilos</Styles>
     <Variables>Variables</Variables>
-    <WarningFile1EqualFile2>¡Advertencia! El archivo 'Primer informe' es igual al 'Segundo informe'.</WarningFile1EqualFile2>
-    <WarningFirstAndSecondReportNotFound>¡Advertencia! No se encontraron los archivos 'Primer informe' y 'Segundo informe'.</WarningFirstAndSecondReportNotFound>
-    <WarningFirstReportNotFound>¡Advertencia! No se encontró el archivo 'Primer informe'.</WarningFirstReportNotFound>
-    <WarningSecondReportNotFound>¡Advertencia! No se encontró el archivo 'Segundo informe'.</WarningSecondReportNotFound>
+    <WarningFile1EqualFile2>El archivo 'Primer informe' es igual al 'Segundo informe'.</WarningFile1EqualFile2>
+    <WarningFirstAndSecondReportNotFound>No se encontraron los archivos 'Primer informe' y 'Segundo informe'.</WarningFirstAndSecondReportNotFound>
+    <WarningFirstReportNotFound>No se encontró el archivo 'Primer informe'.</WarningFirstReportNotFound>
+    <WarningSecondReportNotFound>No se encontró el archivo 'Segundo informe'.</WarningSecondReportNotFound>
   </ReportComparerViewer>
   <StiAdvancedBorder>
     <BottomSide>Un marco del lado inferior.</BottomSide>

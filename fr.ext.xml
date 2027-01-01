@@ -35,7 +35,7 @@
     <StiDeleteLostPointsActionLong>Supprimer tous les points perdus sur une page</StiDeleteLostPointsActionLong>
     <StiDeletePageActionLong>Supprimer la page du rapport.</StiDeletePageActionLong>
     <StiFilterVariableAsExpressionActionLong>Définir le type de données du filtre sur Expression, afin qu'il compare avec la valeur de la variable.</StiFilterVariableAsExpressionActionLong>
-    <StiFixCrossLinePrimitiveActionLong>Créer de nouveaux points à la place de ceux perdus. Cette opération ne garantit pas une correction à 100%!</StiFixCrossLinePrimitiveActionLong>
+    <StiFixCrossLinePrimitiveActionLong>Créer de nouveaux points à la place de ceux perdus. Cette opération ne garantit pas une correction à 100%.</StiFixCrossLinePrimitiveActionLong>
     <StiGenerateNewNameComponentActionLong>Générer un nouveau nom pour le composant.</StiGenerateNewNameComponentActionLong>
     <StiGenerateNewNameDataSourceActionLong>Générer un nouveau nom pour la source de données.</StiGenerateNewNameDataSourceActionLong>
     <StiGenerateNewNamePageActionLong>Générer un nouveau nom pour la page.</StiGenerateNewNamePageActionLong>
@@ -50,7 +50,7 @@
     <StiMoveComponentToPageAreaActionShort>Déplacer sur la page</StiMoveComponentToPageAreaActionShort>
     <StiMoveComponentToPrintablePageAreaActionLong>Déplace le composant dans la zone d'impression de la page. Les marges de la page seront prises en considération.</StiMoveComponentToPrintablePageAreaActionLong>
     <StiMoveComponentToPrintablePageAreaActionShort>Déplacer dans la zone d'impression</StiMoveComponentToPrintablePageAreaActionShort>
-    <StiNegativeSizesOfComponentsActionLong>Corriger la taille du composant pour éliminer les problèmes pendant le rendu du rapport. Cette opération ne garantit pas une correction à 100%!</StiNegativeSizesOfComponentsActionLong>
+    <StiNegativeSizesOfComponentsActionLong>Corriger la taille du composant pour éliminer les problèmes pendant le rendu du rapport. Cette opération ne garantit pas une correction à 100%.</StiNegativeSizesOfComponentsActionLong>
     <StiOrientationPageToLandscapeActionLong>Change l'orientation de la page en paysage. La taille de la page ne sera pas modifiée.</StiOrientationPageToLandscapeActionLong>
     <StiOrientationPageToLandscapeActionShort>Orientation en paysage</StiOrientationPageToLandscapeActionShort>
     <StiOrientationPageToPortraitActionLong>Change l'orientation de la page en portrait. La taille de la page ne sera pas modifiée.</StiOrientationPageToPortraitActionLong>
@@ -65,7 +65,7 @@
     <StiStyleNegativeBorderSizeActionLong>Mettre à 0 les tailles de bordure négatives du style.</StiStyleNegativeBorderSizeActionLong>
     <StiSwitchToParametersVerticalOrientationAction>Basculer la valeur de la propriété du rapport 'Orientation des paramètres' sur 'Vertical'.</StiSwitchToParametersVerticalOrientationAction>
     <StiSwitchWidthAndHeightOfPageActionLong>Réarrangez la hauteur et la largeur de la page.</StiSwitchWidthAndHeightOfPageActionLong>
-    <StiVerySmallSizesOfComponentsLong>La taille du composant sera augmentée à la valeur Taille de la grille du rapport. Cette opération ne garantit pas une correction à 100%!</StiVerySmallSizesOfComponentsLong>
+    <StiVerySmallSizesOfComponentsLong>La taille du composant sera augmentée à la valeur Taille de la grille du rapport. Cette opération ne garantit pas une correction à 100%.</StiVerySmallSizesOfComponentsLong>
     <StiVerySmallSizesOfComponentsShort>Augmenter la taille</StiVerySmallSizesOfComponentsShort>
     <StiWordWrapCanGrowTextDoesNotFitActionLong>Définir la propriété Auto-extensible du composant à oui.</StiWordWrapCanGrowTextDoesNotFitActionLong>
     <Zero>Zéro</Zero>
@@ -118,7 +118,7 @@
     <StiExpressionElementCheckShort>Une expression ne fonctionne pas correctement</StiExpressionElementCheckShort>
     <StiFilterAfterLoadingCheckLong>La bande de données '{0}' filtre les lignes de la source de données '{1}' par la variable '{2}' après le chargement de toutes les lignes depuis la base de données. Pour une grande table, filtrez plutôt dans la requête : ajoutez à la requête une condition avec le paramètre '@{2}' et autorisez l'utilisation de la variable comme paramètre SQL.</StiFilterAfterLoadingCheckLong>
     <StiFilterAfterLoadingCheckShort>Les lignes sont filtrées après le chargement</StiFilterAfterLoadingCheckShort>
-    <StiFilterCircularDependencyElementCheckLong>La dépendance circulaire du filtre se trouve à l'élément '{0}'. Veuillez vérifier la propriété "Clé parente" de l'élément "{0}" !</StiFilterCircularDependencyElementCheckLong>
+    <StiFilterCircularDependencyElementCheckLong>La dépendance circulaire du filtre se trouve à l'élément '{0}'. Veuillez vérifier la propriété "Clé parente" de l'élément "{0}".</StiFilterCircularDependencyElementCheckLong>
     <StiFilterCircularDependencyElementCheckShort>Dépendance du filtre circulaire</StiFilterCircularDependencyElementCheckShort>
     <StiFilterColumnNotFoundCheckLong>Un filtre du composant '{0}' utilise la colonne '{1}', que la source de données '{2}' ne possède pas. Le filtre ne peut pas être traité.</StiFilterColumnNotFoundCheckLong>
     <StiFilterColumnNotFoundCheckShort>La colonne du filtre est introuvable</StiFilterColumnNotFoundCheckShort>
@@ -198,7 +198,7 @@
     <StiTextTextFormatFieldCheckLong>La colonne utilisée dans le composant '{0}' n'est pas de type date. Il est recommandé de changer le formatage en Général pour éviter de ralentir le rapport et garantir un formatage correct.</StiTextTextFormatFieldCheckLong>
     <StiTextTextFormatFieldCheckShort>Le format sélectionné n'est pas compatible avec le type de colonne de données</StiTextTextFormatFieldCheckShort>
     <StiTotalPageCountDoublePassCheckLong>Les variables système TotalPageCount, TotalPageCountThrough dans les scripts et conditions fournissent des résultats incorrects en mode simple passe. Il est requis de définir la propriété Nombre de passes du rapport à double passe.</StiTotalPageCountDoublePassCheckLong>
-    <StiUndefinedComponentCheckLong>Le composant '{0}' est inconnu. Le moteur d'impression est incapable d'identifier ce composant. Il s'agit peut-être d'un composant personnalisé. Ce rapport ne peut pas être rendu!</StiUndefinedComponentCheckLong>
+    <StiUndefinedComponentCheckLong>Le composant '{0}' est inconnu. Le moteur d'impression est incapable d'identifier ce composant. Il s'agit peut-être d'un composant personnalisé. Ce rapport ne peut pas être rendu.</StiUndefinedComponentCheckLong>
     <StiUndefinedComponentCheckShort>Composant inconnu</StiUndefinedComponentCheckShort>
     <StiVerySmallSizesOfComponentsCheckLong>Les valeurs de la largeur et de la hauteur du composant '{0}' sont plus petites que les valeurs de la taille de la grille du rapport. Vous avez peut-être mal défini sa taille. Cela peut causer des problèmes lors de l'export vers d'autres formats.</StiVerySmallSizesOfComponentsCheckLong>
     <StiVerySmallSizesOfComponentsCheckShort>La taille du composant est très petite</StiVerySmallSizesOfComponentsCheckShort>
@@ -212,33 +212,33 @@
     <StiWordWrapCanGrowTextDoesNotFitShort>Le texte pourrait ne pas rentrer</StiWordWrapCanGrowTextDoesNotFitShort>
   </CheckComponent>
   <CheckConnection>
-    <StiUndefinedConnectionCheckLong>La connexion inconnue '{0}' a été trouvée. Le moteur d'impression ne peut pas traiter correctement ce type de connexion avec la base de données! Il s'agit peut-être d'une connexion personnalisée. Ce rapport ne peut pas être rendu!</StiUndefinedConnectionCheckLong>
+    <StiUndefinedConnectionCheckLong>La connexion inconnue '{0}' a été trouvée. Le moteur d'impression ne peut pas traiter correctement ce type de connexion avec la base de données. Il s'agit peut-être d'une connexion personnalisée. Ce rapport ne peut pas être rendu.</StiUndefinedConnectionCheckLong>
     <StiUndefinedConnectionCheckShort>Type de connexion inconnu</StiUndefinedConnectionCheckShort>
     <StiUnsupportedConnectionCheckLong>Le rapport contient une connexion '{0}' qui n'est pas supportée par la plateforme sélectionnée. Merci de changer les options pour cette connexion.</StiUnsupportedConnectionCheckLong>
     <StiUnsupportedConnectionCheckShort>Type de connexion non supporté</StiUnsupportedConnectionCheckShort>
   </CheckConnection>
   <CheckDataRelation>
-    <StiDifferentAmountOfKeysInDataRelationCheckLong>Le nombre de clés parentes pour la relation '{0}' ne correspond pas au nombre de clés enfantes. La relation ne peut pas être créée pendant le rendu du rapport!</StiDifferentAmountOfKeysInDataRelationCheckLong>
+    <StiDifferentAmountOfKeysInDataRelationCheckLong>Le nombre de clés parentes pour la relation '{0}' ne correspond pas au nombre de clés enfantes. La relation ne peut pas être créée pendant le rendu du rapport.</StiDifferentAmountOfKeysInDataRelationCheckLong>
     <StiDifferentAmountOfKeysInDataRelationCheckShort>Nombre de clés incorrect</StiDifferentAmountOfKeysInDataRelationCheckShort>
-    <StiKeysInAbsentDataRelationCheckLong>Les clés de la relation '{0}' ne sont pas spécifiées. Une telle relation ne peut pas être créée pendant le rendu du rapport!</StiKeysInAbsentDataRelationCheckLong>
+    <StiKeysInAbsentDataRelationCheckLong>Les clés de la relation '{0}' ne sont pas spécifiées. Une telle relation ne peut pas être créée pendant le rendu du rapport.</StiKeysInAbsentDataRelationCheckLong>
     <StiKeysInAbsentDataRelationCheckShort>Pas de clés</StiKeysInAbsentDataRelationCheckShort>
-    <StiKeysNotFoundRelationCheckLong>Les colonnes suivantes: '{1}' qui ont été spécifiées comme clés de '{0}', n'ont pas été trouvées dans le Parent ou l'Enfant des sources de données de la relation. Cette relation ne peut pas être créée pendant le rendu du rapport!</StiKeysNotFoundRelationCheckLong>
+    <StiKeysNotFoundRelationCheckLong>Les colonnes suivantes: '{1}' qui ont été spécifiées comme clés de '{0}', n'ont pas été trouvées dans le Parent ou l'Enfant des sources de données de la relation. Cette relation ne peut pas être créée pendant le rendu du rapport.</StiKeysNotFoundRelationCheckLong>
     <StiKeysNotFoundRelationCheckShort>La clé de la relation n'a pas été trouvée</StiKeysNotFoundRelationCheckShort>
-    <StiKeysTypesMismatchDataRelationCheckLong>Les types de colonne '{1}' qui ont été spécifiés comme clé de la relation '{0}' ne correspondent pas! Une telle relation ne peut pas être créée pendant le rendu du rapport!</StiKeysTypesMismatchDataRelationCheckLong>
+    <StiKeysTypesMismatchDataRelationCheckLong>Les types de colonne '{1}' qui ont été spécifiés comme clé de la relation '{0}' ne correspondent pas. Une telle relation ne peut pas être créée pendant le rendu du rapport.</StiKeysTypesMismatchDataRelationCheckLong>
     <StiKeysTypesMismatchDataRelationCheckShort>Les types de clé de la relation ne correspondent pas</StiKeysTypesMismatchDataRelationCheckShort>
-    <StiNoNameDataRelationCheckLong>Le nom de la relation (créée entre les sources de données '{0}') n'est pas spécifié. Ce nom est utilisé pour créer une classe pour la relation dans le code du rapport. Sans indiquer de nom, le moteur d'impression ne peut pas créer le code du rapport et le rapport ne sera pas compilé!</StiNoNameDataRelationCheckLong>
+    <StiNoNameDataRelationCheckLong>Le nom de la relation (créée entre les sources de données '{0}') n'est pas spécifié. Ce nom est utilisé pour créer une classe pour la relation dans le code du rapport. Sans indiquer de nom, le moteur d'impression ne peut pas créer le code du rapport et le rapport ne sera pas compilé.</StiNoNameDataRelationCheckLong>
     <StiNoNameDataRelationCheckShort>Il n'y a pas de nom pour la relation</StiNoNameDataRelationCheckShort>
-    <StiNoNameInSourceDataRelationCheckLong>Le Nom dans la source n'est pas rempli pour la relation '{0}'. Sans ce champ, le moteur d'impression ne sera pas capable de trouver la relation dans la base de données et le rapport ne sera pas rendu!</StiNoNameInSourceDataRelationCheckLong>
+    <StiNoNameInSourceDataRelationCheckLong>Le Nom dans la source n'est pas rempli pour la relation '{0}'. Sans ce champ, le moteur d'impression ne sera pas capable de trouver la relation dans la base de données et le rapport ne sera pas rendu.</StiNoNameInSourceDataRelationCheckLong>
     <StiNoNameInSourceDataRelationCheckShort>Le Nom dans la source n'est pas rempli pour la relation</StiNoNameInSourceDataRelationCheckShort>
-    <StiSourcesInAbsentDataRelationCheckLong>La source de données parent et/ou enfant n'est pas spécifiée pour la relation '{0}'. Il est nécessaire de spécifier les deux sources de données!</StiSourcesInAbsentDataRelationCheckLong>
+    <StiSourcesInAbsentDataRelationCheckLong>La source de données parent et/ou enfant n'est pas spécifiée pour la relation '{0}'. Il est nécessaire de spécifier les deux sources de données.</StiSourcesInAbsentDataRelationCheckLong>
     <StiSourcesInAbsentDataRelationCheckShort>Il n'y a pas de sources de données</StiSourcesInAbsentDataRelationCheckShort>
   </CheckDataRelation>
   <CheckDataSource>
     <StiCalculatedColumnRecursionCheckLong>La colonne calculée '{0}' de la source de données '{1}' a une expression avec une récursion. Il est impossible de référencer une colonne calculée dans sa propre expression.</StiCalculatedColumnRecursionCheckLong>
     <StiCalculatedColumnRecursionCheckShort>Expression récursive</StiCalculatedColumnRecursionCheckShort>
-    <StiNoNameDataSourceCheckLong>Le nom de la source de données n'est pas spécifié. Ce nom est utilisé pour créer une classe pour la source de données dans le code du rapport. Sans indiquer de nom, le moteur d'impression ne peut pas créer le code du rapport et le rapport ne sera pas compilé!</StiNoNameDataSourceCheckLong>
+    <StiNoNameDataSourceCheckLong>Le nom de la source de données n'est pas spécifié. Ce nom est utilisé pour créer une classe pour la source de données dans le code du rapport. Sans indiquer de nom, le moteur d'impression ne peut pas créer le code du rapport et le rapport ne sera pas compilé.</StiNoNameDataSourceCheckLong>
     <StiNoNameDataSourceCheckShort>Il n'y a pas de nom pour la source de données</StiNoNameDataSourceCheckShort>
-    <StiNoNameInSourceDataSourceCheckLong>Le champ Nom dans la source de la source de données '{0}' n'est pas rempli. Sans remplir ce champ, le moteur d'impression ne sera pas capable de trouver les données pour la source de données dans la base de données et le rapport ne sera pas rendu!</StiNoNameInSourceDataSourceCheckLong>
+    <StiNoNameInSourceDataSourceCheckLong>Le champ Nom dans la source de la source de données '{0}' n'est pas rempli. Sans remplir ce champ, le moteur d'impression ne sera pas capable de trouver les données pour la source de données dans la base de données et le rapport ne sera pas rendu.</StiNoNameInSourceDataSourceCheckLong>
     <StiNoNameInSourceDataSourceCheckShort>Le champ Nom dans la source de la source de données n'est pas rempli</StiNoNameInSourceDataSourceCheckShort>
     <StiSqlParameterDuplicateCheckLong>La source de données '{0}' possède plusieurs paramètres nommés '{1}'. La requête ne peut pas être exécutée.</StiSqlParameterDuplicateCheckLong>
     <StiSqlParameterDuplicateCheckShort>Paramètre SQL en double</StiSqlParameterDuplicateCheckShort>
@@ -248,16 +248,16 @@
     <StiSqlParameterVariableNotFoundCheckShort>Un paramètre fait référence à une variable manquante</StiSqlParameterVariableNotFoundCheckShort>
     <StiSqlVariableNotAllowedCheckLong>La requête de la source de données '{0}' utilise le paramètre '@{1}'. Le rapport possède la variable '{1}', mais elle n'est pas autorisée comme paramètre SQL, donc sa valeur n'est pas transmise à la requête et la requête échoue.</StiSqlVariableNotAllowedCheckLong>
     <StiSqlVariableNotAllowedCheckShort>La variable n'est pas autorisée comme paramètre SQL</StiSqlVariableNotAllowedCheckShort>
-    <StiUndefinedDataSourceCheckLong>Une source de données non définie '{0}' a été trouvée dans le rapport. Le moteur d'impression ne peut pas correctement traiter ce type de source de données! Il s'agit peut-être d'une source de données personnalisée. Ce rapport ne peut pas être rendu!</StiUndefinedDataSourceCheckLong>
+    <StiUndefinedDataSourceCheckLong>Une source de données non définie '{0}' a été trouvée dans le rapport. Le moteur d'impression ne peut pas correctement traiter ce type de source de données. Il s'agit peut-être d'une source de données personnalisée. Ce rapport ne peut pas être rendu.</StiUndefinedDataSourceCheckLong>
     <StiUndefinedDataSourceCheckShort>Source de données non définie</StiUndefinedDataSourceCheckShort>
     <StiUnusedSqlDataSourceCheckLong>La source de données '{0}' n'est pas utilisée dans le rapport, mais sa requête s'exécute à chaque génération du rapport. Désactivez sa propriété ConnectOnStart, supprimez la source de données ou définissez la propriété RetrieveOnlyUsedData du rapport.</StiUnusedSqlDataSourceCheckLong>
     <StiUnusedSqlDataSourceCheckShort>Une source de données inutilisée est chargée</StiUnusedSqlDataSourceCheckShort>
   </CheckDataSource>
   <CheckGlobal>
-    <Error>Erreur! </Error>
+    <Error>Erreur. </Error>
     <Information>Information. </Information>
-    <RenderingMessage>Message du Rendu du rapport.</RenderingMessage>
-    <Warning>Avertissement! </Warning>
+    <RenderingMessage>Message du rendu du rapport.</RenderingMessage>
+    <Warning>Avertissement. </Warning>
   </CheckGlobal>
   <CheckLicense>
     <StiLicenseTrialCheckLong>Version d’essai uniquement pour l’évaluation du produit. Une licence est requise pour développer ou déployer avec Stimulsoft.</StiLicenseTrialCheckLong>
@@ -276,8 +276,8 @@
     <StiCloudCompilationModeCheckLong>Stimulsoft Cloud ne peut pas afficher l'aperçu de ce rapport en mode de compilation. Changez le rapport en mode d'interprétation.</StiCloudCompilationModeCheckLong>
     <StiCloudCompilationModeCheckShort>Le rapport est en mode compilation</StiCloudCompilationModeCheckShort>
     <StiCompilationErrorAssemblyCheckLong>Impossible de charger le fichier ou l'assemblage '{0}' ou une de ses dépendances.</StiCompilationErrorAssemblyCheckLong>
-    <StiCompilationErrorCheck2Long>Une erreur de compilation a été trouvée dans la propriété '{1}' du composant '{2}' :</StiCompilationErrorCheck2Long>
-    <StiCompilationErrorCheck3Long>Une erreur de compilation a été trouvée dans l’événement '{1}' du composant '{2}' :</StiCompilationErrorCheck3Long>
+    <StiCompilationErrorCheck2Long>Une erreur de compilation a été trouvée dans la propriété '{1}' du composant '{2}'</StiCompilationErrorCheck2Long>
+    <StiCompilationErrorCheck3Long>Une erreur de compilation a été trouvée dans l’événement '{1}' du composant '{2}'</StiCompilationErrorCheck3Long>
     <StiCompilationErrorCheckLong>Une erreur de compilation a été trouvée dans le rapport '{0}' :</StiCompilationErrorCheckLong>
     <StiCompilationErrorCheckShort>Erreur de compilation</StiCompilationErrorCheckShort>
     <StiCompilationWarningCheckLong>Un avertissement de compilation est trouvé dans le rapport '{0}' :</StiCompilationWarningCheckLong>
@@ -291,7 +291,7 @@
     <StiDuplicatedNameCheckLong>Il y a plusieurs composants nommés '{0}'.</StiDuplicatedNameCheckLong>
     <StiDuplicatedNameCheckShort>Des composants ont le même nom</StiDuplicatedNameCheckShort>
     <StiDuplicatedNameInSourceCheckShort>Doublons dans la source de données</StiDuplicatedNameInSourceCheckShort>
-    <StiDuplicatedNameInSourceInDataRelationReportCheckLong>Les relations '{0}' ont été trouvées dans le rapport. Elles ont des valeurs égales ('{1}') dans le nom dans la source. Toutes les valeurs dans Nom dans la source devraient être uniques dans une relation d'une base de données! Il est nécessaire de corriger ces champs de ces relations.</StiDuplicatedNameInSourceInDataRelationReportCheckLong>
+    <StiDuplicatedNameInSourceInDataRelationReportCheckLong>Les relations '{0}' ont été trouvées dans le rapport. Elles ont des valeurs égales ('{1}') dans le nom dans la source. Toutes les valeurs dans Nom dans la source devraient être uniques dans une relation d'une base de données. Il est nécessaire de corriger ces champs de ces relations.</StiDuplicatedNameInSourceInDataRelationReportCheckLong>
     <StiDuplicatedNameInSourceInDataRelationReportCheckShort>Doublons dans les relations</StiDuplicatedNameInSourceInDataRelationReportCheckShort>
     <StiDuplicatedReportName2CheckLong>Le nom du rapport '{0}' est le même que le nom de la source de données.</StiDuplicatedReportName2CheckLong>
     <StiDuplicatedReportNameCheckLong>Le nom du rapport '{0}' est le même que le nom du composant.</StiDuplicatedReportNameCheckLong>
@@ -370,19 +370,19 @@
     <Copy>Copier</Copy>
     <CopyingLibraries>Copie des fichiers du projet...</CopyingLibraries>
     <DataAdapterPlatform>Plateforme de l'adaptateur de données</DataAdapterPlatform>
-    <DeployFormPlatform>Déployer le formulaire sur la plateforme :</DeployFormPlatform>
-    <DeployReportPlatform>Déployer le rapport vers la plateforme:</DeployReportPlatform>
+    <DeployFormPlatform>Déployer le formulaire sur la plateforme</DeployFormPlatform>
+    <DeployReportPlatform>Déployer le rapport vers la plateforme</DeployReportPlatform>
     <DownloadingLibraries>Téléchargement des librairies...</DownloadingLibraries>
     <EmbedAllDataToResources>Le rapport contient des connexions de données qui ne sont pas prises en charge sur la plate-forme sélectionnée. Souhaitez-vous intégrer les données disponibles dans le rapport en tant que ressources ? Dans ce cas, toutes les connexions seront remplacées par des ressources XML.</EmbedAllDataToResources>
     <EmbedAllDataToResourcesToolTip>Toutes les données seront chargées et ajoutées au modèle de rapport en tant que ressources. Cela vous permet de visualiser le rapport sans avoir à interroger la base de données.</EmbedAllDataToResourcesToolTip>
-    <ExportFormat>Exporter le rapport vers:</ExportFormat>
+    <ExportFormat>Exporter le rapport vers</ExportFormat>
     <ExportFormatData>Données</ExportFormatData>
-    <ExportFormatDataType>Type de données:</ExportFormatDataType>
+    <ExportFormatDataType>Type de données</ExportFormatDataType>
     <ExportFormatImage>Image</ExportFormatImage>
-    <ExportFormatImageType>Type d'image:</ExportFormatImageType>
-    <FormAction>Que faire avec le formulaire :</FormAction>
-    <FrameworkType>Type de Framework</FrameworkType>
-    <FrameworkVersion>Version du Framework</FrameworkVersion>
+    <ExportFormatImageType>Type d'image</ExportFormatImageType>
+    <FormAction>Que faire avec le formulaire</FormAction>
+    <FrameworkType>Type de framework</FrameworkType>
+    <FrameworkVersion>Version du framework</FrameworkVersion>
     <FullScreenViewer>Afficher l'aperçu dans une fenêtre plein écran</FullScreenViewer>
     <FullScreenViewerToolTip>La visionneuse avec le rapport sera affichée dans tout l'espace disponible de la fenêtre du navigateur.</FullScreenViewerToolTip>
     <GetLibrariesFrom>Obtenir les bibliothèques Stimulsoft depuis {0}</GetLibrariesFrom>
@@ -405,11 +405,11 @@
     <IncludeReportPackedStringToCodeToolTip>Le rapport sera enregistré en tant que chaîne Base64 directement dans le code du projet. Cela vous permet de vous débarrasser des fichiers supplémentaires.</IncludeReportPackedStringToCodeToolTip>
     <IncludeUITheme>Inclure le thème UI</IncludeUITheme>
     <IncludeUIThemeToolTip>Le thème de l'interface utilisateur sélectionné sera défini dans les paramètres du composant.</IncludeUIThemeToolTip>
-    <JavaScriptFramework>Type de framework:</JavaScriptFramework>
+    <JavaScriptFramework>Type de framework</JavaScriptFramework>
     <LicenseKeyTypeFile>Fichier</LicenseKeyTypeFile>
     <LicenseKeyTypeString>Chaîne</LicenseKeyTypeString>
-    <LoadForm>Charger le formulaire depuis :</LoadForm>
-    <LoadReport>Charger le rapport depuis:</LoadReport>
+    <LoadForm>Charger le formulaire depuis</LoadForm>
+    <LoadReport>Charger le rapport depuis</LoadReport>
     <LoadReportAssembly>Assembly</LoadReportAssembly>
     <LoadReportByteArray>Tableau d'octets</LoadReportByteArray>
     <LoadReportClass>Classe</LoadReportClass>
@@ -427,10 +427,10 @@
     <ParametersReplaceToolTip>Il vous sera proposé de modifier les valeurs des paramètres du rapport à partir du code.</ParametersReplaceToolTip>
     <ParametersRequestFromUser>Demander à l'utilisateur</ParametersRequestFromUser>
     <ParametersRequestFromUserToolTip>Le paramètre de rapport sera demandé à l'utilisateur lors de la visualisation du rapport dans la fenêtre de visualisation.</ParametersRequestFromUserToolTip>
-    <ProjectType>Type de projet :</ProjectType>
+    <ProjectType>Type de projet</ProjectType>
     <Publish>Publier</Publish>
-    <PublishType>Type de publication du rapport:</PublishType>
-    <PublishTypeForm>Type de publication du formulaire :</PublishTypeForm>
+    <PublishType>Type de publication du rapport</PublishType>
+    <PublishTypeForm>Type de publication du formulaire</PublishTypeForm>
     <PublishTypeProject>Projet</PublishTypeProject>
     <PublishTypeProjectToolTip>Une archive ZIP sera créée avec le projet fini et tous les fichiers nécessaires pour une compilation et un lancement ultérieurs.</PublishTypeProjectToolTip>
     <PublishTypeStandalone>Autonome</PublishTypeStandalone>
@@ -442,8 +442,8 @@
     <RegDataSynchronizeToolTip>Après avoir connecté les données au rapport, le dictionnaire de données sera synchronisé - sources de données, colonnes et leurs types, liens de données.</RegDataSynchronizeToolTip>
     <ReplaceConnectionString>Remplacer la chaîne de connexion</ReplaceConnectionString>
     <ReplacePathToData>Remplacer le chemin de la donnée</ReplacePathToData>
-    <ReportAction>Que faire avec le rapport:</ReportAction>
-    <ReportErrors>Malheureusement, à cause d'erreurs, le rapport ne peut pas être publié !</ReportErrors>
+    <ReportAction>Que faire avec le rapport</ReportAction>
+    <ReportErrors>Malheureusement, à cause d'erreurs, le rapport ne peut pas être publié.</ReportErrors>
     <SaveExportedPagesToArchive>Enregistrer toutes les pages dans une archive ZIP</SaveExportedPagesToArchive>
     <SaveExportedPagesToArchiveToolTip>Chaque page du rapport sera exportée au format d'image sélectionné, toutes les pages seront ajoutées dans une archive ZIP.</SaveExportedPagesToArchiveToolTip>
     <SaveExportedReportToFile>Enregistrer le rapport exporté dans un fichier</SaveExportedReportToFile>
@@ -456,8 +456,8 @@
     <ServerSideReportProcessingToolTip>Le chargement, la construction et l'exportation du rapport seront effectués côté serveur à l'aide de la plateforme Node.js.</ServerSideReportProcessingToolTip>
     <ShowMore>Afficher plus</ShowMore>
     <ShowOptions>Afficher les options</ShowOptions>
-    <ThemeBackground>Arrière plan:</ThemeBackground>
-    <ThemeStyle>Style du thème:</ThemeStyle>
+    <ThemeBackground>Arrière plan</ThemeBackground>
+    <ThemeStyle>Style du thème</ThemeStyle>
     <TrialVersion>Version d'essai</TrialVersion>
     <TrialVersionHasExpired>Version d'essai. Votre abonnement a expiré et nécessite un renouvellement.</TrialVersionHasExpired>
     <TrialVersionNotIncluded>Version d'essai. Ce produit n'est pas inclus dans votre abonnement.</TrialVersionNotIncluded>
@@ -478,7 +478,7 @@
   <ReportComparer>
     <Change>Modifier</Change>
     <Copy>Copier</Copy>
-    <CopyAll>Tout Copier</CopyAll>
+    <CopyAll>Tout copier</CopyAll>
     <Delete>Supprimer</Delete>
     <SaveChangesInReports>Voulez-vous enregistrer les modifications dans les rapports?</SaveChangesInReports>
     <StiBusinessObjectDifferentColumnCompareComment>Affiche les colonnes des objets métier identiques présentes dans un seul rapport.</StiBusinessObjectDifferentColumnCompareComment>
@@ -498,7 +498,7 @@
     <StiCopyDataColumnActionDescription>Copier la colonne dans la source de données</StiCopyDataColumnActionDescription>
     <StiCopyDataRelationActionDescription>Copier la relation de données</StiCopyDataRelationActionDescription>
     <StiCopyDataSourceActionDescription>Copier la source de données</StiCopyDataSourceActionDescription>
-    <StiCopyStyleActionDescription>Copier le Style</StiCopyStyleActionDescription>
+    <StiCopyStyleActionDescription>Copier le style</StiCopyStyleActionDescription>
     <StiCopyVariableActionDescription>Copier la variable</StiCopyVariableActionDescription>
     <StiDataRelationPropertiesCompareComment>Affiche les propriétés ayant des valeurs différentes dans des relations identiques.</StiDataRelationPropertiesCompareComment>
     <StiDataRelationPropertiesCompareLong>La propriété '{2}' de la relation '{1}' du rapport '{0}' est différente de la valeur de la propriété '{5}' de la relation '{4}' du rapport '{3}'.</StiDataRelationPropertiesCompareLong>
@@ -515,7 +515,7 @@
     <StiDeleteDataColumnActionDescription>Supprimer la colonne de la source de données</StiDeleteDataColumnActionDescription>
     <StiDeleteDataRelationActionDescription>Supprimer la relation entre les sources de données</StiDeleteDataRelationActionDescription>
     <StiDeleteDataSourceActionDescription>Supprimer la source de données</StiDeleteDataSourceActionDescription>
-    <StiDeleteStyleActionDescription>Supprimer le Style</StiDeleteStyleActionDescription>
+    <StiDeleteStyleActionDescription>Supprimer le style</StiDeleteStyleActionDescription>
     <StiDeleteVariableActionDescription>Supprimer la variable du rapport</StiDeleteVariableActionDescription>
     <StiReportDifferentBusinessObjectCompareComment>Affiche les objets métier présents dans un seul rapport.</StiReportDifferentBusinessObjectCompareComment>
     <StiReportDifferentBusinessObjectCompareLong>L'objet métier '{0}' n'est pas présent dans le rapport '{1}'.</StiReportDifferentBusinessObjectCompareLong>
@@ -577,10 +577,10 @@
     <StatusMiddle>Milieu</StatusMiddle>
     <Styles>Styles</Styles>
     <Variables>Variables</Variables>
-    <WarningFile1EqualFile2>Attention! Le fichier 'Premier rapport' est égal au fichier 'Deuxième rapport'.</WarningFile1EqualFile2>
-    <WarningFirstAndSecondReportNotFound>Attention! Les fichiers 'Premier rapport' et 'Deuxième rapport' n'ont pas été trouvés.</WarningFirstAndSecondReportNotFound>
-    <WarningFirstReportNotFound>Attention! Le fichier 'Premier rapport' n'a pas été trouvé.</WarningFirstReportNotFound>
-    <WarningSecondReportNotFound>Attention! Le fichier 'Deuxième rapport' n'a pas été trouvé.</WarningSecondReportNotFound>
+    <WarningFile1EqualFile2>Le fichier 'Premier rapport' est égal au fichier 'Deuxième rapport'.</WarningFile1EqualFile2>
+    <WarningFirstAndSecondReportNotFound>Les fichiers 'Premier rapport' et 'Deuxième rapport' n'ont pas été trouvés.</WarningFirstAndSecondReportNotFound>
+    <WarningFirstReportNotFound>Le fichier 'Premier rapport' n'a pas été trouvé.</WarningFirstReportNotFound>
+    <WarningSecondReportNotFound>Le fichier 'Deuxième rapport' n'a pas été trouvé.</WarningSecondReportNotFound>
   </ReportComparerViewer>
   <StiAdvancedBorder>
     <BottomSide>Côté bas.</BottomSide>
@@ -2323,7 +2323,7 @@
     <SizeMode>Spécifie comment la sortie du texte dans la zone du composant dépend de la taille du texte.</SizeMode>
   </StiTextElement>
   <StiTextInCells>
-    <CellHeight>hauteur de la cellule.</CellHeight>
+    <CellHeight>Hauteur de la cellule.</CellHeight>
     <CellWidth>Largeur de la cellule.</CellWidth>
     <ContinuousText>Texte continu.</ContinuousText>
     <HorSpacing>Espace horizontal entre les cellules.</HorSpacing>
@@ -2384,7 +2384,7 @@
   <StiUserFunction>
     <InterpretationModeSwitchToBlocks>Ce rapport utilise le mode Interprétation. Les fonctions avec code ne fonctionneront pas. Nous recommandons de passer en mode Script sur Blocs.</InterpretationModeSwitchToBlocks>
     <StiScriptAtInterpretationCheckLong>Le script dans la fonction utilisateur '{0}' ne fonctionne pas en mode interprétation.</StiScriptAtInterpretationCheckLong>
-    <StiScriptAtInterpretationCheckShort>Script en Interprétation</StiScriptAtInterpretationCheckShort>
+    <StiScriptAtInterpretationCheckShort>Script en interprétation</StiScriptAtInterpretationCheckShort>
     <StiUserFunctionLangScriptValueCheckLong>Aucun script défini pour le langage '{0}' dans la fonction utilisateur '{1}'.</StiUserFunctionLangScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckLong>Aucun script spécifié pour le langage de programmation du rapport actuel dans la fonction utilisateur '{0}'.</StiUserFunctionScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckShort>Script</StiUserFunctionScriptValueCheckShort>
@@ -2405,7 +2405,7 @@
     <Stretch>Une valeur indiquant que ce composant va étirer l'image jusqu'à ce que sa taille égale celle de la page.</Stretch>
   </StiView>
   <StiWatermark>
-    <Angle>angle du filigrane.</Angle>
+    <Angle>Angle du filigrane.</Angle>
     <AspectRatio>Une valeur indiquant que le filigrane conservera son ratio.</AspectRatio>
     <Enabled>Une valeur indiquant si le filigrane doit être dessiné.</Enabled>
     <Font>Police du filigrane.</Font>
